@@ -1,0 +1,13 @@
+name = "Juventud"
+country = "URU"
+level = 9
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Juventud Parque Artigas"
+capacity = 10000
+
+[coach]
+name = "Sebastián Méndez"
+country = "URU"

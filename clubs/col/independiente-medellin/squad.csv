@@ -1,33 +1,33 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Salvador Ichazo,GK,R,34,URU,2,false,false,false,reflexes,penalty-saving
-Simón Romero,GK,R,18,COL,6,false,false,false,reflexes,penalty-saving
+Simón Romero,GK,R,19,COL,6,false,false,false,reflexes,penalty-saving
 Eder Chaux,GK,R,35,COL,7,true,false,false,positioning,rushing-out
 Kevin Mantilla,CB,R,23,COL,7,true,false,false,tackling,pace
 Joaquín Varela,CB,R,28,URU,5,true,false,false,tackling,pace
-Alfonso Simarra,CB,R,24,COL,8,false,false,false,tackling,marking
-Luis Escorcia,CB,R,20,COL,5,false,false,false,passing,marking
+Alfonso Simarra,CB,R,25,COL,8,false,false,false,tackling,marking
+Luis Escorcia,CB,R,21,COL,5,false,false,false,passing,marking
 Frank Fabra,FB,L,35,COL,7,true,false,false,pace,crossing
 Hayen Palacios,FB,L,27,COL,6,false,false,false,tackling,stamina
-Jhan Mena,FB,R,18,COL,1,true,false,false,crossing,pace
+Jhan Mena,FB,R,19,COL,1,true,false,false,crossing,pace
 Didier Moreno,MF,R,35,COL,6,true,false,false,finishing,playmaking
-Léider Berrío,MF,R,26,COL,7,true,false,false,stamina,passing
+Léider Berrío,MF,R,27,COL,7,true,false,false,stamina,passing
 Juan Fernando Quintero,MF,L,33,COL,9,false,false,false,playmaking,dribbling
 Daniel Cataño,MF,R,34,COL,6,false,false,false,playmaking,dribbling
 Baldomero Perlaza,MF,R,34,COL,6,false,false,false,playmaking,passing
-Halam Loboa,MF,R,18,COL,5,true,false,false,passing,tackling
+Halam Loboa,MF,R,19,COL,5,true,false,false,passing,tackling
 Agustin Martegani,MF,L,26,ARG,7,false,false,false,stamina,passing
 Esneyder Mena,MF,R,29,COL,6,true,false,false,tackling,pace
-Keiner Klinger,MF,R,24,COL,4,false,false,false,playmaking,passing
-Alexis Serna,MF,L,27,COL,4,false,false,false,marking,passing
+Keiner Klinger,MF,R,25,COL,4,false,false,false,playmaking,passing
+Alexis Serna,MF,L,28,COL,4,false,false,false,marking,passing
 Jeison Medina,FW,R,31,COL,4,true,false,false,dribbling,passing
 Yony González,FW,R,32,COL,3,true,false,false,heading,pace
 Jackson Martínez,FW,R,40,COL,4,false,false,false,finishing,passing
-Gerónimo Mancilla,FW,L,21,COL,6,false,false,false,heading,pace
-John Montaño,FW,R,24,COL,5,false,false,false,finishing,dribbling
-Nivaldo Erazo,FW,R,24,COL,7,false,false,false,pace,dribbling
-Andrés Dávila,FW,R,24,COL,3,false,false,false,heading,pace
+Gerónimo Mancilla,FW,L,22,COL,6,false,false,false,heading,pace
+John Montaño,FW,R,25,COL,5,false,false,false,finishing,dribbling
+Nivaldo Erazo,FW,R,25,COL,7,false,false,false,pace,dribbling
+Andrés Dávila,FW,R,25,COL,3,false,false,false,heading,pace
 Diego Moreno,FW,L,30,COL,5,false,false,false,pace,dribbling
-Carlos Lucumí,FW,L,24,COL,4,false,false,false,finishing,heading
+Carlos Lucumí,FW,L,25,COL,4,false,false,false,finishing,heading
 Enzo Larrosa,FW,R,25,URU,9,false,false,false,finishing,heading
 Juan José Córdoba,FW,R,23,COL,8,false,false,false,finishing,dribbling
-Luis Maturana,FW,L,23,COL,8,false,false,false,stamina,tackling
+Luis Maturana,FW,L,24,COL,8,false,false,false,stamina,tackling

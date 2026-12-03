@@ -1,37 +1,37 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Brian Bustos,GK,R,24,ARG,4,true,false,false,positioning,reflexes
-Nicolás Sumavil,GK,R,24,ARG,6,false,false,false,rushing-out,penalty-saving
+Brian Bustos,GK,R,25,ARG,4,true,false,false,positioning,reflexes
+Nicolás Sumavil,GK,R,25,ARG,6,false,false,false,rushing-out,penalty-saving
 Juan Pablo Cozzani,GK,R,28,ARG,6,false,false,false,reflexes,positioning
-Eugenio Raggio,CB,R,24,ARG,5,true,false,false,tackling,pace
+Eugenio Raggio,CB,R,25,ARG,5,true,false,false,tackling,pace
 Ignacio Vazquez,CB,L,29,ARG,8,true,false,false,stamina,marking
 Juan Ignacio Saborido,CB,R,28,ARG,6,false,false,false,tackling,pace
 Victor Cuesta,CB,L,38,ARG,4,false,false,false,heading,tackling
 Santiago Quiros,CB,L,23,ARG,6,false,false,false,tackling,heading
-Mateo Mendia,CB,R,23,ARG,6,false,false,false,tackling,stamina
+Mateo Mendia,CB,R,24,ARG,6,false,false,false,tackling,stamina
 Gonzalo Goni,CB,R,28,ARG,3,false,false,false,tackling,marking
 Tomas Silva,FB,L,23,ARG,8,true,false,false,pace,tackling
-Celias Ingenthron,FB,L,19,ARG,6,false,false,false,pace,tackling
+Celias Ingenthron,FB,L,20,ARG,6,false,false,false,pace,tackling
 Agustin Lagos,FB,R,25,ARG,7,true,false,false,pace,stamina
-Fabricio Lopez,FB,R,24,ARG,6,false,false,false,pace,stamina
+Fabricio Lopez,FB,R,25,ARG,6,false,false,false,pace,stamina
 Ivan Gomez,MF,R,29,ARG,6,true,false,false,stamina,passing
 Franco Zapiola,MF,L,25,ARG,7,true,false,false,pace,playmaking
-Maximiliano Amarfil,MF,R,25,ARG,4,true,false,false,passing,playmaking
-Felipe Bussio,MF,R,23,ARG,5,true,false,false,stamina,passing
+Maximiliano Amarfil,MF,R,26,ARG,4,true,false,false,passing,playmaking
+Felipe Bussio,MF,R,24,ARG,5,true,false,false,stamina,passing
 Leonardo Heredia,MF,R,30,ARG,2,false,false,false,stamina,playmaking
 Martin Barrios,MF,R,27,URU,5,false,false,false,passing,stamina
-Pablo Ferreira,MF,R,24,ARG,7,false,false,false,tackling,heading
-Santiago Dalmasso,MF,R,24,ARG,5,false,false,false,tackling,finishing
+Pablo Ferreira,MF,R,25,ARG,7,false,false,false,tackling,heading
+Santiago Dalmasso,MF,R,25,ARG,5,false,false,false,tackling,finishing
 Guido Mainero,FW,R,31,ARG,1,true,false,false,pace,stamina
 Tomas Nasif,FW,L,22,ARG,7,true,false,false,finishing,pace
 Nicolás López,FW,R,33,URU,9,false,false,false,finishing,passing
 Gastón Togni,FW,R,29,ARG,6,false,false,false,heading,pace
 Bautista Merlini,FW,R,31,ARG,5,false,false,false,pace,stamina
-Héctor Bobadilla,FW,R,24,PAR,3,false,false,false,pace,finishing
+Héctor Bobadilla,FW,R,25,PAR,3,false,false,false,pace,finishing
 Luciano Gimenez,FW,R,26,ARG,8,false,false,false,heading,pace
 Augusto Lotti,FW,R,30,ARG,8,false,false,false,pace,finishing
-Manuel Tucker,FW,R,24,ARG,4,false,false,false,finishing,heading
-Franco Minerva,FW,L,21,ARG,6,false,false,false,pace,crossing
-Juan Carlos Gauto,FW,L,23,ARG,6,false,false,false,pace,stamina
-Nicolas Retamar,FW,R,28,ARG,5,false,false,false,pace,dribbling
+Manuel Tucker,FW,R,25,ARG,4,false,false,false,finishing,heading
+Franco Minerva,FW,L,22,ARG,6,false,false,false,pace,crossing
+Juan Carlos Gauto,FW,L,24,ARG,6,false,false,false,pace,stamina
+Nicolas Retamar,FW,R,29,ARG,5,false,false,false,pace,dribbling
 Bruno Sepulveda,FW,R,34,ARG,5,false,false,false,stamina,finishing
 Gonzalo Lencina,FW,R,29,ARG,5,false,false,false,crossing,pace

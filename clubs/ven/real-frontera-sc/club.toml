@@ -5,9 +5,9 @@ reputation = 1
 colors = ["#F0F0F0", "#F02000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Sede Deportiva Real Frontera"
+capacity = 2500
 
 [coach]
-name = "Sleyder Duran"
-country = "BRA"
+name = "Ariel Guevara"
+country = "VEN"

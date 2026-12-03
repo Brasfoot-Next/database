@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
+name = "Luis Tróccoli"
 capacity = 20000
 
 [coach]
-name = "Matías Suárez"
-country = "BRA"
+name = "Tabaré Silva"
+country = "URU"

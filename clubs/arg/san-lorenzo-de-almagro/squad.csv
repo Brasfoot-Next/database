@@ -1,5 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Mateo Clemente,GK,L,25,ARG,3,true,false,false,reflexes,rushing-out
+Mateo Clemente,GK,L,26,ARG,3,true,false,false,reflexes,rushing-out
 Facundo Altamirano,GK,R,30,ARG,7,false,false,false,reflexes,penalty-saving
 Jose Devecchi,GK,R,31,ARG,6,false,false,false,reflexes,positioning
 Danilo Arboleda,CB,R,31,COL,4,true,false,false,pace,stamina
@@ -7,17 +7,17 @@ Mathías De Ritis,CB,R,23,URU,9,false,false,false,tackling,marking
 Guzmán Corujo,CB,R,30,URU,7,false,false,false,heading,passing
 Emiliano Amor,CB,R,31,SYR,6,false,false,false,tackling,marking
 Gaston Hernandez,CB,L,28,ARG,5,true,false,false,marking,tackling
-Alejo Córdoba,CB,R,24,ARG,7,false,false,false,tackling,pace
-Daniel Herrera,CB,R,23,ARG,7,false,false,false,pace,tackling
-Franco Lorenzón,CB,R,24,ARG,8,false,false,false,tackling,marking
+Alejo Córdoba,CB,R,25,ARG,7,false,false,false,tackling,pace
+Daniel Herrera,CB,R,24,ARG,7,false,false,false,pace,tackling
+Franco Lorenzón,CB,R,25,ARG,8,false,false,false,tackling,marking
 Teo Rodriguez Pagano,FB,L,21,ARG,6,true,false,false,pace,passing
-Nahuel Arias,FB,R,22,ARG,6,false,false,false,pace,stamina
+Nahuel Arias,FB,R,23,ARG,6,false,false,false,pace,stamina
 Ezequiel Herrera,FB,R,23,ARG,7,true,false,false,pace,marking
-Ignacio Perruzzi,MF,R,22,ARG,5,true,false,false,marking,tackling
+Ignacio Perruzzi,MF,R,23,ARG,5,true,false,false,marking,tackling
 Manuel Insaurralde,MF,L,27,ARG,5,true,false,false,passing,stamina
 Facundo Gulli,MF,L,21,ARG,7,true,false,false,passing,playmaking
-Juan Rattalino,MF,R,23,ARG,4,false,false,false,passing,stamina
-Mauricio Cardillo,MF,R,24,ARG,5,false,false,false,pace,stamina
+Juan Rattalino,MF,R,24,ARG,4,false,false,false,passing,stamina
+Mauricio Cardillo,MF,R,25,ARG,5,false,false,false,pace,stamina
 Nicolas Tripichio,MF,R,30,ARG,7,true,false,false,stamina,pace
 Gonzalo Abrego,MF,R,26,ARG,5,false,false,false,stamina,playmaking
 Martin Rio,MF,R,25,ARG,6,false,false,false,passing,dribbling
@@ -25,9 +25,9 @@ Facundo Farias,MF,R,24,ARG,9,false,false,false,pace,dribbling
 Ezequiel Cerutti,FW,R,34,ARG,7,false,false,false,pace,dribbling
 Alexis Cuello,FW,R,26,ARG,1,true,false,false,pace,dribbling
 Matias Reali,FW,L,29,ARG,8,true,false,false,pace,dribbling
-Agustin Ladstatter,FW,L,22,ARG,4,false,false,false,pace,stamina
+Agustin Ladstatter,FW,L,23,ARG,4,false,false,false,pace,stamina
 Diego Herazo,FW,R,30,COL,5,false,false,false,finishing,stamina
 Gustavo Del Prete,FW,R,30,ARG,4,false,false,false,pace,finishing
-Juan Pablo Álvarez,FW,R,24,ARG,3,false,false,false,finishing,heading
+Juan Pablo Álvarez,FW,R,25,ARG,3,false,false,false,finishing,heading
 Nahuel Barrios,FW,L,28,ARG,7,false,false,false,pace,dribbling
 Rodrigo Auzmendi,FW,R,25,ARG,7,false,false,false,pace,finishing

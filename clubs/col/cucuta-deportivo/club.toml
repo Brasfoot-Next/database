@@ -1,0 +1,13 @@
+name = "Cúcuta Deportivo"
+country = "COL"
+level = 11
+reputation = 2
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "General Santander"
+capacity = 32163
+
+[coach]
+name = "Nicolás Chiesa"
+country = "ARG"

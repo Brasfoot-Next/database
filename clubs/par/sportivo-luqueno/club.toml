@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#6060A0", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Luis Salinas Tanasio"
+capacity = 10000
 
 [coach]
-name = "Lautaro Maggi"
-country = "BRA"
+name = "Hernán Rodrigo López"
+country = "URU"

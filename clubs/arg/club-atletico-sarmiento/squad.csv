@@ -1,32 +1,32 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Iván Arboleda,GK,R,30,COL,2,true,false,false,positioning,rushing-out
-Thyago Ayala,GK,R,26,ARG,7,false,false,false,rushing-out,reflexes
+Thyago Ayala,GK,R,27,ARG,7,false,false,false,rushing-out,reflexes
 Juan Manuel Insaurralde,CB,L,42,ARG,5,false,false,false,heading,stamina
 Lucas Suárez,CB,R,31,ARG,4,true,false,false,tackling,stamina
-Juan Manuel Cabrera,CB,R,24,ARG,5,false,false,false,tackling,heading
-Gastón Arturia,CB,R,24,ARG,7,false,false,false,marking,pace
+Juan Manuel Cabrera,CB,R,25,ARG,5,false,false,false,tackling,heading
+Gastón Arturia,CB,R,25,ARG,7,false,false,false,marking,pace
 Ulises Gimenez,CB,R,20,ARG,6,false,false,false,pace,tackling
-Thiago Santamaría,CB,R,24,ARG,5,false,false,false,tackling,heading
-Gabriel Díaz,CB,R,24,ARG,7,false,false,false,heading,stamina
-Agustin Seyral,CB,R,22,ARG,8,true,false,false,pace,stamina
-Joel Godoy,FB,L,22,ARG,5,true,false,false,pace,stamina
-Jeremias Vallejos,FB,R,24,ARG,6,true,false,false,dribbling,tackling
+Thiago Santamaría,CB,R,25,ARG,5,false,false,false,tackling,heading
+Gabriel Díaz,CB,R,25,ARG,7,false,false,false,heading,stamina
+Agustin Seyral,CB,R,23,ARG,8,true,false,false,pace,stamina
+Nicolás Pasquini,CB,R,35,ARG,5,false,false,false,tackling,pace
+Joel Godoy,FB,L,23,ARG,5,true,false,false,pace,stamina
+Jeremias Vallejos,FB,R,25,ARG,6,true,false,false,dribbling,tackling
 Renzo Orihuela,FB,R,25,URU,7,false,false,false,pace,stamina
-Manuel Garcia,MF,R,28,ARG,4,true,false,false,stamina,tackling
-Santiago Salle,MF,R,23,ARG,6,true,false,false,pace,dribbling
+Manuel Garcia,MF,R,29,ARG,4,true,false,false,stamina,tackling
+Santiago Salle,MF,R,24,ARG,6,true,false,false,pace,dribbling
 Mauricio Martinez,MF,L,33,ARG,5,false,false,false,passing,dribbling
 Cristian Zabala,MF,R,28,ARG,3,false,false,false,tackling,marking
-Osmar Giménez,MF,R,24,PAR,4,false,false,false,tackling,heading
-Julian Mavilla,MF,L,27,ARG,6,false,false,false,pace,passing
-Elian Gimenez,MF,R,23,ARG,1,true,false,false,stamina,passing
+Osmar Giménez,MF,R,25,PAR,4,false,false,false,tackling,heading
+Julian Mavilla,MF,L,28,ARG,6,false,false,false,pace,passing
+Elian Gimenez,MF,R,24,ARG,1,true,false,false,stamina,passing
 Carlos Villalba,MF,L,28,ARG,6,true,false,false,stamina,dribbling
-Nicolás Pasquini,MF,R,35,ARG,5,false,false,false,tackling,pace
 Pablo Magnin,FW,L,36,ARG,7,true,false,false,finishing,dribbling
 Diego Churín,FW,R,37,ARG,4,false,false,false,pace,finishing
-Jhon Renteria,FW,L,21,COL,1,false,false,false,heading,pace
-Julian Contrera,FW,L,24,ARG,8,false,false,false,dribbling,pace
+Jhon Renteria,FW,L,22,COL,1,false,false,false,heading,pace
+Julian Contrera,FW,L,25,ARG,8,false,false,false,dribbling,pace
 Gaston Gonzalez,FW,L,25,ARG,7,true,false,false,stamina,pace
 Jonathan Herrera,FW,L,28,ARG,5,false,false,false,stamina,finishing
-Yair Arismendi,FW,L,29,ARG,5,false,false,false,stamina,pace
+Yair Arismendi,FW,L,30,ARG,5,false,false,false,stamina,pace
 Junior Marabel,FW,R,28,PAR,7,false,false,false,finishing,stamina
-Brandon Márquez,FW,R,24,ARG,6,false,false,false,heading,pace
+Brandon Márquez,FW,R,25,ARG,6,false,false,false,heading,pace

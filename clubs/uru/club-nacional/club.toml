@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#001050", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
+name = "Gran Parque Central"
 capacity = 20000
 
 [coach]
-name = "Agustín Núñez"
-country = "BRA"
+name = "Jorge Bava"
+country = "URU"

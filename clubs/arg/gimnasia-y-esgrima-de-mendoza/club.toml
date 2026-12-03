@@ -1,0 +1,13 @@
+name = "Gimnasia y Esgrima de Mendoza"
+country = "ARG"
+level = 10
+reputation = 3
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Víctor Legrotaglie"
+capacity = 11000
+
+[coach]
+name = "Darío Franco"
+country = "ARG"

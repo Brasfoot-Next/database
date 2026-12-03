@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Municipal de El Alto"
+capacity = 25000
 
 [coach]
-name = "Adriel Reyes"
-country = "BRA"
+name = "Sebastián Núñez"
+country = "BOL"

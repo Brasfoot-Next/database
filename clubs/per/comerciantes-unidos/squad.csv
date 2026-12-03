@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Matías Córdova,GK,L,25,PER,4,false,false,false,reflexes,positioning
-José Charún,GK,R,30,PER,5,true,false,false,penalty-saving,reflexes
-Diego López,GK,R,24,PER,7,false,false,false,penalty-saving,reflexes
-Juan Rodríguez,CB,R,30,URU,5,true,false,false,passing,marking
+Matías Córdova,GK,L,26,PER,4,false,false,false,reflexes,positioning
+José Charún,GK,R,31,PER,5,true,false,false,penalty-saving,reflexes
+Diego López,GK,R,25,PER,7,false,false,false,penalty-saving,reflexes
+Juan Rodríguez,CB,R,31,URU,5,true,false,false,passing,marking
 Piero Guzmán,CB,R,26,PER,10,true,false,false,tackling,marking
-Miguel Hilario,CB,R,21,PER,6,false,false,false,tackling,stamina
-Flavio Alcedo,CB,R,24,PER,4,false,false,false,tackling,pace
-Paolo Fuentes,CB,R,24,PER,8,false,false,false,tackling,finishing
+Miguel Hilario,CB,R,22,PER,6,false,false,false,tackling,stamina
+Flavio Alcedo,CB,R,25,PER,4,false,false,false,tackling,pace
+Paolo Fuentes,CB,R,25,PER,8,false,false,false,tackling,finishing
 Fabio Rojas,FB,L,27,PER,5,true,false,false,crossing,passing
 Alexis Cossio,FB,R,31,PER,2,false,false,false,pace,crossing
-Daniel Lino,FB,R,25,BOL,7,true,false,false,marking,pace
+Daniel Lino,FB,R,26,BOL,7,true,false,false,marking,pace
 Alexis Arias,MF,R,31,PER,4,true,false,false,stamina,marking
-Mathías Carpio,MF,R,24,PER,7,false,false,false,dribbling,finishing
-Thiago Salinas,MF,R,21,PER,6,false,false,false,playmaking,dribbling
-Agustín Rodríguez,MF,R,27,URU,6,true,false,false,stamina,tackling
-José Parodi,MF,R,29,PER,7,true,false,false,dribbling,playmaking
-Fabrizzio Cubas,MF,L,19,PER,3,false,false,false,finishing,pace
+Mathías Carpio,MF,R,25,PER,7,false,false,false,dribbling,finishing
+Thiago Salinas,MF,R,22,PER,6,false,false,false,playmaking,dribbling
+Agustín Rodríguez,MF,R,28,URU,6,true,false,false,stamina,tackling
+José Parodi,MF,R,30,PER,7,true,false,false,dribbling,playmaking
+Fabrizzio Cubas,MF,L,20,PER,3,false,false,false,finishing,pace
 Rodrigo Vilca,MF,R,27,PER,8,true,false,false,pace,dribbling
-Marco Guevara,MF,R,20,PER,6,false,false,false,dribbling,finishing
-Yimy Gamero,MF,L,25,PER,7,false,false,false,marking,tackling
-Wilter Ayoví,FW,R,30,ECU,7,true,false,false,finishing,dribbling
-Matías Sen,FW,L,35,ARG,5,false,false,false,pace,dribbling
+Marco Guevara,MF,R,21,PER,6,false,false,false,dribbling,finishing
+Yimy Gamero,MF,L,26,PER,7,false,false,false,marking,tackling
+Wilter Ayoví,FW,R,31,ECU,7,true,false,false,finishing,dribbling
+Matías Sen,FW,L,36,ARG,5,false,false,false,pace,dribbling
 Josuee Herrera,FW,L,27,PER,5,true,false,false,heading,stamina
-Maximiliano Pérez,FW,R,32,URU,6,false,false,false,pace,crossing
+Maximiliano Pérez,FW,R,33,URU,6,false,false,false,pace,crossing
 Óscar Pinto,FW,R,24,PER,4,false,false,false,heading,stamina
 Jhon Jairo Sánchez,FW,R,27,ECU,6,false,false,false,heading,pace
-Jean Carlo Olivares,FW,R,24,PER,7,false,false,false,dribbling,playmaking
+Jean Carlo Olivares,FW,R,25,PER,7,false,false,false,dribbling,playmaking

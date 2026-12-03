@@ -1,0 +1,13 @@
+name = "Jaguares"
+country = "COL"
+level = 11
+reputation = 2
+colors = ["#38B8F5", "#FFFFFF"]
+
+[stadium]
+name = "Jaraguay"
+capacity = 12000
+
+[coach]
+name = "Julio Méndez"
+country = "COL"

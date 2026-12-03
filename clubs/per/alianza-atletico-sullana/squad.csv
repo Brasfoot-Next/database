@@ -1,26 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Jesus Rossi,GK,R,24,PER,5,false,false,false,rushing-out,reflexes
+Jesus Rossi,GK,R,25,PER,5,false,false,false,rushing-out,reflexes
 Steven Rivadeneyra,GK,R,32,PER,7,true,false,false,positioning,penalty-saving
 Daniel Prieto,GK,R,31,PER,3,false,false,false,rushing-out,reflexes
-Román Suárez,CB,L,26,ARG,6,true,false,false,marking,tackling
-José Villegas,CB,R,31,ARG,7,false,false,false,marking,tackling
-José Luján,CB,R,30,PER,3,true,false,false,marking,tackling
-Hernan Lupu,CB,L,23,PER,5,false,false,false,finishing,playmaking
-Williams Guzmán,CB,R,26,PER,5,false,false,false,marking,stamina
-Juan Quiñones,CB,R,26,PER,6,false,false,false,heading,tackling
+Román Suárez,CB,L,27,ARG,6,true,false,false,marking,tackling
+José Villegas,CB,R,32,ARG,7,false,false,false,marking,tackling
+José Luján,CB,R,31,PER,3,true,false,false,marking,tackling
+Hernan Lupu,CB,L,24,PER,5,false,false,false,finishing,playmaking
+Williams Guzmán,CB,R,27,PER,5,false,false,false,marking,stamina
+Juan Quiñones,CB,R,27,PER,6,false,false,false,heading,tackling
 Jesús Mendieta,FB,L,28,PER,7,true,false,false,tackling,pace
 Erick Perleche,FB,R,26,PER,4,true,false,false,pace,crossing
-Anthony Gordillo,FB,R,33,PER,7,false,false,false,tackling,pace
-Franchesco Flores,MF,R,26,PER,5,false,false,false,crossing,pace
-Germán Díaz,MF,R,31,ARG,6,true,false,false,tackling,marking
-Stefano Fernández,MF,R,25,PER,6,true,false,false,dribbling,passing
-Jimmy Pérez,MF,R,26,PER,4,true,false,false,finishing,passing
-Jorge del Castillo,MF,R,22,PER,5,false,false,false,dribbling,pace
-Ariel Muñoz,MF,L,26,ARG,5,true,false,false,stamina,pace
-Juan Delgado,MF,R,22,PER,7,false,false,false,passing,marking
-Valentín Robaldo,FW,L,27,ARG,7,false,false,false,crossing,pace
+Anthony Gordillo,FB,R,34,PER,7,false,false,false,tackling,pace
+Franchesco Flores,MF,R,27,PER,5,false,false,false,crossing,pace
+Germán Díaz,MF,R,32,ARG,6,true,false,false,tackling,marking
+Stefano Fernández,MF,R,26,PER,6,true,false,false,dribbling,passing
+Jimmy Pérez,MF,R,27,PER,4,true,false,false,finishing,passing
+Jorge del Castillo,MF,R,23,PER,5,false,false,false,dribbling,pace
+Ariel Muñoz,MF,L,27,ARG,5,true,false,false,stamina,pace
+Juan Delgado,MF,R,23,PER,7,false,false,false,passing,marking
+Valentín Robaldo,FW,L,28,ARG,7,false,false,false,crossing,pace
 Guillermo Larios,FW,R,24,PER,2,false,false,false,finishing,stamina
 Cristian Penilla,FW,L,35,ECU,7,false,false,false,pace,dribbling
-José María Ingratti,FW,R,26,ARG,6,true,false,false,heading,finishing
+José María Ingratti,FW,R,27,ARG,6,true,false,false,heading,finishing
 Jairo Molina,FW,L,33,COL,5,true,false,false,heading,stamina
-Cristhian Valladolid,FW,R,23,PER,6,false,false,false,heading,stamina
+Cristhian Valladolid,FW,R,24,PER,6,false,false,false,heading,stamina

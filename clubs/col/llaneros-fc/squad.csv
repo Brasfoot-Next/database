@@ -1,31 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Juan Camilo Loaiza,GK,R,24,COL,8,true,false,false,positioning,rushing-out
-Roameth Romaña,GK,R,27,COL,6,false,false,false,positioning,reflexes
-Howell Mena,CB,R,23,COL,5,true,false,false,tackling,marking
-Juan David Pertúz,CB,R,24,COL,3,false,false,false,heading,stamina
+Juan Camilo Loaiza,GK,R,25,COL,8,true,false,false,positioning,rushing-out
+Roameth Romaña,GK,R,28,COL,6,false,false,false,positioning,reflexes
+Howell Mena,CB,R,24,COL,5,true,false,false,tackling,marking
+Juan David Pertúz,CB,R,25,COL,3,false,false,false,heading,stamina
 Francisco Meza,CB,R,35,COL,4,true,false,false,passing,marking
-Alejandro Moralez,CB,R,23,COL,6,false,false,false,heading,stamina
-Dennys Quintero,CB,R,24,ECU,4,false,false,false,tackling,stamina
-Emilio Pardo,CB,R,24,COL,7,false,false,false,heading,stamina
-Jhojan Escobar,FB,L,24,COL,5,true,false,false,marking,crossing
-Léider Riascos,FB,R,24,COL,3,true,false,false,passing,pace
-Daniel Quiñones,FB,R,25,COL,5,false,false,false,crossing,passing
-Eyder Restrepo,MF,L,25,COL,4,true,false,false,dribbling,playmaking
+Alejandro Moralez,CB,R,24,COL,6,false,false,false,heading,stamina
+Dennys Quintero,CB,R,25,ECU,4,false,false,false,tackling,stamina
+Emilio Pardo,CB,R,25,COL,7,false,false,false,heading,stamina
+Jimmy Medranda,CB,R,32,COL,5,false,false,false,marking,passing
+Jhojan Escobar,FB,L,25,COL,5,true,false,false,marking,crossing
+Léider Riascos,FB,R,25,COL,3,true,false,false,passing,pace
+Daniel Quiñones,FB,R,26,COL,5,false,false,false,crossing,passing
+Eyder Restrepo,MF,L,26,COL,4,true,false,false,dribbling,playmaking
 Marlon Sierra,MF,L,32,COL,5,true,false,false,playmaking,dribbling
-Juan José Ramírez,MF,R,24,COL,7,true,false,false,playmaking,passing
-Néider Ospina,MF,R,21,COL,7,true,false,false,heading,finishing
+Juan José Ramírez,MF,R,25,COL,7,true,false,false,playmaking,passing
+Néider Ospina,MF,R,22,COL,7,true,false,false,heading,finishing
 Juan Castilla,MF,R,22,COL,3,false,false,false,dribbling,playmaking
-Daniel Mantilla,MF,R,28,COL,6,false,false,false,dribbling,playmaking
-Brandon Chury,MF,L,19,COL,7,false,false,false,pace,crossing
-Julián Beltrán,MF,R,24,COL,6,false,false,false,passing,finishing
+Daniel Mantilla,MF,R,29,COL,6,false,false,false,dribbling,playmaking
+Brandon Chury,MF,L,20,COL,7,false,false,false,pace,crossing
+Julián Beltrán,MF,R,25,COL,6,false,false,false,passing,finishing
 Frank Castaneda,MF,R,32,COL,2,false,false,false,pace,playmaking
 Kelvin Osorio,MF,R,33,COL,7,false,false,false,playmaking,finishing
-Kevin Caicedo,MF,R,24,COL,4,false,false,false,playmaking,finishing
-Jimmy Medranda,MF,R,32,COL,5,false,false,false,marking,passing
+Kevin Caicedo,MF,R,25,COL,4,false,false,false,playmaking,finishing
 Jhon Vásquez,MF,R,31,COL,6,false,false,false,pace,dribbling
 Luis Miranda,FW,R,29,COL,2,true,false,false,heading,finishing
 Carlos Cortés,FW,R,25,COL,6,true,false,false,heading,pace
-Luis Marimón,FW,R,20,COL,7,false,false,false,finishing,dribbling
-Kevin Rincón,FW,R,24,COL,4,false,false,false,dribbling,passing
+Luis Marimón,FW,R,21,COL,7,false,false,false,finishing,dribbling
+Kevin Rincón,FW,R,25,COL,4,false,false,false,dribbling,passing
 Yorleys Mena,FW,R,35,COL,7,false,false,false,dribbling,passing
-Joel Contreras,FW,R,25,COL,6,false,false,false,heading,stamina
+Joel Contreras,FW,R,26,COL,6,false,false,false,heading,stamina

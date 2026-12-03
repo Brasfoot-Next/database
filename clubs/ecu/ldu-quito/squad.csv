@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Gonzalo Valle,GK,R,30,ECU,5,true,false,false,reflexes,rushing-out
-Alexis Villa,GK,R,25,ECU,6,false,false,false,positioning,penalty-saving
+Alexis Villa,GK,R,26,ECU,6,false,false,false,positioning,penalty-saving
 Alexander Domínguez,GK,R,39,ECU,7,false,false,false,positioning,rushing-out
-Richard Mina,CB,R,28,ECU,5,true,false,false,tackling,stamina
+Richard Mina,CB,R,29,ECU,5,true,false,false,tackling,stamina
 Ricardo Adé,CB,R,36,HAI,7,false,false,false,stamina,marking
 Gian Franco Allala,CB,R,29,URU,6,false,false,false,heading,tackling
 Luis Segovia,CB,R,29,ECU,3,true,false,false,passing,marking
-Josué Cuero,FB,L,26,ECU,3,true,false,false,tackling,marking
+Josué Cuero,FB,L,27,ECU,3,true,false,false,tackling,marking
 Leonel Quiñónez,FB,L,33,ECU,2,false,false,false,stamina,pace
-José Quintero,FB,R,37,ECU,5,true,false,false,pace,crossing
+José Quintero,FB,R,38,ECU,5,true,false,false,pace,crossing
 Marcelo Weigandt,FB,R,26,ARG,6,false,false,false,stamina,pace
 Sebastián González,MF,R,23,ECU,7,false,false,false,stamina,passing
 Lucas Rodriguez,MF,L,29,ARG,7,false,false,false,pace,stamina
 Jesús Pretell,MF,R,27,PER,3,true,false,false,stamina,tackling
-Gabriel Villamíl,MF,R,26,BOL,6,true,false,false,passing,pace
+Gabriel Villamíl,MF,R,27,BOL,6,true,false,false,passing,pace
 Fernando Cornejo,MF,R,31,CHI,3,false,false,false,stamina,passing
 Ederson Castillo,MF,R,18,ECU,5,false,false,false,passing,playmaking
-Iván Zambrano,MF,R,30,ECU,7,false,false,false,passing,finishing
-Juanse Rodríguez,MF,R,21,ECU,6,true,false,false,dribbling,pace
-Cristian Tobar,MF,R,27,ECU,7,true,false,false,marking,passing
+Iván Zambrano,MF,R,31,ECU,7,false,false,false,passing,finishing
+Juanse Rodríguez,MF,R,22,ECU,6,true,false,false,dribbling,pace
+Cristian Tobar,MF,R,28,ECU,7,true,false,false,marking,passing
 Alexander Alvarado,FW,L,27,ECU,6,false,false,false,stamina,pace
 Michael Estrada,FW,R,30,ECU,5,false,false,false,heading,pace
 Janner Corozo,FW,L,31,ECU,7,false,false,false,pace,stamina
 Deyverson,FW,R,35,BRA,6,true,false,false,dribbling,finishing
-Yerlin Quiñónez,FW,L,26,ECU,7,false,false,false,pace,dribbling
-Kevin Velasco,FW,R,27,ECU,5,true,false,false,heading,finishing
+Yerlin Quiñónez,FW,L,27,ECU,7,false,false,false,pace,dribbling
+Kevin Velasco,FW,R,28,ECU,5,true,false,false,heading,finishing

@@ -1,14 +1,14 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Franco Petroli,GK,L,28,ARG,1,false,false,false,reflexes,positioning
 Nahuel Losada,GK,R,33,ARG,5,true,false,false,rushing-out,penalty-saving
-Luciano Romero,CB,R,24,ARG,8,false,false,false,tackling,pace
+Luciano Romero,CB,R,25,ARG,8,false,false,false,tackling,pace
 Gonzalo Perez,CB,R,25,URU,6,false,false,false,tackling,passing
 Jose Canale,CB,L,30,PAR,6,true,false,false,heading,tackling
-Alexis González,CB,R,24,ARG,6,false,false,false,heading,stamina
+Alexis González,CB,R,25,ARG,6,false,false,false,heading,stamina
 Carlos Izquierdoz,CB,R,38,ARG,4,false,false,false,stamina,heading
 Ronaldo Dejesus,CB,L,25,PAR,6,true,false,false,heading,tackling
 Sasha Marcich,FB,L,28,ARG,5,true,false,false,pace,marking
-Octavio Ontivero,FB,L,21,ARG,6,false,false,false,pace,dribbling
+Octavio Ontivero,FB,L,22,ARG,6,false,false,false,pace,dribbling
 Nicolas Morgantini,FB,R,32,ARG,2,true,false,false,pace,stamina
 Tomas Guidara,FB,R,30,ARG,5,false,false,false,stamina,pace
 Felipe Pena Biafore,MF,R,25,ARG,6,true,false,false,tackling,stamina
@@ -19,11 +19,11 @@ Matías Sepúlveda,MF,L,27,CHI,6,false,false,false,finishing,passing
 Agustin Medina,MF,R,20,ARG,7,true,false,false,stamina,pace
 Facundo Sanchez,MF,R,36,ARG,10,false,false,false,pace,stamina
 Agustin Cardozo,MF,L,29,ARG,5,true,false,false,stamina,dribbling
-Thiago Laplace,MF,R,24,ARG,8,false,false,false,playmaking,passing
+Thiago Laplace,MF,R,25,ARG,8,false,false,false,playmaking,passing
 Eduardo Salvio,FW,R,36,ARG,5,true,false,false,pace,dribbling
-Jeremias Chavero,FW,R,21,ARG,7,false,false,false,finishing,dribbling
+Jeremias Chavero,FW,R,22,ARG,7,false,false,false,finishing,dribbling
 Yoshan Valois,FW,L,22,COL,6,true,false,false,playmaking,finishing
 Allan Wlk,FW,R,23,PAR,7,false,false,false,heading,pace
-Thomás De Martis,FW,R,24,ARG,7,false,false,false,finishing,heading
-Benjamín Acosta,FW,R,24,ARG,9,false,false,false,finishing,stamina
+Thomás De Martis,FW,R,25,ARG,7,false,false,false,finishing,heading
+Benjamín Acosta,FW,R,25,ARG,9,false,false,false,finishing,stamina
 Lucas Besozzi,FW,L,23,ARG,7,false,false,false,dribbling,pace

@@ -5,9 +5,9 @@ reputation = 1
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Humberto Laureano"
+capacity = 1000
 
 [coach]
-name = "Juan Soler"
-country = "BRA"
+name = "Jhon Pinto"
+country = "VEN"

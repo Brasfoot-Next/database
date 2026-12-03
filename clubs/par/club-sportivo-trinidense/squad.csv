@@ -1,33 +1,32 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Matías Dufour,GK,R,27,URU,5,true,false,false,rushing-out,positioning
-Mauro Rodas,GK,R,26,PAR,6,false,false,false,rushing-out,positioning
-Víctor Samudio,GK,R,34,PAR,7,false,false,false,rushing-out,positioning
-Fernando Román,CB,R,25,PAR,3,true,false,false,heading,tackling
-Maximiliano Centurión,CB,L,27,ARG,5,true,false,false,marking,tackling
-Agustín Da Silveira,CB,R,25,URU,6,false,false,false,stamina,heading
-Bruno Valdez,CB,R,33,PAR,7,false,false,false,heading,stamina
-David Villalba,CB,R,35,PAR,3,false,false,false,marking,heading
+Víctor Samudio,GK,R,35,PAR,7,true,false,false,rushing-out,positioning
+David Villalba,CB,R,36,PAR,3,false,false,false,marking,heading
 César Benítez,CB,R,36,PAR,5,false,false,false,marking,stamina
-Tobías Morinigo,FB,R,20,PAR,6,false,false,false,stamina,crossing
-Diego Melgarejo,FB,L,29,PAR,5,true,false,false,marking,crossing
-Sergio Mendoza,FB,L,32,PAR,6,false,false,false,passing,crossing
-Axel Cañete,FB,R,24,PAR,7,false,false,false,crossing,pace
-Leandro Esteche,FB,R,25,PAR,4,true,false,false,pace,tackling
-Armando Ruiz Díaz,FB,L,33,PAR,5,false,false,false,stamina,pace
-Ariel Gauto,MF,R,23,PAR,6,true,false,false,playmaking,finishing
-Gustavo Viera,MF,R,30,PAR,7,true,false,false,dribbling,passing
-Randy Báez,MF,L,18,PAR,4,false,false,false,pace,dribbling
-Fabrizio Baruja,MF,R,19,PAR,5,false,false,false,dribbling,playmaking
-Jorge Marcelino,MF,R,20,PAR,6,false,false,false,playmaking,passing
-Luis de la Cruz,MF,R,35,PAR,5,false,false,false,tackling,marking
-Luis Abreu,MF,R,22,PAR,6,true,false,false,pace,passing
-Ronald Cornet,MF,L,24,PAR,7,true,false,false,stamina,tackling
-Lucas González,MF,L,22,ARG,3,false,false,false,finishing,passing
-Junior Gamarra,FW,L,19,PAR,5,false,false,false,playmaking,finishing
-Ronaldo Báez,FW,R,28,PAR,6,true,false,false,finishing,stamina
-Tomás Rayer,FW,R,24,ARG,7,true,false,false,finishing,stamina
+Franco Ortellado,CB,L,26,ARG,9,false,false,false,heading,passing
+Maximiliano Centurión,CB,L,27,ARG,5,true,false,false,marking,tackling
+Denis Acosta,CB,R,24,PAR,8,false,false,false,tackling,pace
+Fernando Román,CB,R,26,PAR,3,true,false,false,heading,tackling
+Agustín Da Silveira,CB,R,26,URU,6,false,false,false,stamina,heading
+Armando Ruiz Díaz,FB,L,34,PAR,5,false,false,false,stamina,pace
+Diego Melgarejo,FB,L,30,PAR,5,true,false,false,marking,crossing
+Sergio Mendoza,FB,L,33,PAR,6,false,false,false,passing,crossing
+Axel Cañete,FB,R,25,PAR,7,true,false,false,crossing,pace
+Tobías Morinigo,FB,R,21,PAR,6,false,false,false,stamina,crossing
+Ariel Gauto,MF,R,24,PAR,6,true,false,false,playmaking,finishing
+Luis de la Cruz,MF,R,35,PAR,5,true,false,false,tackling,marking
+Ronaldo Báez,MF,R,29,PAR,6,true,false,false,finishing,stamina
+Randy Báez,MF,L,19,PAR,4,false,false,false,pace,dribbling
+Jorge Marcelino,MF,R,21,PAR,6,false,false,false,playmaking,passing
+Gustavo Viera,MF,R,31,PAR,7,true,false,false,dribbling,passing
+Fabrizio Baruja,MF,R,20,PAR,5,false,false,false,dribbling,playmaking
+Lucas González,MF,L,23,ARG,3,false,false,false,finishing,passing
+Matías Dufour,FW,R,28,URU,5,true,false,false,rushing-out,positioning
+Néstor Camacho,FW,L,39,PAR,5,false,false,false,finishing,stamina
+Oscar Giménez,FW,R,37,PAR,4,false,false,false,pace,crossing
 Nicolás Maná,FW,L,32,ARG,3,false,false,false,heading,finishing
-Joel Román,FW,L,36,PAR,5,false,false,false,heading,stamina
-Néstor Camacho,FW,L,38,PAR,5,false,false,false,finishing,stamina
-Oscar Giménez,FW,R,36,PAR,4,false,false,false,pace,crossing
+Joel Román,FW,L,37,PAR,5,false,false,false,heading,stamina
+Fernando Romero,FW,R,26,PAR,4,false,false,false,pace,finishing
+Alan Cano,FW,R,24,PAR,3,false,false,false,finishing,dribbling
 Clementino González,FW,L,36,PAR,6,false,false,false,heading,pace
+Tomás Rayer,FW,R,25,ARG,7,true,false,false,finishing,stamina
+Bruno Valdez,FW,R,34,PAR,7,false,false,false,heading,stamina

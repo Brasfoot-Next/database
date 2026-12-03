@@ -1,0 +1,13 @@
+name = "Miramar Misiones"
+country = "URU"
+level = 9
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Parque Palermo"
+capacity = 10000
+
+[coach]
+name = "Bernardo Giordano"
+country = "URU"

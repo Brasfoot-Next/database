@@ -1,32 +1,32 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Gabriel Arias,GK,R,39,CHI,6,true,false,false,positioning,reflexes
-Josue Reinatti,GK,L,24,ARG,5,false,false,false,reflexes,penalty-saving
-Francisco Sciarini,GK,R,24,ARG,8,false,false,false,positioning,rushing-out
+Josue Reinatti,GK,L,25,ARG,5,false,false,false,reflexes,penalty-saving
+Francisco Sciarini,GK,R,25,ARG,8,false,false,false,positioning,rushing-out
 Ian Glavinovich,CB,R,25,ARG,6,true,false,false,heading,marking
 Lautaro Giannetti,CB,R,33,ARG,7,false,false,false,tackling,marking
 Oscar Salomon,CB,L,27,ARG,4,false,false,false,stamina,tackling
-Nicolas Goitea,CB,R,30,ARG,5,false,false,false,heading,tackling
+Nicolas Goitea,CB,R,31,ARG,5,false,false,false,heading,tackling
 Bruno Cabrera,CB,R,29,ARG,6,false,false,false,pace,finishing
-Jerónimo Russo,CB,R,24,ARG,7,false,false,false,tackling,finishing
+Jerónimo Russo,CB,R,25,ARG,7,false,false,false,tackling,finishing
 Martin Luciano,FB,L,23,ARG,5,true,false,false,pace,stamina
 Franco Escobar,FB,L,31,ARG,4,false,false,false,pace,tackling
 Alejo Montero,FB,R,28,ARG,5,true,false,false,dribbling,pace
 Martin Ortega,FB,R,27,ARG,7,false,false,false,stamina,pace
 Luca Regiardo,MF,R,20,ARG,7,true,false,false,passing,marking
-David Sotelo,MF,R,24,ARG,7,true,false,false,passing,playmaking
+David Sotelo,MF,R,25,ARG,7,true,false,false,passing,playmaking
 Valentino Acuna,MF,L,20,ARG,7,true,false,false,dribbling,playmaking
 Alan Soñora,MF,L,28,USA,10,true,false,false,passing,stamina
 Jerónimo Gómez Mattar,MF,R,18,ARG,6,false,false,false,passing,pace
-Facundo Guch,MF,R,24,ARG,7,false,false,false,tackling,marking
+Facundo Guch,MF,R,25,ARG,7,false,false,false,tackling,marking
 Rodrigo Herrera,MF,R,26,ARG,5,false,false,false,passing,tackling
-Lucas Gomez,MF,L,23,ARG,5,false,false,false,pace,dribbling
-Marcelo Esponda,MF,R,24,ARG,7,false,false,false,pace,dribbling
-Blas Benedetto,MF,R,24,ARG,8,false,false,false,tackling,heading
+Lucas Gomez,MF,L,24,ARG,5,false,false,false,pace,dribbling
+Marcelo Esponda,MF,R,25,ARG,7,false,false,false,pace,dribbling
+Blas Benedetto,MF,R,25,ARG,8,false,false,false,tackling,heading
 Walter Mazzantti,FW,R,30,ARG,7,true,false,false,pace,stamina
 Matías Cóccaro,FW,R,29,URU,5,true,false,false,finishing,passing
 Mateo García,FW,R,30,ARG,9,false,false,false,finishing,passing
 Santiago Solari,FW,R,28,ARG,6,false,false,false,pace,dribbling
-Walter Núñez,FW,R,24,ARG,9,false,false,false,finishing,heading
-Francisco Scarpeccio,FW,R,24,ARG,3,false,false,false,finishing,dribbling
-Thomas Ríos,FW,R,24,ARG,7,false,false,false,finishing,pace
+Walter Núñez,FW,R,25,ARG,9,false,false,false,finishing,heading
+Francisco Scarpeccio,FW,R,25,ARG,3,false,false,false,finishing,dribbling
+Thomas Ríos,FW,R,25,ARG,7,false,false,false,finishing,pace
 Juan Ignacio Ramírez,FW,R,29,URU,5,false,false,false,finishing,heading

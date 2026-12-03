@@ -1,24 +1,24 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Frankarlos Benítez,GK,R,23,VEN,6,true,false,false,rushing-out,penalty-saving
-Juan Vegas,GK,R,22,VEN,7,false,false,false,penalty-saving,rushing-out
-Jesús Quintero,CB,R,26,VEN,1,true,false,false,marking,stamina
-Francisco La Mantia,CB,R,31,VEN,5,true,false,false,stamina,pace
+Frankarlos Benítez,GK,R,24,VEN,6,true,false,false,rushing-out,penalty-saving
+Juan Vegas,GK,R,23,VEN,7,false,false,false,penalty-saving,rushing-out
+Jesús Quintero,CB,R,27,VEN,1,true,false,false,marking,stamina
+Francisco La Mantia,CB,R,32,VEN,5,true,false,false,stamina,pace
 Luis Mago,CB,L,32,VEN,6,false,false,false,pace,heading
 Eduardo Fereira,FB,L,26,VEN,7,true,false,false,crossing,pace
-Jesús Yendis,FB,R,29,VEN,7,true,false,false,pace,stamina
-Aytor Herrera,FB,R,19,VEN,3,false,false,false,stamina,pace
-Miguel Vegas,MF,L,21,VEN,6,false,false,false,passing,tackling
+Jesús Yendis,FB,R,30,VEN,7,true,false,false,pace,stamina
+Aytor Herrera,FB,R,20,VEN,3,false,false,false,stamina,pace
+Miguel Vegas,MF,L,22,VEN,6,false,false,false,passing,tackling
 Irving Gudiño,MF,R,26,PAN,6,true,false,false,playmaking,passing
 Michael Covea,MF,L,33,VEN,7,false,false,false,pace,dribbling
 Christian Larotonda,MF,R,27,VEN,5,true,false,false,tackling,passing
-Luis Maestre,MF,R,22,VEN,8,true,false,false,tackling,passing
-Ángel Figueroa,MF,R,22,VEN,4,true,false,false,pace,passing
-Marco Morigi,MF,R,24,VEN,9,false,false,false,playmaking,finishing
-Wilfred Correa,MF,R,21,VEN,6,false,false,false,pace,dribbling
-Charly Vegas,MF,R,20,VEN,6,false,false,false,pace,dribbling
+Luis Maestre,MF,R,23,VEN,8,true,false,false,tackling,passing
+Ángel Figueroa,MF,R,23,VEN,4,true,false,false,pace,passing
+Marco Morigi,MF,R,25,VEN,9,false,false,false,playmaking,finishing
+Wilfred Correa,MF,R,22,VEN,6,false,false,false,pace,dribbling
+Charly Vegas,MF,R,21,VEN,6,false,false,false,pace,dribbling
 Robert Hernández,FW,L,33,VEN,7,true,false,false,stamina,pace
 Mauricio Márquez,FW,L,25,VEN,10,true,false,false,finishing,pace
-Lucciano Reinoso,FW,R,21,VEN,4,false,false,false,finishing,pace
-Sebastian Gonzalez,FW,L,21,COL,5,false,false,false,finishing,pace
-José Rondón,FW,R,22,VEN,6,false,false,false,pace,heading
-Chris Martinez,FW,R,20,VEN,1,false,false,false,pace,crossing
+Lucciano Reinoso,FW,R,22,VEN,4,false,false,false,finishing,pace
+Sebastian Gonzalez,FW,L,22,COL,5,false,false,false,finishing,pace
+José Rondón,FW,R,23,VEN,6,false,false,false,pace,heading
+Chris Martinez,FW,R,21,VEN,1,false,false,false,pace,crossing

@@ -1,33 +1,33 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Gino Santilli,GK,R,24,ARG,5,true,false,false,positioning,reflexes
-Joaquín Molina,GK,R,24,ARG,7,false,false,false,penalty-saving,reflexes
+Gino Santilli,GK,R,25,ARG,5,true,false,false,positioning,reflexes
+Joaquín Molina,GK,R,25,ARG,7,false,false,false,penalty-saving,reflexes
 Diego Rodriguez,GK,L,37,ARG,5,false,false,false,reflexes,positioning
-Nicolas Meriano,CB,L,26,ARG,7,true,false,false,tackling,stamina
-Marcos López,CB,R,24,ARG,7,true,false,false,tackling,pace
-Brandon Oviedo,CB,L,22,ARG,6,false,false,false,marking,tackling
+Nicolas Meriano,CB,L,27,ARG,7,true,false,false,tackling,stamina
+Marcos López,CB,R,25,ARG,7,true,false,false,tackling,pace
+Brandon Oviedo,CB,L,23,ARG,6,false,false,false,marking,tackling
 Nehuen Paz,CB,L,33,ARG,3,false,false,false,heading,marking
-Lautaro Cano,CB,R,24,ARG,4,false,false,false,tackling,stamina
-Santiago Daniele,CB,R,21,ARG,8,false,false,false,pace,heading
+Lautaro Cano,CB,R,25,ARG,4,false,false,false,tackling,stamina
+Santiago Daniele,CB,R,22,ARG,8,false,false,false,pace,heading
 Renzo Malanca,CB,R,23,ARG,7,false,false,false,tackling,pace
 Ignacio Abraham,FB,L,28,SYR,7,true,false,false,dribbling,tackling
-Juan Iribarren,FB,L,24,ARG,7,false,false,false,pace,stamina
-Juan Luis Alfaro,FB,R,27,ARG,3,true,false,false,pace,dribbling
-Lautaro Rios,MF,L,26,ARG,7,true,false,false,stamina,pace
-Lautaro Gómez,MF,R,24,ARG,6,true,false,false,playmaking,finishing
+Juan Iribarren,FB,L,25,ARG,7,false,false,false,pace,stamina
+Juan Luis Alfaro,FB,R,28,ARG,3,true,false,false,pace,dribbling
+Lautaro Rios,MF,L,27,ARG,7,true,false,false,stamina,pace
+Lautaro Gómez,MF,R,25,ARG,6,true,false,false,playmaking,finishing
 Favio Álvarez,MF,R,33,ARG,5,false,false,false,tackling,pace
-Santiago Esquivel,MF,R,23,ARG,5,true,false,false,passing,pace
-Federico Medina,MF,R,24,ARG,4,false,false,false,finishing,playmaking
+Santiago Esquivel,MF,R,24,ARG,5,true,false,false,passing,pace
+Federico Medina,MF,R,25,ARG,4,false,false,false,finishing,playmaking
 Tomas Adoryan,MF,L,25,ARM,5,false,false,false,dribbling,passing
-Lautaro Villegas,MF,R,24,ARG,6,false,false,false,marking,stamina
-Lucas Palavecino,MF,R,23,ARG,5,false,false,false,pace,stamina
+Lautaro Villegas,MF,R,25,ARG,6,false,false,false,marking,stamina
+Lucas Palavecino,MF,R,24,ARG,5,false,false,false,pace,stamina
 Santiago Lopez Garcia,MF,R,29,ARG,6,true,false,false,pace,playmaking
 Neyder Moreno,MF,R,29,COL,7,false,false,false,playmaking,finishing
 Nacho Pais,MF,R,26,ARG,4,false,false,false,finishing,playmaking
-David Zalazar,MF,R,25,ARG,1,false,false,false,pace,passing
+David Zalazar,MF,R,26,ARG,1,false,false,false,pace,passing
 Manuel Arteaga,MF,R,32,COL,6,false,false,false,tackling,marking
 Thomas Rodríguez,MF,R,30,CHI,6,false,false,false,playmaking,finishing
-Lisandro Pinero,FW,R,20,ARG,5,true,false,false,pace,dribbling
+Lisandro Pinero,FW,R,21,ARG,5,true,false,false,pace,dribbling
 Adrian Balboa,FW,R,32,URU,7,true,false,false,heading,finishing
 Alexander Machado,FW,R,24,URU,6,false,false,false,pace,finishing
-Matías Hernández,FW,R,24,ARG,4,false,false,false,dribbling,passing
+Matías Hernández,FW,R,25,ARG,4,false,false,false,dribbling,passing
 Federico Anselmo,FW,R,32,ARG,7,false,false,false,heading,finishing

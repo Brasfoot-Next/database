@@ -1,24 +1,24 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Wálter Chávez,GK,L,33,ECU,6,false,false,false,rushing-out,reflexes
-Felix Zambrano,GK,L,30,ECU,5,true,false,false,positioning,reflexes
-Estefano Pico,GK,R,25,ECU,8,false,false,false,positioning,reflexes
-Jefferson Nazareno,CB,L,28,ECU,6,true,false,false,marking,stamina
-Dagner Quintero,CB,R,27,ECU,4,true,false,false,marking,passing
-Octavio Moscarelli,CB,R,26,ARG,5,false,false,false,heading,tackling
-Alexander Medina,FB,L,27,ECU,5,true,false,false,passing,pace
-Jeremy Mina,FB,R,25,ECU,7,false,false,false,stamina,crossing
-Josué Chalá,FB,R,21,ECU,9,false,false,false,marking,pace
-Glendys Mina,FB,R,31,ECU,4,true,false,false,pace,stamina
-Braian Ramírez,MF,R,27,ARG,4,true,false,false,dribbling,playmaking
-Juan David Jiménez,MF,R,33,COL,6,false,false,false,finishing,playmaking
-Danny Cabezas,MF,R,34,ECU,6,false,false,false,marking,passing
-Maikel Valencia,MF,R,26,ECU,5,false,false,false,passing,tackling
+Wálter Chávez,GK,L,34,ECU,6,false,false,false,rushing-out,reflexes
+Felix Zambrano,GK,L,31,ECU,5,true,false,false,positioning,reflexes
+Estefano Pico,GK,R,26,ECU,8,false,false,false,positioning,reflexes
+Jefferson Nazareno,CB,L,29,ECU,6,true,false,false,marking,stamina
+Dagner Quintero,CB,R,28,ECU,4,true,false,false,marking,passing
+Octavio Moscarelli,CB,R,27,ARG,5,false,false,false,heading,tackling
+Alexander Medina,FB,L,28,ECU,5,true,false,false,passing,pace
+Jeremy Mina,FB,R,26,ECU,7,false,false,false,stamina,crossing
+Josué Chalá,FB,R,22,ECU,9,false,false,false,marking,pace
+Glendys Mina,FB,R,32,ECU,4,true,false,false,pace,stamina
+Braian Ramírez,MF,R,28,ARG,4,true,false,false,dribbling,playmaking
+Juan David Jiménez,MF,R,34,COL,6,false,false,false,finishing,playmaking
+Danny Cabezas,MF,R,35,ECU,6,false,false,false,marking,passing
+Maikel Valencia,MF,R,27,ECU,5,false,false,false,passing,tackling
 Robert Burbano,MF,R,31,ECU,3,false,false,false,pace,dribbling
 Feyiseitan Asagidigbi,MF,R,27,NGA,5,true,false,false,finishing,pace
 Exequiel Beltramone,MF,L,27,ARG,7,true,false,false,playmaking,finishing
 Mateo Ortiz,MF,L,26,ECU,7,true,false,false,passing,finishing
-Juan Nazareno,MF,R,28,ECU,5,false,false,false,dribbling,passing
+Juan Nazareno,MF,R,29,ECU,5,false,false,false,dribbling,passing
 Jean Carlos Blanco,FW,R,34,COL,7,true,false,false,finishing,pace
 José Enrique Angulo,FW,R,31,ECU,7,true,false,false,finishing,heading
-Jostin Alman,FW,R,32,ECU,5,false,false,false,dribbling,playmaking
-Anderson Castillo,FW,R,23,ECU,3,false,false,false,heading,pace
+Jostin Alman,FW,R,33,ECU,5,false,false,false,dribbling,playmaking
+Anderson Castillo,FW,R,24,ECU,3,false,false,false,heading,pace

@@ -1,0 +1,13 @@
+name = "Estudiantes de Río Cuarto"
+country = "ARG"
+level = 10
+reputation = 3
+colors = ["#41B2F8", "#FFFFFF"]
+
+[stadium]
+name = "Ciudad de Río Cuarto Antonio Candini"
+capacity = 12000
+
+[coach]
+name = "Gerardo Acuña"
+country = "ARG"

@@ -1,25 +1,25 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Alain Baroja,GK,R,36,VEN,2,true,false,false,rushing-out,positioning
-Santiago Paz,GK,R,22,BOL,5,false,false,false,penalty-saving,reflexes
-Enzo Rodriguez,GK,R,22,BOL,6,false,false,false,penalty-saving,reflexes
-Richet Gómez,CB,R,27,BOL,7,true,false,false,marking,passing
-Edisson Restrepo,CB,R,29,COL,3,true,false,false,pace,stamina
-Alex Rambal,CB,L,33,COL,5,false,false,false,passing,marking
-Nicolás Villarroel,CB,R,18,BOL,6,false,false,false,heading,marking
-Santiago Cuestas,CB,L,18,BOL,7,false,false,false,stamina,heading
-Carlitos Rodriguez,FB,R,21,BOL,3,true,false,false,marking,pace
-Damian Medina,FB,L,20,BOL,5,true,false,false,marking,pace
-José Herrera,MF,R,23,BOL,4,true,false,false,stamina,passing
-Alvaro Quiroga,MF,R,31,BOL,6,false,false,false,playmaking,finishing
-Juan Pablo Gomez,MF,R,33,BOL,7,true,false,false,playmaking,finishing
-Fernando Saucedo,MF,R,36,BOL,10,false,false,false,dribbling,passing
-Rai Lima,MF,R,26,BOL,4,false,false,false,finishing,passing
-Dario Torrico,MF,R,25,BOL,5,true,false,false,dribbling,passing
-Jesús Maraude,MF,R,18,BOL,6,true,false,false,passing,tackling
+Alain Baroja,GK,R,37,VEN,2,true,false,false,rushing-out,positioning
+Santiago Paz,GK,R,23,BOL,5,false,false,false,penalty-saving,reflexes
+Enzo Rodriguez,GK,R,23,BOL,6,false,false,false,penalty-saving,reflexes
+José Herrera,CB,R,24,BOL,4,true,false,false,stamina,passing
+Nicolás Villarroel,CB,R,19,BOL,6,false,false,false,heading,marking
+Alex Rambal,CB,L,34,COL,5,false,false,false,passing,marking
+Richet Gómez,CB,R,28,BOL,7,true,false,false,marking,passing
+Damian Medina,FB,L,21,BOL,5,true,false,false,marking,pace
+Santiago Cuestas,FB,L,19,BOL,7,false,false,false,stamina,heading
+Carlitos Rodriguez,FB,R,22,BOL,3,true,false,false,marking,pace
+Edisson Restrepo,FB,R,30,COL,3,false,false,false,pace,stamina
+Alvaro Quiroga,MF,R,32,BOL,6,true,false,false,playmaking,finishing
+Rai Lima,MF,R,27,BOL,4,false,false,false,finishing,passing
 Joel Amoroso,MF,L,38,ARG,7,false,false,false,finishing,passing
-Javier Uzeda,FW,R,23,BOL,5,false,false,false,heading,pace
-Máximo Mamani,FW,L,21,BOL,5,false,false,false,finishing,pace
-Carlos Florenciañez,FW,R,32,PAR,6,false,false,false,finishing,dribbling
+Juan Pablo Gomez,MF,R,34,BOL,7,true,false,false,playmaking,finishing
+Jesús Maraude,MF,R,18,BOL,6,true,false,false,passing,tackling
+Fernando Nava,MF,R,23,BOL,3,false,false,false,heading,stamina
+Dario Torrico,MF,R,26,BOL,5,true,false,false,dribbling,passing
+Fernando Saucedo,MF,R,36,BOL,10,false,false,false,dribbling,passing
+Enrique Triverio,FW,R,38,ARG,5,false,false,false,dribbling,finishing
+Javier Uzeda,FW,R,24,BOL,5,true,false,false,heading,pace
+Juan Godoy,FW,R,34,BOL,4,false,false,false,dribbling,playmaking
 Carmelo Algarañaz,FW,R,30,BOL,7,true,false,false,pace,dribbling
-Juan Godoy,FW,R,33,BOL,4,false,false,false,dribbling,playmaking
-Enrique Triverio,FW,R,37,ARG,5,false,false,false,dribbling,finishing
+Carlos Florenciañez,FW,R,32,PAR,6,false,false,false,finishing,dribbling

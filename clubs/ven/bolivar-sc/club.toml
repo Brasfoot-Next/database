@@ -5,9 +5,9 @@ reputation = 1
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
+name = "Decanato UDO Bolívar"
 capacity = 20000
 
 [coach]
-name = "Miguel Chona"
-country = "BRA"
+name = "Jhonny González"
+country = "VEN"

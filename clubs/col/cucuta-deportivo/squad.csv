@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Juan David Ramírez,GK,R,25,COL,4,true,false,false,reflexes,positioning
+Federico Abadía,GK,R,25,ARG,9,false,false,false,positioning,penalty-saving
+Diego Muñoz,GK,R,25,COL,8,false,false,false,positioning,rushing-out
+Hernán Lopes,CB,R,35,ARG,4,true,false,false,tackling,stamina
+Diego Calcaterra,CB,R,25,ARG,7,true,false,false,tackling,pace
+Jhon Quiñones,CB,R,25,COL,4,false,false,false,tackling,stamina
+Kevin Tamayo,CB,R,25,COL,3,false,false,false,tackling,marking
+Leison Ochoa,CB,R,25,COL,9,false,false,false,tackling,marking
+Joao Abonía,FB,L,25,COL,6,true,false,false,tackling,finishing
+Dayán Pérez,FB,R,25,COL,4,true,false,false,marking,pace
+Mauricio Duarte,FB,R,34,COL,4,false,false,false,tackling,marking
+Brayan Montaño,FB,R,25,COL,6,false,false,false,tackling,marking
+Víctor Mejía,MF,R,25,COL,6,true,false,false,tackling,heading
+Santiago Orozco,MF,R,25,COL,9,true,false,false,marking,passing
+Diego Ceballos,MF,R,25,COL,6,true,false,false,playmaking,passing
+Léider Berdugo,MF,R,25,COL,9,true,false,false,tackling,marking
+Kevin Londoño,MF,R,25,COL,7,false,false,false,tackling,marking
+Samir Mayo,MF,R,25,COL,4,false,false,false,finishing,playmaking
+Lucas Ríos,MF,R,28,ARG,8,false,false,false,finishing,passing
+Sebastián Támara,MF,R,30,COL,3,false,false,false,dribbling,passing
+Carlos Rentería,MF,R,31,COL,8,false,false,false,tackling,passing
+Jader Manyoma,FW,R,25,COL,5,true,false,false,heading,pace
+Jaime Peralta,FW,R,25,COL,4,true,false,false,finishing,heading
+Gustavo Torres,FW,R,30,COL,5,false,false,false,finishing,heading
+Breyner Rodríguez,FW,R,25,COL,7,false,false,false,dribbling,passing
+Jesús Díaz,FW,R,27,COL,6,false,false,false,finishing,heading
+Jonathan Agudelo,FW,R,34,COL,3,false,false,false,finishing,heading
+Hassler Beltrán,FW,R,25,COL,8,false,false,false,finishing,heading

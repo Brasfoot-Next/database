@@ -1,24 +1,24 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Ramiro Macagno,GK,R,29,ARG,4,true,false,false,rushing-out,penalty-saving
-Emmanuel Gómez Riga,GK,R,24,ARG,5,false,false,false,penalty-saving,reflexes
-Nicolás Bolcato,GK,R,24,ARG,8,false,false,false,penalty-saving,reflexes
-Leonard Costa,CB,R,29,URU,3,true,false,false,heading,pace
-Juan Elordi,CB,R,24,ARG,3,false,false,false,marking,pace
-Santiago Cena,CB,R,24,ARG,6,false,false,false,tackling,pace
+Emmanuel Gómez Riga,GK,R,25,ARG,5,false,false,false,penalty-saving,reflexes
+Nicolás Bolcato,GK,R,25,ARG,8,false,false,false,penalty-saving,reflexes
+Leonard Costa,CB,R,30,URU,3,true,false,false,heading,pace
+Juan Elordi,CB,R,25,ARG,3,false,false,false,marking,pace
+Santiago Cena,CB,R,25,ARG,6,false,false,false,tackling,pace
 Ivan Villalba,CB,R,31,PAR,5,false,false,false,heading,tackling
 Sheyko Studer,CB,L,24,ARG,6,true,false,false,stamina,pace
 Luciano Gomez,FB,L,30,ARG,5,true,false,false,stamina,pace
-Alejo Osella,FB,R,26,ARG,6,true,false,false,tackling,pace
+Alejo Osella,FB,R,27,ARG,6,true,false,false,tackling,pace
 Alex Vigo,FB,R,27,ARG,3,false,false,false,pace,stamina
 Ezequiel Bonifacio,FB,R,32,ARG,3,false,false,false,stamina,dribbling
-Tomas Bottari,MF,R,26,ARG,7,true,false,false,passing,playmaking
+Tomas Bottari,MF,R,27,ARG,7,true,false,false,passing,playmaking
 Leonel Bucca,MF,L,27,ARG,6,true,false,false,stamina,pace
-Matias Fernandez,MF,R,26,ARG,7,true,false,false,pace,passing
+Matias Fernandez,MF,R,27,ARG,7,true,false,false,pace,passing
 Gonzalo Rios,MF,L,34,ARG,1,false,false,false,dribbling,pace
-Luis Diaz,MF,L,30,COL,5,true,true,false,dribbling,pace
+Luis Diaz,MF,L,31,COL,5,true,true,false,dribbling,pace
 Jose Florentin,MF,L,30,PAR,5,false,false,false,stamina,heading
-Diego Crego,MF,R,24,ARG,7,false,false,false,playmaking,passing
-Kevin Vazquez,MF,R,26,ARG,6,false,false,false,stamina,passing
+Diego Crego,MF,R,25,ARG,7,false,false,false,playmaking,passing
+Kevin Vazquez,MF,R,27,ARG,6,false,false,false,stamina,passing
 Stefano Moreyra,MF,R,25,ARG,6,false,false,false,marking,stamina
 Luis Sequeira,MF,R,23,ARG,7,false,false,false,playmaking,passing
 Victorio Ramis,FW,R,32,ARG,6,true,false,false,pace,heading

@@ -1,11 +1,11 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 José Contreras,GK,R,32,VEN,6,true,false,false,reflexes,positioning
-José Luis Angulo,GK,R,24,ECU,6,false,false,false,rushing-out,penalty-saving
-José Gabriel Cevallos,GK,R,29,ECU,9,false,false,false,reflexes,rushing-out
+José Luis Angulo,GK,R,25,ECU,6,false,false,false,rushing-out,penalty-saving
+José Gabriel Cevallos,GK,R,30,ECU,9,false,false,false,reflexes,rushing-out
 Gustavo Vallecilla,CB,L,27,ECU,1,true,false,false,stamina,tackling
 Álex Rangel,CB,R,24,ECU,6,false,false,false,stamina,pace
 Javier Báez,CB,L,36,PAR,5,false,false,false,heading,marking
-Jhonnier Chalá,CB,R,27,ECU,5,true,false,false,tackling,stamina
+Jhonnier Chalá,CB,R,28,ECU,5,true,false,false,tackling,stamina
 Aníbal Chalá,FB,L,30,ECU,6,false,false,false,pace,stamina
 Jonathan Perlaza,FB,L,29,ECU,7,true,false,false,passing,pace
 Bryan Carabalí,FB,R,29,ECU,6,false,false,false,pace,stamina
@@ -14,19 +14,19 @@ Willian Vargas,FB,R,29,ECU,4,false,false,false,pace,crossing
 Damián Díaz,MF,R,40,ECU,6,false,false,false,passing,stamina
 Tomás Martínez,MF,L,31,ARG,8,false,false,false,passing,stamina
 Jhonny Quiñónez,MF,R,28,ECU,1,true,false,false,pace,stamina
-Jordan Medina,MF,L,27,ECU,4,true,false,false,stamina,tackling
+Jordan Medina,MF,L,28,ECU,4,true,false,false,stamina,tackling
 Matías Lugo,MF,R,25,ARG,7,true,false,false,passing,playmaking
 Jefferson Intriago,MF,R,30,ECU,5,true,false,false,marking,passing
-Johan García,MF,R,19,ECU,4,false,false,false,playmaking,finishing
-Erick Mendoza,FW,R,25,ECU,4,false,false,false,playmaking,finishing
+Johan García,MF,R,20,ECU,4,false,false,false,playmaking,finishing
+Erick Mendoza,FW,R,26,ECU,4,false,false,false,playmaking,finishing
 Sergio Díaz,FW,R,28,PAR,4,false,false,false,finishing,dribbling
 Darío Benedetto,FW,R,36,ARG,7,true,false,false,heading,playmaking
 Tomás Rodríguez,FW,R,27,PAN,5,true,false,false,pace,finishing
 Luis Cano,FW,R,27,ECU,6,false,false,false,playmaking,finishing
 Héctor Villalba,FW,L,32,PAR,6,false,false,false,pace,dribbling
-Ronald Perlaza,FW,R,22,ECU,5,false,false,false,heading,finishing
-Jefferson Wila,FW,R,20,ECU,6,false,false,false,finishing,heading
-Klever Caicedo,FW,R,24,ECU,3,false,false,false,finishing,passing
-Marcos Mejía,FW,L,29,ECU,7,false,false,false,dribbling,playmaking
-Yordi Vernaza,FW,R,24,ECU,6,false,false,false,finishing,heading
-Eduardo Esterilla,FW,R,24,ECU,8,false,false,false,finishing,heading
+Ronald Perlaza,FW,R,23,ECU,5,false,false,false,heading,finishing
+Jefferson Wila,FW,R,21,ECU,6,false,false,false,finishing,heading
+Klever Caicedo,FW,R,25,ECU,3,false,false,false,finishing,passing
+Marcos Mejía,FW,L,30,ECU,7,false,false,false,dribbling,playmaking
+Yordi Vernaza,FW,R,25,ECU,6,false,false,false,finishing,heading
+Eduardo Esterilla,FW,R,25,ECU,8,false,false,false,finishing,heading

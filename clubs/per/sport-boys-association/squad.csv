@@ -1,10 +1,10 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Sebastian Oblitas,GK,R,20,PER,5,false,false,false,positioning,rushing-out
+Sebastian Oblitas,GK,R,21,PER,5,false,false,false,positioning,rushing-out
 Diego Melián,GK,L,35,URU,7,false,false,false,penalty-saving,reflexes
-Jeferson Nolasco,GK,R,25,PER,6,true,false,false,rushing-out,reflexes
+Jeferson Nolasco,GK,R,26,PER,6,true,false,false,rushing-out,reflexes
 Carlos Zambrano,CB,R,37,PER,10,true,false,false,marking,heading
 Renzo Alfani,CB,R,30,ARG,6,true,false,false,heading,stamina
-Sebastián Aranda,CB,R,24,PER,7,false,false,false,tackling,heading
+Sebastián Aranda,CB,R,25,PER,7,false,false,false,tackling,heading
 Hansell Riojas,CB,L,35,PER,5,false,false,false,marking,passing
 Gustavo Dulanto,CB,R,31,PER,6,false,false,false,tackling,marking
 Mathías Llontop,FB,L,24,PER,7,true,false,false,marking,pace
@@ -13,16 +13,16 @@ Miguel Trauco,FB,L,34,PER,5,false,false,false,stamina,passing
 Emilio Saba,FB,R,25,PLE,7,true,false,false,tackling,marking
 Nilson Loyola,FB,R,32,PER,1,false,false,false,crossing,pace
 Federico Illanes,MF,R,32,ARG,7,false,false,false,dribbling,passing
-Leonel Solís,MF,L,30,PER,3,true,false,false,playmaking,dribbling
+Leonel Solís,MF,L,31,PER,3,true,false,false,playmaking,dribbling
 Hernán Da Campo,MF,R,32,ARG,6,false,false,false,passing,tackling
-Erick Gonzales,MF,R,31,PER,6,true,false,false,stamina,passing
-Nicolas Paz,MF,R,21,PER,5,true,false,false,dribbling,passing
+Erick Gonzales,MF,R,32,PER,6,true,false,false,stamina,passing
+Nicolas Paz,MF,R,22,PER,5,true,false,false,dribbling,passing
 Yuriel Celi,MF,R,24,PER,5,true,false,false,passing,playmaking
 Christian Cueva,MF,R,35,PER,6,false,false,false,passing,finishing
 Jostin Alarcón,FW,R,24,PER,8,false,false,false,finishing,heading
 Luis Urruti,FW,R,44,URU,6,false,false,false,dribbling,playmaking
-Rolando Díaz,FW,R,28,PER,6,true,false,false,finishing,heading
-Alexis Huamán,FW,L,23,PER,6,false,false,false,heading,finishing
+Rolando Díaz,FW,R,29,PER,6,true,false,false,finishing,heading
+Alexis Huamán,FW,L,24,PER,6,false,false,false,heading,finishing
 Percy Liza,FW,L,26,PER,5,true,false,false,pace,dribbling
-Pablo Erustes,FW,R,33,ARG,5,false,false,false,finishing,heading
-José Davey,FW,R,19,PER,9,false,false,false,dribbling,pace
+Pablo Erustes,FW,R,34,ARG,5,false,false,false,finishing,heading
+José Davey,FW,R,20,PER,9,false,false,false,dribbling,pace

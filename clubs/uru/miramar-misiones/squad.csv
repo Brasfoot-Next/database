@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Sebastián Diana,CB,R,36,URU,3,false,false,false,marking,heading
+Pablo López,CB,R,24,URU,7,true,false,false,tackling,marking
+Santiago Corbo,CB,R,24,URU,5,true,false,false,tackling,heading
+Camilo Sánchez,CB,R,24,URU,4,false,false,false,tackling,pace
+Federico Alonso,CB,R,35,URU,3,false,false,false,heading,stamina
+Andrés Olivera,CB,R,24,URU,5,false,false,false,tackling,pace
+Mauricio Gómez,FB,L,35,URU,5,true,false,false,pace,tackling
+Ayrton Castro,FB,R,24,URU,5,true,false,false,tackling,pace
+Silvio López,FB,R,24,URU,6,false,false,false,marking,pace
+Jorge Ayala,FB,R,31,URU,5,false,false,false,tackling,heading
+Gastón Ramírez,MF,R,36,URU,6,true,false,false,dribbling,passing
+Anthony Sosa,MF,R,30,URU,4,true,false,false,finishing,passing
+Guzmán Pereira,MF,R,35,URU,4,false,false,false,marking,passing
+Fabricio Tirado,MF,R,24,ARG,3,true,false,false,playmaking,passing
+Oscar Díaz,MF,R,24,URU,5,true,false,false,playmaking,dribbling
+Diego Núñez,MF,R,24,URU,4,false,false,false,tackling,pace
+Ignacio Yepez,FW,R,28,COL,7,true,false,false,finishing,passing
+Emiliano Saliadarre,FW,R,24,ARG,6,false,false,false,finishing,heading
+Agustín Rodríguez,FW,R,29,URU,6,false,false,false,stamina,tackling
+Facundo Silvera,FW,R,30,URU,7,false,false,false,crossing,passing
+Denis Olivera,FW,R,27,URU,7,false,false,false,finishing,heading
+Juan Facundo Crisafi,FW,R,24,ARG,6,false,false,false,dribbling,finishing
+Sebastián da Silva,FW,L,25,URU,4,false,false,false,finishing,stamina

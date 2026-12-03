@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-José Febres,GK,R,24,VEN,9,true,false,false,positioning,reflexes
-Osnel García,GK,R,22,VEN,6,false,false,false,penalty-saving,reflexes
-Luis Teran,GK,R,22,VEN,2,false,false,false,dribbling,playmaking
-Óscar Rojas,CB,R,24,VEN,5,true,false,false,tackling,finishing
-Miguel Umbría,CB,R,24,VEN,7,true,false,false,tackling,marking
-Javier Maldonado,CB,R,24,VEN,4,false,false,false,tackling,marking
-Néstor Trejo,CB,R,23,VEN,6,false,false,false,marking,tackling
-Kevin De la Hoz,CB,R,24,VEN,6,false,false,false,tackling,marking
+José Febres,GK,R,25,VEN,9,true,false,false,positioning,reflexes
+Osnel García,GK,R,23,VEN,6,false,false,false,penalty-saving,reflexes
+Luis Teran,GK,R,23,VEN,2,false,false,false,dribbling,playmaking
+Óscar Rojas,CB,R,25,VEN,5,true,false,false,tackling,finishing
+Miguel Umbría,CB,R,25,VEN,7,true,false,false,tackling,marking
+Javier Maldonado,CB,R,25,VEN,4,false,false,false,tackling,marking
+Néstor Trejo,CB,R,24,VEN,6,false,false,false,marking,tackling
+Kevin De la Hoz,CB,R,25,VEN,6,false,false,false,tackling,marking
 Steven Pabón,FB,L,25,VEN,2,true,false,false,tackling,heading
-Mayker González,FB,L,39,VEN,7,false,false,false,pace,crossing
-Greyberth Trompetera,FB,R,22,VEN,7,true,false,false,pace,crossing
-Juan Deusa,FB,R,24,COL,8,false,false,false,tackling,finishing
-Enderson Abreu,MF,R,26,VEN,5,true,false,false,dribbling,pace
-Leomar Mosquera,MF,R,26,VEN,6,true,false,false,passing,tackling
+Mayker González,FB,L,40,VEN,7,false,false,false,pace,crossing
+Greyberth Trompetera,FB,R,23,VEN,7,true,false,false,pace,crossing
+Juan Deusa,FB,R,25,COL,8,false,false,false,tackling,finishing
+Enderson Abreu,MF,R,27,VEN,5,true,false,false,dribbling,pace
+Leomar Mosquera,MF,R,27,VEN,6,true,false,false,passing,tackling
 Nicolás Femia,MF,R,30,ARG,7,true,false,false,dribbling,playmaking
-Juan Carlos Ortíz,MF,R,24,VEN,6,false,false,false,marking,pace
-Riky Marchesano,MF,R,24,VEN,3,false,false,false,marking,passing
-Ridenson Morillo,MF,R,24,VEN,4,false,false,false,tackling,heading
-Jorge Páez,MF,R,24,VEN,6,false,false,false,passing,finishing
-Kevin González,MF,R,28,VEN,5,true,false,false,passing,stamina
+Juan Carlos Ortíz,MF,R,25,VEN,6,false,false,false,marking,pace
+Riky Marchesano,MF,R,25,VEN,3,false,false,false,marking,passing
+Ridenson Morillo,MF,R,25,VEN,4,false,false,false,tackling,heading
+Jorge Páez,MF,R,25,VEN,6,false,false,false,passing,finishing
+Kevin González,MF,R,29,VEN,5,true,false,false,passing,stamina
 Marlon Fernández,MF,R,40,VEN,6,false,false,false,finishing,passing
-Argel Sánchez,MF,R,24,VEN,6,false,false,false,playmaking,finishing
-Joantony Carmona,MF,R,26,VEN,7,false,false,false,dribbling,pace
-Enderson Torrealba,FW,R,24,VEN,8,true,false,false,heading,pace
-Francisco Bareiro,FW,R,24,PAR,3,true,false,false,heading,pace
-Albaro Polo,FW,R,22,VEN,3,false,false,false,dribbling,finishing
+Argel Sánchez,MF,R,25,VEN,6,false,false,false,playmaking,finishing
+Joantony Carmona,MF,R,27,VEN,7,false,false,false,dribbling,pace
+Enderson Torrealba,FW,R,25,VEN,8,true,false,false,heading,pace
+Francisco Bareiro,FW,R,25,PAR,3,true,false,false,heading,pace
+Albaro Polo,FW,R,23,VEN,3,false,false,false,dribbling,finishing
 José Alejandro Rivas,FW,R,28,VEN,6,false,false,false,pace,dribbling
-David Livingston,FW,R,24,COL,6,false,false,false,dribbling,finishing
+David Livingston,FW,R,25,COL,6,false,false,false,dribbling,finishing

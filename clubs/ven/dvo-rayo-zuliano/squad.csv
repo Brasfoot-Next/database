@@ -1,33 +1,33 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-José Camacoro,GK,R,24,VEN,6,false,false,false,reflexes,positioning
-Rafael Ramírez,GK,R,24,VEN,3,false,false,false,reflexes,rushing-out
-Jeremías Medina,GK,R,26,VEN,6,true,false,false,rushing-out,positioning
-Frank Chávez,CB,R,22,VEN,3,true,false,false,tackling,pace
-Paolo Chacón,CB,R,30,VEN,7,false,false,false,heading,passing
+José Camacoro,GK,R,25,VEN,6,false,false,false,reflexes,positioning
+Rafael Ramírez,GK,R,25,VEN,3,false,false,false,reflexes,rushing-out
+Jeremías Medina,GK,R,27,VEN,6,true,false,false,rushing-out,positioning
+Frank Chávez,CB,R,23,VEN,3,true,false,false,tackling,pace
+Paolo Chacón,CB,R,31,VEN,7,false,false,false,heading,passing
 Óscar Conde,CB,R,24,VEN,2,false,false,false,stamina,heading
-Samuel Orejuela,CB,R,26,VEN,7,false,false,false,marking,heading
-Oscar García,CB,R,21,VEN,5,true,false,false,marking,stamina
-Albert Barboza,CB,R,24,VEN,8,false,false,false,tackling,stamina
-Fernando Díaz,CB,R,23,VEN,6,false,false,false,heading,stamina
-Jaider Julio,FB,L,26,VEN,6,true,false,false,dribbling,pace
+Samuel Orejuela,CB,R,27,VEN,7,false,false,false,marking,heading
+Oscar García,CB,R,22,VEN,5,true,false,false,marking,stamina
+Albert Barboza,CB,R,25,VEN,8,false,false,false,tackling,stamina
+Fernando Díaz,CB,R,24,VEN,6,false,false,false,heading,stamina
+Jaider Julio,FB,L,27,VEN,6,true,false,false,dribbling,pace
 Daniel Rivillo,FB,R,30,VEN,4,true,false,false,pace,crossing
-Andrés Kinsler,FB,R,22,VEN,8,false,false,false,marking,crossing
-Angel Jimenez,FB,R,21,VEN,5,false,false,false,crossing,pace
+Andrés Kinsler,FB,R,23,VEN,8,false,false,false,marking,crossing
+Angel Jimenez,FB,R,22,VEN,5,false,false,false,crossing,pace
 Johao Martínez,MF,R,27,VEN,6,true,false,false,passing,stamina
-Jhan Velez,MF,R,21,VEN,9,false,false,false,dribbling,pace
-Josier Arias,MF,R,24,VEN,7,false,false,false,finishing,passing
-Cristian Romero,MF,R,22,VEN,4,true,false,false,heading,pace
-Edwin Palma,MF,R,23,VEN,5,false,false,false,tackling,passing
-Edwin Castro,MF,R,29,VEN,7,true,false,false,tackling,marking
-Daniel Franco,MF,L,22,VEN,7,false,false,false,stamina,passing
-Jorge Luis Gómez,MF,R,30,VEN,6,true,false,false,pace,dribbling
-Junior Colina,MF,R,20,VEN,5,false,false,false,finishing,dribbling
-Luis Urbina,MF,R,25,VEN,6,false,false,false,dribbling,playmaking
-Deiber Vásquez,FW,R,22,VEN,5,true,false,false,dribbling,finishing
-Cristian Maldonado,FW,R,24,VEN,7,true,false,false,finishing,pace
-Luis Enrique Paz,FW,R,24,VEN,5,false,false,false,finishing,heading
-Gilmar Martínez,FW,R,20,VEN,6,false,false,false,marking,passing
-José Luis Ochoa,FW,L,28,VEN,2,false,false,false,crossing,pace
-Bryan Duarte,FW,R,24,VEN,7,false,false,false,finishing,pace
-Jesús Blois,FW,R,24,VEN,7,false,false,false,finishing,dribbling
-Lewuis Peña,FW,R,23,VEN,6,false,false,false,dribbling,pace
+Jhan Velez,MF,R,22,VEN,9,false,false,false,dribbling,pace
+Josier Arias,MF,R,25,VEN,7,false,false,false,finishing,passing
+Cristian Romero,MF,R,23,VEN,4,true,false,false,heading,pace
+Edwin Palma,MF,R,24,VEN,5,false,false,false,tackling,passing
+Edwin Castro,MF,R,30,VEN,7,true,false,false,tackling,marking
+Daniel Franco,MF,L,23,VEN,7,false,false,false,stamina,passing
+Jorge Luis Gómez,MF,R,31,VEN,6,true,false,false,pace,dribbling
+Junior Colina,MF,R,21,VEN,5,false,false,false,finishing,dribbling
+Luis Urbina,MF,R,26,VEN,6,false,false,false,dribbling,playmaking
+Deiber Vásquez,FW,R,23,VEN,5,true,false,false,dribbling,finishing
+Cristian Maldonado,FW,R,25,VEN,7,true,false,false,finishing,pace
+Luis Enrique Paz,FW,R,25,VEN,5,false,false,false,finishing,heading
+Gilmar Martínez,FW,R,21,VEN,6,false,false,false,marking,passing
+José Luis Ochoa,FW,L,29,VEN,2,false,false,false,crossing,pace
+Bryan Duarte,FW,R,25,VEN,7,false,false,false,finishing,pace
+Jesús Blois,FW,R,25,VEN,7,false,false,false,finishing,dribbling
+Lewuis Peña,FW,R,24,VEN,6,false,false,false,dribbling,pace

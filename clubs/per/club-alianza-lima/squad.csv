@@ -1,18 +1,18 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Alejandro Duarte,GK,R,32,PER,5,true,false,false,reflexes,penalty-saving
-Ángel de la Cruz,GK,R,25,PER,6,false,false,false,rushing-out,reflexes
-Fabrisio Mesías,GK,R,20,PER,10,false,false,false,rushing-out,reflexes
+Ángel de la Cruz,GK,R,26,PER,6,false,false,false,rushing-out,reflexes
+Fabrisio Mesías,GK,R,21,PER,10,false,false,false,rushing-out,reflexes
 Nicolás Díaz,CB,R,27,CHI,7,false,false,false,tackling,heading
 Mateo Antoni,CB,L,23,URU,5,false,false,false,tackling,marking
 Gianfranco Chávez,CB,R,28,PER,6,true,false,false,stamina,tackling
 Renzo Garcés,CB,L,30,PER,5,true,false,false,heading,stamina
-Jonathan García,CB,L,20,PER,3,false,false,false,heading,stamina
-Jhoao Velásquez,CB,L,22,PER,7,false,false,false,marking,tackling
-D'Alessandro Montenegro,FB,L,24,PER,7,true,false,false,passing,pace
+Jonathan García,CB,L,21,PER,3,false,false,false,heading,stamina
+Jhoao Velásquez,CB,L,23,PER,7,false,false,false,marking,tackling
+D'Alessandro Montenegro,FB,L,25,PER,7,true,false,false,passing,pace
 Cristian Carbajal,FB,L,27,PER,5,false,false,false,tackling,pace
 Marco Huamán,FB,R,24,PER,6,true,false,false,dribbling,crossing
 Luis Advíncula,FB,R,36,PER,5,false,false,false,pace,stamina
-Josué Estrada,FB,R,31,PER,4,false,false,false,pace,crossing
+Josué Estrada,FB,R,32,PER,4,false,false,false,pace,crossing
 Esteban Pavez,MF,R,36,CHI,4,true,false,false,stamina,marking
 Fernando Gaibor,MF,R,35,ECU,10,false,false,false,passing,playmaking
 Jesús Castillo,MF,R,30,PER,6,false,false,false,passing,marking
@@ -21,11 +21,11 @@ Jairo Vélez,MF,L,31,PER,6,false,false,false,passing,stamina
 Piero Cari,MF,R,19,PER,6,true,false,false,playmaking,dribbling
 Cristian Neira,MF,R,26,PER,7,true,false,false,passing,playmaking
 Jean Pierre Archimbaud,MF,L,32,PER,8,false,false,false,stamina,heading
-Eryc Castillo,FW,R,32,ECU,5,false,false,false,pace,stamina
+Eryc Castillo,FW,R,33,ECU,5,false,false,false,pace,stamina
 Luis Ramos,FW,R,27,PER,5,true,false,false,finishing,heading
 Alan Cantero,FW,R,28,ARG,3,false,false,false,finishing,playmaking
 Gaspar Gentile,FW,L,31,ARG,7,false,false,false,pace,dribbling
 Kevin Quevedo,FW,L,29,PER,6,true,false,false,pace,dribbling
-Geray Motta,FW,R,18,PER,7,false,false,false,dribbling,pace
+Geray Motta,FW,R,19,PER,7,false,false,false,dribbling,pace
 Paolo Guerrero,FW,R,42,PER,6,false,false,false,heading,finishing
 Federico Girotti,FW,R,27,ARG,3,false,false,false,heading,finishing

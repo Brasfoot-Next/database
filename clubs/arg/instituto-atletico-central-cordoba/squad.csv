@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Marcos Ledesma,GK,R,30,ARG,7,true,false,false,reflexes,penalty-saving
-Emanuel Sittaro,GK,R,27,ARG,4,false,false,false,penalty-saving,rushing-out
+Emanuel Sittaro,GK,R,28,ARG,4,false,false,false,penalty-saving,rushing-out
 Fernando Alarcon,CB,L,32,ARG,5,true,false,false,tackling,heading
-Agustín Massaccesi,CB,R,24,ARG,4,true,false,false,tackling,heading
+Agustín Massaccesi,CB,R,25,ARG,4,true,false,false,tackling,heading
 Leonel Mosevich,CB,R,29,ARG,5,false,false,false,marking,tackling
 Jonathan Galvan,CB,R,34,ARG,5,false,false,false,stamina,heading
-Agustin Bravo,CB,L,26,ARG,2,false,false,false,pace,tackling
+Agustin Bravo,CB,L,27,ARG,2,false,false,false,pace,tackling
 Diego Sosa,FB,L,29,ARG,2,true,false,false,stamina,pace
-Andres Meli,FB,L,27,ARG,6,false,false,false,stamina,pace
+Andres Meli,FB,L,28,ARG,6,false,false,false,stamina,pace
 Hernan De La Fuente,FB,R,29,ARG,4,true,false,false,pace,stamina
 Giuliano Cerato,FB,R,28,ARG,2,false,false,false,pace,crossing
 Franco Moyano,MF,R,29,ARG,7,true,false,false,playmaking,finishing
 Alex Luna,MF,R,22,ARG,6,true,false,false,passing,pace
-Juan Ignacio Mendez,MF,R,30,ARG,6,true,false,false,dribbling,passing
+Juan Ignacio Mendez,MF,R,31,ARG,6,true,false,false,dribbling,passing
 Wílder Viera,MF,L,24,PAR,8,true,false,false,stamina,passing
 Matias Gallardo,MF,R,23,ARG,1,false,false,false,playmaking,pace
-Jeremias Lazaro,MF,R,23,ARG,3,false,false,false,dribbling,pace
+Jeremias Lazaro,MF,R,24,ARG,3,false,false,false,dribbling,pace
 Gustavo Abregú,MF,R,29,ARG,8,false,false,false,marking,passing
-Joaquín Medina,MF,R,24,ARG,4,false,false,false,finishing,passing
+Joaquín Medina,MF,R,25,ARG,4,false,false,false,finishing,passing
 Nicolás Guerra,FW,R,27,CHI,7,true,false,false,finishing,passing
 Jonas Acevedo,FW,L,29,ARG,1,false,false,false,pace,playmaking
-Facundo Suarez,FW,R,33,ARG,7,false,false,false,finishing,stamina
+Facundo Suarez,FW,R,34,ARG,7,false,false,false,finishing,stamina
 Matias Fonseca,FW,R,25,URU,3,false,false,false,finishing,passing
 Matias Tissera,FW,R,30,ARG,7,false,false,false,finishing,stamina
 Lucas Sanseviero,FW,R,26,URU,4,false,false,false,pace,finishing
-Jhon Cordoba,FW,R,27,COL,6,true,false,false,pace,dribbling
-Lorenzo Albarracin,FW,L,20,ARG,7,false,false,false,pace,dribbling
-Luca Rafaelli,FW,R,24,ARG,5,false,false,false,finishing,heading
+Jhon Cordoba,FW,R,28,COL,6,true,false,false,pace,dribbling
+Lorenzo Albarracin,FW,L,21,ARG,7,false,false,false,pace,dribbling
+Luca Rafaelli,FW,R,25,ARG,5,false,false,false,finishing,heading

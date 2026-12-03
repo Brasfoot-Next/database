@@ -1,6 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Fabricio Iacovich,GK,L,24,ARG,6,true,false,false,penalty-saving,reflexes
-Rodrigo Borzone,GK,R,22,ARG,7,false,false,false,positioning,penalty-saving
+Rodrigo Borzone,GK,R,23,ARG,7,false,false,false,positioning,penalty-saving
 Santiago Nunez,CB,L,26,ARG,7,true,false,false,stamina,tackling
 Marcos Rojo,CB,L,36,ARG,9,false,false,false,tackling,heading
 Leandro Gonzalez Pirez,CB,R,34,ARG,5,true,false,false,heading,stamina
@@ -10,7 +10,7 @@ Valente Pierani,CB,R,20,ARG,3,false,false,false,tackling,heading
 Eros Mancuso,CB,R,27,ARG,9,false,false,false,tackling,pace
 Gaston Benedetti,FB,L,25,ARG,6,false,false,false,stamina,pace
 Santiago Arzamendia,FB,L,28,PAR,5,false,false,false,pace,tackling
-Joaquin Pereyra,FB,L,22,ARG,6,true,false,false,pace,tackling
+Joaquin Pereyra,FB,L,23,ARG,6,true,false,false,pace,tackling
 Eric Meza,FB,R,27,ARG,8,true,false,false,pace,stamina
 Jose Sosa,MF,R,41,ARG,5,true,false,false,passing,playmaking
 Gabriel Neves,MF,R,29,URU,6,true,false,false,passing,stamina

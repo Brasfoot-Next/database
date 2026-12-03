@@ -1,34 +1,34 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Neto Volpi,GK,R,34,BRA,2,true,false,false,rushing-out,positioning
-Jhon Azcarate,GK,L,19,COL,3,false,false,false,positioning,reflexes
+Jhon Azcarate,GK,L,20,COL,3,false,false,false,positioning,reflexes
 Miguel Ortega,GK,R,31,MEX,5,false,false,false,rushing-out,reflexes
-Gali Balanta,GK,R,22,COL,7,false,false,false,penalty-saving,reflexes
-Anderson Angulo,CB,R,28,COL,7,true,false,false,marking,stamina
-Jan Carlos Angulo,CB,R,24,COL,5,false,false,false,tackling,heading
+Gali Balanta,GK,R,23,COL,7,false,false,false,penalty-saving,reflexes
+Anderson Angulo,CB,R,29,COL,7,true,false,false,marking,stamina
+Jan Carlos Angulo,CB,R,25,COL,5,false,false,false,tackling,heading
 Daniel Pedrozo,CB,R,22,COL,6,false,false,false,tackling,pace
-Juan José Mera,CB,L,22,COL,3,true,false,false,tackling,marking
+Juan José Mera,CB,L,23,COL,3,true,false,false,tackling,marking
 Homer Martínez,CB,L,29,COL,3,false,false,false,stamina,tackling
-Michael Martínez,CB,R,18,COL,3,false,false,false,tackling,heading
-Shean Barbosa,CB,R,24,COL,8,false,false,false,tackling,finishing
+Michael Martínez,CB,R,19,COL,3,false,false,false,tackling,heading
+Shean Barbosa,CB,R,25,COL,8,false,false,false,tackling,finishing
 Yordan Osorio,CB,R,32,VEN,9,false,false,false,tackling,marking
-Junior Hernández,FB,L,25,COL,5,true,false,false,crossing,passing
-Cristian Arrieta,FB,R,28,COL,5,true,false,false,tackling,stamina
+Junior Hernández,FB,L,26,COL,5,true,false,false,crossing,passing
+Cristian Arrieta,FB,R,29,COL,5,true,false,false,tackling,stamina
 Jherson Mosquera,FB,R,27,COL,9,false,false,false,stamina,marking
-Cristian Trujillo,MF,R,26,COL,6,true,false,false,pace,dribbling
+Cristian Trujillo,MF,R,27,COL,6,true,false,false,pace,dribbling
 Luis Sánchez,MF,R,26,COL,10,true,false,false,stamina,dribbling
-Victor Reyes,MF,R,24,COL,6,true,false,false,passing,playmaking
-Kelvin Flórez,MF,R,20,COL,1,false,false,false,finishing,pace
-Santiago Joven,MF,R,24,COL,4,false,false,false,passing,pace
-Neifer Sánchez,MF,R,24,COL,3,false,false,false,playmaking,finishing
-Sebastián Guzmán,MF,R,27,COL,7,false,false,false,finishing,playmaking
+Victor Reyes,MF,R,25,COL,6,true,false,false,passing,playmaking
+Kelvin Flórez,MF,R,21,COL,1,false,false,false,finishing,pace
+Santiago Joven,MF,R,25,COL,4,false,false,false,passing,pace
+Neifer Sánchez,MF,R,25,COL,3,false,false,false,playmaking,finishing
+Sebastián Guzmán,MF,R,28,COL,7,false,false,false,finishing,playmaking
 Brayan Rovira,MF,R,30,COL,7,true,false,false,playmaking,passing
 Jorge Cabezas Hurtado,FW,R,23,COL,4,true,false,false,finishing,pace
 Ever Valencia,FW,R,30,COL,6,true,false,false,finishing,stamina
 Luis Sandoval,FW,R,27,COL,5,false,false,false,dribbling,playmaking
 Jader Valencia,FW,R,27,COL,7,false,false,false,finishing,heading
-Sergio Aguayo,FW,R,24,USA,9,false,false,false,finishing,heading
-Santiago Urrutia,FW,R,24,COL,4,false,false,false,finishing,passing
-Adrián Parra,FW,L,27,COL,6,false,false,false,crossing,pace
-Jeinner Fuentes,FW,R,19,COL,5,false,false,false,pace,dribbling
+Sergio Aguayo,FW,R,25,USA,9,false,false,false,finishing,heading
+Santiago Urrutia,FW,R,25,COL,4,false,false,false,finishing,passing
+Adrián Parra,FW,L,28,COL,6,false,false,false,crossing,pace
+Jeinner Fuentes,FW,R,20,COL,5,false,false,false,pace,dribbling
 Edwar López,FW,R,31,COL,6,false,false,false,crossing,pace
-Yoimar Moreno,FW,R,24,COL,4,false,false,false,finishing,passing
+Yoimar Moreno,FW,R,25,COL,4,false,false,false,finishing,passing

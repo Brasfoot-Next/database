@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#000070"]
 
 [stadium]
-name = "Estádio Municipal"
+name = "Arq. Antonio E. Ubilla"
 capacity = 20000
 
 [coach]
-name = "Facundo Costa"
-country = "BRA"
+name = "Danielo Núñez"
+country = "URU"
