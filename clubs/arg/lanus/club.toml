@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#702020", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Ciudad de Lanús - Néstor Díaz Pérez"
+capacity = 47090
 
 [coach]
-name = "Mariano Cardozo"
-country = "BRA"
+name = "Mauricio Pellegrino"
+country = "ARG"

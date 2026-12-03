@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#800000", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Tynecastle Park"
+capacity = 19852
 
 [coach]
-name = "Stephen Kabore"
-country = "BRA"
+name = "Wouter Vrancken"
+country = "BEL"

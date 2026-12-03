@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#0050A0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stade des Alpes"
+capacity = 20068
 
 [coach]
-name = "Stone Valls"
-country = "BRA"
+name = "Olivier Frapolli"
+country = "FRA"

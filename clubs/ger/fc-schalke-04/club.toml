@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#004090"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Veltins-Arena"
+capacity = 62271
 
 [coach]
-name = "Loris Toure"
-country = "BRA"
+name = "Miron Muslić"
+country = "AUT"

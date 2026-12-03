@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stade Auguste-Delaune"
+capacity = 21029
 
 [coach]
-name = "Abdoul Kone"
-country = "BRA"
+name = "Nicolas Usaï"
+country = "FRA"

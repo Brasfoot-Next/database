@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Soldier Field"
+capacity = 24955
 
 [coach]
-name = "Philip Oregel"
-country = "BRA"
+name = "Gregg Berhalter"
+country = "USA"

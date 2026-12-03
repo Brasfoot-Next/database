@@ -6,8 +6,8 @@ colors = ["#A00000", "#FFFFFF"]
 
 [stadium]
 name = "Pittodrie Stadium"
-capacity = 20866
+capacity = 19274
 
 [coach]
-name = "Mitchel Devlin"
-country = "BRA"
+name = "Mario Frick"
+country = "LIE"

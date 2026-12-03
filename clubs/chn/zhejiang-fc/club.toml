@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#B00000", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Huanglong Sports Center Stadium"
+capacity = 51971
 
 [coach]
-name = "Huo Haofan"
-country = "BRA"
+name = "Ross Aloisi"
+country = "AUS"

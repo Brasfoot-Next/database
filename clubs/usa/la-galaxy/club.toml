@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#102040", "#F0C000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Dignity Health Sports Park"
+capacity = 27000
 
 [coach]
-name = "Gino Yamane"
-country = "BRA"
+name = "Greg Vanney"
+country = "USA"

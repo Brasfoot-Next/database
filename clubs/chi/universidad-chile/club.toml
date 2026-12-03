@@ -6,9 +6,9 @@ colors = ["#ffffff", "#0000a0"]
 rivals = ["chi/colo-colo"]
 
 [stadium]
-name = "Estádio Nacional"
-capacity = 47000
+name = "Nacional Julio Martínez Prádanos"
+capacity = 46190
 
 [coach]
-name = "Diego López"
-country = "URU"
+name = "Fernando Gago"
+country = "ARG"

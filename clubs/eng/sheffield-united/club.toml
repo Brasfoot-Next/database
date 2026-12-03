@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#E02020", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Bramall Lane"
+capacity = 32050
 
 [coach]
-name = "Mark Cannon"
-country = "BRA"
+name = "Chris Wilder"
+country = "ENG"

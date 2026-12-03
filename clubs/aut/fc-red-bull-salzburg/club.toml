@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#D00030"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Red Bull Arena"
+capacity = 30188
 
 [coach]
-name = "Edmund Mellberg"
-country = "BRA"
+name = "Danny Röhl"
+country = "GER"

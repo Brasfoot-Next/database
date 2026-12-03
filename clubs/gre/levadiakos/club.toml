@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#104080"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Levadia Municipal Stadium"
+capacity = 5915
 
 [coach]
-name = "Dimitris Emmanouilidis"
-country = "BRA"
+name = "Elias Charalambous"
+country = "CYP"

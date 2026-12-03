@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Theodoros Kolokotronis Stadium"
+capacity = 7423
 
 [coach]
-name = "Eder Bartolo"
-country = "BRA"
+name = "Gonçalo Feio"
+country = "POR"

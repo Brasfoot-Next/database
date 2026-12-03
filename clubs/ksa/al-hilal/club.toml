@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Kingdom Arena"
+capacity = 26090
 
 [coach]
-name = "Hamad César"
-country = "BRA"
+name = "Simone Inzaghi"
+country = "ITA"

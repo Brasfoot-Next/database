@@ -5,9 +5,9 @@ reputation = 1
 colors = ["#F0F0F0", "#000040"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Mumbai Football Arena"
+capacity = 7000
 
 [coach]
-name = "Franklin Fernandes"
-country = "BRA"
+name = "Ashvir Singh Johal"
+country = "ENG"

@@ -5,9 +5,9 @@ reputation = 1
 colors = ["#000000", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Blundell Park"
+capacity = 9546
 
 [coach]
-name = "Tyrell Gardner"
-country = "BRA"
+name = "David Artell"
+country = "GIB"

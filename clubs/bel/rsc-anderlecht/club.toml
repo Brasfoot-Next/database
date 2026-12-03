@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#401070", "#E0B060"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Constant Vanden Stock Stadium"
+capacity = 21500
 
 [coach]
-name = "Mihajlo Stroeykens"
-country = "BRA"
+name = "Vítor Bruno"
+country = "POR"

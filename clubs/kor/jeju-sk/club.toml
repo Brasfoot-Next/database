@@ -9,5 +9,5 @@ name = "Estádio Municipal"
 capacity = 20000
 
 [coach]
-name = "Tobias Nam"
-country = "BRA"
+name = "Sérgio Costa"
+country = "POR"

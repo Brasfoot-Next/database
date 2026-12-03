@@ -5,9 +5,9 @@ reputation = 1
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Dietmar-Hopp-Stadion"
+capacity = 6350
 
 [coach]
-name = "Valentin Reisig"
-country = "BRA"
+name = "Stefan Kleineheismann"
+country = "GER"

@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "BBSP Stadium, Rugby Park"
-capacity = 18128
+name = "Rugby Park"
+capacity = 15003
 
 [coach]
-name = "Ethan Magennis"
-country = "BRA"
+name = "Kris Doolan"
+country = "SCO"

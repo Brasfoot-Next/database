@@ -6,8 +6,8 @@ colors = ["#F0F0F0", "#000000"]
 
 [stadium]
 name = "Craven Cottage"
-capacity = 29589
+capacity = 28107
 
 [coach]
-name = "Calvin Wilson"
-country = "BRA"
+name = "Álvaro Arbeloa"
+country = "ESP"

@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Cardiff City Stadium"
+capacity = 33280
 
 [coach]
-name = "Perry Ashford"
-country = "BRA"
+name = "Brian Barry-Murphy"
+country = "IRL"

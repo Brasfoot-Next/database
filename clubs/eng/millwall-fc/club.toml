@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#001040", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "The Den"
+capacity = 20146
 
 [coach]
-name = "Will Leonard"
-country = "BRA"
+name = "Alex Neil"
+country = "SCO"

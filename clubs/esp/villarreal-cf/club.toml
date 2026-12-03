@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#000000", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estadio de la Cerámica"
+capacity = 23008
 
 [coach]
-name = "Logan Moleiro"
-country = "BRA"
+name = "Iñigo Pérez"
+country = "ESP"

@@ -6,8 +6,8 @@ colors = ["#201020", "#FFFFFF"]
 
 [stadium]
 name = "St James' Park"
-capacity = 52258
+capacity = 52729
 
 [coach]
-name = "Fabian Gillespie"
-country = "BRA"
+name = "Matthias Jaissle"
+country = "GER"

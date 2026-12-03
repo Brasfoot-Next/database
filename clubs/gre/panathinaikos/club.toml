@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#F0F0F0", "#007030"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Athens Olympic Stadium"
+capacity = 69618
 
 [coach]
-name = "Iñaki Chirivella"
-country = "BRA"
+name = "Jacob Neestrup"
+country = "DEN"

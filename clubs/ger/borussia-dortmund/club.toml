@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#F0E000", "#000000"]
 
 [stadium]
-name = "SIGNAL IDUNA PARK"
+name = "Signal Iduna Park"
 capacity = 81365
 
 [coach]
-name = "Gregor Campbell"
-country = "BRA"
+name = "Niko Kovač"
+country = "CRO"

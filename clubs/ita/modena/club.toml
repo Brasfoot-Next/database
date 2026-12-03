@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#000040", "#F0E000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stadio Alberto Braglia"
+capacity = 21151
 
 [coach]
-name = "Giuseppe Mendes"
-country = "BRA"
+name = "Daniele Galloppa"
+country = "ITA"

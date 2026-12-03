@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#C00000", "#FFFFFF"]
 
 [stadium]
-name = "zondacrypto Arena"
+name = "Miejski Stadion Piłkarski Raków"
 capacity = 5500
 
 [coach]
-name = "Tomasz Zych"
-country = "BRA"
+name = "Dawid Szwarga"
+country = "POL"

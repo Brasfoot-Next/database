@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#005090", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Holstein-Stadion"
+capacity = 15034
 
 [coach]
-name = "Steven Engelhardt"
-country = "BRA"
+name = "Michél Kniat"
+country = "GER"

@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#B00000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Vivekananda Yuba Bharati Krirangan"
+capacity = 68000
 
 [coach]
-name = "Suhail Maclaren"
-country = "BRA"
+name = "Panagiotis Dilmperis"
+country = "GRE"

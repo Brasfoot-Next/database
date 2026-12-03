@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#102020", "#F02010"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "SHG Arena"
+capacity = 13537
 
 [coach]
-name = "Saud Sahlouli"
+name = "Maurício Dulac"
 country = "BRA"

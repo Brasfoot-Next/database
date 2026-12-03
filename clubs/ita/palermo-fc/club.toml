@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#000000", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stadio Renzo Barbera"
+capacity = 36365
 
 [coach]
-name = "Giacomo Corona"
-country = "BRA"
+name = "Filippo Inzaghi"
+country = "ITA"

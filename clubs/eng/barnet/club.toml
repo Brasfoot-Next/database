@@ -5,9 +5,9 @@ reputation = 1
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "The Hive Stadium"
+capacity = 6500
 
 [coach]
-name = "Patrick Matejko"
-country = "BRA"
+name = "Dean Brennan"
+country = "IRL"

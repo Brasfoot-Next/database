@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estadio San Mamés"
+capacity = 53289
 
 [coach]
-name = "Beñat Galarreta"
-country = "BRA"
+name = "Edin Terzić"
+country = "GER"

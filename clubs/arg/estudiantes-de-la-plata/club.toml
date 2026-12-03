@@ -6,8 +6,8 @@ colors = ["#D00000", "#F0F0F0"]
 
 [stadium]
 name = "Jorge Luis Hirschi"
-capacity = 32530
+capacity = 30000
 
 [coach]
-name = "Tiago Borzone"
-country = "BRA"
+name = "Alexander Medina"
+country = "URU"

@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#002010", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Prince Mohamed bin Fahd Stadium (Dammam)"
+capacity = 22042
 
 [coach]
-name = "Dimitrios Hawsawi"
-country = "BRA"
+name = "José Gomes"
+country = "POR"

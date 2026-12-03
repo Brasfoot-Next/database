@@ -5,9 +5,9 @@ reputation = 1
 colors = ["#303060", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "RSC"
+capacity = 5160
 
 [coach]
-name = "Grant Noonan"
-country = "BRA"
+name = "Graham Coughlan"
+country = "IRL"

@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#004090", "#F0D000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stadio Benito Stirpe"
+capacity = 16227
 
 [coach]
-name = "Edoardo Calvani"
-country = "BRA"
+name = "Massimiliano Alvini"
+country = "ITA"

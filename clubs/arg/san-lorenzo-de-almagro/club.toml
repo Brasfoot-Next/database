@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#F00000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Pedro Bidegain"
+capacity = 39494
 
 [coach]
-name = "Francisco Ladstatter"
-country = "BRA"
+name = "Rubén Darío Insúa"
+country = "ARG"

@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Noevir Stadium Kobe"
+capacity = 27974
 
 [coach]
-name = "Hayato Iino"
-country = "BRA"
+name = "Michael Skibbe"
+country = "GER"

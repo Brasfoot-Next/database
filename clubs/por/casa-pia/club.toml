@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#000000", "#C0C0C0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estádio Municipal de Rio Maior, at Rio Maior"
+capacity = 7000
 
 [coach]
-name = "Xander Yahia"
-country = "BRA"
+name = "Filipe Coelho"
+country = "POR"

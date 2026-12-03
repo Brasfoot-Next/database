@@ -5,9 +5,9 @@ reputation = 5
 colors = ["#F0F0F0", "#002060"]
 
 [stadium]
-name = "Etihad Stadium"
-capacity = 61000
+name = "City of Manchester Stadium"
+capacity = 61038
 
 [coach]
-name = "Jeremy Nouri"
-country = "BRA"
+name = "Enzo Maresca"
+country = "ITA"

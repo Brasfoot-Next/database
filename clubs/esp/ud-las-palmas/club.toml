@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#004090", "#C0B000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estadio Gran Canaria"
+capacity = 32392
 
 [coach]
-name = "Sandro Viera"
-country = "BRA"
+name = "Albert Sánchez"
+country = "ESP"

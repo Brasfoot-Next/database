@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Başakşehir Fatih Terim Stadium"
+capacity = 17067
 
 [coach]
-name = "Efe Yoro"
-country = "BRA"
+name = "Nuri Şahin"
+country = "TUR"

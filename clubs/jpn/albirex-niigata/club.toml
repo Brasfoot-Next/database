@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#0040A0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Denka Big Swan Stadium"
+capacity = 41684
 
 [coach]
-name = "Eiji Geria"
-country = "BRA"
+name = "Yuzo Funakoshi"
+country = "JPN"

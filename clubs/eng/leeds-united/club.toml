@@ -6,8 +6,8 @@ colors = ["#F0D030", "#3050A0"]
 
 [stadium]
 name = "Elland Road"
-capacity = 37890
+capacity = 37633
 
 [coach]
-name = "Joel James"
-country = "BRA"
+name = "Daniel Farke"
+country = "GER"

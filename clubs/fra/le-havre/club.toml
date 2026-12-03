@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#002050", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stade Océane"
+capacity = 25181
 
 [coach]
-name = "Gautier Kinkoue"
-country = "BRA"
+name = "Valérien Ismaël"
+country = "FRA"

@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#D0D0D0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Ernest Pohl Stadium"
+capacity = 28236
 
 [coach]
-name = "Matus Pingot"
-country = "BRA"
+name = "Michal Gašparík"
+country = "SVK"

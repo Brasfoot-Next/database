@@ -6,8 +6,8 @@ colors = ["#002090", "#D0D0D0"]
 
 [stadium]
 name = "Ibrox Stadium"
-capacity = 50987
+capacity = 51700
 
 [coach]
-name = "Youssef Tavernier"
-country = "BRA"
+name = "Derek McInnes"
+country = "SCO"

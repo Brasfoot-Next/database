@@ -6,9 +6,9 @@ colors = ["#104070", "#FFFFFF"]
 rivals = ["arg/river-plate"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "La Bombonera"
+capacity = 54000
 
 [coach]
-name = "Williams Miramon"
-country = "BRA"
+name = "Rodolfo Arruabarrena"
+country = "ARG"

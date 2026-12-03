@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#D00010", "#F0E030"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Hernán Ramírez Villegas"
+capacity = 30297
 
 [coach]
-name = "Edwin Atehortua"
-country = "BRA"
+name = "Alexis Márquez"
+country = "COL"

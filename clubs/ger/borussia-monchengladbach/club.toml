@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#000000", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Borussia-Park"
+capacity = 54057
 
 [coach]
-name = "Haris Machino"
-country = "BRA"
+name = "Alexander Blessin"
+country = "GER"

@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0B000", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Al-Hazem Club Stadium"
+capacity = 5100
 
 [coach]
-name = "Mohammed Varela"
-country = "BRA"
+name = "Jalel Kadri"
+country = "TUN"

@@ -5,9 +5,9 @@ reputation = 1
 colors = ["#000000", "#E00010"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stade de la Libération"
+capacity = 9534
 
 [coach]
-name = "Joffrey Keita"
-country = "BRA"
+name = "Fabien Dagneaux"
+country = "FRA"

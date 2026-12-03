@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Kleanthis Vikelidis Stadium"
+capacity = 22800
 
 [coach]
-name = "Lovro Alfarela"
-country = "BRA"
+name = "Michalis Grigoriou"
+country = "GRE"

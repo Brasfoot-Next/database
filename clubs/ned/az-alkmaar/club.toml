@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#C02020", "#101010"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "AFAS Stadion"
+capacity = 19478
 
 [coach]
-name = "Mateo Kasius"
-country = "BRA"
+name = "Lee-Roy Echteld"
+country = "NED"

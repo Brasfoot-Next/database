@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stadio Luigi Ferraris"
+capacity = 33205
 
 [coach]
-name = "Víctor Henderson"
-country = "BRA"
+name = "Luca D'Angelo"
+country = "ITA"

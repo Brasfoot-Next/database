@@ -6,8 +6,8 @@ colors = ["#005080", "#FFFFFF"]
 
 [stadium]
 name = "Parc des Princes"
-capacity = 48583
+capacity = 47926
 
 [coach]
-name = "Willian Mbaye"
-country = "BRA"
+name = "Luis Enrique"
+country = "ESP"

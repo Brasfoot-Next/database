@@ -6,8 +6,8 @@ colors = ["#201020", "#E01020"]
 
 [stadium]
 name = "Stadium of Light"
-capacity = 48707
+capacity = 48095
 
 [coach]
-name = "Reinildo Geertruida"
-country = "BRA"
+name = "Régis Le Bris"
+country = "FRA"

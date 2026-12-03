@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#C01010"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "WWK Arena"
+capacity = 30660
 
 [coach]
-name = "Elias Rexhbecaj"
-country = "BRA"
+name = "Manuel Baum"
+country = "GER"

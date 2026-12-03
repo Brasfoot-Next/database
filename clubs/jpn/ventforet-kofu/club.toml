@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#000050"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "JIT Recycle Ink Stadium"
+capacity = 15853
 
 [coach]
-name = "Yuta Murakami"
-country = "BRA"
+name = "Kazuo Uchida"
+country = "JPN"

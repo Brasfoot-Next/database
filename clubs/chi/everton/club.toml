@@ -6,8 +6,8 @@ colors = ["#003366", "#ffff33"]
 
 [stadium]
 name = "Sausalito"
-capacity = 22000
+capacity = 21754
 
 [coach]
-name = "Francisco Meneghini"
+name = "Walter Ribonetto"
 country = "ARG"

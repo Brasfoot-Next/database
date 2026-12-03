@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#101010", "#F0E000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Ludwigsparkstadion"
+capacity = 16003
 
 [coach]
-name = "Abdoulaye Menzel"
-country = "BRA"
+name = "Argirios Giannikis"
+country = "GER"

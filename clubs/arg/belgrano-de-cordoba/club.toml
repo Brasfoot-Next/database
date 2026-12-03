@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#2090D0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Julio César Villagra"
+capacity = 38500
 
 [coach]
-name = "Gabriel Bernabeu"
-country = "BRA"
+name = "Ricardo Zielinski"
+country = "ARG"

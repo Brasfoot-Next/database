@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#D0D0D0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estadio ABANCA-Riazor"
+capacity = 32660
 
 [coach]
-name = "Giacomo Eddahchouri"
-country = "BRA"
+name = "Antonio Hidalgo"
+country = "ESP"

@@ -5,8 +5,8 @@ reputation = 1
 colors = ["#F0F0F0", "#F00010"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "County Ground"
+capacity = 14753
 
 [coach]
 name = "Lewis Ripley"

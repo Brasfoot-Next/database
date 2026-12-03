@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#000000", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Keine Sorgen Arena"
+capacity = 7680
 
 [coach]
-name = "Martin Kiedl"
-country = "BRA"
+name = "Mario Despotović"
+country = "CRO"

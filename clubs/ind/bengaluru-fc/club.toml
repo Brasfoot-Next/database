@@ -5,9 +5,9 @@ reputation = 1
 colors = ["#A0A0A0", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Sree Kanteerava Stadium"
+capacity = 25810
 
 [coach]
-name = "Sivasakthi Singh"
-country = "BRA"
+name = "Pep Muñoz"
+country = "ESP"

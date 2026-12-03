@@ -9,5 +9,5 @@ name = "Estádio Municipal"
 capacity = 20000
 
 [coach]
-name = "Sean Gulbrandsen"
-country = "BRA"
+name = "Sindre Tjelmeland"
+country = "NOR"

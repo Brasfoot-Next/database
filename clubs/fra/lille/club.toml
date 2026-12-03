@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#F0F0F0", "#202060"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stade Pierre-Mauroy"
+capacity = 50186
 
 [coach]
-name = "Romain Dago"
-country = "BRA"
+name = "Davide Ancelotti"
+country = "ITA"

@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#C00020", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estadio Municipal de Montilivi"
+capacity = 14624
 
 [coach]
-name = "Axel Asprilla"
-country = "BRA"
+name = "Quique Álvarez"
+country = "ESP"

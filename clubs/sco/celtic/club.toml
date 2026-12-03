@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#80C0A0", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Celtic Park"
+capacity = 60411
 
 [coach]
-name = "Ross Tounekti"
-country = "BRA"
+name = "Martin O'Neill"
+country = "NIR"

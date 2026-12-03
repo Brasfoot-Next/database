@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#F0F0F0", "#0060B0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "New Balance Arena"
+capacity = 23439
 
 [coach]
-name = "Giorgio Kossounou"
-country = "BRA"
+name = "Maurizio Sarri"
+country = "ITA"

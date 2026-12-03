@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0B000", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "UD Almería Stadium"
+capacity = 15000
 
 [coach]
-name = "Jesús Perovic"
-country = "BRA"
+name = "García Pimienta"
+country = "ESP"

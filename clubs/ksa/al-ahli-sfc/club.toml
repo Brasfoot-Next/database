@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#209060", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
+name = "King Abdullah Sports City Stadium"
 capacity = 20000
 
 [coach]
-name = "Firas Nabit"
-country = "BRA"
+name = "Marino Pušić"
+country = "BIH"

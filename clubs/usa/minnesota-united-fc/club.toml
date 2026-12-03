@@ -6,8 +6,8 @@ colors = ["#E0E0E0", "#000000"]
 
 [stadium]
 name = "Allianz Field"
-capacity = 19600
+capacity = 19400
 
 [coach]
-name = "Morris Jung"
-country = "BRA"
+name = "Cameron Knowles"
+country = "NZL"

@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Plough Lane"
+capacity = 9215
 
 [coach]
-name = "Ethan Sasu"
-country = "BRA"
+name = "Johnnie Jackson"
+country = "ENG"

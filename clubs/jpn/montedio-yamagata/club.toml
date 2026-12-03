@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#D0D0D0", "#000070"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "ND Soft Stadium"
+capacity = 20638
 
 [coach]
-name = "Tsubasa Kawai"
-country = "BRA"
+name = "Akinobu Yokouchi"
+country = "JPN"

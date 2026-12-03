@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#101010", "#F0D000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Borås Arena"
+capacity = 16200
 
 [coach]
-name = "Lucas Sigurpalsson"
-country = "BRA"
+name = "Björn Hamberg"
+country = "SWE"

@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#C01010", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Merkur-Arena"
+capacity = 16364
 
 [coach]
-name = "Fabian Fofana"
-country = "BRA"
+name = "Gerald Scheiblehner"
+country = "AUT"

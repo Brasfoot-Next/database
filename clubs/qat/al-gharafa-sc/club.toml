@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0E000", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Thani bin Jassim Stadium"
+capacity = 21872
 
 [coach]
-name = "Yousef Aladin"
-country = "BRA"
+name = "Pedro Martins"
+country = "POR"

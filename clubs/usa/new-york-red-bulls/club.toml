@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#D01020"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Sports Illustrated Stadium"
+capacity = 25000
 
 [coach]
-name = "Mohammed Duncan"
-country = "BRA"
+name = "Michael Bradley"
+country = "USA"

@@ -6,8 +6,8 @@ colors = ["#001040", "#F0D000"]
 
 [stadium]
 name = "Al-Awwal Park"
-capacity = 25000
+capacity = 26004
 
 [coach]
-name = "Rakan Sharari"
-country = "BRA"
+name = "Ange Postecoglou"
+country = "AUS"

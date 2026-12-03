@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#501000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Misael Delgado"
+capacity = 10400
 
 [coach]
-name = "Ezequiel Oliveros"
-country = "BRA"
+name = "Daniel Farías"
+country = "VEN"

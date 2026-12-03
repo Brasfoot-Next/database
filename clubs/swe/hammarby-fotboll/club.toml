@@ -9,5 +9,5 @@ name = "Estádio Municipal"
 capacity = 20000
 
 [coach]
-name = "Hampus Hahn"
-country = "BRA"
+name = "Henrik Rydström"
+country = "SWE"

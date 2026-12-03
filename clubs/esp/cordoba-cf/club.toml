@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#E0E0E0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estadio Bahrain Victorious Nuevo Arcángel de Córdoba"
+capacity = 20989
 
 [coach]
-name = "Carracedo Alcedo"
-country = "BRA"
+name = "Iván Ania"
+country = "ESP"

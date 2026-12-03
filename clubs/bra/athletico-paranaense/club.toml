@@ -7,9 +7,9 @@ colors = ["#202020", "#FFFFFF"]
 rivals = ["bra/coritiba"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Arena da Baixada"
+capacity = 42372
 
 [coach]
-name = "Léo Palacios"
+name = "Odair Hellmann"
 country = "BRA"

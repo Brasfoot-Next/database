@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Al Nahyan Stadium"
+capacity = 15894
 
 [coach]
-name = "Mohammad Pimenta"
+name = "Péricles Chamusca"
 country = "BRA"

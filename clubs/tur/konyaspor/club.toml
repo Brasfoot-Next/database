@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#008050"]
 
 [stadium]
-name = "Medaş Konya Büyükşehir Stadyumu"
-capacity = 41600
+name = "Konya Metropolitan Municipality Stadium"
+capacity = 41135
 
 [coach]
-name = "Adil Bazoer"
-country = "BRA"
+name = "İlhan Palut"
+country = "TUR"

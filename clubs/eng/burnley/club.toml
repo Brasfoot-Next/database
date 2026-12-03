@@ -6,8 +6,8 @@ colors = ["#500040", "#FFFFFF"]
 
 [stadium]
 name = "Turf Moor"
-capacity = 21994
+capacity = 21990
 
 [coach]
-name = "Florentino Humphreys"
-country = "BRA"
+name = "Fabio Celestini"
+country = "SUI"

@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Gürsel Aksel Stadium"
+capacity = 23376
 
 [coach]
-name = "André Antunes"
-country = "BRA"
+name = "Stanimir Stoilov"
+country = "BUL"

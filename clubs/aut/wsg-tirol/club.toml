@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Tivoli Stadion Tirol"
+capacity = 16008
 
 [coach]
-name = "Ademola Schermer"
-country = "BRA"
+name = "Philipp Semlic"
+country = "AUT"

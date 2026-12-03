@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#805000", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estádio da Luz"
+capacity = 68100
 
 [coach]
-name = "Samuel Obrador"
-country = "BRA"
+name = "Marco Silva"
+country = "POR"

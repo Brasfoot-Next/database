@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Oţelul"
+name = "Oțelul"
 capacity = 13500
 
 [coach]
-name = "Ș. Ciobanu"
-country = "BRA"
+name = "Rui Duarte"
+country = "POR"

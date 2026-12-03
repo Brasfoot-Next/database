@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#0030A0", "#F0F0F0"]
 
 [stadium]
-name = "Mendizorroza"
+name = "Campo de Fútbol de Mendizorrotza"
 capacity = 19840
 
 [coach]
-name = "Antonio Blanco"
-country = "BRA"
+name = "Quique Sánchez Flores"
+country = "ESP"

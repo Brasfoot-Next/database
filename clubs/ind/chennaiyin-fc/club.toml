@@ -5,9 +5,9 @@ reputation = 1
 colors = ["#004090", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Marina Arena"
+capacity = 40000
 
 [coach]
-name = "Jiteshwor Yadwad"
-country = "BRA"
+name = "Clifford Miranda"
+country = "IND"

@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Hawaiians Stadium Iwaki"
+capacity = 5066
 
 [coach]
-name = "Taisei Okaniwa"
-country = "BRA"
+name = "Kazuaki Tasaka"
+country = "JPN"

@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#0060B0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Toyama Athletic Stadium"
+capacity = 18588
 
 [coach]
-name = "Yutaka Matsumoto"
-country = "BRA"
+name = "Ryo Adachi"
+country = "JPN"

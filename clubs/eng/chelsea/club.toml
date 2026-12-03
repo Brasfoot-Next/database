@@ -6,8 +6,8 @@ colors = ["#002050", "#E0E0E0"]
 
 [stadium]
 name = "Stamford Bridge"
-capacity = 41631
+capacity = 40044
 
 [coach]
-name = "Levi Delap"
-country = "BRA"
+name = "Xabi Alonso"
+country = "ESP"

@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
+name = "Honneur Stadium"
 capacity = 20000
 
 [coach]
-name = "Soufiane Taher"
-country = "BRA"
+name = "Jorge Paixão"
+country = "POR"

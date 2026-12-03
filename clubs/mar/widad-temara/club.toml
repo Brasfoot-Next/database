@@ -5,9 +5,9 @@ reputation = 0
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Rabat Olympic Stadium"
+capacity = 21000
 
 [coach]
-name = "Rabiae Sbahe"
-country = "BRA"
+name = "Abdessalam Benjelloun"
+country = "MAR"

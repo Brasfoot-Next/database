@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#F00020", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estadio ABANCA Balaídos"
+capacity = 24870
 
 [coach]
-name = "Bryan Abdellaoui"
-country = "BRA"
+name = "Claudio Giráldez"
+country = "ESP"

@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#002050", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Mario Alberto Kempes"
+capacity = 57000
 
 [coach]
-name = "Ulises Bustos"
-country = "BRA"
+name = "Omar De Felippe"
+country = "ARG"

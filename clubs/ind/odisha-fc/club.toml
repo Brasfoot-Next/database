@@ -5,9 +5,9 @@ reputation = 1
 colors = ["#101040", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Kalinga Stadium"
+capacity = 15000
 
 [coach]
-name = "Ashangbam Delgado"
-country = "BRA"
+name = "TG Purushothaman"
+country = "IND"

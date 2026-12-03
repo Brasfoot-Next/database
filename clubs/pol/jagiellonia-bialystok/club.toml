@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#000000", "#F00000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Chorten Arena"
+capacity = 22432
 
 [coach]
-name = "Álex Pelmard"
-country = "BRA"
+name = "Adrian Siemieniec"
+country = "POL"

@@ -6,8 +6,8 @@ colors = ["#ffff1c", "#004080"]
 
 [stadium]
 name = "Azteca"
-capacity = 105000
+capacity = 87523
 
 [coach]
-name = "Fernando Ortiz"
-country = "ARG"
+name = "Guillermo Almada"
+country = "URU"

@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
+name = "Huancayo"
 capacity = 20000
 
 [coach]
-name = "Massimo Ángeles"
-country = "BRA"
+name = "Richard Pellejero"
+country = "URU"

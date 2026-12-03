@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#206010"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estadio Ontime Butarque"
+capacity = 14422
 
 [coach]
-name = "Juan Melero"
-country = "BRA"
+name = "Luis Carrión"
+country = "ESP"

@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#1050A0", "#FFFFFF"]
 
 [stadium]
-name = "Studenternas"
-capacity = 11167
+name = "Studenternas IP"
+capacity = 10522
 
 [coach]
-name = "Finlay Svensson"
-country = "BRA"
+name = "Andreas Engelmark"
+country = "SWE"

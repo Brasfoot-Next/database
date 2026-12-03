@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F000", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Pirelli Stadium"
+capacity = 6912
 
 [coach]
-name = "Julian Sraha"
-country = "BRA"
+name = "Gary Bowyer"
+country = "ENG"

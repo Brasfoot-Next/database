@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#F0E000", "#101000"]
 
 [stadium]
-name = "King Abdullah Sports City"
+name = "King Abdullah Sports City Stadium"
 capacity = 62345
 
 [coach]
-name = "Moussa Fernandes"
-country = "BRA"
+name = "Jens Wissing"
+country = "GER"

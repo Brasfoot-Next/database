@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#601020", "#F0F0F0"]
 
 [stadium]
-name = "Olimpico Grande Torino"
+name = "Stadio Olimpico Grande Torino"
 capacity = 28177
 
 [coach]
-name = "Kristjan Coco"
-country = "BRA"
+name = "Ignazio Abate"
+country = "ITA"

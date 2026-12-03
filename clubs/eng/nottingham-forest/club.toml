@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#F0F0F0", "#D00000"]
 
 [stadium]
-name = "The City Ground"
-capacity = 30404
+name = "City Ground"
+capacity = 31212
 
 [coach]
-name = "Murillo Morato"
-country = "BRA"
+name = "Oliver Glasner"
+country = "AUT"

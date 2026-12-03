@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Volkswagen Arena"
+capacity = 30000
 
 [coach]
-name = "Rogério Jenz"
-country = "BRA"
+name = "Tobias Strobl"
+country = "GER"

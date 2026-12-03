@@ -5,9 +5,9 @@ reputation = 1
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Boundary Park"
+capacity = 13186
 
 [coach]
-name = "Jamie Garner"
-country = "BRA"
+name = "Micky Mellon"
+country = "SCO"

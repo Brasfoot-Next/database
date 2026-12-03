@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#000000", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Tüpraş Stadium"
+capacity = 42684
 
 [coach]
-name = "Ersin Rashica"
-country = "BRA"
+name = "Vincenzo Italiano"
+country = "ITA"

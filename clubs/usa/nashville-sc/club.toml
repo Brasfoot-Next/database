@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#E0E030", "#101040"]
 
 [stadium]
-name = "GEODIS Park"
+name = "Geodis Park"
 capacity = 30000
 
 [coach]
-name = "Teal Tagseth"
-country = "BRA"
+name = "B.J. Callaghan"
+country = "USA"

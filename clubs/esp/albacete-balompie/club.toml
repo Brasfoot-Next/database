@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#505050", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estadio Carlos Belmonte"
+capacity = 17524
 
 [coach]
-name = "Pacheco García"
-country = "BRA"
+name = "Joseba Etxeberria"
+country = "ESP"

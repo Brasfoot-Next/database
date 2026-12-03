@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#003090"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "King Power Stadium"
+capacity = 32259
 
 [coach]
-name = "Bobby Pereira"
-country = "BRA"
+name = "Russell Martin"
+country = "SCO"

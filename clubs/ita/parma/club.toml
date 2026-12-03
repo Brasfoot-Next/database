@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#203070"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stadio Ennio Tardini"
+capacity = 22352
 
 [coach]
-name = "Mateo Ndiaye"
-country = "BRA"
+name = "Alberto Gilardino"
+country = "ITA"

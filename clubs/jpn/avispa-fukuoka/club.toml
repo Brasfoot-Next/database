@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#000000", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Best Denki Stadium"
+capacity = 21546
 
 [coach]
-name = "Takezo Tsujioka"
-country = "BRA"
+name = "Hiroshi Jofuku"
+country = "JPN"

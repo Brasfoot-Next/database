@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stade du Moustoir"
+capacity = 18110
 
 [coach]
-name = "Igor Katseris"
-country = "BRA"
+name = "Alexandre Dujeux"
+country = "FRA"

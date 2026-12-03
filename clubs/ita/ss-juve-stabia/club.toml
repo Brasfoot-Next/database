@@ -5,8 +5,8 @@ reputation = 2
 colors = ["#F0D000", "#002050"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stadio Comunale Romeo Menti"
+capacity = 7642
 
 [coach]
 name = "Giuseppe Pierobon"

@@ -6,9 +6,9 @@ reputation = 4
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Mineirão"
+capacity = 66658
 
 [coach]
-name = "Kauã Bruno"
-country = "BRA"
+name = "Artur Jorge"
+country = "POR"

@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#201070", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Bautista Gargantini"
+capacity = 24000
 
 [coach]
-name = "Sheyko Costa"
-country = "BRA"
+name = "Alfredo Berti"
+country = "ARG"

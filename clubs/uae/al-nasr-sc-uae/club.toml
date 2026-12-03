@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
+name = "Al Maktoum Stadium"
 capacity = 20000
 
 [coach]
-name = "Leonel Chadli"
-country = "BRA"
+name = "Miloš Milojević"
+country = "SRB"

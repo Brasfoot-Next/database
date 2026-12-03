@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#101010", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Sportpark Höhenberg"
+capacity = 8343
 
 [coach]
-name = "Marco Dudu"
-country = "BRA"
+name = "Marian Wilhelm"
+country = "GER"

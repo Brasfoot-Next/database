@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F000", "#0060A0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stadio dei Marmi"
+capacity = 4194
 
 [coach]
-name = "Luis Torregrossa"
-country = "BRA"
+name = "Guido Pagliuca"
+country = "ITA"

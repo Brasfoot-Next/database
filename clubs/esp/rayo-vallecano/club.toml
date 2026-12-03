@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estadio Ontime Butarque"
+capacity = 14500
 
 [coach]
-name = "Abdul López"
-country = "BRA"
+name = "Beñat San José"
+country = "ESP"

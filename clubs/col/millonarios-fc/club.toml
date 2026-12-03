@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Nemesio Camacho El Campín"
+capacity = 39512
 
 [coach]
-name = "Daniel Castro"
-country = "BRA"
+name = "Alberto Gamero"
+country = "COL"

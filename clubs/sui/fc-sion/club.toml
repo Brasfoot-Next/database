@@ -9,5 +9,5 @@ name = "Estádio Municipal"
 capacity = 20000
 
 [coach]
-name = "Ruben Boteli"
-country = "BRA"
+name = "Didier Tholot"
+country = "FRA"

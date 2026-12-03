@@ -6,8 +6,8 @@ colors = ["#006231", "#ffffff"]
 
 [stadium]
 name = "León"
-capacity = 33943
+capacity = 31297
 
 [coach]
-name = "Renato Paiva"
-country = "POR"
+name = "Javier Gandolfi"
+country = "ARG"

@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#208020"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Campos de Sport de El Sardinero"
+capacity = 22308
 
 [coach]
-name = "Aldasoro Arana"
-country = "BRA"
+name = "José Alberto"
+country = "ESP"

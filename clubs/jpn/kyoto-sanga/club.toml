@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Sanga Stadium by Kyocera"
+capacity = 21269
 
 [coach]
-name = "Hisashi Pedro"
-country = "BRA"
+name = "Ranko Popović"
+country = "SRB"

@@ -6,8 +6,8 @@ colors = ["#F0F0F0", "#001060"]
 
 [stadium]
 name = "Juan Carmelo Zerillo"
-capacity = 30973
+capacity = 26544
 
 [coach]
-name = "Enzo Sosa"
-country = "BRA"
+name = "Ariel Pereyra"
+country = "ARG"

@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#004020", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estadio Municipal José Zorrilla"
+capacity = 27618
 
 [coach]
-name = "Mathis Koke"
-country = "BRA"
+name = "Fran Escribá"
+country = "ESP"

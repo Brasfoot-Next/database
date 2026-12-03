@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Schüco-Arena"
+capacity = 27332
 
 [coach]
-name = "Christopher Hagmann"
-country = "BRA"
+name = "Oliver Kirch"
+country = "GER"

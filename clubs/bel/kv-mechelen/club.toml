@@ -5,8 +5,8 @@ reputation = 3
 colors = ["#E0B040", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "AFAS-stadion Achter de Kazerne"
+capacity = 16700
 
 [coach]
 name = "Lovro Konate"

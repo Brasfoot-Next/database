@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Millerntor-Stadion"
+capacity = 29546
 
 [coach]
-name = "Adam Stevens"
-country = "BRA"
+name = "Marcel Rapp"
+country = "GER"

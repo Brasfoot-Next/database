@@ -6,8 +6,8 @@ colors = ["#F0F0F0", "#005030"]
 
 [stadium]
 name = "EGO Stadium"
-capacity = 15000
+capacity = 12984
 
 [coach]
-name = "Khalid Khatib"
-country = "BRA"
+name = "Arthur Papas"
+country = "AUS"

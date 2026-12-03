@@ -9,5 +9,5 @@ name = "Estádio Municipal"
 capacity = 20000
 
 [coach]
-name = "Charly Junior"
-country = "BRA"
+name = "Nickolai Lund"
+country = "DEN"

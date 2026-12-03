@@ -5,9 +5,9 @@ reputation = 5
 colors = ["#201050", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estadio Riyadh Air Metropolitano"
+capacity = 70813
 
 [coach]
-name = "Álex Musso"
-country = "BRA"
+name = "Diego Simeone"
+country = "ARG"

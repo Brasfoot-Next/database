@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#E0C020", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Panetolikos Stadium"
+capacity = 7321
 
 [coach]
-name = "David Smyrlis"
-country = "BRA"
+name = "Giorgos Petrakis"
+country = "GRE"

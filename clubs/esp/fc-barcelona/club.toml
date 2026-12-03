@@ -7,8 +7,8 @@ rivals = ["esp/real-madrid"]
 
 [stadium]
 name = "Spotify Camp Nou"
-capacity = 62657
+capacity = 62652
 
 [coach]
-name = "Roony Gavi"
-country = "BRA"
+name = "Hansi Flick"
+country = "GER"

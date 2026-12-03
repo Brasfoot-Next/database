@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#008040", "#F0F000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Carrow Road"
+capacity = 27359
 
 [coach]
-name = "Shane Schlupp"
-country = "BRA"
+name = "Philippe Clement"
+country = "BEL"

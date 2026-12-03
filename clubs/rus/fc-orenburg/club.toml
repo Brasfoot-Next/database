@@ -9,5 +9,5 @@ name = "Estádio Municipal"
 capacity = 20000
 
 [coach]
-name = "Artem Guzina"
-country = "BRA"
+name = "Ildar Akhmetzyanov"
+country = "RUS"

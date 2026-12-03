@@ -6,8 +6,8 @@ colors = ["#F0F0F0", "#000000"]
 
 [stadium]
 name = "Monumental José Fierro"
-capacity = 35200
+capacity = 32700
 
 [coach]
-name = "Lisandro Coronel"
-country = "BRA"
+name = "Julio César Falcioni"
+country = "ARG"

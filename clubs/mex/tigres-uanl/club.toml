@@ -6,8 +6,8 @@ colors = ["#cc9900", "#000099"]
 
 [stadium]
 name = "Universitario"
-capacity = 42000
+capacity = 41886
 
 [coach]
-name = "Miguel Herrera"
+name = "Víctor Manuel Vucetich"
 country = "MEX"

@@ -6,8 +6,8 @@ colors = ["#002060", "#FFFFFF"]
 
 [stadium]
 name = "Sporting Park"
-capacity = 21000
+capacity = 18467
 
 [coach]
-name = "Nemanja Davis"
-country = "BRA"
+name = "Raphaël Wicky"
+country = "SUI"

@@ -6,8 +6,8 @@ colors = ["#F0D000", "#C01020"]
 
 [stadium]
 name = "De Adelaarshorst"
-capacity = 10400
+capacity = 10000
 
 [coach]
-name = "Calvin Breum"
-country = "BRA"
+name = "Joseph Oosting"
+country = "NED"

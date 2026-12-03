@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Pride Park Stadium"
+capacity = 33597
 
 [coach]
-name = "Craig Sanderson"
-country = "BRA"
+name = "John Eustace"
+country = "ENG"

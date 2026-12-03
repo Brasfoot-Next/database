@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "La Cartuja"
-capacity = 71374
+name = "Estadio La Cartuja de Sevilla"
+capacity = 70000
 
 [coach]
-name = "Pablo Pérez"
-country = "BRA"
+name = "Manuel Pellegrini"
+country = "CHI"

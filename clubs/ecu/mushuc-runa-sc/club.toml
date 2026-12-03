@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#306030", "#D0D0D0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "COAC Mushuc Runa"
+capacity = 8200
 
 [coach]
-name = "Miguel Peralta"
-country = "BRA"
+name = "Paúl Vélez"
+country = "ECU"

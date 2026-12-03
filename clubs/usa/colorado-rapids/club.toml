@@ -6,8 +6,8 @@ colors = ["#702020", "#FFFFFF"]
 
 [stadium]
 name = "Dick's Sporting Goods Park"
-capacity = 33680
+capacity = 18061
 
 [coach]
-name = "Rafael Aaronson"
-country = "BRA"
+name = "Matt Wells"
+country = "ENG"

@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0C000", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "José María Minella"
+capacity = 35180
 
 [coach]
-name = "Lautaro Breitenbruch"
-country = "BRA"
+name = "Javier Sanguinetti"
+country = "ARG"

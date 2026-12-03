@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "El Bachir Stadium"
+capacity = 10000
 
 [coach]
-name = "Mehdi Amali"
-country = "BRA"
+name = "Hilal Et-Tair"
+country = "MAR"

@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#E03030"]
 
 [stadium]
-name = 'Stadion "Galgenwaard"'
+name = "Stadion Galgenwaard"
 capacity = 23750
 
 [coach]
-name = "Mees Zechiel"
-country = "BRA"
+name = "Mark Otten (a.i.)"
+country = "NED"

@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#000000", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Europa-Park Stadion"
+capacity = 34700
 
 [coach]
-name = "Anthony Philipp"
-country = "BRA"
+name = "Julian Schuster"
+country = "GER"

@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#000000", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estadi Ciutat de València"
+capacity = 26354
 
 [coach]
-name = "Iker Matturro"
-country = "BRA"
+name = "Luís Castro"
+country = "POR"

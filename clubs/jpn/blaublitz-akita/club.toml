@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#0060B0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Soyu Stadium"
+capacity = 18560
 
 [coach]
-name = "Hiroki Horiuchi"
-country = "BRA"
+name = "Ken Yoshida"
+country = "JPN"

@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#000000", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Swansea.com Stadium"
+capacity = 21088
 
 [coach]
-name = "Eom Sung"
-country = "BRA"
+name = "Freyr Alexandersson"
+country = "ISL"

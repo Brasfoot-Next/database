@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#003060", "#FFFFFF"]
 
 [stadium]
-name = "Al-Taawoun Club Stadium"
+name = "King Abdullah Sports City Stadium Buraidah"
 capacity = 5961
 
 [coach]
-name = "Basim Attiah"
-country = "BRA"
+name = "Vuk Rašović"
+country = "SRB"

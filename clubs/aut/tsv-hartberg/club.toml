@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#0090D0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Profertil Arena Hartberg"
+capacity = 5024
 
 [coach]
-name = "Fabian Hardley"
-country = "BRA"
+name = "Markus Schopp"
+country = "AUT"

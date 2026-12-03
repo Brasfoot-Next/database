@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Al-Fateh Club Stadium"
-capacity = 11000
+name = "Maydan Tamweel Aloula"
+capacity = 11851
 
 [coach]
-name = "Sattam Masoud"
-country = "BRA"
+name = "Jamal Sellami"
+country = "MAR"

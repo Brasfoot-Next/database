@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Peace Stadium Connected by SoftBank"
+capacity = 20268
 
 [coach]
-name = "Shunya Takahata"
-country = "BRA"
+name = "Toshihide Saito"
+country = "JPN"

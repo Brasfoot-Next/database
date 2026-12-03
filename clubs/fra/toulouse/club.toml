@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#402050", "#FFFFFF"]
 
 [stadium]
-name = "Stadium Municipal"
+name = "Stadium de Toulouse"
 capacity = 33150
 
 [coach]
-name = "Naime Vignolo"
-country = "BRA"
+name = "Jens Berthel Askou"
+country = "DEN"

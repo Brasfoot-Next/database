@@ -7,9 +7,9 @@ colors = ["#F0F0F0", "#000000"]
 rivals = ["bra/corinthians", "bra/palmeiras", "bra/sao-paulo"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Vila Belmiro"
+capacity = 16068
 
 [coach]
-name = "Adonis Rafael"
+name = "Cuca"
 country = "BRA"

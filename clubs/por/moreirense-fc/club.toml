@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#E0C070", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estádio Comendador Joaquim de Almeida Freitas"
+capacity = 6150
 
 [coach]
-name = "Maracás Landerson"
-country = "BRA"
+name = "Vasco Botelho da Costa"
+country = "POR"

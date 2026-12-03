@@ -9,5 +9,5 @@ name = "Audi Field"
 capacity = 20000
 
 [coach]
-name = "Randall Zouhir"
-country = "BRA"
+name = "René Weiler"
+country = "SUI"

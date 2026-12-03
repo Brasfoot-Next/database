@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#0040A0", "#F0E000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "JP Financial Estadio"
+capacity = 20724
 
 [coach]
-name = "Sergio Rosa"
-country = "BRA"
+name = "Borja Jiménez"
+country = "ESP"

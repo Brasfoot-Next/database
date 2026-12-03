@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#A00020", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Dr. Constantin Rădulescu"
+capacity = 22198
 
 [coach]
-name = "Marcus Abeid"
-country = "BRA"
+name = "Marius Șumudică"
+country = "ROU"

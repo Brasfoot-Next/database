@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#A03000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Superbet Arena-Giulești"
+capacity = 14047
 
 [coach]
-name = "Antoine Baroan"
-country = "BRA"
+name = "Daniel Pancu"
+country = "ROU"

@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#D0D0D0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Arena Națională"
+capacity = 55634
 
 [coach]
-name = "Alexandru Armstrong"
-country = "BRA"
+name = "Nuno Campos"
+country = "POR"

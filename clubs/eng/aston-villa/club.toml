@@ -6,8 +6,8 @@ colors = ["#90B0E0", "#FFFFFF"]
 
 [stadium]
 name = "Villa Park"
-capacity = 43205
+capacity = 36887
 
 [coach]
-name = "Ross Mcginn"
-country = "BRA"
+name = "Unai Emery"
+country = "ESP"

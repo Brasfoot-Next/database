@@ -6,8 +6,8 @@ colors = ["#F0F0F0", "#101010"]
 
 [stadium]
 name = "Juan Domingo Perón"
-capacity = 25000
+capacity = 26535
 
 [coach]
-name = "Facundo Mendez"
-country = "BRA"
+name = "Diego Flores"
+country = "ARG"

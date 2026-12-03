@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#5050C0", "#D0D0D0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estadi Mallorca Son Moix"
+capacity = 23142
 
 [coach]
-name = "Raíllo Valjent"
-country = "BRA"
+name = "Luis García"
+country = "ESP"

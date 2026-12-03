@@ -9,5 +9,5 @@ name = "Estádio Municipal"
 capacity = 20000
 
 [coach]
-name = "Sam Phillips"
-country = "BRA"
+name = "Mark Robins"
+country = "ENG"

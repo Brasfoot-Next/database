@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#F0D000", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
+name = "Prince Mohamed bin Fahd Stadium (Dammam)"
 capacity = 20000
 
 [coach]
-name = "Gabriel Thekri"
-country = "BRA"
+name = "Brendan Rodgers"
+country = "NIR"

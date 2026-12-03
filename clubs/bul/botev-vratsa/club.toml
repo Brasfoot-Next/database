@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#005020", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stadion Hristo Botev"
+capacity = 25000
 
 [coach]
-name = "Antoan Stoyanov"
-country = "BRA"
+name = "Todor Simov"
+country = "BUL"

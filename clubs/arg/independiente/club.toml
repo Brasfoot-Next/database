@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#E01020", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Libertadores de América - Ricardo Enrique Bochini"
+capacity = 52853
 
 [coach]
-name = "Enzo Mancuello"
+name = "Jadson Viera"
 country = "BRA"

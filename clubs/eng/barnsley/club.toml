@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Oakwell"
+capacity = 23287
 
 [coach]
-name = "David Earl"
-country = "BRA"
+name = "Daniel Stendel"
+country = "GER"

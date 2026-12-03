@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#000000", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "St Mary's Stadium"
+capacity = 32384
 
 [coach]
-name = "Léo Robinson"
-country = "BRA"
+name = "Tonda Eckert"
+country = "GER"

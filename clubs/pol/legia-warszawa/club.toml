@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#005020", "#D0D0D0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Polish Army Stadium"
+capacity = 31103
 
 [coach]
-name = "Steve Zewlakow"
-country = "BRA"
+name = "Marek Papszun"
+country = "POL"

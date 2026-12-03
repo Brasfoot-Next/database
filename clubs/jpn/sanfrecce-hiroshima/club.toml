@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#503080", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Edion Peace Wing Hiroshima"
+capacity = 28407
 
 [coach]
-name = "Hayato Haller"
-country = "BRA"
+name = "Bartosch Gaul"
+country = "GER"

@@ -5,9 +5,9 @@ reputation = 1
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Broadfield Stadium"
+capacity = 6134
 
 [coach]
-name = "Max Roles"
-country = "BRA"
+name = "Kevin Blackwell"
+country = "ENG"

@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#102080"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Yodoko Sakura Stadium"
+capacity = 24481
 
 [coach]
-name = "Nelson Ohata"
-country = "BRA"
+name = "Pablo Machín"
+country = "ESP"

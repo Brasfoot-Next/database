@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#F0F0F0", "#E01020"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Philips Stadion"
+capacity = 35000
 
 [coach]
-name = "Sergino Perisic"
-country = "BRA"
+name = "Peter Bosz"
+country = "NED"

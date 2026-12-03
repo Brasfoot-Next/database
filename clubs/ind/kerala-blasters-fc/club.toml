@@ -5,9 +5,9 @@ reputation = 1
 colors = ["#0030A0", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Kaloor Stadium"
+capacity = 40000
 
 [coach]
-name = "Sagolsem Meitei"
-country = "BRA"
+name = "Ashley Westwood"
+country = "ENG"

@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#402010"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Ciudad de Vicente López"
+capacity = 22530
 
 [coach]
-name = "Benjamin Zapiola"
-country = "BRA"
+name = "Martín Palermo"
+country = "ARG"

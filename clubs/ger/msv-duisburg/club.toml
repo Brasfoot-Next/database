@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#7080B0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Schauinsland-Reisen-Arena"
+capacity = 31514
 
 [coach]
-name = "Tobias Borkowski"
-country = "BRA"
+name = "Dietmar Hirsch"
+country = "GER"

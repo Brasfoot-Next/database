@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#0030A0", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Saputo Stadium"
+capacity = 19619
 
 [coach]
-name = "Victor Alvarez"
-country = "BRA"
+name = "Philippe Eullaffroy"
+country = "FRA"

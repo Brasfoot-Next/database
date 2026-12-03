@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#000030"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Generali Arena"
+capacity = 17656
 
 [coach]
-name = "Konstantin Handl"
-country = "BRA"
+name = "Stephan Helm"
+country = "AUT"

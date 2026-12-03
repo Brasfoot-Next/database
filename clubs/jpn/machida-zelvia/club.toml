@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#102060"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Machida GION Stadium"
+capacity = 15320
 
 [coach]
-name = "Ryuho Guimarães"
-country = "BRA"
+name = "Go Kuroda"
+country = "JPN"

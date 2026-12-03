@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#1050A0", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Recep Tayyip Erdoğan Stadium"
+capacity = 13797
 
 [coach]
-name = "Kubilay Deniz"
-country = "BRA"
+name = "Emre Belözoğlu"
+country = "TUR"

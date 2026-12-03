@@ -9,5 +9,5 @@ name = "Estádio Municipal"
 capacity = 20000
 
 [coach]
-name = "Florian Faal"
-country = "BRA"
+name = "Radoslav Kováč"
+country = "CZE"

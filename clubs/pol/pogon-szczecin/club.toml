@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Florian Krygier Stadium"
+capacity = 21163
 
 [coach]
-name = "Linus Wojciechowski"
-country = "BRA"
+name = "Óscar García"
+country = "ESP"

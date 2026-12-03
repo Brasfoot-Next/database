@@ -6,8 +6,8 @@ colors = ["#101010", "#FFFFFF"]
 
 [stadium]
 name = "Mercedes-Benz Stadium"
-capacity = 73019
+capacity = 42500
 
 [coach]
-name = "Ajani Thiare"
-country = "BRA"
+name = "Gerardo Martino"
+country = "ARG"

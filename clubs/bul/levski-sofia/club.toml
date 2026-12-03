@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#005090"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stadion Georgi Asparuhov"
+capacity = 17688
 
 [coach]
-name = "Mazire Bouras"
-country = "BRA"
+name = "Julio Velázquez"
+country = "BUL"

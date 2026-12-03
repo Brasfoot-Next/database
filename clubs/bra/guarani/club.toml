@@ -1,14 +1,14 @@
 name = "Guarani"
 country = "BRA"
 state = "SP"
-level = 11
+level = 10
 reputation = 2
 colors = ["#008000", "#ffffff"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Brinco de Ouro"
+capacity = 29130
 
 [coach]
-name = "Marcos Ribeiro"
+name = "Umberto Louzer"
 country = "BRA"

@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#000070", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Nou Estadi Encamp"
+capacity = 5108
 
 [coach]
-name = "Gael Doménech"
-country = "BRA"
+name = "Carles Manso"
+country = "ESP"

@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#100080"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Crasus Dome Oita"
+capacity = 31997
 
 [coach]
-name = "Hiroshi Misao"
-country = "BRA"
+name = "Shuhei Yomoda"
+country = "JPN"

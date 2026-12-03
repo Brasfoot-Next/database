@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#F0F0F0", "#503080"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stadio Artemio Franchi"
+capacity = 43118
 
 [coach]
-name = "Jacopo Kospo"
-country = "BRA"
+name = "Paolo Vanoli"
+country = "ITA"

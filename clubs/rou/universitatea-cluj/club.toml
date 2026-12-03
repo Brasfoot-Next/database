@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#000000", "#D0D0D0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Cluj Arena"
+capacity = 30355
 
 [coach]
-name = "Andrei Tosca"
-country = "BRA"
+name = "Cristiano Bergodi"
+country = "ITA"

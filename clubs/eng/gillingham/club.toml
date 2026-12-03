@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#0050B0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Priestfield Stadium"
+capacity = 11582
 
 [coach]
-name = "Armani Gale"
-country = "BRA"
+name = "Gareth Ainsworth"
+country = "ENG"

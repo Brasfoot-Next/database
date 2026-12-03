@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#006633", "#ffffff"]
 
 [stadium]
-name = "La Florida"
-capacity = 12000
+name = "Bicentenario de La Florida"
+capacity = 11637
 
 [coach]
-name = "José Ribera"
-country = "CHI"
+name = "Patricio Graff"
+country = "ARG"

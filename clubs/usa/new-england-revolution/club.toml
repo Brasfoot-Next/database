@@ -6,8 +6,8 @@ colors = ["#F0F0F0", "#002040"]
 
 [stadium]
 name = "Gillette Stadium"
-capacity = 68756
+capacity = 20000
 
 [coach]
-name = "Keegan Ivacic"
-country = "BRA"
+name = "Marko Mitrović"
+country = "SRB"

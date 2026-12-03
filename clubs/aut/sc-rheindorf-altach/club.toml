@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#000000", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stadion Schnabelholz"
+capacity = 8500
 
 [coach]
-name = "Marlon Ouedraogo"
-country = "BRA"
+name = "Ognjen Zaric"
+country = "SRB"

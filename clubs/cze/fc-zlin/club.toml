@@ -9,5 +9,5 @@ name = "Estádio Municipal"
 capacity = 20000
 
 [coach]
-name = "Zvonimir Katalinic"
-country = "BRA"
+name = "Pavel Hoftych"
+country = "CZE"

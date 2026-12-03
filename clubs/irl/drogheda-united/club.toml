@@ -5,9 +5,9 @@ reputation = 1
 colors = ["#80A0C0", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Sullivan and Lambe Park"
+capacity = 3500
 
 [coach]
-name = "John Bolger"
-country = "BRA"
+name = "Kevin Doherty"
+country = "IRL"

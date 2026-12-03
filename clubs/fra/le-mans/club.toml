@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#000000", "#D00010"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stade Marie-Marvingt"
+capacity = 25064
 
 [coach]
-name = "Augustin Lauray"
-country = "BRA"
+name = "Patrick Videira"
+country = "FRA"

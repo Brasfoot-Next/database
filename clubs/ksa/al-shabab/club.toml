@@ -6,8 +6,8 @@ colors = ["#F0F0F0", "#000000"]
 
 [stadium]
 name = "SHG Arena"
-capacity = 15000
+capacity = 13537
 
 [coach]
-name = "Amjad Shuwayrikh"
-country = "BRA"
+name = "Thomas Letsch"
+country = "GER"

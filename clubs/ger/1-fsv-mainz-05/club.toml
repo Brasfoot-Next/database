@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#F0F0F0", "#C01010"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "MEWA Arena"
+capacity = 33305
 
 [coach]
-name = "Danny Leitsch"
-country = "BRA"
+name = "Urs Fischer"
+country = "SUI"

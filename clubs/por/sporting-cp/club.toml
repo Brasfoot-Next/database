@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#008050", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estádio José Alvalade"
+capacity = 52095
 
 [coach]
-name = "Ricardo Debast"
-country = "BRA"
+name = "Paulo Fonseca"
+country = "POR"

@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#efefef", "#000000"]
 
 [stadium]
-name = "Monumental"
-capacity = 45000
+name = "Monumental David Arellano"
+capacity = 43667
 
 [coach]
-name = "Gustavo Quinteros"
-country = "BOL"
+name = "Fernando Ortiz"
+country = "ARG"

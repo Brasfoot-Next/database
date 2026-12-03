@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Olímpico Atahualpa"
+capacity = 35258
 
 [coach]
-name = "Johan Fajardo"
-country = "BRA"
+name = "Diego Martínez"
+country = "ECU"

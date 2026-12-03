@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#E01020"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "RheinEnergieStadion"
+capacity = 49698
 
 [coach]
-name = "Jusuf Martel"
-country = "BRA"
+name = "René Wagner"
+country = "GER"

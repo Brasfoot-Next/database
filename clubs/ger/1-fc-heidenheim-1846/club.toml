@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F00010", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Voith-Arena"
+capacity = 15000
 
 [coach]
-name = "Thomas Zivzivadze"
-country = "BRA"
+name = "Frank Schmidt"
+country = "GER"

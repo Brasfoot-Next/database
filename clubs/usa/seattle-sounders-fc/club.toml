@@ -6,8 +6,8 @@ colors = ["#00C040", "#0030A0"]
 
 [stadium]
 name = "Lumen Field"
-capacity = 68740
+capacity = 37722
 
 [coach]
-name = "Georgi Ragen"
-country = "BRA"
+name = "Brian Schmetzer"
+country = "USA"

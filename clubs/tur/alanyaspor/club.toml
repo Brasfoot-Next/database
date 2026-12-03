@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Alanya Oba Stadyumu"
-capacity = 9727
+name = "Alanya Oba Stadium"
+capacity = 9789
 
 [coach]
-name = "Steve Maestro"
-country = "BRA"
+name = "João Pereira"
+country = "POR"

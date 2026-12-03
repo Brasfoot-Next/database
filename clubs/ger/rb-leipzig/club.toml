@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Red Bull Arena"
+capacity = 47800
 
 [coach]
-name = "Lukas Bungi"
-country = "BRA"
+name = "Martín Demichelis"
+country = "ARG"

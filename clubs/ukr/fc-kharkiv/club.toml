@@ -9,5 +9,5 @@ name = "Estádio Municipal"
 capacity = 20000
 
 [coach]
-name = "Vladlen Protsenko"
-country = "BRA"
+name = "Mladen Bartulović"
+country = "CRO"

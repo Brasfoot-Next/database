@@ -5,9 +5,9 @@ reputation = 5
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Bernabéu"
+capacity = 83186
 
 [coach]
-name = "Arda Ceballos"
-country = "BRA"
+name = "José Mourinho"
+country = "POR"

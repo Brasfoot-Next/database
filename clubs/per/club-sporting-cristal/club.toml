@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#C00000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Alberto Gallardo"
+capacity = 11600
 
 [coach]
-name = "Catriel Moretti"
-country = "BRA"
+name = "Roberto Mosquera"
+country = "PER"

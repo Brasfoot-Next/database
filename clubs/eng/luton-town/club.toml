@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#002060", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Kenilworth Road"
+capacity = 12056
 
 [coach]
-name = "Millenic Walsh"
-country = "BRA"
+name = "Jack Wilshere"
+country = "ENG"

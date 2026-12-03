@@ -5,9 +5,9 @@ reputation = 1
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "The Showgrounds"
+capacity = 3873
 
 [coach]
-name = "Jad Patton"
-country = "BRA"
+name = "Darren Purse"
+country = "ENG"

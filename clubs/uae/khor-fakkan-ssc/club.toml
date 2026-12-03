@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#007020"]
 
 [stadium]
-name = "Estádio Municipal"
+name = "Saqr bin Mohammed Al Qasimi Stadium"
 capacity = 20000
 
 [coach]
-name = "Yousef Tissoudali"
-country = "BRA"
+name = "Abdelmajeed Al-Zarooni"
+country = "UAE"

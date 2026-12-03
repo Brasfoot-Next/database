@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#500020", "#70B0E0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Papara Park"
+capacity = 41061
 
 [coach]
-name = "Felipe Baniya"
-country = "BRA"
+name = "Thomas Reis"
+country = "GER"

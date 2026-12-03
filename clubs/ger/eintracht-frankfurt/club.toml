@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#000000", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Deutsche Bank Park"
+capacity = 59500
 
 [coach]
-name = "Aurélio Hojlund"
-country = "BRA"
+name = "Adi Hütter"
+country = "AUT"

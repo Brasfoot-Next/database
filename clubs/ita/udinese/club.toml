@@ -6,8 +6,8 @@ colors = ["#B0B0B0", "#FFFFFF"]
 
 [stadium]
 name = "Bluenergy Stadium"
-capacity = 25144
+capacity = 25132
 
 [coach]
-name = "Oumar Zarraga"
-country = "BRA"
+name = "Paolo Zanetti"
+country = "ITA"

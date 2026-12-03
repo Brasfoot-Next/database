@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#303060"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Ichigo Miyazaki Shintomi Football Stadium"
+capacity = 5354
 
 [coach]
-name = "Shu Shimokawa"
-country = "BRA"
+name = "Yuji Okuma"
+country = "JPN"

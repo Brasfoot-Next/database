@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#C0C0C0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Richmond Park"
+capacity = 5500
 
 [coach]
-name = "Simon Sjoberg"
-country = "BRA"
+name = "Stephen Kenny"
+country = "IRL"

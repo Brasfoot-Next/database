@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#103080"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Portman Road"
+capacity = 30056
 
 [coach]
-name = "Elkan Taylor"
-country = "BRA"
+name = "Gary O'Neil"
+country = "ENG"

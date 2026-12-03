@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#C01010"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "BRITA-Arena"
+capacity = 15295
 
 [coach]
-name = "David Janitzek"
-country = "BRA"
+name = "Frank Steinmetz"
+country = "GER"

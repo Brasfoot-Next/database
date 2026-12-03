@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#000060"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Lemon Gas Stadium Hiratsuka"
+capacity = 15380
 
 [coach]
-name = "Kanaru Ono"
-country = "BRA"
+name = "Tetsu Nagasawa"
+country = "JPN"

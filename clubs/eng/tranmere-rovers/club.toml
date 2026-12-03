@@ -5,9 +5,9 @@ reputation = 1
 colors = ["#F0F0F0", "#003090"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Prenton Park"
+capacity = 16587
 
 [coach]
-name = "Jack Bristow"
-country = "BRA"
+name = "Darrell Clarke"
+country = "ENG"

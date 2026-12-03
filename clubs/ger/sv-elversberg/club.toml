@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Waldstadion an der Kaiserlinde"
+capacity = 10000
 
 [coach]
-name = "Frank Petkov"
-country = "BRA"
+name = "Vincent Wagner"
+country = "GER"

@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#0060B0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "London Road Stadium"
+capacity = 13512
 
 [coach]
-name = "Peter Okagbue"
-country = "BRA"
+name = "Robbie Savage"
+country = "WAL"

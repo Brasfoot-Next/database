@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#000000", "#F0D010"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Camp de Mestalla"
+capacity = 49430
 
 [coach]
-name = "Pepelu Ramazani"
-country = "BRA"
+name = "Javier Aguirre"
+country = "MEX"

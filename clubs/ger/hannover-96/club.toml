@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#000000", "#109030"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Heinz von Heiden Arena"
+capacity = 49000
 
 [coach]
-name = "Benedikt Roggow"
-country = "BRA"
+name = "Sandro Wagner"
+country = "GER"

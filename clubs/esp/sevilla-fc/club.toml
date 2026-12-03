@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#D00020"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estadio Ramón Sánchez-Pizjuán"
+capacity = 43883
 
 [coach]
-name = "Gabriel Alfon"
-country = "BRA"
+name = "Luis García"
+country = "ESP"

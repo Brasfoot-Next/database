@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#E01010", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estadi Cornellà-El Prat"
+capacity = 37776
 
 [coach]
-name = "Calero Koleosho"
-country = "BRA"
+name = "Eder Sarabia"
+country = "ESP"

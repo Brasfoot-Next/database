@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#800010", "#F0B000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stadio Olimpico"
+capacity = 70634
 
 [coach]
-name = "Mile Rensch"
-country = "BRA"
+name = "Gian Piero Gasperini"
+country = "ITA"

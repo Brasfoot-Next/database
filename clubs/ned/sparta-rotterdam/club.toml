@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Sparta-stadion - Het Kasteel"
-capacity = 10599
+name = "Sparta Stadion"
+capacity = 11026
 
 [coach]
-name = "Ayoub Oufkir"
-country = "BRA"
+name = "Rogier Meijer"
+country = "NED"

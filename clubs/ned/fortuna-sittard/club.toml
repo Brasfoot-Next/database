@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#006040"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Fortuna Sittard Stadion"
+capacity = 12000
 
 [coach]
-name = "Mohamed Bastien"
-country = "BRA"
+name = "Danny Buijs"
+country = "NED"

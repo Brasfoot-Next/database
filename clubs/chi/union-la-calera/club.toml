@@ -5,9 +5,9 @@ reputation = 1
 colors = ["#cc3300", "#ffffff"]
 
 [stadium]
-name = "Nicolás Chahuán"
-capacity = 9500
+name = "Nicolás Chahuán Nazar"
+capacity = 8353
 
 [coach]
-name = "Federico Vilar"
-country = "ARG"
+name = "John Armijo"
+country = "CHI"

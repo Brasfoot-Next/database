@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#2050A0", "#F0F020"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estádio António Coimbra da Mota"
+capacity = 5094
 
 [coach]
-name = "Ferro Garcia"
-country = "BRA"
+name = "João Gião"
+country = "POR"

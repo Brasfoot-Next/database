@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F08000", "#101020"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "MKM Stadium"
+capacity = 24983
 
 [coach]
-name = "Joe Coyle"
-country = "BRA"
+name = "Sergej Jakirović"
+country = "BIH"

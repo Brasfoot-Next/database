@@ -5,9 +5,9 @@ reputation = 1
 colors = ["#000000", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Rodney Parade"
+capacity = 7850
 
 [coach]
-name = "Tom Wright"
-country = "BRA"
+name = "Hayden Mullins"
+country = "ENG"

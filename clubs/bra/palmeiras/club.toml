@@ -7,9 +7,9 @@ colors = ["#ffffff", "#000000"]
 rivals = ["bra/sao-paulo"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Nubank Parque"
+capacity = 43713
 
 [coach]
-name = "Carlos Lomba"
-country = "BRA"
+name = "Abel Ferreira"
+country = "POR"

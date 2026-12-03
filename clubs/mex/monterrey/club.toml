@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#003399", "#ffffff"]
 
 [stadium]
-name = "BBVA Bancomer"
-capacity = 51348
+name = "BBVA"
+capacity = 53500
 
 [coach]
-name = "Víctor Vucetich"
-country = "MEX"
+name = "Matías Almeyda"
+country = "ARG"

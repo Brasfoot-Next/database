@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#006040", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stade Bauer"
+capacity = 10000
 
 [coach]
-name = "Mohafidh Benali"
-country = "BRA"
+name = "Damien Perrinelle"
+country = "FRA"

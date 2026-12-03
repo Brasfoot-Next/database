@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Rajko Mitić Stadium"
+capacity = 49167
 
 [coach]
-name = "Adem Bajo"
-country = "BRA"
+name = "Albert Riera"
+country = "ESP"

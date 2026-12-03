@@ -6,8 +6,8 @@ colors = ["#000000", "#FFFFFF"]
 
 [stadium]
 name = "Old Trafford"
-capacity = 74879
+capacity = 74158
 
 [coach]
-name = "Tom Maguire"
-country = "BRA"
+name = "Mauricio Pochettino"
+country = "ARG"

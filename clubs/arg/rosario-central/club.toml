@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#103070", "#E0D000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Gigante de Arroyito"
+capacity = 41654
 
 [coach]
-name = "Angel Campaz"
-country = "BRA"
+name = "Jorge Almirón"
+country = "ARG"

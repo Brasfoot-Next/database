@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#004090"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Merck-Stadion am Böllenfalltor"
+capacity = 17650
 
 [coach]
-name = "Paul Klefisch"
-country = "BRA"
+name = "Florian Kohfeldt"
+country = "GER"

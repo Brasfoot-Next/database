@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#007030"]
 
 [stadium]
-name = "Easter Road Stadium"
-capacity = 20250
+name = "Easter Road"
+capacity = 20421
 
 [coach]
-name = "Jordan Hanley"
-country = "BRA"
+name = "Marink Reedijk"
+country = "NED"

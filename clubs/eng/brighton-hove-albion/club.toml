@@ -5,9 +5,9 @@ reputation = 4
 colors = ["#0050A0", "#F0F0F0"]
 
 [stadium]
-name = "AMEX Stadium"
-capacity = 31876
+name = "Falmer Stadium"
+capacity = 32176
 
 [coach]
-name = "Solly Minteh"
-country = "BRA"
+name = "Fabian Hürzeler"
+country = "GER"

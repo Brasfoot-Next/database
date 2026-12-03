@@ -5,9 +5,9 @@ reputation = 1
 colors = ["#F0F0F0", "#000020"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Gresty Road"
+capacity = 10153
 
 [coach]
-name = "Adrien Griffiths"
-country = "BRA"
+name = "Lee Bell"
+country = "ENG"

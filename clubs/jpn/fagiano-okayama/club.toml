@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#C00040", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "JFE Harenokuni Stadium"
+capacity = 15479
 
 [coach]
-name = "Yota Kamiya"
-country = "BRA"
+name = "Takashi Kiyama"
+country = "JPN"

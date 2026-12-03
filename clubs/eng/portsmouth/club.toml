@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#001080", "#E0E0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Fratton Park"
+capacity = 20867
 
 [coach]
-name = "Josh Ogilvie"
-country = "BRA"
+name = "John Mousinho"
+country = "ENG"

@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#C09060", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Nissan Stadium"
+capacity = 71624
 
 [coach]
-name = "Kei Onaiwu"
-country = "BRA"
+name = "Steve Corica"
+country = "AUS"

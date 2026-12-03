@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#E06000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stade de la Mosson"
+capacity = 32900
 
 [coach]
-name = "Nathanael Luce"
-country = "BRA"
+name = "Zoumana Camara"
+country = "FRA"

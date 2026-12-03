@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#E02020", "#F0E020"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Vicarage Road"
+capacity = 22200
 
 [coach]
-name = "James Sissoko"
-country = "BRA"
+name = "Edward Iordănescu"
+country = "ROU"

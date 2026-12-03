@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#F03000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Allianz Stadion (Vienna)"
+capacity = 28600
 
 [coach]
-name = "Jonas Yao"
-country = "BRA"
+name = "Johannes Hoff Thorup"
+country = "DEN"

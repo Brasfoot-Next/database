@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0D000", "#000000"]
 
 [stadium]
-name = "Carlos Tartiere"
+name = "Estadio Carlos Tartiere"
 capacity = 30500
 
 [coach]
-name = "Horatiu Cheli"
-country = "BRA"
+name = "Raúl González"
+country = "ESP"
