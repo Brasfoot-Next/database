@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Antoine Petit,GK,R,24,FRA,8,true,false,false,rushing-out,penalty-saving
+Amine Boukemouche,GK,R,24,ALG,8,false,false,false,rushing-out,penalty-saving
+Gaël Alette,GK,R,24,HAI,6,false,false,false,penalty-saving,reflexes
+Freddy Colombo,CB,R,24,GLP,3,true,false,false,tackling,stamina
+Thibaut Plisson,CB,R,24,FRA,7,true,false,false,tackling,heading
+Quentin Vogt,CB,R,24,FRA,5,false,false,false,tackling,marking
+Jovanie Tchouatcha,CB,R,24,CMR,4,false,false,false,marking,pace
+Enzo Bovis,CB,R,32,MAD,8,false,false,false,marking,pace
+Morgan Jean-Pierre,FB,R,34,MAD,3,true,false,false,tackling,finishing
+Hamadou Karamoko,FB,R,31,FRA,8,true,false,false,tackling,stamina
+Heraba Gassama,FB,R,24,FRA,9,false,false,false,tackling,stamina
+Ali Rouba,FB,R,24,FRA,7,false,false,false,tackling,marking
+Grégoire Lefebvre,MF,R,32,FRA,4,true,false,false,tackling,pace
+Romain Lelevé,MF,R,24,FRA,6,true,false,false,tackling,passing
+Yoann Le Méhauté,MF,R,24,FRA,5,true,false,false,passing,pace
+Titouan Thomas,MF,R,24,FRA,7,true,false,false,tackling,heading
+Franck Angong,MF,R,24,CMR,4,false,false,false,tackling,passing
+Cheikhou Cissé,MF,R,24,FRA,4,false,false,false,marking,stamina
+Cyril Khetir,MF,R,24,ALG,8,false,false,false,playmaking,passing
+Clément Badin,MF,R,31,FRA,5,false,false,false,playmaking,passing
+Nadir Homssa,MF,R,24,FRA,3,false,false,false,tackling,passing
+Yannis Verdier,FW,R,24,FRA,7,true,false,false,finishing,stamina
+Souleymane Anne,FW,R,29,MTN,9,true,false,false,finishing,heading
+Jonathan Rivas,FW,R,34,FRA,8,false,false,false,finishing,heading
+Marvyn Belliard,FW,R,24,MTQ,8,false,false,false,finishing,heading
+Valentin Lavigne,FW,R,32,FRA,4,false,false,false,finishing,dribbling
+Kévin Farade,FW,R,31,MTQ,4,false,false,false,finishing,heading

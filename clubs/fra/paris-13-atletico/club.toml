@@ -1,0 +1,13 @@
+name = "Paris 13 Atletico"
+country = "FRA"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#4AFD5A"]
+
+[stadium]
+name = "Stade Sébastien Charléty"
+capacity = 20000
+
+[coach]
+name = "Stéphane Rossi"
+country = "FRA"

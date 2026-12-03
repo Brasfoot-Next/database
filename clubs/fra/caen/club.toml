@@ -1,0 +1,13 @@
+name = "Caen"
+country = "FRA"
+level = 1
+reputation = 2
+colors = ["#206AEF", "#DD0000"]
+
+[stadium]
+name = "Stade Michel d'Ornano"
+capacity = 21215
+
+[coach]
+name = "Gaël Clichy"
+country = "FRA"

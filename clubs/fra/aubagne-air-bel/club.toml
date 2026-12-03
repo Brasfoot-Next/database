@@ -1,0 +1,13 @@
+name = "Aubagne Air Bel"
+country = "FRA"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Stade de Lattre-de-Tassigny"
+capacity = 1000
+
+[coach]
+name = "Léopold Gerard"
+country = "FRA"

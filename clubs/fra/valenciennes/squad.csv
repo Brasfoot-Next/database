@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Jean Louchet,GK,R,30,FRA,9,true,false,false,rushing-out,penalty-saving
+Justin Lacombe,GK,R,24,FRA,7,false,false,false,positioning,reflexes
+Derrick Abu,CB,R,23,ENG,3,true,false,false,tackling,heading
+Nolann Bourichon,CB,R,24,FRA,4,true,false,false,tackling,pace
+Bryan Passi,CB,R,29,CGO,8,false,false,false,heading,stamina
+Maël Zogba,CB,R,24,FRA,6,false,false,false,tackling,finishing
+Christopher Rocchia,CB,R,28,FRA,5,false,false,false,tackling,stamina
+Noam Blé,FB,R,24,FRA,5,true,false,false,tackling,marking
+Abou Meïté,FB,R,24,FRA,6,true,false,false,heading,stamina
+Danny Goprou,FB,R,24,FRA,5,false,false,false,tackling,heading
+Abdelwahed Wahib,FB,R,26,MAR,4,false,false,false,tackling,stamina
+Mabrouk Rouaï,MF,R,26,FRA,5,true,false,false,playmaking,passing
+Junior Ndiaye,MF,R,21,UAE,7,true,false,false,dribbling,passing
+Daou Diomandé,MF,R,24,FRA,7,true,false,false,playmaking,passing
+Thibault Maréchal,MF,R,24,FRA,7,true,false,false,passing,finishing
+Vincent Marcel,MF,R,29,FRA,7,false,false,false,tackling,pace
+Salif Lebouath,MF,R,25,FRA,4,false,false,false,finishing,playmaking
+Samir Belloumou,MF,R,32,FRA,6,false,false,false,finishing,playmaking
+Luka Boiteau,MF,R,20,CAN,4,false,false,false,tackling,pace
+Issa Tounkara,MF,R,24,MLI,8,false,false,false,playmaking,pace
+Charles Abi,FW,R,26,TOG,8,true,false,false,finishing,heading
+Rayane Ekra,FW,R,24,FRA,7,true,false,false,pace,finishing
+Célestin Nyemb,FW,R,24,CMR,5,false,false,false,dribbling,finishing
+Gaëtan Courtet,FW,R,37,FRA,7,false,false,false,heading,pace
+Kylian Kouakou,FW,R,24,FRA,6,false,false,false,finishing,heading
+Zaïd Amir,FW,R,24,COM,5,false,false,false,finishing,stamina

@@ -1,0 +1,13 @@
+name = "Cannes"
+country = "FRA"
+level = 1
+reputation = 2
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Stade Pierre de Coubertin"
+capacity = 9819
+
+[coach]
+name = "Mathieu Chabert"
+country = "FRA"

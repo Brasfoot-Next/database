@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Lenny Montfort,GK,R,24,FRA,7,true,false,false,positioning,penalty-saving
+Arthur Mazuy,GK,R,24,FRA,8,false,false,false,reflexes,positioning
+Pierre Popp,GK,R,24,FRA,7,false,false,false,positioning,rushing-out
+Adam Dihad,CB,R,24,FRA,7,true,false,false,tackling,heading
+Quentin Lacour,CB,R,33,FRA,4,true,false,false,tackling,marking
+Victor Lebas,CB,R,24,POR,4,false,false,false,tackling,heading
+Youssouf Kanouté,CB,R,24,FRA,8,false,false,false,tackling,pace
+Grégory Coelho,FB,R,27,FRA,4,true,false,false,marking,pace
+Esteban Alberto,FB,R,24,FRA,6,true,false,false,tackling,pace
+Romain Muro,FB,R,24,FRA,5,false,false,false,tackling,marking
+Noah Dede-Lhomme,FB,R,24,FRA,6,false,false,false,tackling,pace
+Rayan Souici,MF,R,28,FRA,9,true,false,false,finishing,passing
+Zola Oniesim,MF,R,24,COD,8,true,false,false,passing,pace
+Tom Frayssinous,MF,R,24,FRA,6,true,false,false,playmaking,passing
+Yassine Abraou,MF,R,24,FRA,6,true,false,false,finishing,playmaking
+Alvin Krizoua,MF,R,24,FRA,5,false,false,false,playmaking,passing
+Mathéo Tyburn,MF,R,24,FRA,7,false,false,false,passing,finishing
+Tom Gomes,MF,R,22,FRA,8,false,false,false,playmaking,passing
+Mounir El Hajjami,MF,R,24,FRA,7,false,false,false,finishing,playmaking
+Ikauar Mendes,FW,R,24,FRA,7,true,false,false,finishing,passing
+Mahmoud El Wakil,FW,R,24,EGY,5,true,false,false,pace,dribbling
+Thibaut Ehling,FW,R,24,FRA,6,false,false,false,dribbling,passing
+Elhadj Keita,FW,R,24,FRA,5,false,false,false,finishing,pace
+Exaucé Mpembele Boula,FW,R,24,FRA,7,false,false,false,finishing,dribbling
+Aymen Sabri,FW,R,24,FRA,7,false,false,false,finishing,pace
+Amine Groune,FW,R,24,FRA,8,false,false,false,pace,dribbling
+Aness Gharbi,FW,R,24,FRA,5,false,false,false,finishing,heading

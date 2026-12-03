@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Quentin Beunardeau,GK,R,32,FRA,6,true,false,false,rushing-out,penalty-saving
+Fabio Vanni,GK,R,24,FRA,4,false,false,false,reflexes,positioning
+Cédric Makutungu,CB,R,24,FRA,3,true,false,false,tackling,heading
+Grégoire Pineau,CB,R,24,FRA,5,true,false,false,tackling,marking
+Jonas Smith,CB,R,24,FRA,4,false,false,false,tackling,stamina
+Sébastien Corchia,FB,R,36,FRA,7,true,false,false,marking,crossing
+Leandro Morante,FB,R,29,FRA,6,true,false,false,marking,pace
+Houssen Abderrahmane,FB,R,31,MTN,5,false,false,false,tackling,heading
+Yanis Hadjem,FB,R,24,ALG,3,false,false,false,tackling,heading
+Loup Hervieu,MF,R,26,FRA,6,true,false,false,finishing,playmaking
+Cédric Gonçalves,MF,R,33,FRA,8,true,false,false,tackling,passing
+Enzo Caumont,MF,R,22,FRA,6,true,false,false,playmaking,pace
+Maxime Blanc,MF,R,34,FRA,8,true,false,false,finishing,passing
+Cheikh N'Doye,MF,R,40,SEN,8,false,false,false,tackling,pace
+Ahmed Majid,MF,R,24,FRA,8,false,false,false,playmaking,finishing
+Almike N'Diaye,MF,R,30,MTN,6,false,false,false,playmaking,dribbling
+Brice Oggad,MF,R,24,FRA,8,false,false,false,dribbling,passing
+Malhory Noc,FW,R,24,FRA,5,true,false,false,finishing,heading
+George Morgan,FW,R,24,WAL,4,true,false,false,pace,dribbling
+Alan Kerouedan,FW,R,26,FRA,8,false,false,false,finishing,heading
+Julien López,FW,R,34,ALG,7,false,false,false,finishing,dribbling
+Raphaël Gerbeaud,FW,R,24,FRA,9,false,false,false,finishing,stamina
+Samuel Dié,FW,R,24,FRA,3,false,false,false,pace,dribbling
+Oumar Sidibé,FW,R,23,FRA,8,false,false,false,pace,finishing

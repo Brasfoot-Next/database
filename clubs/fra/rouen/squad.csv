@@ -1,0 +1,23 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Axel Maraval,GK,R,33,FRA,9,true,false,false,positioning,penalty-saving
+Thomas Sanglier,GK,R,24,FRA,6,false,false,false,positioning,reflexes
+Didier Desprez,GK,R,27,FRA,6,false,false,false,penalty-saving,reflexes
+Melvin Borne,CB,R,24,MTQ,8,true,false,false,tackling,marking
+Jordy Gaspar,FB,R,29,ANG,8,true,false,false,tackling,marking
+Zakary Lamgahez,FB,R,24,FRA,8,true,false,false,marking,pace
+Clément Bassin,FB,R,24,FRA,8,false,false,false,tackling,stamina
+Formose Mendy,FB,R,33,GNB,3,false,false,false,marking,pace
+Guiry Egny,MF,R,24,FRA,7,true,false,false,playmaking,pace
+Noé Sommer,MF,R,24,FRA,9,true,false,false,playmaking,passing
+Amara Touré,MF,R,24,CIV,4,true,false,false,tackling,heading
+Bakari Camara,MF,R,32,MTN,4,true,false,false,marking,stamina
+Ibrahima Samoura,MF,R,24,FRA,6,false,false,false,finishing,passing
+Salim Diaby,MF,R,24,FRA,5,false,false,false,passing,finishing
+Valentin Fuss,FW,R,24,FRA,6,true,false,false,finishing,dribbling
+Malik Tchokounté,FW,R,38,FRA,5,true,false,false,finishing,heading
+Issiaka Karamoko,FW,R,24,FRA,4,false,false,false,dribbling,passing
+Lisandru Tramoni,FW,R,23,FRA,7,false,false,false,pace,finishing
+Sory Traoré,FW,R,24,FRA,6,false,false,false,pace,dribbling
+Marvin Gakpa,FW,R,33,FRA,5,false,false,false,dribbling,passing
+Woobens Pacius,FW,R,25,HAI,6,false,false,false,finishing,dribbling
+Joël Viana,FW,R,24,FRA,6,false,false,false,finishing,dribbling

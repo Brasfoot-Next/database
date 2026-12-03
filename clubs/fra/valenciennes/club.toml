@@ -1,0 +1,13 @@
+name = "Valenciennes"
+country = "FRA"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Stade du Hainaut"
+capacity = 25172
+
+[coach]
+name = "Samuel Goethals"
+country = "FRA"

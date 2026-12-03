@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Anthony Mandrea,GK,R,30,ALG,4,true,false,false,positioning,reflexes
+Yannis Clementia,GK,R,29,MTQ,7,false,false,false,positioning,penalty-saving
+Parfait Mandanda,GK,R,37,COD,5,false,false,false,positioning,rushing-out
+Ryan Tutu,GK,R,24,COD,6,false,false,false,rushing-out,penalty-saving
+Nassim Titebah,CB,R,24,FRA,7,true,false,false,tackling,stamina
+Diabé Bolumbu,CB,R,22,FRA,6,true,false,false,tackling,heading
+Sacha M'Baka,CB,R,22,CTA,5,false,false,false,tackling,pace
+Dennis Appiah,FB,R,34,FRA,9,true,false,false,tackling,stamina
+Nazim Babaï,FB,R,24,ALG,7,true,false,false,tackling,marking
+Hugo Lamouliatte,FB,R,24,FRA,7,false,false,false,marking,pace
+Lionel Carole,FB,R,35,FRA,7,false,false,false,marking,crossing
+Josué Kimboma,MF,R,24,COD,4,true,false,false,playmaking,passing
+Freddy Bomo,MF,R,24,FRA,6,true,false,false,playmaking,passing
+Gabin Tomé,MF,R,24,FRA,4,true,false,false,passing,finishing
+Léo Milliner,MF,R,24,FRA,4,true,false,false,tackling,heading
+Zoumana Bagbema,MF,R,24,FRA,5,false,false,false,dribbling,passing
+Mohamed El Idrissi,MF,R,24,MAR,6,false,false,false,playmaking,passing
+Henri Saivet,MF,R,36,SEN,4,false,false,false,finishing,passing
+Samuel Noireau-Dauriat,FW,R,22,MAD,5,true,false,false,finishing,dribbling
+Fahd El Khoumisti,FW,R,33,FRA,5,true,false,false,dribbling,passing
+Ivann Botella,FW,R,27,FRA,6,false,false,false,dribbling,finishing
+Armand Gnanduillet,FW,R,34,CIV,3,false,false,false,finishing,heading
+Keelyan Portut,FW,R,24,FRA,4,false,false,false,finishing,heading
+Mohamed Hafid,FW,R,22,MAR,7,false,false,false,pace,finishing
+Salim Diakité,FW,R,24,FRA,5,false,false,false,heading,pace

@@ -1,0 +1,13 @@
+name = "Rouen"
+country = "FRA"
+level = 1
+reputation = 2
+colors = ["#D80000", "#FFFFFF"]
+
+[stadium]
+name = "Stade Robert Diochon"
+capacity = 8372
+
+[coach]
+name = "Régis Brouard"
+country = "FRA"

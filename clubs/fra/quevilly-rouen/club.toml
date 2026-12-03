@@ -1,0 +1,13 @@
+name = "Quevilly-Rouen"
+country = "FRA"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Stade Robert Diochon"
+capacity = 8372
+
+[coach]
+name = "Gabriel Santos"
+country = "POR"

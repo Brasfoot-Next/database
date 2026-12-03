@@ -1,0 +1,13 @@
+name = "Fleury 91"
+country = "FRA"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Stade Auguste Gentelet"
+capacity = 2000
+
+[coach]
+name = "Maxime D'Ornano"
+country = "FRA"

@@ -1,0 +1,13 @@
+name = "Orléans"
+country = "FRA"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Stade de la Source"
+capacity = 7000
+
+[coach]
+name = "Hervé Della Maggiore"
+country = "FRA"

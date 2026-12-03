@@ -1,0 +1,13 @@
+name = "Villefranche"
+country = "FRA"
+level = 1
+reputation = 2
+colors = ["#0000FF", "#FFFFFF"]
+
+[stadium]
+name = "Stade Armand Chouffet"
+capacity = 3500
+
+[coach]
+name = "Hakim Malek"
+country = "FRA"

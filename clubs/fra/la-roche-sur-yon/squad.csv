@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Imbad Ahamada,GK,R,24,FRA,6,true,false,false,reflexes,positioning
+Jules Raux,GK,R,24,FRA,5,false,false,false,positioning,rushing-out
+Antoine Nakkachi,GK,R,24,FRA,8,false,false,false,penalty-saving,reflexes
+Moïse Mahop,CB,R,24,CMR,9,true,false,false,tackling,marking
+Jean-Charles Behlow,CB,R,24,FRA,5,true,false,false,tackling,marking
+Thomas Allemand,CB,R,24,FRA,4,false,false,false,tackling,marking
+Yohan Baret,CB,R,24,FRA,7,false,false,false,tackling,marking
+Matthieu Jacob,CB,R,24,FRA,3,false,false,false,tackling,marking
+Mattéo Rabuel,CB,R,26,FRA,6,false,false,false,tackling,heading
+Eden Gassama,FB,R,24,MLI,4,true,false,false,tackling,marking
+Hugo Lamy,FB,R,24,FRA,9,true,false,false,tackling,marking
+Tom Renaudineau,FB,R,24,FRA,4,false,false,false,tackling,stamina
+Gatien Violleau,FB,R,24,FRA,4,false,false,false,tackling,marking
+Kamil Bensoula,MF,R,24,ALG,3,true,false,false,marking,pace
+Momar Ndiaye,MF,R,24,FRA,6,true,false,false,playmaking,passing
+Djibril Bangoura,MF,R,24,FRA,7,true,false,false,playmaking,dribbling
+Matys Vrignon,MF,R,24,FRA,6,true,false,false,playmaking,pace
+Evan Morel,MF,R,24,FRA,7,false,false,false,finishing,playmaking
+Sofiane Choubani,MF,R,36,ALG,6,false,false,false,tackling,passing
+Jonathan Beaulieu,MF,R,33,FRA,4,false,false,false,passing,finishing
+Mansour Samb,FW,R,24,SEN,5,true,false,false,dribbling,passing
+Matthieu Villette,FW,R,24,FRA,8,true,false,false,finishing,heading
+Alexis Araujo,FW,R,30,POR,4,false,false,false,finishing,stamina
+Rúben Évora Moniz,FW,R,24,POR,4,false,false,false,finishing,heading

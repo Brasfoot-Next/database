@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Vincent Viot,GK,R,32,FRA,8,true,false,false,penalty-saving,reflexes
+Valentin Cenatiempo,GK,R,24,FRA,6,false,false,false,positioning,reflexes
+Pierre Patron,GK,R,29,FRA,7,false,false,false,positioning,rushing-out
+Kaïs Benabdelouahed,CB,R,24,ALG,9,true,false,false,tackling,finishing
+Sacha Inquel,CB,R,24,FRA,6,true,false,false,tackling,finishing
+Djessine Seba,CB,R,24,FRA,6,false,false,false,tackling,stamina
+Demba Yatera,CB,R,24,MTN,5,false,false,false,tackling,marking
+Baptiste Etcheverria,FB,R,29,FRA,8,true,false,false,marking,pace
+Charles Divialle-Corbière,FB,R,24,FRA,6,true,false,false,tackling,marking
+Grégory Lafontaine,FB,R,24,FRA,8,false,false,false,marking,pace
+Jimmy Halby Touré,FB,R,24,FRA,7,false,false,false,tackling,marking
+Mathis Picouleau,MF,R,26,FRA,7,true,false,false,playmaking,passing
+Garland Gbelle,MF,R,34,FRA,9,true,false,false,tackling,marking
+Flavio Da Silva,MF,R,24,FRA,8,true,false,false,playmaking,dribbling
+Youssef Ben Mahmoud,MF,R,24,TUN,4,true,false,false,marking,stamina
+Baptiste Macon,MF,R,24,FRA,7,false,false,false,playmaking,finishing
+Loïc Goujon,MF,R,30,FRA,4,false,false,false,playmaking,pace
+Thibault Sinquin,MF,R,24,FRA,7,false,false,false,tackling,heading
+Glenn Hocquet,MF,R,24,FRA,9,false,false,false,passing,pace
+Raimane Daou,MF,R,22,COM,6,false,false,false,marking,pace
+Jules Varvat,FW,R,24,FRA,3,true,false,false,dribbling,finishing
+Stan Janno,FW,R,24,FRA,6,true,false,false,finishing,heading
+Nicolas Mercier,FW,R,23,FRA,7,false,false,false,dribbling,passing
+Lucas Rosier,FW,R,19,FRA,7,false,false,false,dribbling,finishing
+Aly Sidibé,FW,R,24,FRA,5,false,false,false,finishing,passing
+Omar Daf,FW,R,24,FRA,9,false,false,false,finishing,stamina
+Mathéo Ntumi,FW,R,24,FRA,4,false,false,false,finishing,heading

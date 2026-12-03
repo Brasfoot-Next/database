@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Antonin Parisot,GK,R,24,FRA,9,true,false,false,reflexes,positioning
+Wilfried Bedfian,GK,R,25,CMR,5,false,false,false,positioning,rushing-out
+Lyes Hoël,GK,R,19,SMR,7,false,false,false,positioning,rushing-out
+Muamer Aljic,CB,R,26,BIH,7,true,false,false,tackling,pace
+Cachito Wanduka,CB,R,24,FRA,8,true,false,false,tackling,heading
+David Luvualu,CB,R,24,FRA,6,false,false,false,tackling,finishing
+Victor Siat,CB,R,24,HAI,7,false,false,false,heading,stamina
+Bourama Diarra,FB,R,24,MLI,7,true,false,false,tackling,stamina
+Samir Bouzar,FB,R,27,FRA,7,true,false,false,tackling,stamina
+Marly Rampont,FB,R,24,FRA,3,false,false,false,tackling,pace
+Jules Stebe,FB,R,24,FRA,9,false,false,false,tackling,heading
+Joseph Atangana,MF,R,24,CMR,3,true,false,false,playmaking,finishing
+Samed Kılıç,MF,R,30,FRA,4,true,false,false,dribbling,passing
+Gauthier Laurens,MF,R,24,FRA,7,true,false,false,finishing,passing
+Jalil Moustaid,MF,R,24,FRA,5,true,false,false,tackling,marking
+Jérémy Lauratet,MF,R,24,FRA,6,false,false,false,marking,pace
+Enzo Montet,MF,R,24,FRA,4,false,false,false,dribbling,passing
+Kylian Tubio,FW,R,24,FRA,8,true,false,false,finishing,passing
+Karim Bouhmidi,FW,R,24,FRA,3,true,false,false,finishing,dribbling
+Bryan Labissiere,FW,R,29,HAI,3,false,false,false,finishing,pace
+Fadel Gobitaka,FW,R,28,TOG,4,false,false,false,finishing,stamina
+Simon Kalambayi,FW,R,24,FRA,6,false,false,false,dribbling,finishing
+Alexis Gouletquer,FW,R,24,FRA,5,false,false,false,finishing,stamina

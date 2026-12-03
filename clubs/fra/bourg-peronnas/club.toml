@@ -1,0 +1,13 @@
+name = "Bourg-Péronnas"
+country = "FRA"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Stade Marcel-Verchère"
+capacity = 11400
+
+[coach]
+name = "Nicolas Rabuel"
+country = "FRA"

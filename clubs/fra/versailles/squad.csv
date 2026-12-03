@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Rubens Adélaïde,GK,R,24,GLP,3,true,false,false,rushing-out,penalty-saving
+Nathan Yavorsky,GK,R,24,FRA,4,false,false,false,penalty-saving,reflexes
+Jérémi Santini,CB,R,24,FRA,5,true,false,false,tackling,stamina
+Djibril Khouma,CB,R,24,FRA,8,true,false,false,tackling,finishing
+Kurtis Chadet,CB,R,24,TOG,7,false,false,false,heading,stamina
+Raphaël Calvet,CB,R,32,FRA,8,false,false,false,tackling,stamina
+Mathias Fischer,CB,R,28,FRA,9,false,false,false,tackling,stamina
+Ange Badey,CB,R,24,CIV,8,false,false,false,tackling,marking
+Abdourahmane Barry,FB,R,26,GUI,4,true,false,false,tackling,stamina
+Bilal Cissé,FB,R,24,FRA,9,true,false,false,tackling,stamina
+Ryan Tchato,FB,R,24,CMR,4,false,false,false,tackling,marking
+Deen Adehoumi,FB,R,24,BEN,6,false,false,false,tackling,pace
+Emric Goumot,MF,R,24,FRA,5,true,false,false,finishing,playmaking
+Alexis dos Santos,MF,R,24,FRA,7,true,false,false,tackling,marking
+Romain Basque,MF,R,31,FRA,9,true,false,false,dribbling,passing
+Jordan Leborgne,MF,R,31,GLP,7,true,false,false,playmaking,dribbling
+Ismaël Aouad,MF,R,24,MAR,3,false,false,false,playmaking,dribbling
+Simon Cara,MF,R,21,FRA,4,false,false,false,playmaking,finishing
+Ali Ouchen,MF,R,24,FRA,4,false,false,false,playmaking,passing
+Shelton Guillaume,FW,R,24,HAI,5,true,false,false,finishing,dribbling
+Cédric Odzoumo,FW,R,24,CGO,6,true,false,false,finishing,stamina
+Jawed Kalai,FW,R,26,FRA,5,false,false,false,finishing,passing
+Artur Zakharyan,FW,R,24,FRA,6,false,false,false,dribbling,finishing
+Alexis Kabamba,FW,R,24,FRA,7,false,false,false,finishing,heading
+Amir Etien,FW,R,24,FRA,4,false,false,false,finishing,passing

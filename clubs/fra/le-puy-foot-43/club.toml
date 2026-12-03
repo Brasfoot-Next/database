@@ -1,0 +1,13 @@
+name = "Le Puy Foot 43"
+country = "FRA"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Stade Charles Massot"
+capacity = 4800
+
+[coach]
+name = "Stéphane Dief"
+country = "FRA"

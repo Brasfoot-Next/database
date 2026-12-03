@@ -1,0 +1,23 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Fei-Hong Faham,GK,R,24,FRA,6,true,false,false,positioning,penalty-saving
+Stéphan Moussima,GK,R,24,CMR,3,false,false,false,positioning,rushing-out
+Enzo Balenga,CB,R,24,FRA,7,true,false,false,tackling,stamina
+Mamadou Sylla,CB,R,24,FRA,5,true,false,false,tackling,heading
+Mathéo Guiheneuf,CB,R,24,FRA,6,false,false,false,tackling,pace
+Boubacar Diakhaby,CB,R,24,FRA,6,false,false,false,heading,stamina
+Jad Koembo,FB,R,24,FRA,8,true,false,false,tackling,finishing
+Ismaël Dramé,FB,R,24,FRA,6,true,false,false,tackling,marking
+Marius Lemaître,FB,R,24,FRA,9,false,false,false,tackling,heading
+Johann Obiang,FB,R,33,GAB,6,false,false,false,tackling,finishing
+Hugo Aubourg,MF,R,24,FRA,9,true,false,false,tackling,heading
+Mamadou Diako,MF,R,24,FRA,4,true,false,false,finishing,passing
+Abou Ba,MF,R,28,FRA,5,true,false,false,tackling,marking
+Guillaume Khous,MF,R,34,LIE,3,true,false,false,dribbling,passing
+Grégory Berthier,MF,R,31,FRA,6,false,false,false,marking,passing
+Youness Aouladzian,MF,R,24,FRA,5,false,false,false,marking,passing
+Belkacem Dali-Amar,MF,R,24,FRA,7,false,false,false,finishing,playmaking
+Lilian Raillot,MF,R,24,FRA,8,false,false,false,playmaking,passing
+Mondy Prunier,FW,R,27,HAI,8,true,false,false,finishing,dribbling
+Robin Legendre,FW,R,24,FRA,4,true,false,false,finishing,heading
+Idrissa Seydi,FW,R,24,SEN,4,false,false,false,pace,finishing
+Adam Ribeiro,FW,R,24,FRA,6,false,false,false,dribbling,finishing

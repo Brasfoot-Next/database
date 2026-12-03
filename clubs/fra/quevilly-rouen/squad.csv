@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Mathys Silistrie,GK,R,21,FRA,5,true,false,false,positioning,reflexes
+Timothé Viel,GK,R,24,FRA,5,false,false,false,rushing-out,penalty-saving
+Marius Ros,CB,R,25,FRA,7,true,false,false,tackling,heading
+Ewan Hornech,CB,R,24,FRA,5,true,false,false,tackling,heading
+Alassane Diaby,CB,R,31,MLI,4,false,false,false,tackling,pace
+Yacine Gaya,CB,R,24,ALG,4,false,false,false,tackling,marking
+Mathis Hamdi,CB,R,23,FRA,7,false,false,false,tackling,marking
+Youssef Gazzaoui,CB,R,24,FRA,7,false,false,false,tackling,finishing
+Ruben Rosa,FB,R,24,FRA,5,true,false,false,tackling,heading
+Virgil Thérésin,FB,R,24,FRA,4,true,false,false,tackling,marking
+Théo Pionnier,FB,R,24,FRA,5,false,false,false,tackling,finishing
+Schinear Mopila,FB,R,24,COD,7,false,false,false,tackling,stamina
+Evan Gafour,MF,R,24,FRA,7,true,false,false,tackling,passing
+Samuel Come Ruiz,MF,R,24,FRA,7,true,false,false,tackling,passing
+Warren Tchimbembé,MF,R,28,CGO,8,true,false,false,playmaking,passing
+Djibril Sarr,MF,R,24,FRA,8,true,false,false,tackling,heading
+Natanaël Bouekou,MF,R,24,CGO,6,false,false,false,playmaking,dribbling
+Junior Burban,FW,R,24,FRA,6,true,false,false,dribbling,finishing
+Djiby Seck,FW,R,24,SEN,8,true,false,false,finishing,stamina
+Mathys Jean-Marie,FW,R,24,FRA,7,false,false,false,dribbling,finishing
+Gabin Capuano,FW,R,20,FRA,6,false,false,false,finishing,stamina
+Noah Ndeke,FW,R,24,COD,7,false,false,false,dribbling,passing
+Ricardo Coutinho,FW,R,24,POR,8,false,false,false,dribbling,passing

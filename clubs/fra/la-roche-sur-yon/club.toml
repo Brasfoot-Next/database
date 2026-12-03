@@ -1,0 +1,13 @@
+name = "La Roche-sur-Yon"
+country = "FRA"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Stade Henri Desgranges"
+capacity = 10000
+
+[coach]
+name = "Frédéric Reculeau"
+country = "FRA"

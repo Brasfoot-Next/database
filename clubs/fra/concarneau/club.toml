@@ -1,0 +1,13 @@
+name = "Concarneau"
+country = "FRA"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Stade Guy-Piriou"
+capacity = 5800
+
+[coach]
+name = "Stéphane Moulin"
+country = "FRA"

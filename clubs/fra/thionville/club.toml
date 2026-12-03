@@ -1,0 +1,13 @@
+name = "Thionville"
+country = "FRA"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Stade de la Plaine"
+capacity = 1000
+
+[coach]
+name = "Julien François"
+country = "FRA"

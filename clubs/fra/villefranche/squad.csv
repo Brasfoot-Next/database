@@ -1,0 +1,23 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Sullivan Péan,GK,R,27,FRA,4,true,false,false,reflexes,positioning
+Titouan Wilzius,GK,R,24,FRA,3,false,false,false,positioning,reflexes
+Marvin Tshibuabua,CB,R,24,FRA,3,true,false,false,tackling,heading
+Boris Moltenis,CB,R,27,MTQ,5,true,false,false,heading,stamina
+Fred Ondoa Onambele,CB,R,24,FRA,5,false,false,false,tackling,marking
+Roman Laspalles,CB,R,30,FRA,7,false,false,false,tackling,pace
+Kemryk Nagera,FB,R,24,GLP,5,true,false,false,tackling,stamina
+Yacine Sofiane,FB,R,24,FRA,4,true,false,false,tackling,pace
+Dembo Gassama,FB,R,24,FRA,8,false,false,false,tackling,marking
+Saidou Ouedraogo,FB,R,24,FRA,6,false,false,false,tackling,finishing
+Mourad Louzif,MF,R,24,MAR,6,true,false,false,marking,pace
+Maxime Etuin,MF,R,31,FRA,5,true,false,false,dribbling,passing
+Léo Yobe,MF,R,24,FRA,6,true,false,false,tackling,finishing
+Mathieu Cachbach,MF,R,25,BEL,4,true,false,false,dribbling,passing
+Marvin De Lima,MF,R,22,FRA,5,false,false,false,passing,finishing
+Yohan Tadé,MF,R,24,FRA,8,false,false,false,tackling,finishing
+Paolo Limon,MF,R,24,FRA,8,false,false,false,dribbling,passing
+Loick Piquionne,FW,R,24,MTQ,6,true,false,false,finishing,stamina
+Malick Assef,FW,R,24,FRA,4,true,false,false,pace,finishing
+Jean-Pierre Tiéhi,FW,R,24,FRA,7,false,false,false,pace,dribbling
+Nassim Sabihi,FW,R,24,FRA,8,false,false,false,finishing,dribbling
+Adama Diakité,FW,R,24,FRA,6,false,false,false,dribbling,passing

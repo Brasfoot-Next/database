@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Issiaka Touré,GK,R,24,FRA,7,true,false,false,positioning,penalty-saving
+Tiago Moreira,GK,R,24,POR,5,false,false,false,penalty-saving,reflexes
+Jordan Gil,GK,R,24,FRA,3,false,false,false,rushing-out,penalty-saving
+Aymen Sadi,CB,R,24,FRA,7,true,false,false,marking,pace
+Ritchy Valmé,CB,R,24,FRA,4,true,false,false,tackling,heading
+Brahima Doukansy,CB,R,27,FRA,4,false,false,false,tackling,marking
+Anisse Bellebrahim,FB,R,24,FRA,8,true,false,false,tackling,heading
+Mohamed Nehari,FB,R,24,FRA,8,true,false,false,tackling,pace
+Ylies Aradj,FB,R,24,FRA,8,false,false,false,tackling,stamina
+Moustakim Assoumani,FB,R,24,FRA,3,false,false,false,tackling,finishing
+Rayane Doucouré,MF,R,25,GUI,8,true,false,false,tackling,marking
+Adem Tafni,MF,R,24,FRA,3,true,false,false,tackling,passing
+Adam Oudjani,MF,R,24,ALG,7,true,false,false,finishing,passing
+Malik Ahamadi,MF,R,24,FRA,8,true,false,false,playmaking,passing
+Soiyir Ahamada,MF,R,24,FRA,7,false,false,false,tackling,marking
+Jebryl Sahraoui,MF,R,24,FRA,4,false,false,false,playmaking,passing
+Adame Faïz,MF,R,21,FRA,3,false,false,false,playmaking,passing
+Sabri Hattab,FW,R,24,FRA,5,true,false,false,dribbling,finishing
+Yohan Zemoura,FW,R,24,FRA,5,true,false,false,finishing,passing
+Karim Cissé,FW,R,22,GUI,5,false,false,false,dribbling,passing
+Bilal Tafni,FW,R,24,FRA,4,false,false,false,pace,finishing
+Walid Bouaziz,FW,R,24,FRA,8,false,false,false,dribbling,passing
+Bilal Benosmane,FW,R,24,FRA,7,false,false,false,finishing,passing
+Zaid Seha,FW,R,24,FRA,4,false,false,false,finishing,pace
+Jérémie Porsan-Clémenté,FW,R,29,MTQ,6,false,false,false,finishing,passing

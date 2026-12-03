@@ -1,0 +1,13 @@
+name = "Versailles"
+country = "FRA"
+level = 1
+reputation = 2
+colors = ["#0000D4", "#FFFFFF"]
+
+[stadium]
+name = "Stade de Montbauron"
+capacity = 7545
+
+[coach]
+name = "Jordan Gonzalez"
+country = "FRA"
