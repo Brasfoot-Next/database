@@ -9,5 +9,5 @@ name = "Estádio Municipal"
 capacity = 20000
 
 [coach]
-name = "Daniel Murillo"
-country = "BRA"
+name = "Juan Manuel López"
+country = "COL"

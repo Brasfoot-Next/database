@@ -9,5 +9,5 @@ name = "Estádio Municipal"
 capacity = 20000
 
 [coach]
-name = "Ricardo Palavecino"
-country = "BRA"
+name = "Luis de la Riva"
+country = "PAR"

@@ -9,5 +9,5 @@ name = "Stade de la Licorne"
 capacity = 12097
 
 [coach]
-name = "Mactar Chibozo"
-country = "BRA"
+name = "Alain Pochat"
+country = "FRA"
