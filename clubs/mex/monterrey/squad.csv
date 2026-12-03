@@ -1,10 +1,11 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Esteban Andrada,GK,L,35,ARG,1,false,false,false,positioning,penalty-saving
 Luis Cárdenas,GK,R,33,MEX,4,true,false,false,rushing-out,penalty-saving
-César Ramos,GK,L,23,MEX,5,false,false,false,reflexes,positioning
+César Ramos,GK,L,24,MEX,5,false,false,false,reflexes,positioning
 Ricardo Chávez,CB,R,32,MEX,3,true,false,false,tackling,heading
 Víctor Guzmán,CB,R,24,MEX,8,true,false,false,tackling,pace
 Carlos Salcedo,CB,R,33,MEX,7,false,false,false,tackling,stamina
+Luis Reyes,CB,R,35,MEX,7,false,false,false,playmaking,pace
 César Bustos,CB,R,21,MEX,8,false,false,false,marking,pace
 Érick Aguirre,FB,L,29,MEX,6,true,false,false,marking,finishing
 Gerardo Arteaga,FB,R,28,MEX,4,false,false,false,marking,crossing
@@ -17,11 +18,10 @@ Luca Orellano,MF,L,26,ARG,4,true,false,false,pace,dribbling
 Iker Fimbres,MF,R,21,MEX,4,false,false,false,passing,finishing
 Jesús Manuel Corona,MF,R,33,MEX,5,false,false,false,playmaking,passing
 Cesar Garza,MF,R,21,MEX,5,false,false,false,stamina,tackling
-Luis Reyes,MF,R,35,MEX,7,false,false,false,playmaking,pace
 Orbelín Pineda,MF,R,30,MEX,6,false,false,false,stamina,dribbling
 Jorge Rodríguez,MF,R,31,ARG,5,false,false,false,passing,pace
-Sebastián Rodríguez,MF,R,24,MEX,3,false,false,false,marking,pace
-Javier Casillas,MF,R,24,MEX,7,false,false,false,playmaking,dribbling
+Sebastián Rodríguez,MF,R,25,MEX,3,false,false,false,marking,pace
+Javier Casillas,MF,R,25,MEX,7,false,false,false,playmaking,dribbling
 Diego Rossi,FW,R,28,URU,5,true,false,false,pace,stamina
 Roberto de la Rosa,FW,R,26,MEX,5,true,false,false,finishing,stamina
 Uroš Đurđević,FW,R,32,MNE,6,false,false,false,heading,pace

@@ -7,8 +7,8 @@ Fricio Caicedo,CB,R,18,ECU,6,false,false,false,marking,pace
 Micael,CB,R,26,BRA,4,true,false,false,tackling,pace
 Tyler Hall,CB,R,20,USA,6,false,false,false,passing,heading
 Maximiliano Falcon,CB,R,29,URU,7,false,false,false,stamina,pace
-Daniel Sumalla,CB,R,24,USA,3,false,false,false,marking,pace
-Cesar Abadia,CB,R,24,USA,9,false,false,false,tackling,stamina
+Daniel Sumalla,CB,R,25,USA,3,false,false,false,marking,pace
+Cesar Abadia,CB,R,25,USA,9,false,false,false,tackling,stamina
 Facundo Mura,FB,L,27,ARG,5,true,false,false,pace,stamina
 Gonzalo Lujan,FB,R,25,ARG,5,true,false,false,stamina,tackling
 Ian Fray,FB,R,24,JAM,5,false,false,false,pace,tackling
@@ -21,12 +21,12 @@ David Ayala,MF,L,24,ARG,3,false,false,false,passing,stamina
 Yannick Bright,MF,L,25,ITA,1,true,false,false,marking,tackling
 Preston Plambeck,MF,R,21,USA,6,false,false,false,marking,pace
 Matias Galarza,MF,L,24,PAR,5,false,false,false,dribbling,finishing
-Alexander Shaw,MF,R,24,USA,3,false,false,false,passing,finishing
+Alexander Shaw,MF,R,25,USA,3,false,false,false,passing,finishing
 Luis Suarez,FW,L,39,URU,6,true,false,false,heading,finishing
 Lionel Messi,FW,L,39,ARG,6,true,true,false,dribbling,playmaking
 Riquelme Fillipi,FW,R,20,BRA,6,false,false,false,finishing,stamina
 Germán Berterame,FW,R,28,MEX,9,false,false,false,pace,dribbling
 Tadeo Allende,FW,R,27,ARG,7,false,false,false,pace,stamina
 Mateo Silvetti,FW,R,20,ARG,6,false,false,false,pace,dribbling
-Lovend's Delinois,FW,R,24,HAI,7,false,false,false,finishing,heading
+Lovend's Delinois,FW,R,25,HAI,7,false,false,false,finishing,heading
 Dániel Pintér,FW,R,19,USA,9,false,false,false,finishing,heading

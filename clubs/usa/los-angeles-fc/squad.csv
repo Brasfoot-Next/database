@@ -1,19 +1,20 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Hugo Lloris,GK,L,40,FRA,8,true,false,false,penalty-saving,positioning
 Thomas Hasal,GK,R,27,CAN,7,false,false,false,reflexes,penalty-saving
-Cabral Carter,GK,R,24,USA,4,false,false,false,penalty-saving,reflexes
+Cabral Carter,GK,R,25,USA,4,false,false,false,penalty-saving,reflexes
 Eddie Segura,CB,R,29,COL,5,true,false,false,stamina,passing
 Ryan Porteous,CB,R,27,SCO,5,true,false,false,stamina,heading
 Yevhen Cheberko,CB,R,28,UKR,4,false,false,false,tackling,finishing
 Aaron Long,CB,L,34,USA,1,false,false,false,stamina,heading
-Christian Díaz,CB,R,24,USA,3,false,false,false,heading,stamina
+Christian Díaz,CB,R,25,USA,3,false,false,false,heading,stamina
 Ryan Hollingshead,FB,L,35,USA,7,false,false,false,stamina,heading
 Nkosi Tafari,FB,L,29,USA,2,true,false,false,stamina,marking
 Sergi Palencia,FB,R,30,ESP,6,true,false,false,stamina,pace
-Kenny Nielsen,FB,R,25,USA,5,false,false,false,pace,marking
+Kenny Nielsen,FB,R,26,USA,5,false,false,false,pace,marking
 Igor Jesus,MF,R,23,BRA,7,true,false,false,passing,pace
 Mark Delgado,MF,L,31,USA,7,true,false,false,stamina,passing
 Timothy Tillman,MF,R,27,USA,5,true,false,false,passing,dribbling
+Sergio Vásquez,MF,L,25,ECU,7,true,false,false,stamina,tackling
 Ryan Raposo,MF,R,27,CAN,5,false,false,false,dribbling,crossing
 Jude Terry,MF,R,18,USA,6,false,false,false,playmaking,dribbling
 Mathieu Choiniere,MF,R,27,CAN,6,false,false,false,stamina,tackling
@@ -23,6 +24,6 @@ Armindo Sieb,FW,R,23,GER,10,true,false,false,pace,dribbling
 Jeremy Ebobisse,FW,L,29,USA,6,false,false,false,stamina,pace
 Jacob Shaffelburg,FW,L,27,CAN,5,false,false,false,pace,stamina
 Tyler Boyd,FW,R,32,USA,2,false,false,false,pace,dribbling
-Thayllon,FW,R,24,BRA,6,false,false,false,finishing,stamina
-Tommy Mihalić,FW,R,24,CRO,6,false,false,false,pace,dribbling
+Thayllon,FW,R,25,BRA,6,false,false,false,finishing,stamina
+Tommy Mihalić,FW,R,25,CRO,6,false,false,false,pace,dribbling
 Denis Bouanga,FW,L,32,GAB,6,true,false,false,pace,finishing

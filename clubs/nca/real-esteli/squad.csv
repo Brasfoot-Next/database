@@ -1,21 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Douglas Forvis,GK,R,30,NCA,1,true,false,false,positioning,penalty-saving
-Esdras González,GK,L,29,NCA,6,false,false,false,penalty-saving,reflexes
-Josué Quijano,FB,R,31,NCA,7,true,false,false,finishing,passing
-Luis López,FB,L,23,NCA,2,true,false,false,marking,pace
-Francisco Paz,FB,R,35,NCA,1,false,false,false,finishing,pace
-Joel Obando,FB,L,21,NCA,1,false,false,false,finishing,passing
-Óscar López,CB,L,30,NCA,2,true,false,false,tackling,marking
-Óscar Acevedo,CB,R,25,NCA,5,true,false,false,tackling,marking
-Bronzatti,CB,R,35,BRA,8,false,false,false,tackling,heading
-Cristiam Gutiérrez,CB,L,29,NCA,5,false,false,false,heading,stamina
-Marlon López,MF,L,29,NCA,5,true,false,false,marking,passing
-Henry García,MF,R,30,NCA,8,true,false,false,playmaking,passing
-Ruiz,MF,L,30,NCA,8,true,false,false,finishing,passing
-Aldo Monzonis,MF,L,28,MEX,4,true,false,false,finishing,passing
-Vinícius Souza,MF,L,32,BRA,7,false,false,false,tackling,passing
-Cacá Basilio,MF,L,23,BRA,8,false,false,false,marking,finishing
-Brandon Ayerdis,FW,R,27,NCA,1,true,false,false,heading,pace
-Carlos Chavarría,FW,L,28,NCA,4,true,false,false,pace,finishing
-Patrick Huete,FW,R,20,NCA,2,false,false,false,pace,finishing
-Pablo Gállego,FW,L,28,NCA,7,false,false,false,finishing,heading
+John Faust,GK,R,24,URU,5,true,false,false,positioning,penalty-saving
+Erick Cerda,GK,R,24,NCA,4,false,false,false,positioning,penalty-saving
+César Salandía,GK,R,22,NCA,7,false,false,false,reflexes,positioning
+Ignacio Artola,CB,R,24,ARG,4,true,false,false,tackling,marking
+Henry Niño,CB,R,29,NCA,9,true,false,false,tackling,pace
+Marvin Fletes,CB,R,29,NCA,7,false,false,false,tackling,marking
+Josué Quijano,FB,L,35,NCA,7,true,false,false,finishing,passing
+Evert Martinez,FB,R,24,NCA,7,false,false,false,tackling,marking
+Óscar Acevedo,FB,R,29,NCA,5,true,false,false,tackling,marking
+Joab Gutiérrez,FB,R,24,NCA,8,false,false,false,heading,stamina
+Adrián Colombino,MF,R,33,URU,7,true,false,false,tackling,marking
+Hector Aranda,MF,R,24,HON,5,true,false,false,tackling,marking
+Harold Medina,MF,R,24,NCA,5,true,false,false,playmaking,finishing
+Juan Barrera,MF,R,37,NCA,7,false,false,false,passing,finishing
+Widman Talavera,MF,R,23,NCA,4,false,false,false,marking,pace
+Agenor Báez,MF,L,25,NCA,4,false,false,false,marking,finishing
+Javier Toledo,MF,R,24,NCA,7,false,false,false,passing,pace
+Marlon López,MF,L,34,NCA,5,true,false,false,marking,passing
+Kreyton Downs,MF,R,24,NCA,7,false,false,false,playmaking,finishing
+Leyner Moses,MF,R,24,NCA,7,false,false,false,passing,pace
+Albert Calero,MF,R,24,NCA,6,false,false,false,playmaking,dribbling
+Ricardo Darío Blanco,MF,R,36,ARG,8,false,false,false,tackling,passing
+Osmin Salinas,MF,R,24,NCA,6,false,false,false,passing,finishing
+Byron Bonilla,FW,R,33,NCA,8,true,false,false,dribbling,finishing
+Edgar Castillo,FW,R,24,NCA,8,true,false,false,finishing,stamina
+Nextaly Rodríguez,FW,R,24,NCA,7,false,false,false,finishing,heading
+Emanuel Casado,FW,R,24,ARG,8,false,false,false,finishing,pace

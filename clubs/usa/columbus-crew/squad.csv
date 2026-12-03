@@ -3,7 +3,7 @@ Nicholas Hagen,GK,R,30,GUA,5,false,false,false,positioning,reflexes
 Evan Bush,GK,R,40,USA,4,false,false,false,penalty-saving,positioning
 Patrick Schulte,GK,L,25,USA,4,true,false,false,reflexes,positioning
 Stanislav Lapkes,GK,R,20,BLR,8,false,false,false,positioning,rushing-out
-Luke Pruter,GK,R,24,USA,4,false,false,false,positioning,penalty-saving
+Luke Pruter,GK,R,25,USA,4,false,false,false,positioning,penalty-saving
 Eric Bailly,CB,R,32,CIV,6,true,false,false,marking,heading
 Rudy Camacho,CB,R,35,FRA,7,false,false,false,stamina,marking
 Cesar Ruvalcaba,CB,R,25,USA,6,false,false,false,pace,tackling
@@ -16,7 +16,7 @@ Steven Moreira,FB,R,32,CPV,6,false,false,false,stamina,passing
 Dylan Chambost,MF,L,29,FRA,4,true,false,false,stamina,playmaking
 Brais Méndez,MF,R,29,ESP,8,true,false,false,playmaking,passing
 Amar Sejdic,MF,R,30,USA,10,true,false,false,passing,stamina
-Sekou Bangoura,MF,R,24,GUI,7,false,false,false,playmaking,passing
+Sekou Bangoura,MF,R,25,GUI,7,false,false,false,playmaking,passing
 André Gomes,MF,R,33,POR,9,false,false,false,playmaking,passing
 Anass Zaroury,MF,L,26,MAR,5,false,false,false,pace,dribbling
 Tristan Brown,MF,L,19,USA,5,true,false,false,pace,dribbling
@@ -27,6 +27,6 @@ Wessam Abou Ali,FW,R,27,PLE,6,true,false,false,pace,finishing
 Taha Habroune,FW,R,20,USA,6,true,false,false,pace,dribbling
 Jamal Thiare,FW,R,33,SEN,7,false,false,false,pace,stamina
 Gonzalo Tapia,FW,R,24,CHI,9,false,false,false,finishing,pace
-Kevin Gbamblé,FW,R,24,CIV,6,false,false,false,dribbling,finishing
+Kevin Gbamblé,FW,R,25,CIV,6,false,false,false,dribbling,finishing
 Chase Adams,FW,R,18,USA,8,false,false,false,finishing,heading
 Josef Martinez,FW,R,33,VEN,5,false,false,false,pace,finishing

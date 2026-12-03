@@ -1,23 +1,24 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Enzo Guzmán,GK,R,18,DOM,1,false,false,false,positioning,rushing-out
-Miguel Lloyd,GK,R,39,DOM,3,true,false,false,penalty-saving,reflexes
-Edwin Frías,GK,L,16,DOM,7,false,false,false,rushing-out,penalty-saving
-Lucas Bretón,FB,R,17,DOM,6,true,false,false,finishing,passing
-Javier Roces,FB,L,16,DOM,2,true,false,false,crossing,pace
-Julio Fernández,FB,R,24,DOM,8,false,false,false,marking,passing
-Ismael Díaz,CB,L,31,DOM,6,true,false,false,tackling,stamina
-Dairin González,CB,R,32,COL,8,true,false,false,tackling,stamina
-Óscar Florencio,CB,R,26,DOM,5,false,false,false,tackling,marking
-Julio Murillo,CB,L,31,COL,9,false,false,false,marking,pace
-Hérold Charles,MF,R,32,HAI,5,true,false,false,passing,finishing
-Carlos López,MF,R,28,DOM,8,true,false,false,tackling,marking
-Yohan Parra,MF,L,22,DOM,10,false,false,false,passing,playmaking
-Carlos Heredia,MF,L,23,DOM,7,false,false,false,finishing,passing
-Lihué Prichoda,MF,R,33,ARG,2,false,false,false,passing,finishing
-David Díaz,MF,L,25,COL,4,true,false,false,tackling,marking
-Welkin Luis,MF,L,23,DOM,2,true,false,false,tackling,heading
-Ángel Montes,MF,R,19,DOM,5,false,false,false,tackling,finishing
-Adrián Salcedo,FW,R,27,DOM,3,true,false,false,playmaking,finishing
-Erick Japa,FW,R,23,DOM,10,true,false,false,heading,stamina
-Christian Alba,FW,R,30,URU,5,false,false,false,dribbling,finishing
-Lean Torres,FW,L,23,DOM,6,false,false,false,finishing,dribbling
+Miguel Lloyd,GK,R,44,DOM,3,true,false,false,penalty-saving,reflexes
+Edwin Frías,GK,L,17,DOM,7,false,false,false,rushing-out,penalty-saving
+Darwin Palomeque,CB,R,31,COL,6,true,false,false,tackling,marking
+Julio Murillo,CB,L,32,COL,9,false,false,false,marking,pace
+Óscar Florencio,CB,R,27,DOM,5,false,false,false,tackling,marking
+Ismael Díaz,CB,L,36,DOM,6,true,false,false,tackling,stamina
+Edwarlyn Reyes,FB,L,24,DOM,9,true,false,false,tackling,marking
+Darlin Ozuna,FB,R,24,DOM,6,true,false,false,tackling,stamina
+Ernesto Trinidad,FB,R,30,DOM,6,false,false,false,tackling,heading
+Joao Urbáez,FB,R,24,DOM,7,false,false,false,tackling,pace
+Wilman Modesta,MF,R,31,DOM,8,true,false,false,playmaking,passing
+Miguel Muñoz,MF,R,24,DOM,7,true,false,false,marking,stamina
+Javier Roces,MF,L,17,DOM,2,true,false,false,crossing,pace
+Jean Carlos López,MF,R,33,DOM,8,false,false,false,tackling,marking
+Nico Cruz,MF,R,24,DOM,4,true,false,false,finishing,passing
+Omar de la Cruz,MF,R,25,DOM,6,false,false,false,playmaking,finishing
+Anthony Sosa,MF,R,30,URU,4,false,false,false,finishing,passing
+Yunior Peralta,FW,R,24,DOM,8,true,false,false,finishing,heading
+Diego Ledesma,FW,R,24,ARG,4,true,false,false,finishing,pace
+Mariano Nichele,FW,R,24,URU,3,false,false,false,finishing,heading
+Cesarin Ortiz,FW,R,24,DOM,5,false,false,false,finishing,dribbling
+Víctor Minotta,FW,R,24,COL,9,false,false,false,finishing,heading
+Juan Ángeles,FW,R,26,DOM,8,false,false,false,finishing,heading

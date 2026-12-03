@@ -1,7 +1,7 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Cj Dos Santos,GK,R,26,CPV,5,false,false,false,reflexes,rushing-out
 Pablo Sisniega,GK,R,31,MEX,7,false,false,false,positioning,rushing-out
-Marcus Alstrup,GK,R,24,DEN,6,false,false,false,positioning,penalty-saving
+Marcus Alstrup,GK,R,25,DEN,6,false,false,false,positioning,penalty-saving
 Duran Ferree,GK,R,20,USA,6,true,false,false,penalty-saving,rushing-out
 Dagur Dan Þórhallsson,CB,R,26,ISL,7,true,false,false,tackling,marking
 Kieran Sargeant,CB,R,23,USA,4,false,false,false,tackling,finishing
@@ -20,7 +20,7 @@ Pedro Soma,MF,R,20,USA,5,true,false,false,pace,passing
 David Vazquez,MF,L,20,USA,5,false,false,false,pace,finishing
 Anibal Godoy,MF,L,36,PAN,6,false,false,false,passing,stamina
 Emmanuel Boateng,MF,L,32,GHA,9,false,false,false,pace,passing
-David Mimbang,MF,R,24,CMR,6,false,false,false,finishing,passing
+David Mimbang,MF,R,25,CMR,6,false,false,false,finishing,passing
 Alejandro Alvarado Jr.,MF,R,23,USA,7,false,false,false,finishing,passing
 Marcus Ingvartsen,FW,L,30,DEN,4,true,false,false,stamina,finishing
 Anders Dreyer,FW,L,28,DEN,5,true,false,false,stamina,passing
