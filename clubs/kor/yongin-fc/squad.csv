@@ -9,21 +9,21 @@ Kwak Yoon-ho,CB,R,26,KOR,5,false,false,false,tackling,stamina
 Lim Hyung-jin,CB,R,26,KOR,8,false,false,false,tackling,marking
 Kim Hyeon Jun,CB,R,27,KOR,5,false,false,false,tackling,marking
 Lee Jae-hyung,CB,R,26,KOR,4,false,false,false,heading,stamina
-Kim Han Gil,FB,L,31,KOR,7,true,false,false,pace,stamina
-Lim Chai-min,FB,R,36,KOR,3,false,false,false,tackling,finishing
+Kim Han Gil,FB,L,31,KOR,4,true,false,false,pace,stamina
+Lim Chai-min,FB,R,36,KOR,5,false,false,false,stamina,heading
 Lee Jin-seop,FB,R,26,KOR,3,true,false,false,tackling,pace
 Lee Jae-jun,FB,R,26,KOR,6,false,false,false,tackling,heading
 Sin Jin-ho,MF,R,38,KOR,4,true,false,false,finishing,playmaking
-Choi Young-jun,MF,R,35,KOR,5,true,false,false,playmaking,passing
+Choi Young-jun,MF,R,35,KOR,1,true,false,false,marking,passing
 Cho Jae Hun,MF,L,26,KOR,7,true,false,false,pace,playmaking
 Jin Tae-ho,MF,R,26,KOR,8,true,false,false,finishing,playmaking
 Lee Kyu-dong,MF,R,26,KOR,7,false,false,false,tackling,heading
 Kim Han-seo,MF,R,26,KOR,3,false,false,false,passing,pace
 Kim Dong Min,MF,R,24,KOR,6,false,false,false,passing,pace
 Vitinho,FW,R,28,BRA,6,true,false,false,finishing,heading
-Suk Hyun-jun,FW,R,35,KOR,7,false,false,false,dribbling,finishing
+Suk Hyun-jun,FW,R,35,KOR,9,false,false,false,crossing,pace
 Jardel,FW,R,29,GNB,6,true,false,false,pace,finishing
 Gabriel Tigrão,FW,R,27,BRA,5,false,false,false,heading,pace
 Yoo Dong-kyu,FW,R,26,KOR,3,false,false,false,dribbling,passing
 Choi Chi Ung,FW,R,28,KOR,1,false,false,false,heading,stamina
-Kim Bo-sub,FW,R,28,KOR,7,false,false,false,finishing,heading
+Kim Bo-sub,FW,R,28,KOR,8,false,false,false,pace,crossing

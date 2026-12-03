@@ -3,7 +3,7 @@ country = "SRB"
 [[divisions]]
 division = 1
 name = "Superliga"
-teams = 16
+teams = 14
 two_rounds = true
 round_count = 0
 groups = 0

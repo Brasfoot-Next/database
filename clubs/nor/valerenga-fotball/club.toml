@@ -5,8 +5,8 @@ reputation = 2
 colors = ["#F0F0F0", "#002070"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Intility Arena"
+capacity = 16555
 
 [coach]
 name = "Johannes Moesgaard"

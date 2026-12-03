@@ -1,7 +1,7 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Alfred Mudekereza,GK,R,24,COD,7,true,false,false,penalty-saving,reflexes
 Jack Komakech,GK,R,24,UGA,4,false,false,false,positioning,penalty-saving
-Bashir Ssekagya,GK,R,24,UGA,7,false,false,false,rushing-out,penalty-saving
+Bashir Ssekagya,GK,R,24,UGA,2,false,false,false,penalty-saving,reflexes
 Grant Matsiko,CB,R,24,UGA,4,true,false,false,tackling,heading
 Derrick Ndahiro,CB,R,24,UGA,5,false,false,false,tackling,pace
 Livingstone Mulondo,CB,L,30,UGA,2,true,false,false,heading,stamina

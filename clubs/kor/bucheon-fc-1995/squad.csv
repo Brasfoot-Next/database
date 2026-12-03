@@ -2,35 +2,35 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Kim Hyung-geun,GK,R,32,KOR,9,true,false,false,rushing-out,penalty-saving
 Kim Hyeon-yeop,GK,R,26,KOR,5,false,false,false,positioning,rushing-out
 Lee Sang-hyeon,GK,R,26,KOR,5,false,false,false,rushing-out,penalty-saving
-Kim Jong-min,CB,R,26,KOR,6,false,false,false,tackling,finishing
+Kim Jong-min,CB,R,26,KOR,5,false,false,false,marking,stamina
 Patrick William,CB,R,29,BRA,4,true,false,false,tackling,pace
 Thiaguinho Santos,CB,L,29,BRA,5,true,false,false,pace,crossing
-Hong Sung-wook,CB,R,24,KOR,8,false,false,false,heading,stamina
-An Tae-hyun,CB,R,33,KOR,4,false,false,false,playmaking,passing
-Shin Jae-won,CB,R,28,KOR,8,false,false,false,pace,finishing
+Hong Sung-wook,CB,R,24,KOR,5,false,false,false,passing,marking
+An Tae-hyun,CB,R,33,KOR,7,false,false,false,stamina,pace
+Shin Jae-won,CB,R,28,KOR,6,false,false,false,stamina,pace
 Jo Seong-joon,CB,R,36,KOR,8,false,false,false,finishing,playmaking
 Yu Seung-hyun,FB,L,26,KOR,9,true,false,false,tackling,marking
 Lee Jae Won,FB,L,32,KOR,6,false,false,false,stamina,tackling
 Baek Dong-kyu,FB,R,35,KOR,7,false,false,false,heading,stamina
 Lee Ye-chan,FB,R,26,KOR,6,true,false,false,tackling,heading
 Sung Ye-geon,MF,R,26,KOR,7,true,false,false,dribbling,passing
-Jeong Ho-jin,MF,R,27,KOR,7,true,false,false,marking,pace
+Jeong Ho-jin,MF,R,27,KOR,7,true,false,false,finishing,playmaking
 Yoon Bit Garam,MF,R,36,KOR,5,true,false,false,stamina,crossing
-Kim Min Jun,MF,R,26,KOR,6,false,false,false,dribbling,pace
-Kim Jong Woo,MF,R,33,KOR,4,false,false,false,stamina,pace
+Kim Min Jun,MF,R,26,KOR,5,false,false,false,pace,stamina
+Kim Jong Woo,MF,R,33,KOR,7,false,false,false,stamina,pace
 Kim Sang-jun,MF,R,26,KOR,7,false,false,false,tackling,finishing
 Sung Shin,MF,R,26,KOR,3,false,false,false,finishing,passing
 Kazuki Takahashi,MF,R,30,JPN,6,true,false,false,finishing,passing
 Kim Dong-hyeon,MF,R,26,KOR,4,false,false,false,tackling,passing
-Yeo Bong-hun,MF,R,32,KOR,8,false,false,false,playmaking,dribbling
-Kim Seung-bin,MF,R,26,KOR,8,false,false,false,playmaking,passing
-Kang Jae-woo,MF,R,26,KOR,8,false,false,false,marking,stamina
-Park Jeong-in,FW,R,26,KOR,7,false,false,false,pace,finishing
+Yeo Bong-hun,MF,R,32,KOR,5,false,false,false,marking,pace
+Kim Seung-bin,MF,R,26,KOR,7,false,false,false,dribbling,pace
+Kang Jae-woo,MF,R,26,KOR,3,false,false,false,finishing,playmaking
+Park Jeong-in,FW,R,26,KOR,7,false,false,false,stamina,tackling
 Rodrigo Bassani,FW,R,29,BRA,6,true,false,false,playmaking,finishing
-Jefferson Galego,FW,R,29,BRA,4,false,false,false,dribbling,finishing
+Jefferson Galego,FW,R,29,BRA,6,false,false,false,crossing,pace
 Kim Gyu-min,FW,R,26,KOR,6,false,false,false,finishing,dribbling
 Lee Eui-hyung,FW,R,26,KOR,4,false,false,false,finishing,pace
-Han Ji-ho,FW,R,38,KOR,9,false,false,false,pace,finishing
+Han Ji-ho,FW,R,38,KOR,8,false,false,false,dribbling,finishing
 Uh Dam,FW,R,26,KOR,9,false,false,false,finishing,heading
 Vitor Gabriel,FW,R,26,BRA,6,true,false,false,pace,heading
 Gustavo Nescau,FW,R,26,BRA,6,false,false,false,heading,pace

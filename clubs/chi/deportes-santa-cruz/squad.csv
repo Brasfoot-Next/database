@@ -1,18 +1,21 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Manuel García,GK,R,38,ARG,5,true,false,false,positioning,reflexes
-Gastón Zúñiga,CB,R,25,CHI,4,true,false,false,tackling,pace
+Gastón Zúñiga,CB,R,26,CHI,4,true,false,false,tackling,pace
 Cristóbal Vergara,CB,R,32,CHI,7,true,false,false,tackling,finishing
 José Martínez,CB,R,35,CHI,8,false,false,false,tackling,stamina
 Joaquín Aros,FB,L,30,CHI,3,true,false,false,tackling,heading
-Esteban Flores,FB,R,25,CHI,8,true,false,false,tackling,pace
-Sebastián Navarro,FB,R,25,CHI,5,false,false,false,tackling,pace
-Ronald Guzmán,FB,R,25,CHI,9,false,false,false,tackling,stamina
+Esteban Flores,FB,R,26,CHI,8,true,false,false,tackling,pace
+Sebastián Navarro,FB,R,26,CHI,5,false,false,false,tackling,pace
 Albano Becica,MF,R,39,ARG,6,true,false,false,playmaking,passing
 Diego Pezoa,MF,R,33,CHI,4,true,false,false,tackling,heading
-Alonso Rodríguez,MF,R,25,CHI,6,true,false,false,tackling,heading
-Luciano Gaete,MF,R,25,CHI,3,true,false,false,tackling,finishing
-César González,FW,R,29,CHI,8,true,false,false,finishing,pace
+Alonso Rodríguez,MF,R,26,CHI,6,true,false,false,tackling,heading
+Luciano Gaete,MF,R,26,CHI,3,true,false,false,tackling,finishing
 Cristian Duma,FW,R,30,ARG,4,true,false,false,finishing,heading
-Bryan Taiva,FW,R,31,CHI,9,false,false,false,finishing,passing
 Ricardo Fuenzalida,FW,R,34,CHI,4,false,false,false,finishing,pace
-David Henríquez,FW,R,25,CHI,8,false,false,false,finishing,heading
+David Henríquez,FW,R,26,CHI,8,false,false,false,finishing,heading
+,GK,R,33,CHI,7,false,false,false,reflexes,positioning
+,GK,R,19,CHI,6,false,false,false,positioning,penalty-saving
+,CB,R,25,CHI,8,false,false,false,tackling,stamina
+,MF,R,24,CHI,8,false,false,false,dribbling,passing
+,MF,L,33,CHI,5,false,false,false,tackling,pace
+,MF,R,19,CHI,8,false,false,false,playmaking,passing

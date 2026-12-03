@@ -5,8 +5,8 @@ reputation = 2
 colors = ["#503080", "#E0C000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "eins Erzgebirgsstadion"
+capacity = 15500
 
 [coach]
 name = "Moritz Seidel"

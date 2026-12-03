@@ -11,7 +11,7 @@ Sergi Cardona,FB,L,27,ESP,6,true,false,false,stamina,tackling
 Alex Freeman,FB,R,22,USA,7,false,false,false,pace,stamina
 Santiago Mourino,FB,R,24,URU,7,true,false,false,tackling,heading
 Alassane Diatta,MF,R,21,SEN,5,true,false,false,passing,pace
-Alberto Moleiro,MF,R,23,ESP,4,true,false,false,marking,pace
+Alberto Moleiro,MF,R,23,ESP,7,true,false,false,dribbling,pace
 Santi Comesaña,MF,R,30,ESP,6,true,false,false,passing,tackling
 Carlos Maciá,MF,R,18,ESP,5,false,false,false,playmaking,passing
 Tajon Buchanan,MF,R,27,CAN,1,false,false,false,pace,dribbling
@@ -22,4 +22,4 @@ Georges Mikautadze,FW,R,26,GEO,4,true,false,false,pace,dribbling
 Ilias Akhomach,FW,L,22,MAR,2,true,false,false,pace,dribbling
 Nicolas Pepe,FW,L,31,CIV,6,false,false,false,pace,dribbling
 Tani Oluwaseyi,FW,R,26,CAN,6,false,false,false,pace,heading
-Ayoze Pérez,FW,R,33,ESP,8,false,false,false,finishing,heading
+Ayoze Pérez,FW,R,33,ESP,5,false,false,false,finishing,pace

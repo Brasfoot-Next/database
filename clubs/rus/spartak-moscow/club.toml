@@ -5,8 +5,8 @@ reputation = 4
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Lukoil Arena"
+capacity = 45360
 
 [coach]
 name = "Juan Carlos Carcedo"

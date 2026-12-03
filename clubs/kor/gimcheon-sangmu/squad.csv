@@ -4,7 +4,7 @@ An Jun-su,GK,R,26,KOR,6,false,false,false,positioning,reflexes
 An Chan-gi,GK,R,28,KOR,6,false,false,false,positioning,penalty-saving
 Park Sang-young,GK,R,26,KOR,5,false,false,false,reflexes,positioning
 Kim Seo-jin,CB,R,26,KOR,6,true,false,false,tackling,pace
-Byeon Jun Soo,CB,R,25,KOR,5,true,false,false,stamina,pace
+Byeon Jun Soo,CB,R,25,KOR,2,true,false,false,stamina,pace
 Kang Yeong-hun,CB,R,26,KOR,4,false,false,false,tackling,marking
 Lee Sang-hyeok,CB,R,26,KOR,4,false,false,false,tackling,marking
 Lim Jun-young,CB,R,26,KOR,6,false,false,false,tackling,heading
@@ -15,19 +15,19 @@ Park Min Seo,FB,L,28,KOR,5,true,false,false,stamina,dribbling
 Song Jun Seok,FB,L,25,KOR,5,false,false,false,pace,stamina
 Eo Jeong Won,FB,L,27,KOR,6,false,false,false,stamina,pace
 Kim Jin Ho,FB,R,29,KOR,6,true,false,false,stamina,pace
-Hong Si-hoo,MF,R,25,KOR,4,true,false,false,playmaking,finishing
+Hong Si-hoo,MF,R,25,KOR,7,true,false,false,pace,crossing
 Chung Ma-ho,MF,R,26,KOR,6,true,false,false,playmaking,dribbling
-Roh Kyung Ho,MF,R,26,KOR,4,true,false,false,pace,stamina
+Roh Kyung Ho,MF,R,26,KOR,5,true,false,false,pace,stamina
 Yoon Jae Seok,MF,L,25,KOR,6,true,false,false,dribbling,stamina
 Lee Kang-hyun,MF,R,26,KOR,6,false,false,false,finishing,playmaking
 Oh Jae-hyeok,MF,R,24,KOR,3,false,false,false,playmaking,passing
 Choi Kyu-hyun,MF,R,26,KOR,7,false,false,false,playmaking,passing
 Kim Jun-ha,MF,R,26,KOR,4,false,false,false,passing,finishing
 Hong Won-jin,MF,R,26,KOR,8,false,false,false,tackling,heading
-Lee Sang Heon,FW,L,28,KOR,7,true,false,false,pace,stamina
+Lee Sang Heon,FW,L,28,KOR,3,true,false,false,pace,stamina
 Hong Yun Sang,FW,L,24,KOR,7,true,false,false,pace,stamina
-Kang Min-geu,FW,R,26,KOR,5,false,false,false,finishing,stamina
-Kang Ju Hyeok,FW,L,20,KOR,5,false,false,false,pace,dribbling
+Kang Min-geu,FW,R,26,KOR,6,false,false,false,finishing,heading
+Kang Ju Hyeok,FW,L,20,KOR,6,false,false,false,pace,dribbling
 Jeong Jae-min,FW,R,26,KOR,8,false,false,false,pace,dribbling
 Park Yong-hee,FW,R,26,KOR,7,false,false,false,finishing,heading
 Byeon Gyung-jun,FW,R,26,KOR,3,false,false,false,pace,dribbling

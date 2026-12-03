@@ -5,8 +5,8 @@ reputation = 2
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stadion GOSiR"
+capacity = 15139
 
 [coach]
 name = "Dominick Grobelny"

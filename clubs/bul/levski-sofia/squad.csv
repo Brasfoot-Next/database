@@ -4,7 +4,7 @@ Martin Lukov,GK,R,33,BUL,10,false,false,false,rushing-out,positioning
 Svetoslav Vutsov,GK,R,24,BUL,7,true,false,false,reflexes,rushing-out
 Hevertton,CB,R,25,BRA,8,false,false,false,tackling,marking
 Christian Makoun,CB,L,26,VEN,6,true,false,false,heading,passing
-Aldair Neves,CB,R,27,POR,9,false,false,false,tackling,marking
+Aldair Neves,CB,R,27,POR,5,false,false,false,marking,crossing
 Nikola Serafimov,CB,R,27,MKD,1,true,false,false,tackling,stamina
 Álex Centelles,FB,L,27,ESP,7,true,false,false,stamina,pace
 Kristian Dimitrov,FB,L,29,BUL,7,false,false,false,heading,passing
@@ -13,7 +13,7 @@ Petko Hristov,FB,R,27,BUL,10,false,false,false,tackling,heading
 Marko Grujić,MF,R,30,SRB,4,true,false,false,marking,passing
 Asen Mitkov,MF,R,21,BUL,4,false,false,false,passing,tackling
 Gasper Trdin,MF,R,28,SVN,4,true,false,false,playmaking,dribbling
-El Mehdi El Moubarik,MF,R,25,MAR,4,false,false,false,playmaking,dribbling
+El Mehdi El Moubarik,MF,R,25,MAR,5,false,false,false,passing,finishing
 Mazire Soula,MF,R,33,FRA,6,true,false,false,marking,passing
 Serginho,MF,L,27,POR,6,true,false,false,passing,playmaking
 Akram Bouras,MF,L,24,ALG,7,false,false,false,playmaking,finishing

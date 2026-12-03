@@ -5,8 +5,8 @@ reputation = 1
 colors = ["#F0F0F0", "#900000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "WIRmachenDRUCK Arena, Aspach"
+capacity = 10001
 
 [coach]
 name = "Nico Willig"

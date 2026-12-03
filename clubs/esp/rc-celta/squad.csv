@@ -1,11 +1,11 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Altay Bayındır,GK,R,28,TUR,9,false,false,false,reflexes,positioning
-Ionuț Radu,GK,R,29,ROU,3,false,false,false,penalty-saving,reflexes
+Ionuț Radu,GK,R,29,ROU,7,false,false,false,reflexes,penalty-saving
 Iván Villar,GK,R,29,ESP,10,true,false,false,reflexes,positioning
 Carl Starfelt,CB,R,31,SWE,2,true,false,false,tackling,pace
 Marcos Alonso,CB,L,36,ESP,6,false,false,false,crossing,passing
 Abdoulaye Faye,CB,L,22,SEN,6,false,false,false,pace,tackling
-Sergio Carreira,CB,R,26,ESP,5,false,false,false,tackling,heading
+Sergio Carreira,CB,R,26,ESP,2,false,false,false,dribbling,passing
 Yoel Lago,CB,R,22,ESP,5,false,false,false,tackling,heading
 Javi Rodríguez,CB,R,23,ESP,6,true,false,false,stamina,tackling
 Sebastián Cáceres,CB,R,27,URU,6,false,false,false,passing,finishing

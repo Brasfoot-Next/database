@@ -1,5 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Álvaro Aceves,GK,R,23,ESP,3,true,false,false,reflexes,positioning
+Álvaro Aceves,GK,R,23,ESP,7,true,false,false,positioning,rushing-out
 Dani Martín,GK,R,21,ESP,6,false,false,false,reflexes,positioning
 Lucas Lavagnino,GK,R,22,ARG,6,false,false,false,reflexes,penalty-saving
 David Torres,CB,L,23,ESP,5,true,false,false,passing,tackling
@@ -24,7 +24,7 @@ Tay Abed,MF,R,24,ISR,4,false,false,false,passing,pace
 Stanko Juric,MF,R,30,CRO,7,true,false,false,stamina,tackling
 Dani Pérez,MF,R,21,ESP,6,false,false,false,passing,dribbling
 Víctor Fernández,MF,L,19,ESP,5,false,false,false,dribbling,pace
-Juanmi Latasa,FW,R,25,ESP,6,true,false,false,finishing,heading
+Juanmi Latasa,FW,R,25,ESP,4,true,false,false,heading,pace
 Víctor Barberá,FW,R,22,ESP,8,true,false,false,finishing,passing
-Adrián Arnu,FW,R,19,ESP,3,false,false,false,finishing,passing
+Adrián Arnu,FW,R,19,ESP,3,false,false,false,pace,finishing
 Robin van Duiven,FW,R,20,NED,6,false,false,false,pace,dribbling

@@ -6,7 +6,7 @@ Hwang Seok-ki,CB,R,26,KOR,4,true,false,false,tackling,marking
 Yoo Min-jun,CB,R,26,KOR,4,false,false,false,tackling,marking
 Venício Tomás,CB,R,26,BRA,8,false,false,false,marking,pace
 Yoo Sun,CB,R,26,KOR,6,false,false,false,tackling,heading
-Jung Seung-yong,CB,R,35,KOR,6,false,false,false,heading,pace
+Jung Seung-yong,CB,R,35,KOR,1,false,false,false,passing,pace
 Shun Kudo,CB,L,27,JPN,4,true,false,false,heading,marking
 Kwon Byung-jun,CB,R,26,KOR,8,false,false,false,tackling,stamina
 Ryoji Fujimori,FB,L,29,JPN,6,true,false,false,pace,crossing
@@ -19,15 +19,15 @@ Elionay Freitas,MF,R,26,BRA,6,true,false,false,tackling,passing
 Ryu Jun-seon,MF,R,26,KOR,9,true,false,false,tackling,marking
 Park Byung-gyu,MF,R,26,KOR,7,false,false,false,dribbling,passing
 Yang Tae-yang,MF,R,26,KOR,3,false,false,false,marking,stamina
-Park Sang-hyeok,MF,R,28,KOR,5,false,false,false,marking,stamina
+Park Sang-hyeok,MF,R,28,KOR,5,false,false,false,stamina,tackling
 Lee Soo-yoon,MF,R,26,KOR,7,false,false,false,finishing,playmaking
 Lee Jae-uk,MF,R,26,KOR,9,false,false,false,tackling,finishing
-Lee Jeong-bin,FW,R,31,KOR,4,false,false,false,finishing,heading
+Lee Jeong-bin,FW,R,31,KOR,8,false,false,false,dribbling,passing
 Rodrigo Angelotti,FW,R,28,BRA,7,true,false,false,heading,finishing
 Paul Villero,FW,R,28,COL,4,true,false,false,pace,dribbling
 Lee Jun-sang,FW,R,26,KOR,7,false,false,false,finishing,heading
 Kim Min Jae,FW,R,31,KOR,6,false,false,false,tackling,heading
-You Ju-an,FW,R,28,KOR,8,false,false,false,dribbling,passing
+You Ju-an,FW,R,28,KOR,6,false,false,false,tackling,stamina
 Yun Min-ho,FW,R,26,KOR,3,false,false,false,pace,finishing
 Kim Ji-hyeok,FW,R,26,KOR,6,false,false,false,pace,dribbling
 Jeon Min-gyu,FW,R,26,KOR,4,false,false,false,finishing,dribbling

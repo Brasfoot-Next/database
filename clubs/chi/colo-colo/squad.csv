@@ -1,22 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Brayan Cortés,GK,L,27,CHI,3,true,false,false,positioning,rushing-out
-Omar Carabalí,GK,L,25,CHI,6,false,false,false,penalty-saving,reflexes
-Julio Fierro,GK,L,20,CHI,6,false,false,false,positioning,rushing-out
-Óscar Opazo,FB,R,35,CHI,5,true,false,false,pace,passing
-Matías Zaldivia,FB,L,31,ARG,9,true,false,false,crossing,pace
-Jeyson Rojas,FB,L,20,CHI,1,false,false,false,finishing,passing
-Bruno Gutiérrez,FB,R,24,CHI,5,false,false,false,stamina,pace
-Emiliano Amor,CB,R,31,ARG,2,true,false,false,heading,marking
-Maximiliano Falcón,CB,R,25,URU,6,true,false,false,heading,stamina
-Daniel Gutiérrez,CB,L,23,CHI,3,false,false,false,stamina,pace
-Suazo,MF,R,36,CHI,6,true,false,false,stamina,marking
-César Fuentes,MF,L,29,CHI,4,true,false,false,tackling,marking
-Gabriel Costa,MF,L,32,PER,6,false,false,false,finishing,passing
-Carlo Villanueva,MF,L,23,CHI,9,false,false,false,passing,finishing
-Leonardo Gil,MF,L,31,CHI,8,true,false,false,tackling,finishing
-Vicente Pizarro,MF,L,23,CHI,10,false,false,false,stamina,passing
-Lucas Soto,MF,R,19,CHI,3,false,false,false,dribbling,playmaking
+Fernando de Paul,GK,R,35,CHI,8,true,false,false,reflexes,positioning
+Eduardo Villanueva,GK,R,24,CHI,9,false,false,false,positioning,reflexes
+Gabriel Maureira,GK,R,19,CHI,7,false,false,false,positioning,penalty-saving
+Vozinha,GK,R,40,CPV,4,false,false,false,reflexes,positioning
+Jonathan Villagra,CB,R,25,CHI,7,true,false,false,heading,stamina
+Alonso Olguín,CB,R,24,CHI,4,true,false,false,tackling,stamina
+Joaquín Sosa,CB,R,24,URU,7,false,false,false,heading,stamina
+Matías Fernández,CB,R,31,CHI,6,false,false,false,tackling,stamina
+Iván Román,CB,R,20,CHI,3,false,false,false,tackling,marking
+Erick Wiemberg,FB,L,32,CHI,2,true,false,false,marking,pace
+Jeyson Rojas,FB,L,24,CHI,1,false,false,false,finishing,passing
+Diego Ulloa,FB,R,23,CHI,6,true,false,false,tackling,marking
+Bruno Torres,FB,R,24,CHI,5,false,false,false,tackling,stamina
+Víctor Méndez,MF,L,27,CHI,1,true,false,false,tackling,marking
+Tomás Alarcón,MF,R,27,CHI,9,true,false,false,tackling,pace
+Álvaro Madrid,MF,R,31,CHI,2,true,false,false,passing,stamina
+Javier Méndez,MF,R,32,URU,6,true,false,false,dribbling,passing
+Claudio Aquino,MF,R,35,ARG,8,false,false,false,dribbling,passing
+Arturo Vidal,MF,R,39,CHI,4,false,false,false,playmaking,dribbling
+Rodrigo Catalán,MF,R,24,CHI,7,false,false,false,playmaking,pace
+Francisco Marchant,FW,R,20,CHI,5,false,false,false,finishing,heading
+Javier Correa,FW,R,33,ARG,7,false,false,false,dribbling,finishing
+Lautaro Pastrán,FW,R,24,ARG,6,true,false,false,finishing,dribbling
 Marcos Bolados,FW,R,30,CHI,8,true,false,false,pace,dribbling
-Martín Lucero,FW,R,30,ARG,1,true,false,false,playmaking,finishing
-Cristián Zavala,FW,R,22,CHI,5,false,false,false,crossing,pace
-Agustín Bouzat,FW,R,28,ARG,5,false,false,false,finishing,pace
+Maximiliano Romero,FW,R,27,ARG,8,false,false,false,finishing,heading
+Leandro Hernández,FW,R,21,CHI,5,false,false,false,finishing,stamina
+Yastin Cuevas,FW,R,24,CHI,3,false,false,false,finishing,heading
+Vicente Martínez,FW,R,24,CHI,8,false,false,false,dribbling,passing
+Felipe Raipán,FW,R,24,CHI,3,false,false,false,finishing,heading

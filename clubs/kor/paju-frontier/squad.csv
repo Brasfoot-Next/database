@@ -1,13 +1,13 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Ryu Won-woo,GK,R,36,KOR,8,true,false,false,penalty-saving,reflexes
+Ryu Won-woo,GK,R,36,KOR,7,true,false,false,positioning,rushing-out
 Kim Min-seung,GK,R,26,KOR,5,false,false,false,reflexes,positioning
 Hwang Jun-mo,GK,R,26,KOR,8,false,false,false,rushing-out,penalty-saving
 Yeom Gyung-min,GK,R,26,KOR,5,false,false,false,reflexes,positioning
-Kim Min-sung,CB,R,26,KOR,6,true,false,false,playmaking,finishing
+Kim Min-sung,CB,R,26,KOR,7,true,false,false,crossing,pace
 Kim Hyun-tae,CB,R,26,KOR,7,true,false,false,tackling,stamina
 Sim Min-yong,CB,R,26,KOR,7,false,false,false,tackling,pace
-Cheon Hyeon-byung,CB,R,26,KOR,6,false,false,false,tackling,marking
-Hong Jeong-un,CB,R,32,KOR,5,false,false,false,tackling,stamina
+Cheon Hyeon-byung,CB,R,26,KOR,4,false,false,false,heading,stamina
+Hong Jeong-un,CB,R,32,KOR,6,false,false,false,heading,stamina
 Lee Yeon-gyu,CB,R,26,KOR,4,false,false,false,tackling,heading
 Julián Bonilla,CB,L,32,COL,5,false,false,false,heading,marking
 Roh Seung-ik,CB,R,26,KOR,6,false,false,false,tackling,finishing
@@ -15,17 +15,17 @@ Jang Ha-yun,FB,L,26,KOR,6,true,false,false,tackling,marking
 Seo Jung-hyun,FB,R,26,KOR,4,true,false,false,marking,pace
 Lee Taek-geun,FB,R,26,KOR,8,false,false,false,marking,pace
 Jeon Yu-sang,FB,R,26,KOR,7,false,false,false,heading,stamina
-Walterson,MF,R,32,BRA,7,true,false,false,tackling,passing
+Walterson,MF,R,32,BRA,5,true,false,false,dribbling,playmaking
 Choi Bum-kyung,MF,R,26,KOR,9,true,false,false,playmaking,passing
 Lee Joon Suk,MF,L,29,KOR,2,false,false,false,pace,dribbling
 Choi Won-rok,MF,R,26,KOR,6,false,false,false,tackling,marking
-Seo Dong-han,MF,R,26,KOR,7,false,false,false,dribbling,passing
+Seo Dong-han,MF,R,26,KOR,7,false,false,false,heading,pace
 Park Su-been,MF,R,26,KOR,7,false,false,false,passing,pace
 Yu Jae-jun,MF,R,26,KOR,4,false,false,false,playmaking,passing
 Julio Báez,MF,R,29,PAR,5,true,false,false,dribbling,pace
 Luke Amos,MF,R,29,ENG,6,true,false,false,passing,playmaking
 Choi Sang-yoon,MF,R,26,KOR,6,false,false,false,tackling,heading
-Ahn June-hyuk,MF,R,27,KOR,3,false,false,false,passing,pace
+Ahn June-hyuk,MF,R,27,KOR,5,false,false,false,dribbling,finishing
 Jafar Arias,FW,R,31,CUW,6,true,false,false,pace,finishing
 Lee Dae-kwang,FW,R,26,KOR,4,false,false,false,finishing,dribbling
 Lee Je-ho,FW,R,26,KOR,7,false,false,false,finishing,pace

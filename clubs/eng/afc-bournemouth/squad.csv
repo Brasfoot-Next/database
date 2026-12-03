@@ -1,5 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Đorđe Petrović,GK,R,27,SRB,3,true,false,false,positioning,penalty-saving
+Đorđe Petrović,GK,R,27,SRB,6,true,false,false,reflexes,penalty-saving
 Fraser Forster,GK,R,38,ENG,8,false,false,false,positioning,reflexes
 Michele Di Gregorio,GK,R,29,ITA,2,false,false,false,reflexes,positioning
 James Hill,CB,R,24,ENG,7,true,false,false,tackling,marking

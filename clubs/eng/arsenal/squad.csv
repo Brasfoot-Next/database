@@ -1,21 +1,21 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 David Raya,GK,R,31,ESP,6,true,true,false,reflexes,penalty-saving
-Kepa Arrizabalaga,GK,R,32,ESP,4,false,false,false,reflexes,positioning
+Kepa Arrizabalaga,GK,R,32,ESP,7,false,false,false,reflexes,rushing-out
 Illan Meslier,GK,L,26,FRA,4,false,false,false,reflexes,rushing-out
 Tommy Setford,GK,R,20,ENG,6,false,false,false,penalty-saving,reflexes
 William Saliba,CB,R,25,FRA,8,true,true,false,tackling,marking
-Cristhian Mosquera,CB,R,22,ESP,6,true,false,false,tackling,marking
+Cristhian Mosquera,CB,R,22,ESP,5,true,false,false,tackling,stamina
 Ben White,CB,R,29,ENG,6,false,false,false,tackling,heading
 Piero Hincapie,CB,L,24,ECU,7,false,false,false,pace,tackling
-Gabriel Magalhães,CB,R,29,BRA,6,false,false,false,tackling,heading
+Gabriel Magalhães,CB,R,29,BRA,1,false,true,false,heading,marking
 Ezri Konsa,CB,R,29,ENG,7,false,false,false,tackling,marking
 Riccardo Calafiori,FB,L,24,ITA,6,true,false,false,tackling,marking
 Myles Lewis Skelly,FB,L,20,ENG,6,false,false,false,passing,tackling
 Jurrien Timber,FB,R,25,NED,6,true,false,false,tackling,marking
-Martin Ødegaard,MF,R,28,NOR,8,true,false,false,tackling,marking
+Martin Ødegaard,MF,R,28,NOR,1,true,true,false,playmaking,passing
 Eberechi Eze,MF,R,28,ENG,7,true,false,false,dribbling,playmaking
 Mikel Merino,MF,L,30,ESP,6,false,false,false,heading,passing
-Martín Zubimendi,MF,R,27,ESP,8,false,false,false,tackling,finishing
+Martín Zubimendi,MF,R,27,ESP,6,false,false,false,stamina,playmaking
 Bruno Guimarães,MF,R,29,BRA,6,true,true,false,stamina,passing
 Declan Rice,MF,L,27,ENG,4,true,true,false,stamina,crossing
 Bukayo Saka,FW,L,25,ENG,6,true,true,false,crossing,dribbling

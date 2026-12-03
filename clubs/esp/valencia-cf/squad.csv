@@ -2,13 +2,13 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Stole Dimitrievski,GK,R,33,MKD,6,true,false,false,penalty-saving,rushing-out
 Cristian Rivero,GK,R,28,ESP,7,false,false,false,reflexes,penalty-saving
 Kayne Van Oevelen,GK,R,23,NED,7,false,false,false,positioning,reflexes
-José Copete,CB,R,27,ESP,4,true,false,false,tackling,heading
+José Copete,CB,R,27,ESP,10,true,false,false,tackling,heading
 Mouctar Diakhaby,CB,L,30,GUI,5,false,false,false,heading,tackling
 César Tárrega,CB,R,24,ESP,6,true,false,false,heading,marking
 Justin De Haas,CB,L,26,NED,7,false,false,false,tackling,marking
 Jesús Vázquez,FB,L,23,ESP,6,true,false,false,tackling,passing
 Pablo Maffeo,FB,L,29,ARG,7,false,false,false,marking,pace
-José Gayà,FB,R,31,ESP,6,true,false,false,marking,passing
+José Gayà,FB,R,31,ESP,6,true,false,false,pace,crossing
 Dimitri Foulquier,FB,R,33,GLP,6,false,false,false,tackling,stamina
 Arnau Martínez,FB,R,23,ESP,10,false,false,false,crossing,passing
 Guido Rodriguez,MF,R,32,ARG,5,true,false,false,tackling,marking

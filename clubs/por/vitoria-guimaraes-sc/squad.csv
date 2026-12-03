@@ -2,7 +2,7 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Juan Castillo,GK,R,23,COL,10,false,false,false,reflexes,penalty-saving
 Oliwier Zych,GK,R,22,POL,7,true,false,false,positioning,rushing-out
 Lucas Furtado,GK,R,21,BRA,8,false,false,false,reflexes,positioning
-Miguel Maga,CB,R,24,POR,7,false,false,false,tackling,marking
+Miguel Maga,CB,R,24,POR,7,false,false,false,crossing,pace
 Óscar Rivas,CB,R,26,ESP,1,true,false,false,tackling,marking
 Ahmed Sidibe,CB,L,24,FRA,4,false,false,false,tackling,heading
 Yeimar Mosquera,CB,R,21,COL,2,false,false,false,heading,tackling

@@ -5,7 +5,7 @@ Youssef Baliadeh,GK,R,26,QAT,8,false,false,false,reflexes,positioning
 Karim Haider,GK,R,26,QAT,5,false,false,false,positioning,reflexes
 Pedro Miguel,CB,R,36,QAT,5,true,false,false,stamina,heading
 Tarek Salman,CB,R,29,QAT,5,true,false,false,heading,passing
-Abdullah Al-Yazidi,CB,R,24,QAT,4,false,false,false,tackling,finishing
+Abdullah Al-Yazidi,CB,R,24,QAT,7,false,false,false,marking,crossing
 Boualem Khoukhi,CB,R,36,QAT,9,false,false,false,tackling,stamina
 Abdulrahman Bakri,CB,R,25,QAT,6,false,false,false,heading,passing
 Abdessamed Bounacer,CB,R,22,ALG,6,false,false,false,heading,marking
@@ -30,4 +30,4 @@ Giovani,FW,R,22,BRA,7,false,false,false,dribbling,playmaking
 Yusuf Abdurisag,FW,R,27,QAT,8,false,false,false,playmaking,finishing
 Rafa Mujica,FW,R,30,ESP,7,false,false,false,playmaking,finishing
 Akram Afif,FW,R,30,QAT,5,true,false,false,crossing,pace
-Cristo González,FW,R,29,ESP,5,false,false,false,finishing,stamina
+Cristo González,FW,R,29,ESP,6,false,false,false,heading,stamina

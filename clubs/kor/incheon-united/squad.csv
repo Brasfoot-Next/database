@@ -1,5 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Kim Dong-heon,GK,R,29,KOR,8,true,false,false,penalty-saving,reflexes
+Kim Dong-heon,GK,R,29,KOR,7,true,false,false,positioning,reflexes
 Lee Tae-hui,GK,R,31,KOR,6,false,false,false,positioning,rushing-out
 Wang Min-jun,GK,R,26,KOR,4,false,false,false,penalty-saving,reflexes
 Juan Ibiza,CB,L,31,ESP,6,true,false,false,tackling,stamina
@@ -11,25 +11,25 @@ Park Gyeong-seop,CB,R,22,KOR,7,false,false,false,tackling,pace
 Go Jeong-min,CB,R,26,KOR,8,false,false,false,tackling,marking
 Lee Jun-seop,CB,R,26,KOR,9,false,false,false,tackling,stamina
 Kim Yeon-soo,FB,L,26,KOR,5,true,false,false,tackling,marking
-Yeo Seung-won,FB,R,26,KOR,7,true,false,false,tackling,stamina
-Lee Ju-yong,FB,R,34,KOR,5,false,false,false,heading,stamina
-Kim Myung-soon,FB,R,26,KOR,8,false,false,false,tackling,stamina
-Lee Myung-joo,MF,R,36,KOR,6,true,false,false,playmaking,passing
-Mun Ji-hwan,MF,R,32,KOR,9,true,false,false,passing,finishing
-Oh Hu-seong,MF,R,27,KOR,4,true,false,false,finishing,playmaking
+Yeo Seung-won,FB,R,26,KOR,6,true,false,false,pace,stamina
+Lee Ju-yong,FB,R,34,KOR,5,false,false,false,tackling,pace
+Kim Myung-soon,FB,R,26,KOR,7,false,false,false,marking,crossing
+Lee Myung-joo,MF,R,36,KOR,5,true,false,false,tackling,passing
+Mun Ji-hwan,MF,R,32,KOR,6,true,false,false,passing,playmaking
+Oh Hu-seong,MF,R,27,KOR,6,true,false,false,pace,stamina
 Iker Undabarrena,MF,R,31,ESP,7,true,false,false,finishing,playmaking
-Gerso Fernandes,MF,R,35,GNB,6,false,false,false,playmaking,dribbling
+Gerso Fernandes,MF,R,35,GNB,2,false,false,false,finishing,stamina
 Baek Min-gyu,MF,R,26,KOR,7,false,false,false,dribbling,passing
 Seo Jae Min,MF,L,31,KOR,5,false,false,false,pace,stamina
-Kim Seong-min,MF,R,26,KOR,5,false,false,false,dribbling,passing
+Kim Seong-min,MF,R,26,KOR,5,false,false,false,dribbling,playmaking
 Jeong Chi In,MF,L,29,KOR,6,false,false,false,pace,stamina
 Lee Min-hyeok,MF,R,26,KOR,3,false,false,false,tackling,passing
 Kim Young-hwan,MF,R,26,KOR,7,false,false,false,marking,passing
 Oh Jun-yeop,MF,R,26,KOR,4,false,false,false,tackling,marking
 Leandro Ribeiro,MF,R,31,BRA,9,false,false,false,tackling,pace
-Lee Chung Yong,MF,R,38,KOR,7,false,false,false,playmaking,passing
-Jung Won-jin,MF,R,32,KOR,6,false,false,false,playmaking,dribbling
+Lee Chung Yong,MF,R,38,KOR,2,false,false,false,playmaking,passing
+Jung Won-jin,MF,R,32,KOR,5,false,false,false,playmaking,dribbling
 Stefan Mugosa,FW,R,34,MNE,1,true,false,false,pace,dribbling
-Lee Dong-ryul,FW,R,26,KOR,6,true,false,false,pace,finishing
+Lee Dong-ryul,FW,R,26,KOR,5,true,false,false,finishing,heading
 Park Seung-ho,FW,R,26,KOR,7,false,false,false,pace,dribbling
 Morgan Ferrier,FW,R,32,GUY,5,false,false,false,dribbling,pace

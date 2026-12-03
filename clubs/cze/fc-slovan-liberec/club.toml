@@ -5,8 +5,8 @@ reputation = 3
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stadion u Nisy, Liberec"
+capacity = 9900
 
 [coach]
 name = "Branislav Fodrek"

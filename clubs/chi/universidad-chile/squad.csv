@@ -2,7 +2,7 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Cristopher Toselli,GK,R,38,CHI,5,true,false,false,reflexes,positioning
 Gabriel Castellón,GK,R,33,CHI,9,false,false,false,positioning,reflexes
 Igor Lichnovsky,CB,L,32,CHI,4,true,false,false,tackling,stamina
-Diego Vargas,CB,R,26,CHI,4,true,false,false,tackling,finishing
+Diego Vargas,CB,R,27,CHI,4,true,false,false,tackling,finishing
 Nicolás Ramírez,CB,R,29,CHI,8,false,false,false,tackling,heading
 Fabián Hormazábal,CB,R,30,CHI,7,false,false,false,dribbling,passing
 Marcelo Morales,FB,L,23,CHI,4,true,false,false,finishing,passing
@@ -11,18 +11,18 @@ Matías Zaldivia,FB,R,35,CHI,6,false,false,false,tackling,pace
 Bianneider Tamayo,FB,R,21,VEN,8,false,false,false,tackling,stamina
 Israel Poblete,MF,L,31,CHI,8,true,false,false,tackling,pace
 Tobias Reinhart,MF,R,26,ARG,7,true,false,false,passing,dribbling
-Elías Rojas,MF,R,26,CHI,5,true,false,false,tackling,passing
+Elías Rojas,MF,R,27,CHI,5,true,false,false,tackling,passing
 Javier Altamirano,MF,R,27,CHI,3,true,false,false,finishing,playmaking
 Charles Aránguiz,MF,R,37,CHI,6,false,false,false,finishing,playmaking
 Marcelo Díaz,MF,R,40,CHI,7,false,false,false,playmaking,passing
-Matías Riquelme,MF,R,26,CHI,3,false,false,false,passing,pace
+Matías Riquelme,MF,R,27,CHI,3,false,false,false,passing,pace
 Agustín Arce,MF,L,21,CHI,1,false,false,false,playmaking,finishing
 Lucas Barrera,MF,R,20,ARG,8,false,false,false,playmaking,passing
 Maximiliano Guerrero,FW,R,26,CHI,5,true,false,false,finishing,dribbling
 Octavio Rivero,FW,R,34,URU,5,true,false,false,finishing,passing
 Eduardo Vargas,FW,R,37,CHI,6,false,false,false,finishing,heading
-Jhon Cortés,FW,R,26,CHI,7,false,false,false,dribbling,finishing
+Jhon Cortés,FW,R,27,CHI,7,false,false,false,dribbling,finishing
 Juan Martín Lucero,FW,R,35,ARG,6,false,false,false,heading,pace
 Ignacio Vásquez,FW,R,20,CHI,5,false,false,false,finishing,heading
 Gonzalo Reyna,FW,L,20,ARG,6,false,false,false,pace,dribbling
-Vicente Ramírez,FW,R,26,CHI,4,false,false,false,finishing,stamina
+Vicente Ramírez,FW,R,27,CHI,4,false,false,false,finishing,stamina

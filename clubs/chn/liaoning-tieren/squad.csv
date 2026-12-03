@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Jie Jintian,GK,R,26,CHN,8,true,false,false,positioning,penalty-saving
 Wang Tianai,GK,R,26,CHN,5,false,false,false,penalty-saving,reflexes
-Han Rongze,GK,L,33,CHN,4,false,false,false,positioning,rushing-out
-Liu Guobo,GK,R,27,CHN,5,false,false,false,positioning,reflexes
-Zhang Yan,GK,R,29,CHN,4,false,false,false,reflexes,positioning
-Pan Ximing,CB,R,33,CHN,7,true,false,false,tackling,finishing
+Han Rongze,GK,L,33,CHN,3,false,false,false,positioning,rushing-out
+Liu Guobo,GK,R,27,CHN,7,false,false,false,finishing,stamina
+Zhang Yan,GK,R,29,CHN,5,false,false,false,rushing-out,positioning
+Pan Ximing,CB,R,33,CHN,1,true,false,false,heading,passing
 Felipe,CB,L,32,BRA,2,true,false,false,finishing,playmaking
 Wu Mingyu,CB,R,26,CHN,7,false,false,false,tackling,stamina
-Yuan Mincheng,CB,R,31,CHN,7,false,false,false,stamina,marking
-Gao Jiarun,CB,R,31,CHN,8,false,false,false,passing,pace
-Xu Dong,CB,R,35,CHN,4,false,false,false,tackling,stamina
+Yuan Mincheng,CB,R,31,CHN,5,false,false,false,stamina,marking
+Gao Jiarun,CB,R,31,CHN,5,false,false,false,heading,marking
+Xu Dong,CB,R,35,CHN,5,false,false,false,pace,crossing
 Pang Shenghan,CB,R,26,CHN,8,false,false,false,tackling,finishing
-Li Haoran,CB,R,27,CHN,4,false,false,false,playmaking,finishing
+Li Haoran,CB,R,27,CHN,2,false,false,false,stamina,pace
 Tian De'ao,FB,L,26,CHN,6,true,false,false,tackling,marking
 Dilmurat Mawlanyaz,FB,R,28,CHN,6,true,false,false,pace,stamina
-Zhang Hongfu,FB,R,18,CHN,4,false,false,false,tackling,pace
+Zhang Hongfu,FB,R,18,CHN,6,false,false,false,tackling,heading
 Li Shiqi,FB,R,26,CHN,4,false,false,false,heading,stamina
-Yan Dinghao,MF,R,28,CHN,7,true,false,false,stamina,playmaking
-Li Tixiang,MF,R,37,CHN,1,true,false,false,stamina,pace
-Tian Yinong,MF,R,35,CHN,9,true,false,false,playmaking,passing
+Yan Dinghao,MF,R,28,CHN,4,true,false,false,stamina,playmaking
+Li Tixiang,MF,R,37,CHN,5,true,false,false,stamina,pace
+Tian Yinong,MF,R,35,CHN,7,true,false,false,dribbling,playmaking
 Zheng Jiacheng,MF,R,21,BEL,3,true,false,false,passing,pace
 Ange Kouamé,FW,R,30,TPE,8,true,false,false,pace,dribbling
 Guy Mbenza,FW,R,26,CGO,6,false,false,false,heading,pace
 Takahiro Kunimoto,FW,R,29,JPN,5,true,false,false,stamina,passing
-Chen Binbin,FW,R,28,CHN,7,false,false,false,finishing,heading
-Zang Yifeng,FW,R,33,CHN,6,false,false,false,finishing,dribbling
-Tian Yuda,FW,R,25,CHN,2,false,false,false,finishing,dribbling
+Chen Binbin,FW,R,28,CHN,8,false,false,false,crossing,pace
+Zang Yifeng,FW,R,33,CHN,5,false,false,false,pace,finishing
+Tian Yuda,FW,R,25,CHN,4,false,false,false,finishing,dribbling
 Jeffinho,FW,R,27,BRA,6,false,false,false,heading,pace

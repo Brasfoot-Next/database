@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Facundo Machado,GK,R,23,URU,6,false,false,false,positioning,reflexes
-Federico Varese,GK,R,24,URU,5,true,false,false,positioning,rushing-out
+Facundo Machado,GK,R,24,URU,6,false,false,false,positioning,reflexes
+Federico Varese,GK,R,25,URU,5,true,false,false,positioning,rushing-out
 Facundo Parada,CB,R,26,URU,7,true,false,false,heading,marking
-Ramiro Brazionis,CB,R,25,URU,9,true,false,false,tackling,marking
-Felipe Álvarez,CB,R,23,ARG,4,false,false,false,marking,tackling
+Ramiro Brazionis,CB,R,26,URU,9,true,false,false,tackling,marking
+Felipe Álvarez,CB,R,24,ARG,4,false,false,false,marking,tackling
 Robinson Ferreira,CB,R,34,URU,6,false,false,false,heading,stamina
-Diego Cheuquepal,FB,L,20,ARG,1,true,false,false,pace,crossing
-Facundo Gonzalez,FB,L,24,URU,8,false,false,false,tackling,heading
+Diego Cheuquepal,FB,L,21,ARG,1,true,false,false,pace,crossing
+Facundo Gonzalez,FB,L,25,URU,8,false,false,false,tackling,heading
 Guillermo Cotugno,FB,R,31,URU,6,true,false,false,heading,marking
-Juan Bosca,MF,R,24,URU,4,false,false,false,passing,pace
-José Varela,MF,L,39,URU,4,false,false,false,playmaking,passing
+Juan Bosca,MF,R,25,URU,4,false,false,false,passing,pace
+José Varela,MF,L,40,URU,4,false,false,false,playmaking,passing
 Felipe Cairus,MF,R,26,URU,6,false,false,false,marking,passing
 Erik De Los Santos,MF,R,27,URU,6,true,false,false,passing,finishing
-Esteban Da Silva,MF,R,26,URU,6,true,false,false,pace,dribbling
-Agustín Álvarez,MF,R,26,URU,7,false,false,false,stamina,heading
-Juan Pérez,MF,R,25,ARG,7,true,false,false,playmaking,finishing
-Lucca Loprete,MF,R,24,URU,9,false,false,false,tackling,finishing
-Yuri Oyarzo,MF,L,19,URU,5,false,false,false,pace,crossing
-Álex Vázquez,MF,L,25,URU,6,true,false,false,playmaking,passing
-Axel Atum,MF,R,24,ARG,6,false,false,false,playmaking,passing
-Hugo Silveira,FW,R,33,URU,3,false,false,false,heading,finishing
-Franco Suárez,FW,R,23,URU,9,true,false,false,pace,finishing
-Tomás Habib,FW,R,25,ARG,5,false,false,false,finishing,pace
-Agustín Kahl,FW,R,23,ARG,7,false,false,false,finishing,dribbling
-Thiago Fernández,FW,R,24,URU,7,false,false,false,dribbling,finishing
+Esteban Da Silva,MF,R,27,URU,6,true,false,false,pace,dribbling
+Agustín Álvarez,MF,R,27,URU,7,false,false,false,stamina,heading
+Juan Pérez,MF,R,26,ARG,7,true,false,false,playmaking,finishing
+Lucca Loprete,MF,R,25,URU,9,false,false,false,tackling,finishing
+Yuri Oyarzo,MF,L,20,URU,5,false,false,false,pace,crossing
+Álex Vázquez,MF,L,26,URU,6,true,false,false,playmaking,passing
+Axel Atum,MF,R,25,ARG,6,false,false,false,playmaking,passing
+Hugo Silveira,FW,R,33,URU,3,true,false,false,heading,finishing
+Franco Suárez,FW,R,24,URU,9,true,false,false,pace,finishing
+Tomás Habib,FW,R,26,ARG,5,false,false,false,finishing,pace
+Agustín Kahl,FW,R,24,ARG,7,false,false,false,finishing,dribbling
+Thiago Fernández,FW,R,25,URU,7,false,false,false,dribbling,finishing
 Nicolás Sosa,FW,L,30,URU,5,false,false,false,stamina,heading
-Bautista Tomatis,FW,R,24,ARG,4,false,false,false,heading,pace
-Iván Manzur,FW,L,22,ARG,8,false,false,false,pace,dribbling
+Bautista Tomatis,FW,R,25,ARG,4,false,false,false,heading,pace
+Iván Manzur,FW,L,23,ARG,8,false,false,false,pace,dribbling

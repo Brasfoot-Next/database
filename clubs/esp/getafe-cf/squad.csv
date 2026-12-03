@@ -9,7 +9,7 @@ Zaid Romero,CB,L,27,ARG,6,false,false,false,stamina,heading
 Jean Ives Valou,CB,R,21,CIV,8,false,false,false,tackling,pace
 Davinchi,FB,L,19,ESP,6,true,false,false,pace,stamina
 Johan Mojica,FB,L,34,COL,9,false,false,false,pace,crossing
-Dani Carvajal,FB,R,34,ESP,4,false,false,false,crossing,pace
+Dani Carvajal,FB,R,34,ESP,4,true,true,false,crossing,pace
 Kiko Femenía,FB,R,35,ESP,6,false,false,false,passing,crossing
 Andrés García,FB,R,23,ESP,9,true,false,false,pace,dribbling
 Mario Martín,MF,R,22,ESP,6,true,false,false,passing,playmaking

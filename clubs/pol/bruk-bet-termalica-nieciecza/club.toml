@@ -5,8 +5,8 @@ reputation = 2
 colors = ["#004080", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stadion Sportowy Bruk-Bet Termalica"
+capacity = 4595
 
 [coach]
 name = "Rafal Kurzawa"

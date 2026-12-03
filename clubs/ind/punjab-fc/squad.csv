@@ -1,6 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Arshdeep Singh,GK,R,29,IND,5,true,false,false,positioning,rushing-out
-Muheet Shabir,GK,R,25,IND,4,false,false,false,reflexes,positioning
+Muheet Shabir,GK,R,25,IND,6,false,false,false,positioning,rushing-out
 Muhammad Uvais,CB,R,28,IND,4,false,false,false,tackling,marking
 Bijoy Varghese,CB,R,26,IND,5,true,false,false,pace,stamina
 Nikhil Prabhu,CB,R,26,IND,7,true,false,false,passing,dribbling
@@ -20,7 +20,7 @@ Mickaël Malsa,MF,R,31,MTQ,5,false,false,false,finishing,playmaking
 Alfred Planas,FW,R,30,ESP,5,true,false,false,finishing,pace
 Diego Raposo,FW,R,26,BRA,4,true,false,false,heading,pace
 Vishal Yadav,FW,L,21,IND,7,false,false,false,pace,dribbling
-Muhammad Suhail F,FW,R,20,IND,8,false,false,false,dribbling,finishing
+Muhammad Suhail F,FW,R,20,IND,6,false,false,false,pace,dribbling
 Singamayum Shami,FW,R,22,IND,3,false,false,false,pace,passing
 Bikash Singh Sagolsem,FW,R,25,IND,8,false,false,false,dribbling,passing
 Raphaël Messi Bouli,FW,R,34,CMR,5,false,false,false,finishing,pace

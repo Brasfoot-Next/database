@@ -1,0 +1,13 @@
+name = "KV Kortrijk"
+country = "BEL"
+level = 10
+reputation = 2
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Guldensporen Stadion"
+capacity = 9399
+
+[coach]
+name = "Daniel Beichler"
+country = "AUT"

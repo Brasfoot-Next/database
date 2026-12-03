@@ -1,8 +1,8 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Matias Dituro,GK,R,39,ARG,6,true,false,false,reflexes,positioning
-Alejandro Iturbe,GK,R,23,ESP,7,false,false,false,positioning,rushing-out
+Alejandro Iturbe,GK,R,23,ESP,4,false,false,false,reflexes,penalty-saving
 Bambo Diaby,CB,R,29,ESP,7,true,false,false,pace,tackling
-Pedro Bigas,CB,R,36,ESP,9,false,false,false,tackling,heading
+Pedro Bigas,CB,R,36,ESP,5,false,false,false,marking,passing
 Kevin Lomonaco,CB,R,24,ARG,5,false,false,false,heading,tackling
 Víctor Chust,CB,R,26,ESP,6,true,false,false,passing,marking
 Matia Barzić,CB,L,22,CRO,3,false,false,false,tackling,heading
@@ -13,7 +13,7 @@ Federico Redondo,MF,R,23,ARG,7,true,false,false,stamina,pace
 Yago Santiago,MF,L,23,ESP,6,true,false,false,pace,dribbling
 Marc Aguado,MF,L,26,ESP,6,true,false,false,playmaking,passing
 Facundo Buonanotte,MF,L,22,ARG,1,false,false,false,passing,playmaking
-Germán Valera,MF,R,24,ESP,6,false,false,false,marking,pace
+Germán Valera,MF,R,24,ESP,6,false,false,false,pace,dribbling
 Gonzalo Villar,MF,R,28,ESP,5,false,false,false,marking,stamina
 Martim Neto,MF,R,23,POR,6,true,false,false,pace,dribbling
 Josan,MF,R,37,ESP,6,false,false,false,pace,dribbling

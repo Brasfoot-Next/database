@@ -2,7 +2,7 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Lu Tongyun,GK,R,26,CHN,8,false,false,false,reflexes,positioning
 Han Jiaqi,GK,R,27,CHN,4,true,false,false,positioning,rushing-out
 Liu Shaoziyang,GK,R,23,CHN,7,false,false,false,penalty-saving,reflexes
-Nureli Abbas,GK,R,22,CHN,3,false,false,false,positioning,penalty-saving
+Nureli Abbas,GK,R,22,CHN,5,false,false,false,penalty-saving,positioning
 Hou Sen,GK,R,37,CHN,4,false,false,false,rushing-out,positioning
 Wu Shaocong,CB,L,26,CHN,7,true,false,false,pace,stamina
 Guilherme Ramos,CB,R,33,POR,1,false,false,false,heading,tackling

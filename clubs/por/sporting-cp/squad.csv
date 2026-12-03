@@ -6,7 +6,7 @@ Francisco Silva,GK,R,21,POR,6,false,false,false,positioning,reflexes
 Zeno Debast,CB,R,23,BEL,6,true,false,false,stamina,tackling
 Nuno Santos,CB,L,31,POR,7,false,false,false,dribbling,crossing
 Moncef Zekri,CB,R,18,MAR,8,false,false,false,marking,pace
-Iván Fresneda,CB,R,22,ESP,6,false,false,false,heading,stamina
+Iván Fresneda,CB,R,22,ESP,5,false,false,false,stamina,pace
 Gonçalo Inácio,CB,L,25,POR,6,true,false,false,heading,tackling
 Rodrigo Dias,CB,R,25,POR,6,false,false,false,tackling,heading
 Eduardo Quaresma,FB,L,24,POR,1,true,false,false,tackling,pace
@@ -27,4 +27,4 @@ Nestory Irankunda,FW,R,20,AUS,5,false,false,false,pace,dribbling
 Maximiliano Araujo,FW,L,26,URU,6,false,false,false,pace,dribbling
 Jesse Derry,FW,R,19,ENG,6,false,false,false,finishing,heading
 Luis Guilherme,FW,L,20,BRA,5,false,false,false,dribbling,pace
-Luis Suárez,FW,R,29,COL,9,false,false,false,finishing,heading
+Luis Suárez,FW,R,29,COL,6,false,false,false,pace,stamina

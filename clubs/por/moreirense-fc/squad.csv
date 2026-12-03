@@ -5,7 +5,7 @@ Kevyn Monteiro,CB,R,25,BRA,3,true,false,false,tackling,stamina
 Maracás,CB,L,32,BRA,6,true,false,false,pace,heading
 Pedro Jesus,CB,R,25,BRA,7,false,false,false,tackling,stamina
 Janderson,CB,R,21,BRA,5,false,false,false,marking,pace
-Gilberto Batista,CB,R,23,GNB,5,false,false,false,tackling,pace
+Gilberto Batista,CB,R,23,GNB,6,false,false,false,stamina,tackling
 Leandro Santos,FB,L,21,POR,7,true,false,false,pace,stamina
 Álvaro Martínez,FB,L,24,ESP,3,false,false,false,stamina,pace
 Kiko,FB,L,24,POR,7,false,false,false,pace,crossing
@@ -13,7 +13,7 @@ Dinis Pinto,FB,R,26,POR,6,true,false,false,pace,tackling
 Manuel Mendonça,MF,R,21,POR,5,true,false,false,tackling,passing
 Mateja Stjepanovic,MF,L,22,SRB,4,true,false,false,pace,stamina
 João Veloso,MF,R,21,POR,10,false,false,false,dribbling,passing
-Rodri,MF,R,23,ESP,4,true,false,false,tackling,marking
+Rodri,MF,R,23,ESP,5,true,false,false,stamina,passing
 Nile John,MF,R,23,ENG,6,true,false,false,tackling,passing
 Afonso Assis,MF,L,20,POR,7,false,false,false,passing,tackling
 Chipyoka Songa,MF,R,22,ZAM,6,false,false,false,marking,pace

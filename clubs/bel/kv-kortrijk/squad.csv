@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Patrik Gunnarsson,GK,R,26,ISL,8,true,false,false,positioning,rushing-out
+Ebbe De Vlaeminck,GK,R,24,BEL,5,false,false,false,reflexes,positioning
+Marko Ilić,GK,R,28,SRB,8,false,false,false,positioning,rushing-out
+Matthew Anderson,CB,R,24,SCO,5,true,false,false,tackling,stamina
+Harrison Murray-Campbell,CB,R,20,ENG,6,true,false,false,tackling,marking
+James Ndjeungoue,CB,R,23,CMR,7,false,false,false,tackling,heading
+Mohamed Fofana,CB,R,24,CIV,3,false,false,false,tackling,marking
+Gilles Dewaele,CB,R,30,BEL,6,false,false,false,tackling,marking
+Axel Drouhin,FB,R,24,FRA,8,true,false,false,tackling,stamina
+Gilles Ruyssen,FB,R,32,BEL,4,true,false,false,tackling,marking
+Basile Vroninks,FB,R,24,BEL,3,false,false,false,tackling,heading
+Rudy Kohon,FB,R,24,FRA,4,false,false,false,tackling,heading
+Liam De Smet,MF,R,22,BEL,4,true,false,false,marking,pace
+Nayel Mehssatou,MF,R,24,CHI,8,true,false,false,tackling,heading
+Rok Štorman,MF,R,24,SVN,4,true,false,false,playmaking,pace
+Brecht Dejaegere,MF,R,35,BEL,5,true,false,false,tackling,passing
+Jamie Roche,MF,R,25,SWE,4,false,false,false,marking,passing
+Boris Lambert,MF,R,26,BEL,5,false,false,false,playmaking,pace
+Ken Masui,MF,R,24,JPN,4,false,false,false,playmaking,passing
+Suf Podgoreanu,FW,R,24,ISR,4,true,false,false,dribbling,finishing
+Goduine Koyalipou,FW,R,26,CTA,8,true,false,false,finishing,passing
+Shandre Campbell,FW,R,21,RSA,4,false,false,false,finishing,heading
+Lenn De Smet,FW,R,22,BEL,7,false,false,false,pace,finishing
+Jellert Van Landschoot,FW,R,29,BEL,5,false,false,false,finishing,dribbling
+Thierry Ambrose,FW,R,29,GLP,4,false,false,false,finishing,passing
+Anthony Philips,FW,R,24,BEL,3,false,false,false,finishing,heading
+Sixtus Ogbuehi,FW,R,23,BEL,5,false,false,false,pace,finishing

@@ -1,6 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Abderrazak El Wadi,GK,R,26,MAR,7,true,false,false,positioning,rushing-out
-Mehdi Benabid,GK,R,28,MAR,8,false,false,false,penalty-saving,reflexes
+Mehdi Benabid,GK,R,28,MAR,5,false,false,false,rushing-out,reflexes
 Omar Aqzdaou,GK,R,26,MAR,6,false,false,false,positioning,rushing-out
 Rachid Ghanimi,GK,R,25,MAR,6,false,false,false,positioning,penalty-saving
 Hamza Jananallah,CB,R,26,MAR,5,true,false,false,marking,pace

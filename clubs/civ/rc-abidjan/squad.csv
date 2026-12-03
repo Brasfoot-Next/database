@@ -10,8 +10,14 @@ Baptistin Goha,FB,R,24,CIV,4,false,false,false,tackling,marking
 Ibrahima Dosso,FB,R,24,CIV,7,false,false,false,heading,stamina
 Mamadou Koné,FB,R,35,CIV,6,true,false,false,tackling,marking
 Fousseni Silué,MF,R,24,CIV,6,true,false,false,passing,finishing
-Sidick Aboubacar Camara,MF,R,24,CIV,8,true,false,false,tackling,passing
+Sidick Aboubacar Camara,MF,R,24,CIV,2,true,false,false,heading,stamina
 Hibrahime Oularé,MF,R,24,CIV,8,true,false,false,tackling,finishing
 Abdul Rahmane Konaté,MF,R,24,CIV,4,true,false,false,tackling,passing
 Seydou Traoré,FW,L,33,MLI,5,true,false,false,finishing,pace
 Roland Zan Bi,FW,R,24,CIV,5,true,false,false,finishing,heading
+,GK,R,28,CIV,6,false,false,false,positioning,rushing-out
+,MF,R,18,CIV,7,false,false,false,tackling,passing
+,MF,R,19,CIV,3,false,false,false,tackling,passing
+,MF,R,18,CIV,5,false,false,false,playmaking,pace
+,FW,R,19,CIV,5,false,false,false,finishing,heading
+,FW,L,29,CIV,7,false,false,false,finishing,dribbling

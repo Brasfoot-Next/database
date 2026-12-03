@@ -5,8 +5,8 @@ reputation = 2
 colors = ["#000000", "#F00010"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Sachs-Stadion"
+capacity = 14718
 
 [coach]
 name = "Toni Angleberger"

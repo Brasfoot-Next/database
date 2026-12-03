@@ -1,26 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Yao Haoyang,GK,R,20,CHN,4,false,false,false,positioning,reflexes
+Yao Haoyang,GK,R,20,CHN,6,false,false,false,reflexes,penalty-saving
 Yerjet Yerzat,GK,R,33,CHN,5,true,false,false,reflexes,positioning
-Wu Zitong,GK,R,19,CHN,5,false,false,false,positioning,rushing-out
-Zhang Yingkai,CB,R,22,CHN,4,true,false,false,tackling,finishing
-Yue Ruijie,CB,R,19,CHN,3,true,false,false,tackling,marking
-Jin Pengxiang,CB,R,36,CHN,5,false,false,false,stamina,heading
+Wu Zitong,GK,R,19,CHN,7,false,false,false,reflexes,rushing-out
+Zhang Yingkai,CB,R,22,CHN,7,true,false,false,tackling,heading
+Yue Ruijie,CB,R,19,CHN,7,true,false,false,tackling,pace
+Jin Pengxiang,CB,R,36,CHN,6,false,false,false,stamina,heading
 Liu Mingshi,CB,R,26,CHN,7,false,false,false,tackling,stamina
-He Xiaoqiang,CB,R,24,CHN,8,false,false,false,tackling,stamina
+He Xiaoqiang,CB,R,24,CHN,3,false,false,false,tackling,pace
 Lucão,FB,L,30,BRA,6,true,false,false,heading,tackling
-Michael Ngadeu-Ngadjui,FB,R,36,CMR,3,false,false,false,heading,stamina
-Wei Suowei,FB,R,21,CHN,6,false,false,false,pace,stamina
-Ruan Qilong,FB,R,25,CHN,9,true,false,false,marking,pace
-Li Zhenquan,MF,R,23,CHN,7,true,false,false,tackling,finishing
+Michael Ngadeu-Ngadjui,FB,R,36,CMR,3,false,false,false,heading,marking
+Wei Suowei,FB,R,21,CHN,5,false,false,false,pace,stamina
+Ruan Qilong,FB,R,25,CHN,6,true,false,false,dribbling,pace
+Li Zhenquan,MF,R,23,CHN,6,true,false,false,finishing,passing
 Ibrahim Amadou,MF,R,33,FRA,5,true,false,false,stamina,marking
-Chen Chunxin,MF,R,29,CHN,7,true,false,false,pace,stamina
+Chen Chunxin,MF,R,29,CHN,5,true,false,false,pace,stamina
 Zhang Zhixiong,MF,R,26,CHN,8,true,false,false,finishing,passing
 Ng Yu Hei,MF,R,20,HKG,9,false,false,false,finishing,passing
 Liu Jiale,MF,R,18,CHN,6,false,false,false,marking,stamina
 Wu Yongqiang,MF,R,26,CHN,8,false,false,false,playmaking,finishing
 Bai Yutao,MF,R,26,CHN,9,false,false,false,playmaking,passing
-Xiang Yuwang,FW,R,23,CHN,4,true,false,false,finishing,heading
+Xiang Yuwang,FW,R,23,CHN,6,true,false,false,finishing,dribbling
 Alexandru Cîmpanu,FW,L,26,ROU,5,false,false,false,pace,dribbling
 Landry Dimata,FW,R,29,BEL,7,true,false,false,pace,crossing
 Liang Weipeng,FW,R,26,CHN,4,false,false,false,finishing,heading
-Du Yuezheng,FW,R,21,CHN,5,false,false,false,pace,finishing
+Du Yuezheng,FW,R,21,CHN,4,false,false,false,heading,finishing

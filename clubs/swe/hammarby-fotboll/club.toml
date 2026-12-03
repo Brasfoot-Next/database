@@ -5,8 +5,8 @@ reputation = 2
 colors = ["#F0C000", "#007040"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "3Arena, Stockholm"
+capacity = 30000
 
 [coach]
 name = "Henrik Rydström"

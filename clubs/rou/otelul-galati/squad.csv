@@ -6,7 +6,7 @@ Giannis Christopoulos⁠,CB,R,26,GRE,5,false,false,false,tackling,marking
 Né Lopes,CB,R,26,POR,6,true,false,false,marking,tackling
 Habib Sylla⁠,CB,R,27,CIV,5,false,false,false,tackling,heading
 Paul Iacob,CB,L,30,ROU,4,true,false,false,tackling,marking
-Dan Neicu,CB,R,24,ROU,8,false,false,false,marking,pace
+Dan Neicu,CB,R,24,ROU,2,false,false,false,pace,stamina
 Robert Olteanu,CB,R,25,ROU,4,false,false,false,tackling,heading
 Miguel Silva,FB,L,31,POR,1,true,false,false,stamina,pace
 Kazu,FB,L,26,BRA,1,false,false,false,pace,passing
@@ -23,7 +23,7 @@ João Paulino,FW,R,28,CPV,6,false,false,false,heading,pace
 Patrick,FW,L,33,CPV,6,true,false,false,heading,finishing
 Andrezinho,FW,R,30,POR,5,true,false,false,pace,dribbling
 Zé Turbo⁠,FW,R,30,GNB,6,false,false,false,finishing,heading
-Cristian Neicu,FW,R,22,ROU,5,false,false,false,finishing,heading
+Cristian Neicu,FW,R,22,ROU,5,false,false,false,pace,finishing
 Radu Postelnicu,FW,R,20,ROU,6,false,false,false,pace,dribbling
 Denis Bordun,FW,R,21,ROU,6,false,false,false,pace,dribbling
 Viorel Bălănică,FW,R,25,ROU,6,false,false,false,dribbling,finishing

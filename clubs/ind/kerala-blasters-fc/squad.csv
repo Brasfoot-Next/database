@@ -1,6 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Amrinder Singh,GK,R,33,IND,5,true,false,false,positioning,penalty-saving
-Arsh Anwer Shaikh,GK,R,24,IND,5,false,false,false,rushing-out,penalty-saving
+Arsh Anwer Shaikh,GK,R,24,IND,6,false,false,false,positioning,penalty-saving
 Alsabith ST,GK,R,26,IND,8,false,false,false,positioning,rushing-out
 Hormipam Ruivah,CB,R,25,IND,7,true,false,false,stamina,marking
 Sumit Sharma,CB,R,19,IND,4,false,false,false,tackling,pace

@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Nikola Ivezić,GK,R,24,MNE,3,true,false,false,positioning,penalty-saving
+Matthias Pieklak,GK,R,24,BEL,4,false,false,false,positioning,reflexes
+Rik Vercauteren,GK,R,24,BEL,4,false,false,false,positioning,penalty-saving
+Timothy Eyoma,CB,R,26,ENG,4,true,false,false,tackling,stamina
+Shawn Adewoye,CB,R,26,BEL,7,true,false,false,tackling,stamina
+Dries Wouters,CB,R,29,BEL,9,false,false,false,tackling,heading
+Jhon Banguera,CB,R,22,COL,4,false,false,false,tackling,finishing
+Jesper Tolinsson,CB,R,23,SWE,5,false,false,false,tackling,marking
+Emile Vandecraen,CB,R,24,BEL,9,false,false,false,tackling,heading
+Josias Lama,FB,R,24,BEL,9,true,false,false,tackling,marking
+Henry Oware,FB,R,24,GHA,3,true,false,false,tackling,pace
+Tristan Gooijer,FB,R,22,NED,3,false,false,false,tackling,heading
+Sam de Grand,FB,R,22,NED,6,false,false,false,tackling,heading
+Joey Pelupessy,MF,R,33,IDN,8,true,false,false,passing,pace
+Nicolas Rommens,MF,R,32,BEL,3,true,false,false,marking,pace
+Lucas Schoofs,MF,R,29,BEL,3,true,false,false,tackling,finishing
+Đorđe Gordić,MF,R,22,BEL,7,true,false,false,finishing,passing
+Isaiah Dada-Mascoll,MF,R,24,ENG,6,false,false,false,tackling,finishing
+Jason van Duiven,FW,R,21,NED,8,true,false,false,pace,dribbling
+Juho Talvitie,FW,R,21,FIN,8,true,false,false,finishing,stamina
+Don-Angelo Konadu,FW,R,20,NED,9,false,false,false,pace,dribbling
+Tom Reyners,FW,R,26,BEL,8,false,false,false,finishing,stamina
+Stredair Appuah,FW,R,22,FRA,6,false,false,false,dribbling,finishing
+Elijah Odede,FW,R,19,BEL,3,false,false,false,dribbling,passing
+Ralf Seuntjens,FW,R,37,NED,7,false,false,false,dribbling,passing
+Niek Corthouts,FW,R,24,BEL,7,false,false,false,dribbling,passing
+Lars Beirinckx,FW,R,24,BEL,6,false,false,false,finishing,pace
+Alexander Reumers,FW,R,24,BEL,5,false,false,false,heading,pace

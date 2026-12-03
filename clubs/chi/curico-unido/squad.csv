@@ -1,23 +1,37 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-,GK,R,18,CHI,6,true,false,false,rushing-out,penalty-saving
-,GK,R,32,CHI,6,false,false,false,positioning,reflexes
-,GK,L,23,CHI,5,false,false,false,penalty-saving,reflexes
-,CB,R,24,CHI,8,true,false,false,marking,pace
-,CB,R,23,CHI,7,true,false,false,tackling,pace
-,CB,L,19,CHI,6,false,false,false,tackling,pace
-,CB,R,33,CHI,3,false,false,false,tackling,marking
-,FB,L,25,CHI,4,true,false,false,crossing,passing
-,FB,R,32,CHI,6,true,false,false,marking,pace
-,FB,L,19,CHI,7,false,false,false,crossing,marking
-,FB,R,27,CHI,7,false,false,false,crossing,marking
-,MF,R,31,CHI,4,true,false,false,passing,finishing
-,MF,R,32,CHI,6,true,false,false,marking,pace
-,MF,R,25,CHI,5,true,false,false,playmaking,passing
-,MF,R,25,CHI,7,true,false,false,passing,pace
-,MF,R,18,CHI,4,false,false,false,tackling,finishing
-,MF,L,30,CHI,3,false,false,false,tackling,marking
-,MF,R,30,CHI,5,false,false,false,tackling,passing
-,FW,L,24,CHI,7,true,false,false,pace,dribbling
-,FW,L,22,CHI,5,true,false,false,heading,pace
-,FW,R,27,CHI,8,false,false,false,dribbling,passing
-,FW,L,20,CHI,8,false,false,false,dribbling,passing
+Thomas Vergara,GK,R,24,CHI,6,true,false,false,rushing-out,penalty-saving
+Juan Ruz,GK,R,24,CHI,6,false,false,false,positioning,penalty-saving
+Damián Tello,GK,R,31,ARG,4,false,false,false,positioning,reflexes
+Diego Muñoz,CB,R,24,CHI,8,true,false,false,tackling,marking
+Gabriel Sarria,CB,R,24,CHI,5,true,false,false,heading,stamina
+Rodrigo Colombo,CB,R,34,ARG,6,false,false,false,tackling,marking
+Henry Sanhueza,CB,R,30,CHI,9,false,false,false,heading,stamina
+Lucas López,CB,R,24,CHI,9,false,false,false,tackling,marking
+Williams Sáez,CB,R,24,CHI,5,false,false,false,tackling,marking
+Cristopher Medina,FB,L,25,CHI,6,true,false,false,marking,passing
+Ronald Guzmán,FB,R,26,CHI,9,true,false,false,tackling,stamina
+Francisco Oliver,FB,R,31,ARG,6,false,false,false,tackling,marking
+Felipe Gutiérrez,FB,R,24,CHI,4,false,false,false,tackling,heading
+Bruno Veglio,MF,R,28,URU,8,true,false,false,tackling,pace
+Dilan Acevedo,MF,R,24,CHI,4,true,false,false,tackling,passing
+Joaquín Romo,MF,R,27,CHI,7,true,false,false,playmaking,dribbling
+Javier Retamales,MF,R,24,CHI,8,true,false,false,finishing,passing
+Ronald de la Fuente,MF,R,35,CHI,6,false,false,false,tackling,passing
+Enzo Ormeño,MF,R,24,CHI,7,false,false,false,marking,pace
+Jorge Caroca,MF,R,24,CHI,5,false,false,false,finishing,playmaking
+Hans Ibarra,MF,R,24,CHI,9,false,false,false,playmaking,passing
+Juan Pablo Gómez,MF,R,35,ARG,7,false,false,false,dribbling,passing
+Dylan Millañir,MF,R,24,CHI,4,false,false,false,marking,pace
+"Braulio Guisolfo <!--UNDER CONTRACT, INJURED-->",MF,R,24,URU,5,false,false,false,playmaking,finishing
+Nicolas Fernandez,FW,R,31,ARG,2,true,false,false,pace,stamina
+Leandro Benegas,FW,R,38,CHI,7,false,false,false,finishing,heading
+Ian Aliaga,FW,R,24,CHI,3,true,false,false,heading,pace
+Cristian Bustamante,FW,R,24,CHI,4,false,false,false,heading,pace
+Benjamín Inostroza,FW,R,29,CHI,3,false,false,false,heading,pace
+Francis Pérez,FW,R,24,CHI,6,false,false,false,finishing,pace
+Antonio Ramírez,FW,R,28,CHI,4,false,false,false,finishing,stamina
+Mauro Lopes,FW,R,24,CHI,4,false,false,false,pace,finishing
+Joaquín Alfaro,FW,R,24,CHI,4,false,false,false,pace,finishing
+Diego Avendaño,FW,R,24,CHI,5,false,false,false,dribbling,passing
+Vicente Saldivia,FW,R,24,CHI,8,false,false,false,finishing,dribbling
+Ryann Eduardo,FW,R,24,BRA,4,false,false,false,finishing,heading

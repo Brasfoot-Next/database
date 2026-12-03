@@ -5,8 +5,8 @@ reputation = 2
 colors = ["#F0F0F0", "#702020"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Mapei Stadium – Città del Tricolore"
+capacity = 21584
 
 [coach]
 name = "Mathis Gondo"

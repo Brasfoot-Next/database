@@ -12,7 +12,7 @@ Giorgi Gocholeishvili,FB,L,25,GEO,6,true,false,false,pace,stamina
 Cristian Gutiérrez,FB,L,26,ESP,7,false,false,false,pace,crossing
 Beñat de Jesús,FB,R,24,ESP,4,true,false,false,marking,pace
 Marc Olivier Doue,MF,R,26,FRA,7,true,false,false,playmaking,tackling
-José Antonio de la Rosa,MF,R,22,ESP,5,true,false,false,tackling,pace
+José Antonio de la Rosa,MF,R,22,ESP,7,true,false,false,pace,dribbling
 Antonio Cordero,MF,R,20,ESP,8,false,false,false,passing,finishing
 Aimen Moueffek,MF,L,25,MAR,7,true,false,false,dribbling,playmaking
 Jandro Orellana,MF,R,26,ESP,5,true,false,false,passing,tackling
@@ -20,9 +20,9 @@ Damián Rodríguez,MF,L,23,ESP,5,false,false,false,passing,playmaking
 Ibon Sánchez,MF,R,22,ESP,4,false,false,false,playmaking,pace
 Dilan Zárate,MF,R,19,ESP,5,false,false,false,tackling,finishing
 Iuri Tabatadze,FW,L,27,GEO,6,true,false,false,pace,dribbling
-Efe Aghama,FW,R,22,NGA,7,true,false,false,dribbling,finishing
-Álvaro García Pascual,FW,R,24,ESP,6,false,false,false,finishing,heading
-Javi Ontiveros,FW,R,29,ESP,7,false,false,false,pace,finishing
+Efe Aghama,FW,R,22,NGA,1,true,false,false,pace,dribbling
+Álvaro García Pascual,FW,R,24,ESP,6,false,false,false,heading,finishing
+Javi Ontiveros,FW,R,29,ESP,5,false,false,false,crossing,dribbling
 Urko Izeta,FW,R,27,ESP,9,false,false,false,finishing,heading
 Borja Vázquez,FW,R,21,ESP,4,false,false,false,dribbling,finishing
 Vladys Kopotun,FW,R,26,UKR,7,false,false,false,finishing,passing

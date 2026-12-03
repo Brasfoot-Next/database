@@ -1,22 +1,22 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Manuel Roffo,GK,R,26,ARG,5,true,false,false,reflexes,penalty-saving
 Gatito Fernández,GK,R,38,PAR,4,false,false,false,penalty-saving,reflexes
-Ángel Martínez,GK,R,24,PAR,6,false,false,false,positioning,reflexes
-Alexis Cañete,CB,R,23,PAR,6,true,false,false,heading,passing
+Ángel Martínez,GK,R,25,PAR,6,false,false,false,positioning,reflexes
+Alexis Cañete,CB,R,24,PAR,6,true,false,false,heading,passing
 Lucas Merolla,CB,R,31,ARG,6,true,false,false,marking,tackling
 Lucas Quintana,CB,R,21,PAR,7,false,false,false,pace,heading
 Gustavo Velázquez,CB,R,35,PAR,7,false,false,false,heading,pace
 Guillermo Benítez,FB,L,33,ARG,5,false,false,false,pace,tackling
 Blas Riveros,FB,L,28,PAR,7,true,false,false,pace,stamina
-Fabricio Domínguez,FB,R,28,URU,6,false,false,false,stamina,pace
+Fabricio Domínguez,FB,R,28,URU,6,true,false,false,stamina,pace
 Iván Ramírez,FB,R,32,PAR,5,false,false,false,stamina,crossing
-Marcelo Chaparro,FB,R,20,PAR,2,false,false,false,tackling,marking
+Marcelo Chaparro,FB,R,21,PAR,2,false,false,false,tackling,marking
 Jorge Morel,MF,R,28,PAR,6,true,false,false,stamina,tackling
 Ariel Gamarra,MF,R,23,PAR,7,true,false,false,marking,pace
 Agustín Almendra,MF,L,26,ARG,5,true,false,false,playmaking,passing
-Robert Piris Da Motta,MF,R,32,PAR,9,false,false,false,finishing,passing
-Carlos Franco,MF,R,19,PAR,8,false,false,false,playmaking,finishing
-Amín Cristaldo,MF,R,20,PAR,6,false,false,false,passing,finishing
+Robert Piris Da Motta,MF,R,32,PAR,7,false,false,false,stamina,tackling
+Carlos Franco,MF,R,20,PAR,8,false,false,false,playmaking,finishing
+Amín Cristaldo,MF,R,21,PAR,6,false,false,false,passing,finishing
 Mateo Klimowicz,MF,R,26,GER,7,true,false,false,finishing,passing
 Derlis Rodríguez,FW,L,29,PAR,6,true,false,false,stamina,pace
 Cecilio Domínguez,FW,R,32,PAR,6,false,false,false,pace,dribbling

@@ -5,8 +5,8 @@ reputation = 3
 colors = ["#000000", "#F0E000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Aspmyra Stadion"
+capacity = 8270
 
 [coach]
 name = "Kjetil Knutsen"

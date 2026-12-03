@@ -2,17 +2,17 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Iker Álvarez,GK,R,25,AND,1,true,false,false,positioning,reflexes
 Guilherme Fernandes,GK,R,25,POR,8,false,false,false,rushing-out,reflexes
 Álex Martín,CB,R,28,ESP,5,true,false,false,heading,marking
-Franck Fomeyem,CB,R,27,CMR,4,true,false,false,tackling,stamina
+Franck Fomeyem,CB,R,27,CMR,4,true,false,false,pace,tackling
 Rubén Alves,CB,L,32,ESP,6,false,false,false,tackling,marking
 Nélson Monte,CB,R,31,POR,10,false,false,false,stamina,tackling
-Carlos Albarrán,CB,R,32,ESP,4,false,false,false,tackling,marking
+Carlos Albarrán,CB,R,32,ESP,5,false,false,false,stamina,pace
 Jacobo Martí,CB,R,22,ESP,3,false,false,false,tackling,heading
 Dani Budesca,CB,R,20,ESP,7,false,false,false,marking,pace
 Dani Tasende,FB,L,26,ESP,7,true,false,false,pace,playmaking
 Juan Gutiérrez,FB,R,26,ESP,3,true,false,false,stamina,pace
 Egoitz Muñoz,FB,R,22,ESP,9,false,false,false,crossing,pace
 Damián Cáceres,MF,R,23,ESP,7,true,false,false,tackling,heading
-Théo Zidane,MF,R,24,FRA,4,true,false,false,tackling,passing
+Théo Zidane,MF,R,24,FRA,5,true,false,false,playmaking,dribbling
 Isma Ruiz,MF,R,25,ESP,6,true,false,false,passing,stamina
 Adnane Ghailan,MF,R,26,MAR,8,true,false,false,tackling,passing
 Youssouf Diarra,MF,R,28,MLI,3,false,false,false,stamina,pace
@@ -24,5 +24,5 @@ Víctor Sánchez,FW,R,24,ESP,5,false,false,false,finishing,passing
 Adilson,FW,L,29,POR,6,false,false,false,pace,dribbling
 Enol Rodríguez,FW,R,25,ESP,4,false,false,false,heading,finishing
 Ibai Sanz,FW,R,23,ESP,5,false,false,false,finishing,passing
-Cristian Carracedo,FW,R,31,ESP,6,false,false,false,finishing,heading
+Cristian Carracedo,FW,R,31,ESP,7,false,false,false,stamina,pace
 Salim El Jebari,FW,L,22,MAR,4,false,false,false,pace,dribbling

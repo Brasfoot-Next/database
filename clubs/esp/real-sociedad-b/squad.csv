@@ -1,5 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Aitor Fraga,GK,R,23,ESP,7,true,false,false,penalty-saving,reflexes
+Aitor Fraga,GK,R,23,ESP,5,true,false,false,positioning,reflexes
 Theo Folgado,GK,R,24,FRA,6,false,false,false,positioning,penalty-saving
 Lander Olasagasti,GK,R,24,ESP,8,false,false,false,positioning,reflexes
 Luken Beitia,CB,L,22,ESP,6,true,false,false,marking,tackling
@@ -10,17 +10,17 @@ Iker Ropero,CB,R,24,ESP,5,false,false,false,marking,pace
 Jon Balda,FB,L,24,ESP,6,true,false,false,pace,crossing
 Unax Agote,FB,L,23,ESP,5,false,false,false,dribbling,tackling
 Jon Garro,FB,R,21,ESP,3,true,false,false,pace,passing
-Iñaki Rupérez,FB,R,23,ESP,9,false,false,false,marking,crossing
+Iñaki Rupérez,FB,R,23,ESP,7,false,false,false,crossing,pace
 Alex Lebarbier,MF,R,22,FRA,5,true,false,false,stamina,passing
 Ibai Aguirre,MF,R,19,ESP,4,true,false,false,tackling,finishing
 Joan Oleaga,MF,R,20,ESP,6,false,false,false,playmaking,passing
 Tomy Carbonell,MF,R,21,ESP,6,true,false,false,stamina,passing
 Gorka Gorosabel,MF,R,20,ESP,1,false,false,false,dribbling,passing
-Lander Astiazaran,MF,R,20,ESP,7,false,false,false,finishing,passing
+Lander Astiazaran,MF,R,20,ESP,6,false,false,false,playmaking,dribbling
 Jon Eceizabarrena,MF,R,21,ESP,7,true,false,false,passing,tackling
 Dani Díaz,FW,R,20,ESP,7,false,false,false,pace,dribbling
-Ekain Orobengoa,FW,R,22,ESP,6,true,false,false,heading,pace
-Arkaitz Mariezkurrena,FW,R,21,ESP,5,false,false,false,finishing,stamina
+Ekain Orobengoa,FW,R,22,ESP,3,true,false,false,heading,pace
+Arkaitz Mariezkurrena,FW,R,21,ESP,5,false,false,false,pace,dribbling
 Alex Marchal,FW,L,19,ESP,2,true,false,false,pace,dribbling
 Gorka Carrera,FW,R,21,ESP,7,false,false,false,finishing,pace
 Javier Soroeta,FW,R,21,ESP,7,false,false,false,dribbling,passing

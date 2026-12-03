@@ -1,26 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Lucas Machado,GK,R,28,URU,9,true,false,false,positioning,reflexes
 Kevin Dawson,GK,R,34,URU,5,false,false,false,reflexes,positioning
-Bruno Simone,GK,L,23,URU,6,false,false,false,penalty-saving,reflexes
-Daniel Martínez,CB,R,20,URU,7,false,false,false,marking,stamina
+Bruno Simone,GK,L,24,URU,6,false,false,false,penalty-saving,reflexes
+Daniel Martínez,CB,R,21,URU,7,false,false,false,marking,stamina
 Guillermo de los Santos,CB,R,34,URU,6,true,false,false,tackling,heading
-Geanfranco Rodríguez,CB,R,20,URU,5,true,false,false,tackling,heading
-Francisco Sorondo,CB,R,18,URU,4,false,false,false,heading,stamina
-Axel Frugone,FB,L,22,URU,4,true,false,false,tackling,pace
+Geanfranco Rodríguez,CB,R,21,URU,5,true,false,false,tackling,heading
+Francisco Sorondo,CB,R,19,URU,4,false,false,false,heading,stamina
+Axel Frugone,FB,L,23,URU,4,true,false,false,tackling,pace
 Valentín Rodríguez,FB,R,25,URU,5,true,false,false,tackling,pace
-Mateo Caballero,FB,R,19,URU,7,false,false,false,tackling,marking
+Mateo Caballero,FB,R,20,URU,7,false,false,false,tackling,marking
 Marco Saravia,FB,R,27,PER,7,false,false,false,heading,stamina
-Germán Barrios,MF,R,23,URU,6,true,false,false,passing,tackling
-Nicolás Wunsch,MF,R,24,URU,8,true,false,false,pace,dribbling
+Germán Barrios,MF,R,24,URU,6,true,false,false,passing,tackling
+Mauricio Amaro,MF,L,24,URU,5,true,false,false,playmaking,finishing
+Nicolás Wunsch,MF,R,25,URU,8,true,false,false,pace,dribbling
 Xavier Biscayzacú,MF,R,21,MEX,8,true,false,false,playmaking,passing
-Lucas de los Santos,MF,R,24,URU,9,false,false,false,marking,stamina
-Juan Manuel Jorge,MF,R,23,URU,5,false,false,false,passing,tackling
-Erico Cuello,MF,R,22,URU,6,false,false,false,pace,dribbling
-Santino Bruschi,MF,R,21,URU,5,false,false,false,playmaking,finishing
+Lucas de los Santos,MF,R,25,URU,4,false,false,false,tackling,marking
+Juan Manuel Jorge,MF,R,24,URU,5,false,false,false,passing,tackling
+Erico Cuello,MF,R,23,URU,6,false,false,false,pace,dribbling
+Santino Bruschi,MF,R,22,URU,5,false,false,false,playmaking,finishing
 Brian Lozano,FW,R,32,URU,6,true,false,false,finishing,heading
 Lucas Agazzi,FW,R,21,URU,5,false,false,false,playmaking,finishing
-Alan Torterolo,FW,L,19,URU,6,false,false,false,finishing,heading
+Alan Torterolo,FW,L,20,URU,6,false,false,false,finishing,heading
 Brian Montenegro,FW,R,33,PAR,7,false,false,false,heading,pace
-Lautaro Navarro,FW,R,19,URU,4,false,false,false,heading,finishing
+Lautaro Navarro,FW,R,20,URU,4,false,false,false,heading,finishing
 Facundo Castro,FW,R,31,URU,7,false,false,false,stamina,pace
 Juan Pablo Goicochea,FW,R,21,PER,5,true,false,false,stamina,finishing

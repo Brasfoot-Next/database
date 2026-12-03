@@ -5,9 +5,9 @@ Fabrício,GK,R,27,BRA,5,false,false,false,positioning,penalty-saving
 Gustavo Reis,GK,R,22,BRA,7,false,false,false,reflexes,penalty-saving
 Guzmán Rodríguez,CB,L,26,URU,5,true,false,false,tackling,marking
 Eduardo Santos,CB,R,29,BRA,6,false,false,false,tackling,pace
-Alix Vinicius,CB,R,27,BRA,8,false,false,false,tackling,pace
+Alix Vinicius,CB,R,27,BRA,7,false,false,false,marking,passing
 Gustavo Marques,CB,R,25,BRA,10,true,false,false,heading,marking
-Andrés Hurtado,CB,R,25,ECU,4,false,false,false,tackling,heading
+Andrés Hurtado,CB,R,25,ECU,1,false,false,false,marking,crossing
 Vanderlan,FB,L,24,BRA,6,false,false,false,crossing,pace
 Juninho Capixaba,FB,L,29,BRA,10,true,false,false,crossing,pace
 Agustín Sant'Anna,FB,R,29,URU,7,true,false,false,stamina,pace
@@ -28,6 +28,6 @@ Bruno Gonçalves,FW,R,23,BRA,3,false,false,false,dribbling,passing
 Lucas Barbosa,FW,R,25,BRA,7,true,false,false,pace,crossing
 Davi Gomes,FW,R,21,BRA,5,false,false,false,finishing,heading
 Henry Mosquera,FW,R,25,COL,9,false,false,false,finishing,dribbling
-José María Herrera,FW,R,23,ARG,4,false,false,false,pace,finishing
+José María Herrera,FW,R,23,ARG,8,false,false,false,dribbling,pace
 Wallace Yan,FW,R,21,BRA,8,false,false,false,finishing,pace
 Marcelinho Braz,FW,R,22,BRA,6,false,false,false,dribbling,passing

@@ -11,7 +11,7 @@ Kim Hyun-deok,CB,R,26,KOR,3,false,false,false,tackling,stamina
 Kim Dae-hyun,CB,R,26,KOR,7,false,false,false,marking,pace
 Hong Wook-hyun,CB,R,26,KOR,3,false,false,false,tackling,pace
 Park Jae-hyeon,FB,L,26,KOR,6,true,false,false,tackling,marking
-Lee Seul-chan,FB,R,33,KOR,7,true,false,false,marking,passing
+Lee Seul-chan,FB,R,33,KOR,7,true,false,false,dribbling,pace
 Kim Dong-guk,FB,R,26,KOR,9,false,false,false,tackling,marking
 Yoon Byeong-kwon,FB,R,26,KOR,6,false,false,false,tackling,stamina
 Moon Seung-min,MF,R,26,KOR,6,true,false,false,tackling,marking
@@ -29,7 +29,7 @@ Miguel Baggio,MF,R,30,BRA,4,true,false,false,playmaking,dribbling
 Lee Seung-jae,FW,R,26,KOR,6,true,false,false,pace,finishing
 Beka Mikeltadze,FW,R,29,GEO,3,true,false,false,heading,finishing
 Lee Kang-wook,FW,R,26,KOR,9,false,false,false,finishing,passing
-Seol Hyeon-jin,FW,R,26,KOR,4,false,false,false,finishing,heading
+Seol Hyeon-jin,FW,R,26,KOR,5,false,false,false,dribbling,finishing
 Woo Je-wook,FW,R,26,KOR,4,false,false,false,pace,finishing
 Rúben Macedo,FW,R,30,POR,5,false,false,false,heading,pace
 Maissa Fall,FW,L,31,SEN,7,false,false,false,crossing,pace

@@ -5,8 +5,8 @@ reputation = 2
 colors = ["#002050", "#D0D0D0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Thermoplan Arena, Lucerne"
+capacity = 17000
 
 [coach]
 name = "Jörg Portmann"

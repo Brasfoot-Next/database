@@ -5,8 +5,8 @@ reputation = 2
 colors = ["#701010", "#D0B060"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Viking Stadion, Stavanger"
+capacity = 15900
 
 [coach]
 name = "Bjarte Lunde Aarsheim"

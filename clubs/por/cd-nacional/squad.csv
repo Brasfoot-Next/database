@@ -3,7 +3,7 @@ Renato Marin,GK,L,20,ITA,6,true,false,false,penalty-saving,rushing-out
 João Gonçalves,GK,R,26,POR,6,false,false,false,positioning,reflexes
 Kevyn,GK,R,25,BRA,7,false,false,false,rushing-out,penalty-saving
 Daniel de la Cruz,CB,R,22,ECU,4,true,false,false,tackling,stamina
-Ulisses,CB,R,27,BRA,7,true,false,false,tackling,heading
+Ulisses,CB,R,27,BRA,5,true,false,false,stamina,tackling
 Ivanildo Fernandes,CB,L,30,CPV,6,false,false,false,stamina,heading
 Francisco Gonçalves,CB,R,22,POR,9,false,false,false,stamina,tackling
 José Gomes,FB,L,30,POR,9,true,false,false,stamina,pace
@@ -18,11 +18,11 @@ William Kokolo,MF,R,26,FRA,3,false,false,false,tackling,passing
 Filipe Soares,MF,R,27,POR,6,true,false,false,stamina,passing
 Mateus Iseppe,MF,R,20,BRA,3,false,false,false,passing,pace
 Joel Silva,MF,R,23,POR,8,false,false,false,stamina,pace
-Igor Liziero,MF,R,28,BRA,5,false,false,false,playmaking,passing
+Igor Liziero,MF,R,28,BRA,7,false,false,false,passing,dribbling
 Martim Watts,MF,R,21,POR,6,false,false,false,pace,dribbling
 Danel Dongmo,MF,R,25,CMR,6,false,false,false,pace,passing
 Deivison,MF,R,22,BRA,7,false,false,false,pace,tackling
-Josué,MF,R,21,BRA,5,false,false,false,passing,pace
+Josué,MF,R,21,BRA,8,false,false,false,tackling,passing
 Allen Obando,FW,R,20,ECU,6,false,false,false,heading,stamina
 Daniel Júnior,FW,L,24,BRA,5,true,false,false,dribbling,passing
 Stavros Gavriil,FW,R,24,CYP,3,true,false,false,finishing,heading

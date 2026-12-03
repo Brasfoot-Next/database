@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#E02030", "#000030"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Parque Palermo"
+capacity = 6500
 
 [coach]
-name = "Luciano Camarda"
-country = "BRA"
+name = "Pablo de Ambrosio"
+country = "URU"

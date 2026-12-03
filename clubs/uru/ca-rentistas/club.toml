@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#F00000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estadio Complejo Rentistas"
+capacity = 6500
 
 [coach]
-name = "Pablo Roldán"
-country = "BRA"
+name = "Rodolfo Neme"
+country = "URU"

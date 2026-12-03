@@ -1,12 +1,12 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Park Han-geun,GK,R,26,KOR,4,true,false,false,positioning,penalty-saving
 Shin Song-hoon,GK,R,26,KOR,4,false,false,false,positioning,penalty-saving
-Kim Jin-young,GK,R,34,KOR,5,false,false,false,reflexes,positioning
-Seo Ju-hwan,GK,R,26,KOR,5,false,false,false,positioning,reflexes
+Kim Jin-young,GK,R,34,KOR,6,false,false,false,positioning,reflexes
+Seo Ju-hwan,GK,R,26,KOR,7,false,false,false,rushing-out,reflexes
 Lee Ho-in,CB,R,26,KOR,6,true,false,false,tackling,pace
 Hwang Ki-wook,CB,R,30,KOR,3,true,false,false,playmaking,passing
-Byun Jun-young,CB,R,26,KOR,6,false,false,false,tackling,heading
-Choi Hee-won,CB,R,26,KOR,5,false,false,false,tackling,marking
+Byun Jun-young,CB,R,26,KOR,6,false,false,false,heading,marking
+Choi Hee-won,CB,R,26,KOR,5,false,false,false,marking,passing
 Kim Young-nam,CB,R,26,KOR,4,false,false,false,tackling,pace
 Park Seong-woo,CB,R,26,KOR,9,false,false,false,tackling,marking
 Yang Seung-wook,CB,R,26,KOR,9,false,false,false,tackling,marking
@@ -18,15 +18,15 @@ Choi Hyun-woung,CB,R,26,KOR,6,false,false,false,tackling,marking
 Jang Jun-young,CB,R,33,KOR,5,false,false,false,tackling,pace
 Shin Il-yeon,CB,R,26,KOR,4,false,false,false,tackling,stamina
 Kim Min Ho,FB,L,26,KOR,7,true,false,false,stamina,pace
-Jeong Woo Jae,FB,L,34,KOR,7,false,false,false,stamina,dribbling
-Park Se-jin,FB,R,31,KOR,9,true,false,false,crossing,passing
-Choi Chi-won,MF,R,33,KOR,5,true,false,false,dribbling,passing
-Son Jun-ho,MF,R,34,KOR,9,true,false,false,tackling,passing
-Park Se-jik,MF,R,37,KOR,4,false,false,false,passing,finishing
+Jeong Woo Jae,FB,L,34,KOR,3,false,false,false,stamina,dribbling
+Park Se-jin,FB,R,31,KOR,6,true,false,false,tackling,pace
+Choi Chi-won,MF,R,33,KOR,3,true,false,false,pace,dribbling
+Son Jun-ho,MF,R,34,KOR,7,true,false,false,passing,tackling
+Park Se-jik,MF,R,37,KOR,7,false,false,false,playmaking,dribbling
 Kim Hye-seong,MF,R,26,KOR,7,true,false,false,finishing,playmaking
 Jeong Se-jun,MF,R,26,KOR,6,true,false,false,tackling,marking
-Han Kyo-won,FW,R,36,KOR,6,true,false,false,finishing,heading
-Kim Jong-min,FW,R,34,KOR,6,false,false,false,finishing,passing
+Han Kyo-won,FW,R,36,KOR,5,true,false,false,pace,crossing
+Kim Jong-min,FW,R,34,KOR,5,false,false,false,dribbling,finishing
 Denisson Silva,FW,L,29,BRA,6,true,false,false,dribbling,passing
 Park Ju-young,FW,R,26,KOR,8,false,false,false,finishing,dribbling
 Yun Je-hee,FW,R,26,KOR,6,false,false,false,pace,dribbling

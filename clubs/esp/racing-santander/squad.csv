@@ -1,7 +1,7 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Simon Eriksson,GK,R,21,SWE,6,true,false,false,rushing-out,reflexes
 Julen Agirrezabala,GK,R,26,ESP,5,false,false,false,positioning,reflexes
-Álvaro Mantilla,CB,R,26,ESP,3,false,false,false,tackling,finishing
+Álvaro Mantilla,CB,R,26,ESP,5,false,false,false,stamina,heading
 Aarón Martín,CB,R,29,ESP,3,false,false,false,stamina,pace
 Manu Hernando,CB,L,28,ESP,10,true,false,false,stamina,marking
 Pablo Ramón,CB,R,25,ESP,6,true,false,false,tackling,marking
@@ -17,9 +17,9 @@ Matteo Prati,MF,R,23,ITA,8,false,false,false,passing,playmaking
 Sergio Canales,MF,R,35,ESP,6,false,false,false,tackling,passing
 Iván Martín,MF,L,27,ESP,5,false,false,false,crossing,dribbling
 Giorgi Guliashvili,FW,R,25,GEO,7,true,false,false,playmaking,finishing
-Juan Carlos Arana,FW,R,26,ESP,6,false,false,false,dribbling,finishing
+Juan Carlos Arana,FW,R,26,ESP,6,false,false,false,finishing,pace
 Andrés Martín,FW,L,27,ESP,3,true,false,false,pace,playmaking
-Asier Villalibre,FW,R,29,ESP,7,false,false,false,pace,dribbling
+Asier Villalibre,FW,R,29,ESP,3,false,false,false,heading,finishing
 Pablo García,FW,L,20,ESP,6,false,false,false,pace,playmaking
 Iker Luque,FW,R,21,ESP,7,false,false,false,finishing,heading
 Yassir Zabiri,FW,L,21,MAR,3,false,false,false,pace,dribbling

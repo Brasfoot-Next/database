@@ -1,32 +1,33 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Gastón Olveira,GK,R,33,PAR,6,false,false,false,rushing-out,reflexes
 Sebastián Lentinelly,GK,R,29,URU,7,true,false,false,positioning,penalty-saving
-Lucas Verza,GK,R,26,PAR,4,false,false,false,rushing-out,reflexes
-Bryan Bentaberry,CB,L,30,URU,4,false,false,false,pace,stamina
-Gustavo Vargas,CB,R,25,PAR,6,false,false,false,marking,passing
+Lucas Verza,GK,R,27,PAR,4,false,false,false,rushing-out,reflexes
+Bryan Bentaberry,CB,L,31,URU,4,false,false,false,pace,stamina
+Gustavo Vargas,CB,R,26,PAR,6,false,false,false,marking,passing
 Mateo Gamarra,CB,R,26,PAR,5,true,false,false,heading,marking
 Juan Vera,CB,R,27,PAR,7,true,false,false,marking,tackling
 Esteban Matus,CB,R,24,CHI,3,false,false,false,tackling,marking
+César Olmedo,FB,L,25,PAR,7,true,false,false,pace,tackling
 Raúl Cáceres,FB,L,35,PAR,6,false,false,false,passing,crossing
-César Olmedo,FB,R,24,PAR,7,false,false,false,pace,tackling
 Alan Rodríguez,FB,R,26,PAR,5,true,false,false,passing,crossing
-Juan Fernando Alfaro,MF,R,27,ARG,5,true,false,false,passing,stamina
+Juan Fernando Alfaro,MF,R,28,ARG,5,true,false,false,passing,stamina
 Richard Ortiz,MF,L,36,PAR,8,true,false,false,stamina,pace
-Alex Franco,MF,L,26,PAR,6,true,false,false,pace,passing
-Javier Domínguez,MF,R,24,PAR,4,true,false,false,marking,pace
-Sebastián Quintana,MF,R,24,PAR,8,false,false,false,passing,tackling
+Alex Franco,MF,L,27,PAR,6,true,false,false,pace,passing
+Javier Domínguez,MF,R,25,PAR,4,true,false,false,marking,pace
+Sebastián Quintana,MF,R,25,PAR,8,false,false,false,passing,tackling
 Rubén Lezcano,MF,R,22,PAR,5,false,false,false,finishing,dribbling
-Eduardo Delmas,MF,L,20,PAR,6,false,false,false,pace,dribbling
-Richard Sánchez,MF,R,31,PAR,4,false,false,false,stamina,passing
+Eduardo Delmas,MF,L,21,PAR,6,false,false,false,pace,dribbling
+Richard Sánchez,MF,R,32,PAR,4,false,false,false,stamina,passing
+Tim Payne,FW,R,32,NZL,6,false,false,false,finishing,passing
 Fernando Cardozo,FW,R,25,PAR,3,true,false,false,pace,finishing
 Gabriel Ávalos,FW,R,36,PAR,9,false,false,false,finishing,dribbling
 Derlis González,FW,R,32,PAR,7,true,false,false,passing,stamina
 Sebastián Ferreira,FW,R,28,PAR,6,false,false,false,heading,pace
 Rodney Redes,FW,R,26,PAR,7,false,false,false,dribbling,finishing
-Tiago Caballero,FW,R,24,PAR,6,false,false,false,dribbling,finishing
+Tiago Caballero,FW,R,25,PAR,6,false,false,false,dribbling,finishing
 Iván Leguizamón,FW,L,24,PAR,6,false,false,false,pace,crossing
 Braian Romero,FW,R,35,ARG,6,false,false,false,stamina,pace
-Pedro Zarza,FW,R,24,PAR,3,false,false,false,finishing,heading
-Hugo Sandoval,FW,R,27,PAR,7,false,false,false,crossing,pace
-Franco Alfonso,FW,R,25,ARG,6,false,false,false,pace,dribbling
+Pedro Zarza,FW,R,25,PAR,3,false,false,false,finishing,heading
+Hugo Sandoval,FW,R,28,PAR,7,false,false,false,crossing,pace
+Franco Alfonso,FW,R,26,ARG,6,false,false,false,pace,dribbling
 Romeo Benítez,FW,R,24,PAR,7,false,false,false,playmaking,finishing

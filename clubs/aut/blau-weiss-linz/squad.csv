@@ -2,7 +2,7 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Valentin Oelz,GK,R,22,AUT,5,true,false,false,reflexes,penalty-saving
 Marcel Köstenbauer,GK,R,24,AUT,9,false,false,false,reflexes,positioning
 Christopher Giuliani,GK,R,24,AUT,4,false,false,false,positioning,rushing-out
-Fabio Strauss,CB,R,32,AUT,9,true,false,false,tackling,marking
+Fabio Strauss,CB,R,32,AUT,5,true,false,false,stamina,heading
 Manuel Maranda,CB,R,29,AUT,3,true,false,false,stamina,heading
 David Riegler,FB,L,24,AUT,8,true,false,false,tackling,finishing
 Alem Pasic,FB,R,30,AUT,6,true,false,false,heading,tackling

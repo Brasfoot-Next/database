@@ -5,8 +5,8 @@ reputation = 3
 colors = ["#004080", "#F0D000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "St. Jakob-Park"
+capacity = 38512
 
 [coach]
 name = "Slaviša Jokanović"

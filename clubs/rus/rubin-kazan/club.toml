@@ -5,8 +5,8 @@ reputation = 3
 colors = ["#F0F0F0", "#801030"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Ak Bars Arena"
+capacity = 45379
 
 [coach]
 name = "Oleg Kuzmin"

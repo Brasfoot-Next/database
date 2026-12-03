@@ -6,12 +6,12 @@ Gabriel Simples,CB,L,22,BRA,6,true,false,false,heading,marking
 Guilherme Aquino,CB,L,23,BRA,5,false,false,false,heading,marking
 João Vitor,CB,L,24,BRA,5,false,false,false,tackling,passing
 Pedrão,CB,R,22,BRA,8,false,false,false,tackling,stamina
-Jefferson Maciel,CB,R,24,BRA,4,false,false,false,tackling,pace
+Jefferson Maciel,CB,R,24,BRA,6,false,false,false,marking,tackling
 Reynaldo,CB,L,29,BRA,8,true,false,false,marking,tackling
 Douglas Teixeira,FB,L,25,BRA,5,true,false,false,stamina,pace
 Wallison,FB,R,25,BRA,7,true,false,false,crossing,passing
 William,FB,R,24,BRA,6,false,false,false,marking,pace
-Mateus Quaresma,FB,R,30,BRA,5,false,false,false,marking,pace
+Mateus Quaresma,FB,R,30,BRA,10,false,false,false,pace,tackling
 Romildo Del Piage,MF,R,26,BRA,6,true,false,false,passing,finishing
 Luiz Henrique,MF,R,27,BRA,7,true,false,false,finishing,passing
 Jean Lucas,MF,R,31,BRA,3,true,false,false,dribbling,playmaking

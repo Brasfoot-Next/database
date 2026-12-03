@@ -5,8 +5,8 @@ reputation = 4
 colors = ["#006030", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Krasnodar Stadium"
+capacity = 35179
 
 [coach]
 name = "Murad Musayev"

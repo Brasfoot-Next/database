@@ -5,8 +5,8 @@ reputation = 2
 colors = ["#D0D0D0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stade de la Tuilière"
+capacity = 12544
 
 [coach]
 name = "Ludovic Magnin"

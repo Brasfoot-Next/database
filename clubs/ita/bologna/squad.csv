@@ -1,5 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Łukasz Skorupski,GK,R,35,POL,4,false,false,false,reflexes,positioning
+Łukasz Skorupski,GK,R,35,POL,6,false,false,false,reflexes,penalty-saving
 Massimo Pessina,GK,R,19,ITA,9,true,false,false,reflexes,positioning
 Ukko Happonen,GK,R,19,FIN,8,false,false,false,reflexes,positioning
 Eivind Helland,CB,R,21,NOR,5,true,false,false,pace,crossing

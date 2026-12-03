@@ -1,7 +1,7 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Alberto Flores,GK,L,23,ESP,7,true,false,false,rushing-out,penalty-saving
 Raúl Lizoain,GK,L,35,ESP,5,false,false,false,positioning,rushing-out
-Diego Hormigo,CB,R,23,ESP,4,true,false,false,tackling,stamina
+Diego Hormigo,CB,R,23,ESP,5,true,false,false,tackling,marking
 Manu Lama,CB,R,25,ESP,7,true,false,false,stamina,marking
 Benedikt Gimber,CB,L,29,GER,9,false,false,false,stamina,marking
 Juanjo Flores,CB,R,24,ESP,3,false,false,false,tackling,pace

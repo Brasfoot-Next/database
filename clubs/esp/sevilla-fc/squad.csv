@@ -10,10 +10,10 @@ Fábio Cardoso,CB,R,32,POR,7,false,false,false,heading,marking
 Gabriel Suazo,FB,L,29,CHI,5,true,false,false,stamina,tackling
 Marcão,FB,L,30,BRA,5,false,false,false,stamina,tackling
 Juan Iglesias,FB,R,28,ESP,5,true,false,false,pace,stamina
-José Ángel Carmona,FB,R,24,ESP,6,false,false,false,tackling,heading
+José Ángel Carmona,FB,R,24,ESP,6,false,false,false,pace,marking
 Lucien Agoume,MF,R,24,FRA,7,true,false,false,passing,stamina
 Giorgi Kochorashvili,MF,R,27,GEO,6,true,false,false,stamina,passing
-Peque Fernández,MF,R,24,ESP,7,true,false,false,passing,finishing
+Peque Fernández,MF,R,24,ESP,5,true,false,false,pace,finishing
 Manu Bueno,MF,L,22,ESP,5,true,false,false,passing,dribbling
 Jon Guridi,MF,R,31,ESP,7,false,false,false,playmaking,finishing
 Youssouf Fofana,MF,R,27,FRA,4,false,false,false,stamina,tackling

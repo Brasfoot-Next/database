@@ -1,0 +1,13 @@
+name = "Lommel SK"
+country = "BEL"
+level = 10
+reputation = 2
+colors = ["#009150", "#FFFFFF"]
+
+[stadium]
+name = "Soevereinstadion"
+capacity = 8000
+
+[coach]
+name = "Lee Johnson"
+country = "ENG"

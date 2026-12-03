@@ -1,0 +1,13 @@
+name = "SK Beveren"
+country = "BEL"
+level = 10
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Freethiel Stadion"
+capacity = 8190
+
+[coach]
+name = "Tim Bakens"
+country = "NED"

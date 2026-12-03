@@ -3,7 +3,7 @@ Juan Musso,GK,R,32,ARG,7,false,false,false,reflexes,positioning
 Jan Oblak,GK,R,33,SVN,6,true,true,false,rushing-out,reflexes
 Salvi Esquivel,GK,R,21,ESP,4,false,false,false,positioning,rushing-out
 David Hancko,CB,L,29,SVK,1,true,false,false,marking,heading
-Marc Pubill,CB,R,23,ESP,9,true,false,false,heading,stamina
+Marc Pubill,CB,R,23,ESP,5,true,false,false,stamina,pace
 Cristian Romero,CB,R,28,ARG,7,false,false,false,tackling,marking
 Marcos Llorente,FB,L,31,ESP,7,true,false,false,stamina,pace
 Alejandro Grimaldo,FB,R,24,ESP,5,false,false,false,tackling,pace
@@ -21,5 +21,5 @@ Giuliano Simeone,MF,R,24,ARG,5,false,false,false,pace,stamina
 Morten Hjulmand,MF,R,27,DEN,10,false,false,false,stamina,playmaking
 Alexander Sørloth,FW,R,31,NOR,4,true,false,false,finishing,passing
 Ademola Lookman,FW,R,29,NGA,5,false,false,false,dribbling,finishing
-Jonathan David,FW,R,26,CAN,8,false,false,false,stamina,finishing
+Jonathan David,FW,R,26,CAN,8,false,true,false,stamina,finishing
 Julian Alvarez,FW,L,26,ARG,6,true,true,false,finishing,dribbling

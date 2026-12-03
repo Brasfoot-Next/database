@@ -1,4 +1,4 @@
-name = "Newcastle United Jets"
+name = "Newcastle Jets"
 country = "AUS"
 level = 11
 reputation = 2
@@ -6,8 +6,8 @@ colors = ["#ffffff", "#000000"]
 
 [stadium]
 name = "McDonald Jones Stadium"
-capacity = 30000
+capacity = 33000
 
 [coach]
-name = "Mark Milligan"
+name = "Alfred Bennett"
 country = "AUS"

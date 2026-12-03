@@ -3,7 +3,7 @@ Beau Reus,GK,R,25,NED,9,true,false,false,reflexes,positioning
 Zander Clark,GK,R,34,SCO,7,false,false,false,reflexes,positioning
 Ryan Fulton,GK,L,30,SCO,7,false,false,false,reflexes,penalty-saving
 Kieran Wright,GK,R,27,SCO,8,false,false,false,reflexes,positioning
-Christian Borchgrevink,CB,R,27,NOR,4,true,false,false,tackling,stamina
+Christian Borchgrevink,CB,R,27,NOR,6,true,false,false,stamina,pace
 Stephen Kingsley,CB,L,32,SCO,5,true,false,false,stamina,passing
 Craig Halkett,CB,R,31,SCO,5,false,false,false,heading,marking
 Jamie Mccart,CB,L,29,SCO,6,false,false,false,stamina,heading
@@ -13,7 +13,7 @@ Oisin Mcentee,FB,R,25,IRL,7,false,false,false,stamina,heading
 Harry Milne,FB,R,30,SCO,5,true,false,false,stamina,pace
 Malachi Fagan-Walcott,FB,R,24,ENG,8,false,false,false,tackling,heading
 Calvin Miller,MF,L,28,SCO,1,true,false,false,pace,playmaking
-Eduardo Ageu,MF,R,24,BRA,7,true,false,false,playmaking,dribbling
+Eduardo Ageu,MF,R,24,BRA,6,true,false,false,stamina,dribbling
 Tom Renaud,MF,R,26,FRA,7,true,false,false,tackling,marking
 Blair Spittal,MF,L,31,SCO,4,true,false,false,stamina,pace
 Leart Kabashi,MF,R,25,SUI,8,false,false,false,tackling,finishing

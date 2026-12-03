@@ -2,7 +2,7 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Jack Bonham,GK,R,33,IRL,3,true,false,false,penalty-saving,reflexes
 David Harrington,GK,R,26,IRL,5,false,false,false,rushing-out,penalty-saving
 Gavin Bazunu,GK,R,24,IRL,2,false,false,false,reflexes,penalty-saving
-Chris Forino-Joseph,CB,R,26,LCA,5,true,false,false,tackling,marking
+Chris Forino-Joseph,CB,R,26,LCA,9,true,false,false,pace,heading
 Lewis Brunt,CB,L,26,ENG,7,true,false,false,stamina,pace
 Ben Davies,CB,L,31,ENG,7,false,false,false,marking,tackling
 Akin Famewo,FB,L,28,ENG,8,false,false,false,stamina,marking

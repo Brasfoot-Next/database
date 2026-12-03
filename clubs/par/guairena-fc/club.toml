@@ -5,8 +5,8 @@ reputation = 1
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Estadio Parque del Guairá"
+capacity = 12000
 
 [coach]
 name = "Elías Mendoza"

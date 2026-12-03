@@ -18,7 +18,7 @@ Mukhtar Ali,MF,L,29,KSA,6,false,false,false,stamina,playmaking
 Houssem Aouar,MF,R,28,ALG,6,true,false,false,dribbling,passing
 Mahamadou Doumbia,MF,R,22,MLI,7,true,false,false,dribbling,passing
 Marwan Al Sahafi,MF,R,22,KSA,5,false,false,false,pace,dribbling
-Georginio Wijnaldum,MF,R,36,NED,4,false,false,false,passing,playmaking
+Georginio Wijnaldum,MF,R,36,NED,8,false,true,false,passing,playmaking
 Ahmed Al Ghamdi,MF,L,27,KSA,7,false,false,false,pace,dribbling
 Farhah Al-Shamrani,MF,R,20,KSA,4,false,false,false,tackling,marking
 Dion Lopy,MF,L,24,SEN,7,false,false,false,stamina,passing
@@ -28,6 +28,6 @@ Hamed Al Ghamdi,MF,R,27,KSA,7,false,false,false,dribbling,pace
 Roger Fernandes,FW,L,21,POR,6,true,false,false,pace,dribbling
 George Ilenikhena,FW,L,20,NGA,6,true,false,false,pace,finishing
 Saleh Al Shehri,FW,R,33,KSA,5,false,false,false,heading,finishing
-Youssef En-Nesyri,FW,R,29,MAR,8,false,false,false,finishing,heading
+Youssef En-Nesyri,FW,R,29,MAR,8,false,true,false,finishing,heading
 Steven Bergwijn,FW,L,29,NED,7,false,false,false,dribbling,passing
 Suhaib Hawsawi,FW,R,26,KSA,8,false,false,false,dribbling,finishing

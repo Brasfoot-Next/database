@@ -2,7 +2,7 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Murphy Cooper,GK,R,25,ENG,4,true,false,false,rushing-out,penalty-saving
 James Storer,GK,R,24,IRL,7,false,false,false,rushing-out,penalty-saving
 Mathias Ross,CB,R,25,DEN,5,true,false,false,stamina,heading
-Julio Pleguezuelo,CB,R,29,ESP,3,true,false,false,tackling,marking
+Julio Pleguezuelo,CB,R,29,ESP,5,true,false,false,pace,stamina
 Alex Mitchell,CB,R,25,ENG,6,false,false,false,stamina,heading
 Alex Hartridge,CB,L,27,ENG,10,false,false,false,stamina,pace
 Wes Harding,CB,R,30,JAM,7,false,false,false,pace,stamina

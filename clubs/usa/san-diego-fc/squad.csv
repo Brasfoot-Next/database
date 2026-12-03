@@ -12,7 +12,7 @@ Ian Murphy,CB,L,26,USA,6,false,false,false,marking,stamina
 Sam Vines,FB,L,27,USA,5,false,false,false,stamina,pace
 Christopher Mcvey,FB,L,29,SWE,1,true,false,false,stamina,passing
 Willy Kumado,FB,R,24,GHA,7,true,false,false,pace,stamina
-Oscar Verhoeven,FB,R,20,USA,4,false,false,false,heading,stamina
+Oscar Verhoeven,FB,R,20,USA,7,false,false,false,pace,tackling
 Jeppe Tverskov,MF,L,33,DEN,5,true,false,false,stamina,passing
 Onni Valakari,MF,L,27,FIN,4,true,false,false,stamina,passing
 Gabriel Pirani,MF,R,24,BRA,7,true,false,false,passing,playmaking
@@ -21,7 +21,7 @@ David Vazquez,MF,L,20,USA,5,false,false,false,pace,finishing
 Anibal Godoy,MF,L,36,PAN,6,false,false,false,passing,stamina
 Emmanuel Boateng,MF,L,32,GHA,9,false,false,false,pace,passing
 David Mimbang,MF,R,26,CMR,6,false,false,false,finishing,passing
-Alejandro Alvarado Jr.,MF,R,23,USA,7,false,false,false,finishing,passing
+Alejandro Alvarado Jr.,MF,R,23,USA,5,false,false,false,passing,playmaking
 Marcus Ingvartsen,FW,L,30,DEN,4,true,false,false,stamina,finishing
 Anders Dreyer,FW,L,28,DEN,5,true,false,false,stamina,passing
 Bryan Zamblé,FW,R,18,CIV,8,false,false,false,finishing,stamina

@@ -1,6 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Luca Lezzerini,GK,R,31,ITA,1,true,false,false,reflexes,positioning
-David de Gea,GK,R,36,ESP,8,false,false,false,positioning,penalty-saving
+David de Gea,GK,R,36,ESP,7,false,true,false,reflexes,penalty-saving
 Oliver Christensen,GK,R,27,DEN,5,false,false,false,reflexes,penalty-saving
 Dodô,CB,R,28,BRA,7,true,false,false,pace,stamina
 Marin Pongracic,CB,R,29,CRO,5,true,false,false,tackling,heading

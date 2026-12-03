@@ -16,3 +16,9 @@ Franco Pérez,FW,R,25,ARG,7,true,false,false,finishing,passing
 Jefferson Córdova,FW,R,25,PER,9,true,false,false,finishing,stamina
 Guillermo Oliva,FW,R,25,PER,8,true,false,false,dribbling,finishing
 OIiver López,FW,R,25,PER,5,true,false,false,finishing,pace
+,GK,R,33,PER,7,false,false,false,positioning,reflexes
+,CB,L,30,PER,7,false,false,false,tackling,finishing
+,FB,L,25,PER,7,false,false,false,crossing,passing
+,FB,R,28,PER,8,false,false,false,crossing,passing
+,FB,L,18,PER,4,false,false,false,crossing,pace
+,FB,R,19,PER,3,false,false,false,crossing,marking

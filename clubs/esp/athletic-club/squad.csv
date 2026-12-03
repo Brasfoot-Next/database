@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Unai Simón,GK,R,29,ESP,9,true,true,false,reflexes,positioning
 Álex Padilla,GK,R,23,MEX,6,false,false,false,reflexes,penalty-saving
-Dani Vivian,CB,R,27,ESP,7,false,false,false,tackling,marking
+Dani Vivian,CB,R,27,ESP,6,false,false,false,tackling,marking
 Aitor Paredes,CB,R,26,ESP,9,true,false,false,tackling,marking
 Yeray Álvarez,CB,R,31,ESP,6,false,false,false,tackling,finishing
 Aymeric Laporte,CB,L,32,ESP,7,true,false,false,tackling,heading
-Unai Egiluz,CB,R,24,ESP,8,false,false,false,marking,pace
+Unai Egiluz,CB,R,24,ESP,7,false,false,false,tackling,marking
 Iker Monreal,CB,R,21,ESP,5,false,false,false,tackling,marking
 Yuri Berchiche,FB,L,36,ESP,5,true,false,false,stamina,tackling
-Jesús Areso,FB,R,27,ESP,7,true,false,false,crossing,pace
+Jesús Areso,FB,R,27,ESP,6,true,false,false,stamina,crossing
 Hugo Rincón,FB,R,23,ESP,5,false,false,false,stamina,pace
 Johaneko Louis-Jean,FB,R,22,FRA,6,false,false,false,marking,passing
 Beñat Prados,MF,R,25,ESP,7,true,false,false,stamina,tackling
-Oihan Sancet,MF,R,26,ESP,5,true,false,false,tackling,heading
-Iñigo Ruiz de Galarreta,MF,R,33,ESP,6,false,false,false,marking,passing
-Mikel Jauregizar,MF,R,23,ESP,7,true,false,false,marking,stamina
-Alejandro Rego,MF,R,23,ESP,5,true,false,false,passing,pace
+Oihan Sancet,MF,R,26,ESP,8,true,false,false,stamina,dribbling
+Iñigo Ruiz de Galarreta,MF,R,33,ESP,7,false,false,false,stamina,tackling
+Mikel Jauregizar,MF,R,23,ESP,6,true,false,false,stamina,passing
+Alejandro Rego,MF,R,23,ESP,5,true,false,false,stamina,passing
 Beñat Gerenabarrena,MF,R,23,ESP,7,false,false,false,playmaking,passing
 Peio Canales,MF,R,21,ESP,5,false,false,false,passing,playmaking
 Selton Sánchez,MF,R,19,ESP,6,false,false,false,playmaking,pace
-Álex Berenguer,FW,R,31,ESP,5,false,false,false,dribbling,finishing
+Álex Berenguer,FW,R,31,ESP,5,false,false,false,dribbling,pace
 Iñaki Williams,FW,R,32,GHA,6,true,false,false,pace,stamina
 Nico Williams,FW,L,24,ESP,10,true,true,false,pace,dribbling
-Gorka Guruzeta,FW,R,30,ESP,6,false,false,false,dribbling,passing
-Maroan Sannadi,FW,R,25,MAR,4,false,false,false,dribbling,passing
+Gorka Guruzeta,FW,R,30,ESP,6,false,false,false,heading,finishing
+Maroan Sannadi,FW,R,25,MAR,7,false,false,false,heading,finishing
 Nico Serrano,FW,L,23,ESP,6,false,false,false,pace,dribbling
 Robert Navarro,FW,R,24,ESP,9,false,false,false,dribbling,passing
 Álvaro Djaló,FW,R,27,GNB,9,false,false,false,pace,finishing

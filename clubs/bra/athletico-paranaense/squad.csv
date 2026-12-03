@@ -2,15 +2,15 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Mycael,GK,R,22,BRA,6,true,false,false,positioning,rushing-out
 Santos,GK,R,36,BRA,7,false,false,false,reflexes,positioning
 Matheus Soares,GK,R,22,BRA,8,false,false,false,rushing-out,positioning
-Léo Pelé,CB,R,30,BRA,5,false,false,false,tackling,heading
+Léo Pelé,CB,R,30,BRA,9,false,false,false,marking,tackling
 Arthur Dias,CB,R,19,BRA,5,true,false,false,tackling,heading
 Carlos Terán,CB,R,26,COL,6,true,false,false,marking,heading
 Dantas,CB,R,22,BRA,5,false,false,false,heading,stamina
 Claudinho,CB,R,21,BRA,6,false,false,false,tackling,heading
 Juan Felipe Aguirre,CB,R,30,COL,7,false,false,false,stamina,heading
-Gilberto,FB,L,21,BRA,9,true,false,false,tackling,marking
+Gilberto,FB,L,21,BRA,5,true,false,false,passing,pace
 Léo Derik,FB,R,21,BRA,7,false,false,false,tackling,marking
-Gilberto Moraes,FB,R,33,BRA,5,false,false,false,crossing,marking
+Gilberto Moraes,FB,R,33,BRA,9,false,false,false,tackling,marking
 Gastón Benavídez,FB,R,31,ARG,7,false,false,false,passing,pace
 Lucas Esquivel,FB,R,25,ARG,6,true,false,false,tackling,pace
 Felipinho,MF,R,25,BRA,6,true,false,false,dribbling,passing
@@ -27,6 +27,6 @@ Kevin Viveros,FW,R,26,COL,7,true,false,false,finishing,heading
 Kerwin Vargas,FW,L,24,COL,5,false,false,false,pace,stamina
 Jorge Rivaldo,FW,R,23,COL,5,false,false,false,finishing,dribbling
 Leozinho,FW,R,29,BRA,6,false,false,false,playmaking,finishing
-Felipe Chiqueti,FW,R,21,BRA,4,false,false,false,finishing,heading
+Felipe Chiqueti,FW,R,21,BRA,6,false,false,false,passing,stamina
 Renan Viana,FW,R,24,BRA,7,false,false,false,finishing,pace
 Renan Peixoto,FW,L,26,BRA,6,false,false,false,heading,pace

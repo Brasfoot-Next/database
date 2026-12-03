@@ -1,14 +1,14 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-No Dong-geon,GK,R,35,KOR,8,true,false,false,positioning,penalty-saving
-Cho Sung-hoon,GK,R,28,KOR,8,false,false,false,reflexes,positioning
+No Dong-geon,GK,R,35,KOR,5,true,false,false,rushing-out,reflexes
+Cho Sung-hoon,GK,R,28,KOR,6,false,false,false,reflexes,positioning
 Cho Sung-bin,GK,R,26,KOR,5,false,false,false,penalty-saving,reflexes
 Gong Tae-yun,GK,R,26,KOR,7,false,false,false,positioning,penalty-saving
 Lee Seung-hwan,GK,R,26,KOR,4,false,false,false,penalty-saving,reflexes
 Cho Yoon-sung,CB,R,26,KOR,6,true,false,false,tackling,marking
-Bak Keon-woo,CB,R,25,KOR,4,true,false,false,tackling,finishing
+Bak Keon-woo,CB,R,25,KOR,6,true,false,false,marking,crossing
 Lee Min-hyung,CB,R,26,KOR,9,false,false,false,tackling,heading
 Jo Ju-young,CB,R,32,KOR,8,false,false,false,finishing,stamina
-Rafael Bandeira,CB,R,25,POR,4,false,false,false,marking,pace
+Rafael Bandeira,CB,R,25,POR,5,false,false,false,marking,crossing
 Park Jin Young,CB,R,27,KOR,6,false,false,false,heading,passing
 Kang Eui-bin,FB,L,26,KOR,4,true,false,false,tackling,pace
 Yun Suk-young,FB,R,36,KOR,6,true,false,false,crossing,passing
@@ -24,9 +24,9 @@ Francisco Geraldes,MF,R,31,POR,4,false,false,false,playmaking,passing
 Baek Sung-dong,FW,R,35,KOR,9,false,false,false,pace,dribbling
 Kim Doo-hyeon,FW,R,26,KOR,4,true,false,false,finishing,stamina
 Mender García,FW,R,28,COL,7,true,false,false,heading,stamina
-Lee Jong-eon,FW,R,26,KOR,8,false,false,false,dribbling,passing
+Lee Jong-eon,FW,R,26,KOR,4,false,false,false,pace,crossing
 Seo Jae-won,FW,R,26,KOR,7,false,false,false,finishing,stamina
-Song Chang-seok,FW,R,26,KOR,8,false,false,false,finishing,stamina
+Song Chang-seok,FW,R,26,KOR,5,false,false,false,heading,stamina
 Yang Young-bin,FW,R,26,KOR,7,false,false,false,heading,pace
 Lee Yun-hwan,FW,R,26,KOR,7,false,false,false,finishing,dribbling
 Lee Dong-jin,FW,R,26,KOR,6,false,false,false,finishing,heading

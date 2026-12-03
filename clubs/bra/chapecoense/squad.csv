@@ -2,7 +2,7 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Gabriel Werner,GK,R,23,BRA,5,false,false,false,penalty-saving,reflexes
 Matheus Aurélio,GK,R,27,BRA,4,false,false,false,reflexes,positioning
 Kainã,GK,R,24,BRA,7,false,false,false,positioning,rushing-out
-Eduardo Doma,CB,R,28,BRA,3,true,false,false,tackling,pace
+Eduardo Doma,CB,R,28,BRA,6,true,false,false,marking,passing
 Heitor,CB,R,26,BRA,8,false,false,false,tackling,heading
 Rafael Thyere,CB,R,33,BRA,6,false,false,false,heading,marking
 Kauan Faria,CB,R,24,BRA,6,false,false,false,heading,marking
@@ -22,11 +22,11 @@ Camilo,MF,R,27,BRA,5,true,false,false,marking,passing
 Rosivan,MF,R,24,BRA,7,false,false,false,marking,pace
 Miguel Carvalho,MF,R,21,ESP,3,false,false,false,finishing,passing
 Yago Felipe,MF,L,31,BRA,5,false,false,false,dribbling,passing
-Rafael Carvalheira,MF,R,27,BRA,8,false,false,false,finishing,passing
+Rafael Carvalheira,MF,R,27,BRA,9,false,false,false,tackling,passing
 Marcinho,FW,R,31,BRA,5,true,false,false,dribbling,pace
 Tulio Eduardo,FW,R,22,BRA,5,false,false,false,crossing,pace
 Franco Rossi,FW,R,24,URU,7,false,false,false,pace,finishing
 Maurício Garcez,FW,R,29,BRA,7,true,false,false,dribbling,finishing
-Rubens Ricoldi,FW,R,24,BRA,4,false,false,false,finishing,heading
+Rubens Ricoldi,FW,R,24,BRA,6,false,false,false,pace,crossing
 Dylan Borrero,FW,L,24,COL,9,false,false,false,dribbling,pace
 Kevin Ramírez,FW,L,25,URU,6,false,false,false,pace,dribbling

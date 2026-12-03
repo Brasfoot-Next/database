@@ -5,8 +5,8 @@ reputation = 3
 colors = ["#000000", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Seoul World Cup Stadium"
+capacity = 66704
 
 [coach]
 name = "Kim Gi-dong"

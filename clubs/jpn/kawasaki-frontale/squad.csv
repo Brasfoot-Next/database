@@ -1,5 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Louis Yamaguchi,GK,R,28,JPN,9,false,false,false,rushing-out,penalty-saving
+Louis Yamaguchi,GK,R,28,JPN,5,false,false,false,positioning,reflexes
 Yuki Hayasaka,GK,R,30,JPN,6,false,false,false,reflexes,penalty-saving
 Lee Keun-hyeong,GK,R,26,KOR,4,false,false,false,reflexes,positioning
 Svend Brodersen,GK,R,29,GER,3,true,false,false,rushing-out,positioning

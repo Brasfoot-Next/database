@@ -1,23 +1,35 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-,GK,R,27,CHI,5,true,false,false,positioning,rushing-out
-,GK,L,30,CHI,8,false,false,false,rushing-out,penalty-saving
-,GK,R,25,CHI,8,false,false,false,positioning,reflexes
-,CB,R,27,CHI,5,true,false,false,tackling,marking
-,CB,R,30,CHI,4,true,false,false,tackling,heading
-,CB,R,25,CHI,7,false,false,false,tackling,stamina
-,CB,R,27,CHI,5,false,false,false,tackling,stamina
-,FB,L,27,CHI,5,true,false,false,marking,passing
-,FB,R,20,CHI,7,true,false,false,marking,crossing
-,FB,L,32,CHI,3,false,false,false,crossing,pace
-,FB,R,27,CHI,7,false,false,false,crossing,pace
-,MF,R,21,CHI,8,true,false,false,tackling,passing
-,MF,R,31,CHI,3,true,false,false,tackling,marking
-,MF,L,23,CHI,6,true,false,false,marking,pace
-,MF,L,21,CHI,4,true,false,false,playmaking,dribbling
-,MF,R,29,CHI,4,false,false,false,tackling,passing
-,MF,R,26,CHI,7,false,false,false,finishing,passing
-,MF,R,23,CHI,5,false,false,false,playmaking,passing
-,FW,R,21,CHI,3,true,false,false,finishing,heading
-,FW,R,29,CHI,5,true,false,false,finishing,pace
-,FW,R,27,CHI,5,false,false,false,finishing,heading
-,FW,R,29,CHI,5,false,false,false,heading,pace
+Sebastián Mella,GK,R,21,CHI,9,true,false,false,rushing-out,penalty-saving
+Christian Bravo,GK,R,20,CHI,5,false,false,false,penalty-saving,reflexes
+Rodrigo Odriozola,GK,R,38,URU,5,false,false,false,penalty-saving,reflexes
+Ignacio Cruzat,GK,R,24,CHI,9,false,false,false,positioning,penalty-saving
+Guillermo Guaiquil,CB,R,24,CHI,6,true,false,false,tackling,stamina
+Benjamín Mellado,CB,R,24,CHI,9,true,false,false,tackling,pace
+José Castro,CB,R,25,CHI,4,false,false,false,tackling,marking
+Cristian Toro,CB,R,26,CHI,6,false,false,false,tackling,pace
+Nicolás Vargas,FB,L,33,CHI,9,true,false,false,crossing,marking
+Lucas Velásquez,FB,R,20,CHI,5,false,false,false,tackling,pace
+Ezequiel Osorio,FB,R,24,CHI,9,true,false,false,marking,pace
+Sebastián Melgarejo,FB,R,24,CHI,6,false,false,false,tackling,stamina
+Rafael Caroca,MF,R,37,CHI,1,true,false,false,marking,pace
+Claudio Sepúlveda,MF,R,34,CHI,5,true,false,false,playmaking,passing
+Ezequiel Cañete,MF,R,27,ARG,4,true,false,false,passing,finishing
+Benjamín Ampuero,MF,R,24,CHI,4,true,false,false,playmaking,passing
+Carlos Herrera,MF,R,24,CHI,7,false,false,false,tackling,passing
+Nicolás Cárcamo,MF,R,24,CHI,7,false,false,false,tackling,pace
+Maicol León,MF,R,23,CHI,5,false,false,false,finishing,passing
+Claudio Torres,MF,R,23,CHI,5,false,false,false,tackling,heading
+Kevin Altez,MF,R,22,URU,3,false,false,false,playmaking,passing
+Martín Torrejón,MF,R,24,CHI,7,false,false,false,playmaking,passing
+Mario Briceño,FW,R,30,CHI,9,true,false,false,pace,dribbling
+Lionel Altamirano,FW,R,34,ARG,9,false,false,false,pace,finishing
+Juan Figueroa,FW,R,23,CHI,6,true,false,false,heading,pace
+Maximiliano Rodríguez,FW,R,26,CHI,9,false,false,false,heading,pace
+Luciano Arriagada,FW,R,24,CHI,7,false,false,false,dribbling,finishing
+Sergio Núñez,FW,R,26,URU,4,false,false,false,pace,dribbling
+Cris Martínez,FW,R,33,PAR,8,false,false,false,heading,pace
+Harold Antiñirre,FW,R,24,CHI,7,false,false,false,finishing,heading
+Álvaro Abarzúa,FW,R,24,CHI,9,false,false,false,dribbling,finishing
+Pablo Bohle,FW,R,24,CHI,6,false,false,false,finishing,passing
+David Larrahondo,FW,R,24,COL,6,false,false,false,finishing,heading
+Freddy Alegría,FW,R,24,COL,7,false,false,false,finishing,pace

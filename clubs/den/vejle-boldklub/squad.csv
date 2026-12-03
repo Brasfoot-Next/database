@@ -2,7 +2,7 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Nicolai Larsen,GK,R,35,DEN,5,true,false,false,positioning,penalty-saving
 Thorbjørn Pløger,GK,R,24,DEN,8,false,false,false,rushing-out,penalty-saving
 Kasper Kristensen,GK,R,24,DEN,8,false,false,false,positioning,rushing-out
-Lasse Nielsen,CB,R,38,DEN,4,true,false,false,tackling,stamina
+Lasse Nielsen,CB,R,38,DEN,7,true,false,false,passing,pace
 Valdemar Lund,FB,L,23,DEN,3,true,false,false,marking,passing
 Hjalte Gitz,FB,R,24,DEN,4,true,false,false,tackling,heading
 Gunnar Vatnhamar,FB,R,31,DEN,4,false,false,false,tackling,marking

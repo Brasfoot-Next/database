@@ -1,7 +1,7 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Victor Souza,GK,R,34,BRA,3,false,false,false,rushing-out,reflexes
 Jordan,GK,L,28,BRA,5,true,false,false,positioning,penalty-saving
-Gustavo Vilar,CB,R,26,BRA,9,true,false,false,marking,pace
+Gustavo Vilar,CB,R,26,BRA,5,true,false,false,marking,heading
 Wallace,CB,R,32,BRA,7,false,false,false,marking,stamina
 Carlão,CB,L,25,BRA,6,false,false,false,heading,stamina
 Gui Mariano,CB,R,24,BRA,5,false,false,false,tackling,finishing

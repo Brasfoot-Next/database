@@ -1,29 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Andrés Mehring,GK,L,32,ARG,3,true,false,false,reflexes,rushing-out
-Agustín Requena,GK,L,28,URU,5,false,false,false,penalty-saving,reflexes
 Sebastián Cardozo,CB,R,31,URU,3,false,false,false,tackling,heading
-Marcos Paolini,CB,L,25,URU,5,false,false,false,marking,heading
+Marcos Paolini,CB,L,26,URU,5,false,false,false,marking,heading
 Federico Andueza,CB,R,29,URU,5,true,false,false,marking,heading
-Hernán Carroso,CB,L,21,URU,6,false,false,false,tackling,marking
-Mauro Martín,CB,L,27,URU,7,true,false,false,heading,passing
-Deivis Santo,CB,R,24,URU,7,false,false,false,tackling,stamina
+Hernán Carroso,CB,L,22,URU,6,false,false,false,tackling,marking
+Mauro Martín,CB,L,28,URU,7,true,false,false,heading,passing
+Deivis Santo,CB,R,25,URU,7,false,false,false,tackling,stamina
 Facundo Kidd,FB,L,29,URU,6,true,false,false,tackling,marking
 Ayrton Cougo,FB,L,30,URU,5,false,false,false,marking,pace
-Gianfranco Trasante,FB,R,27,URU,4,true,false,false,tackling,marking
-Agustín Pinheiro,MF,R,25,URU,5,true,false,false,finishing,passing
+Gianfranco Trasante,FB,R,28,URU,4,true,false,false,tackling,marking
+Agustín Pinheiro,MF,R,26,URU,5,true,false,false,finishing,passing
+Fabricio Fernández,MF,R,33,URU,5,false,false,false,stamina,passing
 Ignacio Lemmo,MF,R,36,URU,6,false,false,false,tackling,passing
-Gonzalo Silva,MF,R,28,ARG,5,true,false,false,stamina,passing
-Agustin Paz,MF,R,28,ARG,4,true,false,false,finishing,playmaking
-Santiago Viera,MF,L,28,URU,8,true,false,false,playmaking,finishing
-Agustín Codagnone,MF,R,21,URU,5,false,false,false,dribbling,pace
-Gary Silva,FW,R,23,URU,5,true,false,false,finishing,pace
-Nahuel López,FW,R,20,URU,5,false,false,false,finishing,dribbling
-Facundo de León,FW,R,23,URU,7,false,false,false,pace,crossing
-Joaquín Solleiro,FW,R,21,URU,3,false,false,false,heading,stamina
-José Vanetta,FW,R,24,ARG,3,false,false,false,finishing,passing
-Juan Rivero,FW,R,24,URU,7,false,false,false,dribbling,passing
-Matteo Copelotti,FW,L,23,URU,4,false,false,false,dribbling,playmaking
+Gonzalo Silva,MF,R,29,ARG,5,true,false,false,stamina,passing
+Agustin Paz,MF,R,29,ARG,4,true,false,false,finishing,playmaking
+Agustín Codagnone,MF,R,22,URU,5,false,false,false,dribbling,pace
+Gary Silva,FW,R,24,URU,5,true,false,false,finishing,pace
+Nahuel López,FW,R,21,URU,5,false,false,false,finishing,dribbling
+Joaquín Solleiro,FW,R,22,URU,3,false,false,false,heading,stamina
+José Vanetta,FW,R,25,ARG,3,false,false,false,finishing,passing
+Juan Rivero,FW,R,25,URU,7,false,false,false,dribbling,passing
+Matteo Copelotti,FW,L,24,URU,4,false,false,false,dribbling,playmaking
 Jonathan Dos Santos,FW,R,34,URU,6,true,false,false,heading,finishing
 Nicolás Fernández,FW,R,23,URU,6,false,false,false,finishing,dribbling
-Federico Ruiz,FW,R,24,URU,9,false,false,false,dribbling,finishing
-Diego Sánchez,FW,R,27,URU,5,false,false,false,heading,pace
+Federico Ruiz,FW,R,25,URU,9,false,false,false,dribbling,finishing

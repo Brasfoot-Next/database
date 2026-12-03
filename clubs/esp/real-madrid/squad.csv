@@ -1,7 +1,7 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Thibaut Courtois,GK,L,34,BEL,4,true,true,false,reflexes,rushing-out
 Andriy Lunin,GK,R,27,UKR,6,false,false,false,reflexes,positioning
-Raúl Asencio,CB,R,23,ESP,9,false,false,false,tackling,marking
+Raúl Asencio,CB,R,23,ESP,4,false,false,false,passing,heading
 Éder Militão,CB,R,28,BRA,6,false,false,false,heading,tackling
 Dean Huijsen,CB,L,21,ESP,5,true,false,false,passing,heading
 Ibrahima Konate,CB,R,27,FRA,8,false,true,false,tackling,marking
@@ -16,12 +16,12 @@ Eduardo Camavinga,MF,L,24,FRA,6,true,false,false,passing,dribbling
 Federico Valverde,MF,R,28,URU,6,true,true,false,stamina,pace
 Aurelien Tchouameni,MF,L,26,FRA,9,true,false,false,passing,tackling
 Arda Guler,MF,L,21,TUR,9,false,false,false,playmaking,dribbling
-Bernardo Silva,MF,L,32,POR,9,false,false,false,stamina,dribbling
+Bernardo Silva,MF,L,32,POR,9,false,true,false,stamina,dribbling
 Thiago Pitarch,MF,R,19,ESP,6,false,false,false,playmaking,pace
-Vinícius Júnior,FW,R,26,BRA,6,false,false,false,finishing,heading
+Vinícius Júnior,FW,R,26,BRA,8,false,true,false,pace,dribbling
 Endrick,FW,L,20,BRA,5,false,false,false,pace,dribbling
 Kylian Mbappe,FW,R,28,FRA,5,true,true,true,pace,dribbling
 Rodrygo,FW,R,25,BRA,5,true,true,false,dribbling,pace
 Carlos Espí,FW,R,21,ESP,1,false,false,false,heading,pace
-Brahim Díaz,FW,R,27,MAR,8,false,false,false,pace,finishing
+Brahim Díaz,FW,R,27,MAR,6,false,false,false,dribbling,passing
 Yan Diomande,FW,L,20,CIV,7,false,false,false,pace,dribbling
