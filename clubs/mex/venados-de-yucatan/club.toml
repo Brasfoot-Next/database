@@ -1,0 +1,13 @@
+name = "Venados de Yucatán"
+country = "MEX"
+level = 1
+reputation = 1
+colors = ["#FFE600", "#FFFFFF"]
+
+[stadium]
+name = "Carlos Iturralde"
+capacity = 15087
+
+[coach]
+name = "Nacho Castro"
+country = "ESP"

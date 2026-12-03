@@ -1,0 +1,13 @@
+name = "Universidad Católica"
+country = "CHI"
+level = 15
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Claro Arena"
+capacity = 20249
+
+[coach]
+name = "Daniel Garnero"
+country = "ARG"

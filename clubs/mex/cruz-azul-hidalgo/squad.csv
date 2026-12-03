@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Nicolás Calixto,GK,R,25,MEX,7,true,false,false,penalty-saving,reflexes
+Bruno Salgado,GK,R,25,MEX,5,false,false,false,penalty-saving,reflexes
+Leonardo Sámano,CB,R,25,MEX,8,true,false,false,tackling,marking
+Josué Díaz,CB,R,25,MEX,7,true,false,false,tackling,marking
+Diego Ramírez,CB,R,25,MEX,8,false,false,false,tackling,pace
+Jaziel Mendoza,FB,L,21,MEX,7,true,false,false,tackling,heading
+Javier Suárez,FB,R,20,VEN,4,true,false,false,tackling,heading
+André Cubillas,FB,R,25,MEX,4,false,false,false,tackling,heading
+Iván Silva,FB,R,25,MEX,6,false,false,false,tackling,stamina
+Louis Víctor Derbez,MF,R,25,MEX,6,true,false,false,tackling,heading
+Jorge García,MF,R,24,MEX,5,true,false,false,tackling,pace
+Cristhian León,MF,R,25,MEX,3,true,false,false,playmaking,dribbling
+Sergio de los Ríos,MF,R,23,MEX,5,true,false,false,playmaking,finishing
+Kenneth González,MF,R,25,MEX,9,true,false,false,tackling,heading
+Luis de Jesús,MF,R,25,MEX,8,false,false,false,playmaking,pace
+Víctor Taboada,MF,R,25,MEX,3,false,false,false,tackling,marking
+Rogelio González,MF,R,21,MEX,7,false,false,false,playmaking,dribbling
+Jesús Lara,MF,R,25,MEX,5,false,false,false,marking,pace
+Diego Valdéz,MF,R,25,MEX,6,false,false,false,tackling,pace
+Emmanuel Sánchez,MF,R,25,MEX,7,false,false,false,finishing,playmaking
+Ariel Castro,MF,R,25,MEX,5,false,false,false,marking,passing
+Emanuel Rodríguez,MF,R,25,MEX,6,false,false,false,passing,finishing
+Ángel Saavedra,MF,R,23,MEX,8,false,false,false,finishing,playmaking
+Christian Valdivia,MF,R,25,MEX,6,false,false,false,playmaking,passing
+Víctor Velázquez,MF,R,25,MEX,6,false,false,false,tackling,passing
+Fabrizzio Orozco,FW,R,25,MEX,7,true,false,false,finishing,dribbling

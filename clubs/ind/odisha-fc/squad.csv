@@ -1,26 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Vishnu Prasath,GK,R,25,IND,3,true,false,false,positioning,penalty-saving
+Vishnu Prasath,GK,R,26,IND,3,true,false,false,positioning,penalty-saving
 Sachin Suresh,GK,R,25,IND,5,false,false,false,penalty-saving,rushing-out
 Hrithik Tiwari,GK,R,24,IND,5,false,false,false,rushing-out,reflexes
-Manas Dubey,GK,R,25,IND,8,false,false,false,positioning,rushing-out
-Subham Bhattacharya,CB,R,25,IND,6,true,false,false,tackling,stamina
+Manas Dubey,GK,R,26,IND,8,false,false,false,positioning,rushing-out
+Subham Bhattacharya,CB,R,26,IND,6,true,false,false,tackling,stamina
 Saurabh Bhanwala,CB,R,27,IND,6,true,false,false,tackling,pace
-Jeremy Zohminghlua,CB,R,25,IND,8,false,false,false,tackling,stamina
+Jeremy Zohminghlua,CB,R,26,IND,8,false,false,false,tackling,stamina
 Thoiba Singh Moirangthem,CB,R,24,IND,4,false,false,false,tackling,heading
 Vanlalzuidika Chhakchhuak,CB,R,28,IND,4,false,false,false,heading,stamina
-Raj Kumar Sanyasi,CB,R,25,IND,9,false,false,false,tackling,pace
+Raj Kumar Sanyasi,CB,R,26,IND,9,false,false,false,tackling,pace
 Saviour Gama,FB,L,29,IND,7,true,false,false,stamina,pace
 Stephen Eze,FB,L,32,NGA,5,false,false,false,stamina,pace
-Tejas Krishna,FB,R,27,IND,2,true,false,false,pace,stamina
-Aashir Salim Vazhappilli,FB,R,25,IND,5,false,false,false,tackling,heading
+Tejas Krishna,FB,R,28,IND,2,true,false,false,pace,stamina
+Aashir Salim Vazhappilli,FB,R,26,IND,5,false,false,false,tackling,heading
 Lalthathanga Khawlhring,MF,L,28,IND,3,true,false,false,passing,stamina
 Manu Molina,MF,R,35,ESP,7,true,false,false,playmaking,passing
-Sanathoi Singh Heikrujam,MF,R,25,IND,7,true,false,false,playmaking,finishing
-Arjun Makkoth Mohanan,MF,R,25,IND,6,true,false,false,passing,pace
-K Lalrinfela,MF,R,25,IND,8,false,false,false,tackling,pace
+Sanathoi Singh Heikrujam,MF,R,26,IND,7,true,false,false,playmaking,finishing
+Arjun Makkoth Mohanan,MF,R,26,IND,6,true,false,false,passing,pace
+K Lalrinfela,MF,R,26,IND,8,false,false,false,tackling,pace
 Giorgi Aburjania,MF,R,31,GEO,3,false,false,false,tackling,passing
 Edwin Sydney Vanspaul,MF,R,34,IND,6,false,false,false,tackling,marking
-Narendra Naik,MF,R,23,IND,8,false,false,false,passing,pace
+Narendra Naik,MF,R,24,IND,8,false,false,false,passing,pace
 Everton,FW,R,33,BRA,7,false,false,false,finishing,heading
 Kartik Hantal,FW,R,24,IND,8,true,false,false,pace,finishing
 Rahul KP,FW,R,26,IND,6,false,false,false,finishing,heading

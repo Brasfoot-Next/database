@@ -1,0 +1,13 @@
+name = "Torreense"
+country = "POR"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Estádio Manuel Marques"
+capacity = 2431
+
+[coach]
+name = "José Gabriel"
+country = "POR"

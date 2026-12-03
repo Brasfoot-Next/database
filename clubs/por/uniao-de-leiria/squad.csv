@@ -1,0 +1,33 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Yago Moreira,GK,R,25,ESP,6,true,false,false,positioning,rushing-out
+Christian Joel,GK,R,27,CUB,6,false,false,false,penalty-saving,reflexes
+Jakob Odehnal,GK,R,25,AUT,9,false,false,false,reflexes,positioning
+Marc Baró,CB,R,27,ESP,7,true,false,false,tackling,finishing
+Leo Mascaró,CB,R,23,BLR,4,true,false,false,tackling,stamina
+Miguel Nóbrega,CB,R,26,POR,4,false,false,false,tackling,stamina
+Kikín,CB,R,25,ESP,6,false,false,false,tackling,heading
+Zé Pedro,CB,R,25,POR,8,false,false,false,tackling,heading
+Marcelo,FB,L,37,BRA,5,true,false,false,tackling,pace
+Tomás Caturra,FB,R,25,POR,9,true,false,false,tackling,heading
+Miguel Maga,FB,R,27,POR,7,false,false,false,tackling,marking
+Hugo Masaki,FB,R,25,BEL,4,false,false,false,tackling,finishing
+Eboue Kouassi,MF,R,29,CIV,3,true,false,false,marking,passing
+Reko,MF,R,31,POR,7,true,false,false,marking,passing
+Tharlley,MF,R,25,BRA,8,true,false,false,tackling,passing
+Albert Lottin,MF,R,25,FRA,7,true,false,false,playmaking,finishing
+Bernardo Gomes,MF,R,22,POR,4,false,false,false,tackling,heading
+Diogo Amado,MF,R,36,POR,9,false,false,false,tackling,heading
+Diogo Martins,MF,R,25,POR,6,false,false,false,dribbling,passing
+Ibrahima,MF,R,28,FRA,6,false,false,false,dribbling,passing
+Nabil Ondo,FW,R,21,EQG,8,true,false,false,finishing,stamina
+Juan Muñoz,FW,R,31,ESP,3,true,false,false,heading,pace
+Jordan van der Gaag,FW,R,27,NED,9,false,false,false,finishing,pace
+Jair,FW,R,25,BRA,3,false,false,false,finishing,passing
+Pablo Fernández,FW,R,30,ESP,3,false,false,false,heading,pace
+Jaiminho,FW,R,29,POR,8,false,false,false,finishing,pace
+Damien Loppy,FW,R,25,FRA,5,false,false,false,dribbling,finishing
+Borislav Rupanov,FW,R,22,BUL,9,false,false,false,pace,dribbling
+Victor Silva,FW,R,25,BRA,5,false,false,false,finishing,passing
+Pedro Oliveira,FW,R,25,POR,7,false,false,false,pace,finishing
+Samuel Ntanda,FW,R,21,POR,3,false,false,false,heading,pace
+Stefan,FW,R,25,MOZ,7,false,false,false,finishing,heading

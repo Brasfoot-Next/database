@@ -1,0 +1,13 @@
+name = "CSC 1599 Șelimbăr"
+country = "ROU"
+level = 6
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Municipal"
+capacity = 12363
+
+[coach]
+name = "Ioan Luca"
+country = "ROU"

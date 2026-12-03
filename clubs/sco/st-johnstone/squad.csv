@@ -1,22 +1,23 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Toby Steward,GK,R,21,ENG,5,true,false,false,positioning,rushing-out
 Ross Sinclair,GK,R,25,SCO,6,false,false,false,rushing-out,penalty-saving
-Kyle Thomson,GK,R,24,SCO,4,false,false,false,positioning,rushing-out
+Kyle Thomson,GK,R,25,SCO,4,false,false,false,positioning,rushing-out
 Enes Alić,CB,R,27,BIH,4,true,false,false,tackling,stamina
 Cheick Diabate,CB,R,24,ENG,8,true,false,false,tackling,marking
 Morgan Boyes,CB,R,25,WAL,9,false,false,false,tackling,marking
+Matty Foulds,FB,L,28,ENG,4,true,false,false,tackling,pace
 Božo Mikulić,FB,R,29,CRO,6,true,false,false,marking,pace
-Matty Foulds,FB,R,28,ENG,4,true,false,false,tackling,pace
 Daniel Finlayson,FB,R,25,NIR,6,false,false,false,tackling,heading
 Liam Smith,FB,R,30,SCO,6,false,false,false,tackling,finishing
 Jason Holt,MF,R,33,SCO,7,true,false,false,tackling,marking
 Sam Stanton,MF,R,32,SCO,8,true,false,false,tackling,passing
 Logan Chalmers,MF,R,26,SCO,7,true,false,false,playmaking,finishing
-Matty Todd,MF,R,25,SCO,6,false,false,false,dribbling,passing
+Macaulay Tait,MF,L,21,SCO,6,false,false,false,passing,stamina
+Matty Todd,MF,R,25,SCO,6,true,false,false,dribbling,passing
 Joel Cotterill,MF,R,22,WAL,3,false,false,false,passing,pace
 Josh Campbell,MF,R,26,SCO,6,false,false,false,tackling,heading
 Reece McAlear,MF,R,24,SCO,5,false,false,false,playmaking,passing
-Taylor Steven,FW,R,24,SCO,8,true,false,false,finishing,dribbling
+Taylor Steven,FW,R,25,SCO,8,true,false,false,finishing,dribbling
 Josh Fowler,FW,R,25,SCO,6,true,false,false,finishing,heading
 Jamie Gullan,FW,R,27,SCO,4,false,false,false,finishing,stamina
 Kai Fotheringham,FW,R,23,SCO,6,false,false,false,finishing,passing

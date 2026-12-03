@@ -1,0 +1,13 @@
+name = "Puebla"
+country = "MEX"
+level = 2
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Cuauhtémoc"
+capacity = 51726
+
+[coach]
+name = "Gerardo Espinoza"
+country = "MEX"

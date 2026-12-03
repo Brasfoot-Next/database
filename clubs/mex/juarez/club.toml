@@ -1,0 +1,13 @@
+name = "Juárez"
+country = "MEX"
+level = 2
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Olímpico Benito Juárez"
+capacity = 19703
+
+[coach]
+name = "Gustavo Lema"
+country = "ARG"

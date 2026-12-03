@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Zakaria Bouhalfaya,GK,R,30,ALG,6,true,false,false,rushing-out,positioning
-Oussama Mellala,GK,R,24,ALG,5,false,false,false,reflexes,penalty-saving
-Abdelmalek Necir,GK,R,36,ALG,10,false,false,false,positioning,penalty-saving
-Mohamed Belgourai,CB,R,25,ALG,9,true,false,false,tackling,stamina
-Mounder Ayoune,CB,R,25,ALG,9,false,false,false,tackling,pace
-Ahmed Ait Abdesslem,CB,R,30,ALG,1,true,false,false,marking,heading
-Yacine Zeghad,CB,R,26,ALG,7,false,false,false,heading,tackling
-Johnson Atibu,CB,R,25,COD,8,false,false,false,tackling,marking
-Imadeddine Benmoussa,CB,R,25,ALG,6,false,false,false,tackling,finishing
+Zakaria Bouhalfaya,GK,R,31,ALG,6,true,false,false,rushing-out,positioning
+Oussama Mellala,GK,R,25,ALG,5,false,false,false,reflexes,penalty-saving
+Abdelmalek Necir,GK,R,37,ALG,10,false,false,false,positioning,penalty-saving
+Mohamed Belgourai,CB,R,26,ALG,9,true,false,false,tackling,stamina
+Mounder Ayoune,CB,R,26,ALG,9,false,false,false,tackling,pace
+Ahmed Ait Abdesslem,CB,R,31,ALG,1,true,false,false,marking,heading
+Yacine Zeghad,CB,R,27,ALG,7,false,false,false,heading,tackling
+Johnson Atibu,CB,R,26,COD,8,false,false,false,tackling,marking
+Imadeddine Benmoussa,CB,R,26,ALG,6,false,false,false,tackling,finishing
 Mehdi Beneddine,CB,R,30,ALG,4,false,false,false,marking,pace
-Abdelmoumen Chikhi,FB,L,32,ALG,5,true,false,false,marking,crossing
-Oussama Meddahi,FB,R,37,ALG,7,true,false,false,passing,pace
+Abdelmoumen Chikhi,FB,L,33,ALG,5,true,false,false,marking,crossing
+Oussama Meddahi,FB,R,38,ALG,7,true,false,false,passing,pace
 Rogers Torach,FB,R,23,UGA,6,false,false,false,tackling,marking
 Miloud Rebiai,FB,R,33,ALG,4,false,false,false,finishing,passing
-Hadji Chekal Affari,MF,R,25,ALG,7,false,false,false,marking,passing
+Hadji Chekal Affari,MF,R,26,ALG,7,false,false,false,marking,passing
 Brahim Dib,MF,R,33,ALG,1,false,false,false,passing,tackling
 Mohamed Islam Bakir,MF,R,30,ALG,5,true,false,false,dribbling,playmaking
 Djihad Bizimana,MF,R,30,RWA,8,true,false,false,dribbling,pace
-Mostafa Berkane,MF,R,25,ALG,6,true,false,false,pace,dribbling
-Louai Bouacida,MF,R,25,ALG,5,false,false,false,tackling,finishing
-Nassim L'Ghoul,MF,L,30,ALG,4,true,false,false,finishing,passing
-Oualaa Bouzekri,FW,R,25,ALG,9,true,false,false,finishing,dribbling
-Yawo Agbagno,FW,L,28,TOG,7,true,false,false,finishing,heading
-Aimen Lahmeri,FW,R,25,ALG,9,false,false,false,dribbling,finishing
+Mostafa Berkane,MF,R,26,ALG,6,true,false,false,pace,dribbling
+Louai Bouacida,MF,R,26,ALG,5,false,false,false,tackling,finishing
+Nassim L'Ghoul,MF,L,31,ALG,4,true,false,false,finishing,passing
+Oualaa Bouzekri,FW,R,26,ALG,9,true,false,false,finishing,dribbling
+Yawo Agbagno,FW,L,29,TOG,7,true,false,false,finishing,heading
+Aimen Lahmeri,FW,R,26,ALG,9,false,false,false,dribbling,finishing
 Karim Chaban,FW,R,26,ALG,5,false,false,false,heading,pace
-Hamid Djaouchi,FW,R,33,ALG,4,false,false,false,finishing,heading
+Hamid Djaouchi,FW,R,34,ALG,4,false,false,false,finishing,heading
 Moslem Anatouf,FW,R,20,ALG,4,false,false,false,finishing,stamina

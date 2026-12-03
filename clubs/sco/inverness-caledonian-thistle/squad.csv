@@ -1,0 +1,22 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Ross Munro,GK,R,26,SCO,4,true,false,false,positioning,penalty-saving
+Logan Ross,GK,R,22,SCO,4,false,false,false,positioning,penalty-saving
+Noa Boutin,CB,R,23,FRA,6,true,false,false,tackling,marking
+Remi Savage,CB,R,25,ENG,9,true,false,false,tackling,finishing
+Danny Devine,CB,R,34,NIR,9,true,false,false,tackling,marking
+Kerr Smith,CB,R,22,SCO,3,false,false,false,tackling,heading
+Calum MacLeod,MF,R,20,SCO,5,true,false,false,finishing,playmaking
+Graeme Shinnie,MF,R,35,SCO,6,true,false,false,marking,passing
+Paul Allan,MF,R,26,SCO,6,true,false,false,tackling,passing
+Adam Mackinnon,MF,R,23,SCO,5,true,false,false,marking,passing
+David Wotherspoon,MF,R,36,CAN,6,false,false,false,tackling,heading
+Luis Longstaff,MF,R,25,ENG,5,true,false,false,playmaking,pace
+Daniel MacKay,MF,R,25,SCO,9,false,false,false,dribbling,passing
+Ryan Duncan,MF,R,22,SCO,5,false,false,false,tackling,finishing
+Liam Sole,MF,R,27,ENG,6,false,false,false,tackling,passing
+Roddy MacGregor,MF,R,25,SCO,5,false,false,false,finishing,passing
+Alfie Stewart,MF,R,25,SCO,7,false,false,false,marking,passing
+Layton Stewart,FW,R,24,ENG,5,true,false,false,dribbling,finishing
+Morgan Bates,FW,R,25,WAL,3,true,false,false,dribbling,passing
+Junior Osong,FW,R,22,ENG,5,false,false,false,heading,pace
+Alfie Bavidge,FW,R,20,SCO,4,false,false,false,finishing,dribbling

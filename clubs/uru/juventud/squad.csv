@@ -1,6 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Sebastián Sosa,GK,R,40,URU,7,true,false,false,reflexes,positioning
-Nicolás Rossi,GK,R,24,URU,6,false,false,false,reflexes,positioning
 Nicolás Ruotola,GK,R,24,URU,7,false,false,false,positioning,rushing-out
 Patricio Pernicone,CB,R,24,ARG,4,true,false,false,tackling,pace
 Axel Prado,CB,L,24,URU,7,true,false,false,heading,marking

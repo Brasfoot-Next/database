@@ -1,6 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Ronald Koeman Jr,GK,R,31,NED,1,true,false,false,rushing-out,positioning
-Finn Mulder,GK,R,24,NED,4,false,false,false,positioning,reflexes
+Finn Mulder,GK,R,25,NED,4,false,false,false,positioning,reflexes
 Daan Reiziger,GK,R,25,NED,3,false,false,false,reflexes,rushing-out
 Jeff Hardeveld,CB,L,31,NED,5,true,false,false,stamina,crossing
 Abdelnour Soualhia,CB,R,25,FRA,8,true,false,false,tackling,pace
@@ -18,7 +18,7 @@ Nils Rossen,MF,L,21,NED,7,true,false,false,pace,passing
 Noach Shenkman,MF,R,20,NED,5,false,false,false,finishing,playmaking
 Rui Mendes,FW,R,27,POR,2,true,false,false,pace,stamina
 Emirhan Demircan,FW,L,21,TUR,7,false,false,false,pace,dribbling
-,FW,R,24,NED,8,false,false,false,finishing,dribbling
+,FW,R,25,NED,8,false,false,false,finishing,dribbling
 Nökkvi Þeyr Þórisson,FW,R,27,ISL,9,false,false,false,dribbling,finishing
 Fabiano Rust,FW,R,21,NED,7,false,false,false,finishing,heading
 Fofin Turay,FW,R,22,NED,4,false,false,false,finishing,passing

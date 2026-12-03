@@ -1,0 +1,13 @@
+name = "UTS Rabat"
+country = "MAR"
+level = 1
+reputation = 2
+colors = ["#F0B52A", "#FFFFFF"]
+
+[stadium]
+name = "Al Medina Stadium"
+capacity = 18000
+
+[coach]
+name = "Abdel Zamrat"
+country = "MAR"

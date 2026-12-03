@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Elyh Harrison,GK,R,20,ENG,4,true,false,false,positioning,penalty-saving
+Brian Kinnear,GK,R,25,SCO,7,false,false,false,positioning,rushing-out
+Cammy Ballantyne,CB,R,29,SCO,8,true,false,false,tackling,heading
+Christopher Cupps,CB,R,18,USA,7,true,false,false,tackling,pace
+Calvin Okike,FB,L,25,NGA,7,true,false,false,tackling,marking
+Phil Croker,FB,R,25,ENG,8,true,false,false,tackling,marking
+Jackson Longridge,FB,R,31,SCO,4,false,false,false,tackling,heading
+Laiith Fairnie,FB,R,25,SCO,4,false,false,false,tackling,pace
+Michael Garrity,MF,R,25,SCO,5,true,false,false,tackling,marking
+Grant Savoury,MF,R,25,SCO,7,true,false,false,tackling,passing
+Dylan Borso,MF,R,20,USA,5,true,false,false,finishing,passing
+Sahil Bashir,MF,R,25,ENG,3,true,false,false,tackling,heading
+Kerr Robertson,MF,R,25,SCO,7,false,false,false,playmaking,finishing
+Callum Sandilands,MF,R,25,SCO,3,false,false,false,playmaking,finishing
+Grant Gillespie,MF,R,35,SCO,7,false,false,false,playmaking,passing
+MacKenzie Carse,MF,R,25,SCO,7,false,false,false,marking,pace
+Iain Wilson,MF,R,28,SCO,6,false,false,false,passing,pace
+Jaiden Lang,MF,R,25,SCO,5,false,false,false,tackling,finishing
+Calan Burgess,MF,R,25,SCO,8,false,false,false,playmaking,dribbling
+Olivet Okunzuwa,MF,R,25,SCO,9,false,false,false,playmaking,pace
+Aaron Greenock,MF,R,25,SCO,9,false,false,false,playmaking,dribbling
+Harry Cochrane,MF,R,25,SCO,9,false,false,false,tackling,pace
+Jayden Gorman,FW,R,23,AUS,7,true,false,false,finishing,dribbling
+Eamonn Brophy,FW,R,30,SCO,8,true,false,false,finishing,heading
+Zach Robinson,FW,R,24,ENG,6,false,false,false,pace,dribbling
+Michael O'Halloran,FW,R,35,SCO,7,false,false,false,heading,pace

@@ -1,0 +1,31 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Diogo Sousa,GK,R,28,POR,7,true,false,false,rushing-out,penalty-saving
+Bahri Can Tosun,GK,R,25,TUR,5,false,false,false,penalty-saving,reflexes
+Rüzgar Adıyaman,GK,R,25,TUR,4,false,false,false,positioning,penalty-saving
+Ali Şahin Yılmaz,CB,R,22,TUR,9,true,false,false,marking,pace
+Arlind Ajeti,CB,R,33,ALB,4,true,false,false,tackling,stamina
+Furkan Apaydın,CB,R,25,TUR,6,false,false,false,tackling,marking
+İsmail Tarım,FB,L,25,TUR,7,true,false,false,tackling,pace
+Ali Aytemur,FB,R,25,TUR,6,true,false,false,tackling,heading
+Emre Kaplan,FB,R,25,TUR,6,false,false,false,tackling,pace
+Berşan Yavuzay,FB,R,25,TUR,8,false,false,false,tackling,pace
+Tomás Moreira,MF,R,21,LUX,5,true,false,false,tackling,passing
+Mustafa Erdilman,MF,R,22,TUR,4,true,false,false,playmaking,passing
+Florian Loshaj,MF,R,30,KVX,6,true,false,false,marking,pace
+Ege Arslan,MF,R,25,TUR,9,true,false,false,tackling,passing
+Yusuf Sertkaya,MF,R,25,TUR,8,false,false,false,tackling,passing
+Ahmet Aslan,MF,R,25,TUR,4,false,false,false,tackling,passing
+Kartal Cengizer,MF,R,25,TUR,4,false,false,false,tackling,pace
+Elvir Gashijan,MF,R,20,KVX,4,false,false,false,finishing,passing
+Kenan Fakılı,MF,R,25,TUR,4,false,false,false,marking,passing
+Enes Koç,MF,R,25,TUR,5,false,false,false,playmaking,pace
+Ruben Providence,MF,R,25,HAI,8,false,false,false,playmaking,finishing
+Boran Başkan,MF,R,25,TUR,3,false,false,false,passing,pace
+Kerem Kayaarası,FW,R,25,TUR,8,true,false,false,finishing,pace
+Fernando Andrade,FW,R,33,BRA,6,true,false,false,pace,dribbling
+Ege Bilsel,FW,R,22,TUR,3,false,false,false,finishing,pace
+Berkay Aslan,FW,R,25,TUR,5,false,false,false,finishing,passing
+Adem Metin Türk,FW,R,25,TUR,9,false,false,false,pace,dribbling
+Vincent Aboubakar,FW,R,34,CMR,7,false,false,false,dribbling,passing
+Celal Dumanlı,FW,R,32,TUR,7,false,false,false,dribbling,passing
+Devrim Şahin,FW,R,19,TUR,4,false,false,false,pace,dribbling

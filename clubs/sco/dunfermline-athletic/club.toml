@@ -1,0 +1,13 @@
+name = "Dunfermline Athletic"
+country = "SCO"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "East End Park"
+capacity = 10000
+
+[coach]
+name = "Neil Lennon"
+country = "NIR"

@@ -1,0 +1,13 @@
+name = "Santos Laguna"
+country = "MEX"
+level = 2
+reputation = 2
+colors = ["#01AF54", "#FFFFFF"]
+
+[stadium]
+name = "Corona"
+capacity = 29101
+
+[coach]
+name = "Renato Paiva"
+country = "POR"

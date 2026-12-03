@@ -1,0 +1,13 @@
+name = "Vitesse"
+country = "NED"
+level = 1
+reputation = 2
+colors = ["#FFDD00", "#000000"]
+
+[stadium]
+name = "GelreDome"
+capacity = 21248
+
+[coach]
+name = "Rüdiger Rehm"
+country = "NED"

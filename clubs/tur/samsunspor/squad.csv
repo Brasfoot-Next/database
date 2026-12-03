@@ -1,15 +1,15 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Okan Kocuk,GK,R,31,TUR,7,true,false,false,reflexes,penalty-saving
-Efe Yiğit Üstün,GK,R,24,TUR,5,false,false,false,positioning,penalty-saving
+Efe Yiğit Üstün,GK,R,25,TUR,5,false,false,false,positioning,penalty-saving
 Bilal Bayazıt,GK,R,27,TUR,7,false,false,false,penalty-saving,reflexes
 Strahinja Erakovic,CB,R,25,SRB,7,true,false,false,tackling,stamina
 Yunus Emre Cift,CB,R,23,TUR,5,true,false,false,tackling,marking
-Enes Albak,CB,R,24,TUR,3,false,false,false,tackling,marking
-Mustafa Tan,CB,R,24,TUR,5,false,false,false,tackling,marking
+Enes Albak,CB,R,25,TUR,3,false,false,false,tackling,marking
+Mustafa Tan,CB,R,25,TUR,5,false,false,false,tackling,marking
 Gabriele Guarino,CB,R,22,ITA,2,false,false,false,tackling,marking
-Efe Berat Toruz,CB,R,21,TUR,4,false,false,false,penalty-saving,rushing-out
+Efe Berat Toruz,CB,R,22,TUR,4,false,false,false,penalty-saving,rushing-out
 Bedirhan Cetin,CB,R,20,TUR,6,false,false,false,tackling,marking
-Igor Drapinski,FB,L,23,POL,7,false,false,false,stamina,marking
+Igor Drapinski,FB,L,24,POL,7,false,false,false,stamina,marking
 Logi Tomasson,FB,L,26,ISL,7,true,false,false,pace,stamina
 Joe Mendes,FB,R,24,SWE,6,true,false,false,pace,stamina
 Elliot Watt,MF,L,26,SCO,5,true,false,false,stamina,pace
@@ -25,4 +25,4 @@ Elayis Tavşan,FW,R,25,TUR,6,true,false,false,pace,finishing
 Fatih Kaya,FW,R,27,TUR,4,true,false,false,dribbling,passing
 Jaures Assoumou,FW,R,24,CIV,10,false,false,false,finishing,pace
 Mohamed Bayo,FW,R,28,GUI,10,false,false,false,finishing,dribbling
-Saikuba Jarju,FW,R,24,GAM,4,false,false,false,pace,dribbling
+Saikuba Jarju,FW,R,25,GAM,4,false,false,false,pace,dribbling

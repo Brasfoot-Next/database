@@ -1,0 +1,13 @@
+name = "Deportes La Serena"
+country = "CHI"
+level = 15
+reputation = 2
+colors = ["#B20837", "#FFFFFF"]
+
+[stadium]
+name = "La Portada"
+capacity = 17134
+
+[coach]
+name = "Felipe Gutiérrez"
+country = "CHI"

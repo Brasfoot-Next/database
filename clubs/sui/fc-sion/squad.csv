@@ -1,20 +1,20 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Anthony Racioppi,GK,R,28,SUI,6,true,false,false,penalty-saving,reflexes
 Francesco Ruberto,GK,R,33,SUI,5,false,false,false,penalty-saving,rushing-out
-Simon Caillet,GK,R,24,SUI,7,false,false,false,positioning,rushing-out
+Simon Caillet,GK,R,25,SUI,7,false,false,false,positioning,rushing-out
 Noe Sow,CB,L,28,FRA,3,false,false,false,heading,tackling
 Jan Kronig,CB,L,26,SUI,1,true,false,false,stamina,pace
-Damien Möschinger,CB,R,24,SUI,4,false,false,false,tackling,stamina
+Damien Möschinger,CB,R,25,SUI,4,false,false,false,tackling,stamina
 Kreshnik Hajrizi,CB,R,27,KVX,3,true,false,false,stamina,pace
-Ryan Kessler,CB,R,24,SUI,8,false,false,false,tackling,pace
-Lorenzo Villa,CB,R,24,ITA,7,false,false,false,pace,tackling
+Ryan Kessler,CB,R,25,SUI,8,false,false,false,tackling,pace
+Lorenzo Villa,CB,R,25,ITA,7,false,false,false,pace,tackling
 Marquinhos Cipriano,FB,L,27,BRA,6,false,false,false,pace,crossing
 Nias Hefti,FB,L,27,SUI,4,true,false,false,pace,stamina
 Numa Lavanchy,FB,R,33,SUI,4,true,false,false,stamina,pace
 Batata,MF,R,26,BRA,7,true,false,false,playmaking,passing
 Benjamin Kololli,MF,R,34,KVX,5,false,false,false,dribbling,finishing
 Liam Chipperfield,MF,R,22,SUI,7,true,false,false,stamina,pace
-Adrien Llukes,MF,R,19,SUI,7,false,false,false,pace,dribbling
+Adrien Llukes,MF,R,20,SUI,7,false,false,false,pace,dribbling
 Fode Sylla,MF,R,20,FRA,7,false,false,false,passing,playmaking
 Donat Rrudhani,MF,L,27,KVX,7,true,false,false,pace,dribbling
 Ali Kabacalman,MF,L,31,SUI,5,true,false,false,stamina,passing

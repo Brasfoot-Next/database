@@ -1,0 +1,13 @@
+name = "FC Aarau"
+country = "SUI"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Stadion Brügglifeld"
+capacity = 8000
+
+[coach]
+name = "Brunello Iacopetta"
+country = "ITA"

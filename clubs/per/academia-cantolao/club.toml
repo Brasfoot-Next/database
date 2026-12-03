@@ -1,0 +1,13 @@
+name = "Academia Cantolao"
+country = "PER"
+level = 1
+reputation = 1
+colors = ["#FFD900", "#FFFFFF"]
+
+[stadium]
+name = "Miguel Grau"
+capacity = 17000
+
+[coach]
+name = "Adrián Taffarel"
+country = "PER"

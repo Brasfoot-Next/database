@@ -1,16 +1,16 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Gurmeet Singh,GK,R,28,IND,5,true,false,false,positioning,reflexes
-Dipesh Chauhan,GK,R,24,IND,2,false,false,false,penalty-saving,reflexes
-Arman Tamang,GK,R,25,IND,8,false,false,false,penalty-saving,reflexes
-Mohanraj K,GK,R,25,IND,8,false,false,false,positioning,reflexes
+Gurmeet Singh,GK,R,29,IND,5,true,false,false,positioning,reflexes
+Dipesh Chauhan,GK,R,25,IND,2,false,false,false,penalty-saving,reflexes
+Arman Tamang,GK,R,26,IND,8,false,false,false,penalty-saving,reflexes
+Mohanraj K,GK,R,26,IND,8,false,false,false,positioning,reflexes
 Dinesh Singh Soraisham,CB,R,37,IND,5,false,false,false,tackling,heading
 Tondonba Singh Ngasepam,CB,R,32,IND,6,true,false,false,tackling,stamina
 Pramveer Singh,CB,R,19,IND,4,false,false,false,tackling,heading
 Asheer Akhtar,CB,R,32,IND,7,true,false,false,stamina,pace
 Eneko Satrústegui,CB,R,36,ESP,5,false,false,false,tackling,pace
-Buanthanglun Samte,FB,L,28,IND,7,true,false,false,stamina,pace
+Buanthanglun Samte,FB,L,29,IND,7,true,false,false,stamina,pace
 Mark Zothanpuia,FB,L,24,IND,6,false,false,false,pace,stamina
-Robin Yadav,FB,R,26,IND,3,true,false,false,stamina,tackling
+Robin Yadav,FB,R,27,IND,3,true,false,false,stamina,tackling
 Nikhil Barla,FB,R,23,IND,7,false,false,false,pace,stamina
 Abdul Rabeeh,MF,R,25,IND,4,true,false,false,pace,dribbling
 Antonio Moyano,MF,R,26,ESP,5,true,false,false,passing,finishing
@@ -18,11 +18,11 @@ Nikola Ninkovic,MF,R,32,SRB,7,true,false,false,stamina,tackling
 Mayakkannan Muthu,MF,L,29,IND,6,true,false,false,pace,passing
 Macarton Nickson,MF,R,22,IND,4,false,false,false,dribbling,passing
 Redeem Tlang,MF,R,31,IND,6,false,false,false,pace,stamina
-Mohammed Arshaf,MF,R,24,IND,7,false,false,false,pace,passing
-Danny Meitei Laishram,MF,R,25,IND,7,false,false,false,marking,pace
+Mohammed Arshaf,MF,R,25,IND,7,false,false,false,pace,passing
+Danny Meitei Laishram,MF,R,26,IND,7,false,false,false,marking,pace
 Ethyan González,FW,R,24,ESP,5,true,false,false,finishing,pace
 Parthib Gogoi,FW,R,23,IND,5,true,false,false,pace,dribbling
-Alaeddine Ajaraie,FW,R,35,MAR,7,false,false,false,pace,finishing
+Alaeddine Ajaraie,FW,R,36,MAR,7,false,false,false,pace,finishing
 Lalrinzuala Lalbiaknia,FW,R,26,IND,6,false,false,false,pace,stamina
 Aman CK,FW,R,23,IND,6,false,false,false,pace,finishing
 Jithin MS,FW,R,28,IND,7,false,false,false,finishing,stamina

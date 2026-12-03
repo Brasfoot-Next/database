@@ -1,7 +1,7 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Adrian Frănculescu,GK,R,21,ROU,9,true,false,false,penalty-saving,reflexes
 Codruț Sandu,GK,R,20,ROU,6,false,false,false,reflexes,positioning
-Silviu Drîngă,GK,R,24,ROU,7,false,false,false,positioning,reflexes
+Silviu Drîngă,GK,R,25,ROU,7,false,false,false,positioning,reflexes
 Mohammad Abualnadi,CB,R,25,JOR,5,true,false,false,tackling,marking
 Mihajlo Ivančević,CB,R,27,SRB,3,true,false,false,tackling,pace
 Florin Ilie,CB,R,34,ROU,4,false,false,false,tackling,pace
@@ -11,8 +11,8 @@ Dragoș Albu,MF,R,25,ROU,7,true,false,false,marking,pace
 Alexandru Neacșa,MF,R,35,ROU,5,true,false,false,finishing,playmaking
 Roger,MF,R,30,BRA,7,true,false,false,finishing,playmaking
 Muhammed Hayatu,MF,R,20,NGA,5,true,false,false,playmaking,pace
-Gabriel Apur,MF,R,24,ROU,5,false,false,false,tackling,finishing
-Eduard Cioază,MF,R,24,ROU,8,false,false,false,marking,passing
+Gabriel Apur,MF,R,25,ROU,5,true,false,false,tackling,finishing
+Eduard Cioază,MF,R,25,ROU,8,false,false,false,marking,passing
 Nicolae Pîrvulescu,MF,R,30,ROU,8,false,false,false,marking,pace
 Sérgio Ribeiro,MF,R,30,POR,5,false,false,false,marking,stamina
 Andrej Fábry,MF,R,29,SVK,8,false,false,false,finishing,playmaking

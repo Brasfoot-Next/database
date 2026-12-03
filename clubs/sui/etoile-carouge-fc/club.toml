@@ -1,0 +1,13 @@
+name = "Étoile Carouge FC"
+country = "SUI"
+level = 1
+reputation = 2
+colors = ["#000080", "#000000"]
+
+[stadium]
+name = "Stade de la Fontenette"
+capacity = 3600
+
+[coach]
+name = "Pedro Nogueira"
+country = "SUI"

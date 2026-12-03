@@ -1,7 +1,7 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Luuk Koopmans,GK,R,33,NED,3,false,false,false,reflexes,penalty-saving
 Mattijs Branderhorst,GK,R,33,NED,7,true,false,false,reflexes,penalty-saving
-Kaylen Reitmaier,GK,R,24,GER,4,false,false,false,positioning,rushing-out
+Kaylen Reitmaier,GK,R,25,GER,4,false,false,false,positioning,rushing-out
 Siebe Wylin,CB,R,23,BEL,6,true,false,false,marking,pace
 Rodrigo Guth,CB,R,26,BRA,4,false,false,false,pace,marking
 Syb Van Ottele,CB,R,24,NED,6,false,false,false,tackling,marking
@@ -10,14 +10,14 @@ Justin Hubner,CB,L,23,IDN,6,true,false,false,heading,tackling
 Daley Sinkgraven,FB,L,31,NED,4,true,false,false,crossing,passing
 Iván Márquez,FB,L,32,ESP,5,false,false,false,marking,heading
 Ivo Pinto,FB,R,36,POR,7,true,false,false,pace,stamina
-Kevin van Burgsteden,FB,R,24,NED,4,false,false,false,tackling,marking
+Kevin van Burgsteden,FB,R,25,NED,4,false,false,false,tackling,marking
 Yassin Oukili,MF,L,25,MAR,4,false,false,false,stamina,passing
 Jasper Dahlhaus,MF,L,25,NED,7,true,false,false,pace,stamina
-,MF,R,24,NED,8,false,false,false,playmaking,passing
+,MF,R,25,NED,8,false,false,false,playmaking,passing
 Edouard Michut,MF,R,23,FRA,9,true,false,false,stamina,dribbling
 Philip Brittijn,MF,L,22,NED,5,true,false,false,stamina,passing
 ,MF,R,24,BEL,8,false,false,false,playmaking,passing
-Gani Büyükhan,MF,R,24,BEL,7,false,false,false,finishing,passing
+Gani Büyükhan,MF,R,25,BEL,7,false,false,false,finishing,passing
 Mohamed Ihattaren,MF,L,24,MAR,4,true,false,false,dribbling,playmaking
 Kristoffer Peterson,FW,L,32,SWE,6,true,false,false,pace,dribbling
 Anthony Descotte,FW,R,23,BEL,6,true,false,false,pace,dribbling

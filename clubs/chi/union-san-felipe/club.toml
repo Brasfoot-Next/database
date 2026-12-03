@@ -1,0 +1,13 @@
+name = "Unión San Felipe"
+country = "CHI"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Municipal de San Felipe"
+capacity = 10000
+
+[coach]
+name = "Francisco Palladino"
+country = "CHI"

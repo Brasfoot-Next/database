@@ -1,0 +1,13 @@
+name = "Dordrecht"
+country = "NED"
+level = 1
+reputation = 2
+colors = ["#069261", "#FFFFFF"]
+
+[stadium]
+name = "M-Scores Stadion"
+capacity = 4235
+
+[coach]
+name = "Paul Nuijten"
+country = "NED"

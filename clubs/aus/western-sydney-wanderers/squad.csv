@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Lawrence Thomas,GK,R,34,AUS,6,true,false,false,penalty-saving,positioning
 Jordan Holmes,GK,R,29,AUS,7,false,false,false,reflexes,positioning
-Tristan Vidackovic,GK,R,24,AUS,3,false,false,false,rushing-out,penalty-saving
-Oscar Morrison,CB,R,24,AUS,6,true,false,false,tackling,pace
-Nathan Barrie,CB,L,21,AUS,5,false,false,false,stamina,tackling
-Emile Katrib,CB,R,24,AUS,8,true,false,false,tackling,finishing
+Tristan Vidackovic,GK,R,25,AUS,3,false,false,false,rushing-out,penalty-saving
+Oscar Morrison,CB,R,25,AUS,6,true,false,false,tackling,pace
+Nathan Barrie,CB,L,22,AUS,5,false,false,false,stamina,tackling
+Emile Katrib,CB,R,25,AUS,8,true,false,false,tackling,finishing
 German Ferreyra,CB,R,30,ARG,6,false,false,false,stamina,heading
-Ricky Fransen,CB,R,20,NZL,6,false,false,false,pace,stamina
-Marcus Savic,CB,R,24,AUS,6,false,false,false,tackling,marking
+Ricky Fransen,CB,R,21,NZL,6,false,false,false,pace,stamina
+Marcus Savic,CB,R,25,AUS,6,false,false,false,tackling,marking
 Alex Gersbach,FB,L,29,AUS,7,true,false,false,pace,stamina
-Ben Mewett,FB,L,20,AUS,7,false,false,false,stamina,pace
+Ben Mewett,FB,L,21,AUS,7,false,false,false,stamina,pace
 Anthony Pantazopoulos,FB,R,23,AUS,5,true,false,false,stamina,pace
 Panashe Madanha,FB,R,22,AUS,2,false,false,false,pace,stamina
 Steven Ugarkovic,MF,L,32,AUS,6,true,false,false,stamina,passing
 Dylan Scicluna,MF,R,22,MLT,5,true,false,false,pace,playmaking
 Miguel Di Pizio,MF,L,20,AUS,7,true,false,false,pace,dribbling
 Jarrod Carluccio,MF,L,25,AUS,6,true,false,false,pace,stamina
-Josh Cetinic,MF,R,24,AUS,5,false,false,false,marking,passing
+Josh Cetinic,MF,R,25,AUS,5,false,false,false,marking,passing
 Angus Thurgate,MF,R,26,AUS,9,false,false,false,playmaking,dribbling
 Aydan Hammond,FW,R,23,AUS,6,true,false,false,pace,dribbling
 Hiroshi Ibusuki,FW,R,35,JPN,8,false,false,false,heading,pace
-Atiya Waraga,FW,R,24,AUS,4,false,false,false,pace,finishing
+Atiya Waraga,FW,R,25,AUS,4,false,false,false,pace,finishing
 Nicolas Milanovic,FW,R,25,AUS,6,false,false,false,dribbling,passing
 Awan Lual,FW,R,20,AUS,6,false,false,false,finishing,dribbling
 Liam Gillion,FW,L,24,NZL,5,false,false,false,pace,dribbling
 Brandon Borrello,FW,R,31,AUS,4,true,false,false,stamina,pace
-Jai Rose,FW,R,24,AUS,6,false,false,false,heading,pace
-Georgio Hassarati,FW,R,24,AUS,6,false,false,false,finishing,heading
+Jai Rose,FW,R,25,AUS,6,false,false,false,heading,pace
+Georgio Hassarati,FW,R,25,AUS,6,false,false,false,finishing,heading
 Alaat Abdul Rahman,FW,R,19,AUS,5,false,false,false,stamina,finishing

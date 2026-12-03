@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Keylor Navas,GK,R,40,CRC,4,true,false,false,positioning,reflexes
+Miguel Paul,GK,R,25,MEX,4,false,false,false,rushing-out,penalty-saving
+Pablo Lara,GK,R,21,MEX,9,false,false,false,positioning,reflexes
+Pablo Bennevendo,CB,R,26,MEX,6,true,false,false,tackling,pace
+Rubén Duarte,CB,R,31,ESP,4,true,false,false,tackling,finishing
+Nathan,CB,R,29,BRA,5,false,false,false,tackling,marking
+Cristian Calderón,CB,R,29,MEX,7,false,false,false,tackling,stamina
+Pablo Monroy,CB,R,24,MEX,3,false,false,false,tackling,pace
+Tony Leone,FB,L,22,MEX,7,true,false,false,tackling,finishing
+Jesús Rivas,FB,R,24,MEX,4,true,false,false,tackling,marking
+Ángel Azuaje,FB,R,22,VEN,9,false,false,false,tackling,stamina
+Álvaro Angulo,FB,R,29,COL,4,false,false,false,marking,pace
+Rodrigo López,MF,R,25,MEX,8,true,false,false,tackling,heading
+Adalberto Carrasquilla,MF,R,28,PAN,9,true,false,false,tackling,finishing
+César Huerta,MF,R,26,MEX,4,true,false,false,tackling,pace
+Israel Luna,MF,R,24,MEX,6,true,false,false,playmaking,passing
+Sebastián Córdova,MF,R,29,MEX,5,false,false,false,marking,pace
+Víctor Arteaga,MF,R,22,MEX,8,false,false,false,passing,finishing
+Santiago Trigos,MF,R,24,MEX,8,false,false,false,playmaking,pace
+Uriel Antuna,MF,R,29,MEX,5,false,false,false,tackling,marking
+Alan Medina,MF,R,29,MEX,4,false,false,false,playmaking,passing
+Ángel Rico,MF,R,25,MEX,7,false,false,false,playmaking,finishing
+Pedro Vite,MF,R,24,ECU,6,false,false,false,passing,pace
+José Juan Macías,FW,R,27,MEX,5,true,false,false,finishing,heading
+Luciano Herrera,FW,R,30,ARG,8,true,false,false,dribbling,passing
+Juninho,FW,R,30,BRA,6,false,false,false,finishing,heading
+Santiago López,FW,R,21,CAN,5,false,false,false,finishing,heading
+Robert Morales,FW,R,27,PAR,7,false,false,false,finishing,heading

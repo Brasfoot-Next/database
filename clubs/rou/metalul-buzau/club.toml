@@ -1,0 +1,13 @@
+name = "Metalul Buzău"
+country = "ROU"
+level = 6
+reputation = 1
+colors = ["#FFFFFF", "#0000FF"]
+
+[stadium]
+name = "Municipal"
+capacity = 12321
+
+[coach]
+name = "Valentin Stan"
+country = "ROU"

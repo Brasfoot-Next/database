@@ -1,0 +1,33 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Aymean El Hani,GK,R,25,MAR,4,true,false,false,positioning,rushing-out
+Charlie Setford,GK,R,22,ENG,6,false,false,false,rushing-out,penalty-saving
+Valentijn van der Velde,GK,R,25,NED,6,false,false,false,penalty-saving,reflexes
+Leroy Fränkel,CB,R,25,NED,5,true,false,false,tackling,finishing
+Marvyn Muzungu,CB,R,19,FRA,8,false,false,false,heading,stamina
+Ryan van de Pavert,CB,R,20,NED,6,false,false,false,tackling,marking
+Gerónimo Spina,CB,R,21,ARG,8,false,false,false,tackling,heading
+Mylo van der Lans,CB,R,19,NED,4,false,false,false,tackling,marking
+Fouad Zahouani,CB,R,20,MAR,4,false,false,false,tackling,finishing
+Avery Appiah,FB,L,20,NED,4,true,false,false,tackling,pace
+Jahyendrow Amour,FB,R,25,NED,7,true,false,false,heading,stamina
+Luuk Beekman,FB,R,25,NED,7,false,false,false,tackling,finishing
+Sinclair de Falco,FB,R,25,NED,8,false,false,false,tackling,finishing
+Mohamed Abdalla,MF,R,17,NED,5,true,false,false,tackling,passing
+Levi Acheampong,MF,R,25,NED,5,true,false,false,playmaking,passing
+Abdoulaye Camara,MF,R,18,FRA,6,true,false,false,playmaking,passing
+Jinairo Johnson,MF,R,19,NED,7,false,false,false,tackling,finishing
+Jano Monserrate,MF,R,20,NED,4,false,false,false,finishing,passing
+Tijn Peters,MF,R,25,NED,7,false,false,false,playmaking,passing
+Damián van der Vaart,MF,R,20,NED,7,false,false,false,marking,pace
+Mark Verkuijl,MF,R,25,NED,8,false,false,false,tackling,passing
+Paulo da Silva,FW,R,25,NED,8,true,false,false,finishing,heading
+Jan Faberski,FW,R,20,POL,6,true,false,false,pace,finishing
+David Kalokoh,FW,R,21,SLE,4,false,false,false,dribbling,passing
+Elias Mechrouh,FW,R,25,MAR,4,false,false,false,pace,finishing
+Luca Messori,FW,R,19,NED,3,false,false,false,pace,finishing
+Anass Moumane,FW,R,25,MAR,9,false,false,false,heading,pace
+Pharell Nash,FW,R,18,NED,8,false,false,false,dribbling,finishing
+Diego Pugno,FW,R,20,ITA,7,false,false,false,finishing,heading
+Leo Salazar,FW,R,25,NED,4,false,false,false,pace,finishing
+Jeshurun Simeon,FW,R,17,NED,3,false,false,false,finishing,stamina
+Emre Ünüvar,FW,R,18,NED,4,false,false,false,dribbling,passing

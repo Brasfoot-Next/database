@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#d50000", "#000000"]
 
 [stadium]
-name = "Atatürk Olimpiyat Stadı"
+name = "Atatürk Olympic Stadium"
 capacity = 77563
 
 [coach]
-name = "Murat Aksoy"
-country = "BRA"
+name = "Salvatore Bocchetti"
+country = "TUR"

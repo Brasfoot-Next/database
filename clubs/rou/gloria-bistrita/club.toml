@@ -1,0 +1,13 @@
+name = "Gloria Bistrița"
+country = "ROU"
+level = 6
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Jean Pădureanu"
+capacity = 7814
+
+[coach]
+name = "Sebastian Moga"
+country = "ROU"

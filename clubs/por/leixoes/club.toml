@@ -1,0 +1,13 @@
+name = "Leixões"
+country = "POR"
+level = 1
+reputation = 2
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Estádio do Mar"
+capacity = 6000
+
+[coach]
+name = "Carlos Fangueiro"
+country = "POR"

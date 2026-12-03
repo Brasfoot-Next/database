@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Lucian Anton,GK,R,25,ROU,6,true,false,false,penalty-saving,reflexes
+Maxim Gumenco,GK,R,25,MDA,7,false,false,false,penalty-saving,reflexes
+Edoardo Alloj,GK,R,25,ITA,7,false,false,false,penalty-saving,reflexes
+Carlos Inglada,CB,R,25,ESP,6,true,false,false,tackling,heading
+Luca Agapi,CB,R,25,ROU,3,true,false,false,heading,stamina
+Bogdan Forizs,CB,R,25,ROU,7,false,false,false,tackling,marking
+Mario Bordea,CB,R,25,ROU,5,false,false,false,tackling,heading
+Abel Coajă,CB,R,25,ROU,4,false,false,false,tackling,pace
+Federico Baciu,FB,L,25,ROU,5,true,false,false,heading,stamina
+David Banu,FB,R,25,ROU,3,true,false,false,tackling,heading
+Diego Burlacu,FB,R,25,ROU,5,false,false,false,tackling,pace
+Marko Jurić,FB,R,25,CRO,7,false,false,false,heading,stamina
+Paul Mitrică,MF,R,25,ROU,6,true,false,false,tackling,finishing
+Georgian Albu,MF,R,25,ROU,4,true,false,false,marking,stamina
+Gabriel Cîrstean,MF,R,25,ROU,7,true,false,false,finishing,passing
+Tudor Axinte,MF,R,25,ROU,5,true,false,false,tackling,pace
+Codrin Oasenegre,MF,R,25,ROU,6,false,false,false,passing,finishing
+Patrick Petre,MF,R,29,ROU,6,false,false,false,tackling,heading
+Romario Moise,MF,R,30,ROU,8,false,false,false,marking,pace
+Tomás Lacerda,MF,R,25,POR,7,false,false,false,tackling,passing
+Daniele Luncașu,FW,R,25,ROU,5,true,false,false,heading,pace
+Alexandru Gîrbiță,FW,R,25,ROU,4,true,false,false,finishing,passing
+Robert Ciobanu,FW,R,25,ROU,5,false,false,false,dribbling,passing
+Andrei Pavel,FW,R,34,ROU,9,false,false,false,finishing,heading

@@ -1,0 +1,13 @@
+name = "Santos de Nasca"
+country = "PER"
+level = 1
+reputation = 1
+colors = ["#0731BE", "#FFFFFF"]
+
+[stadium]
+name = "Municipal de Nasca"
+capacity = 10000
+
+[coach]
+name = "Guillermo Salas"
+country = "PER"

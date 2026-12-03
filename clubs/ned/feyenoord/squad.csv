@@ -1,7 +1,7 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Tjark Ernst,GK,R,23,GER,5,true,false,false,penalty-saving,reflexes
 Florian Kastenmeier,GK,R,29,GER,7,false,false,false,reflexes,penalty-saving
-,GK,R,24,SUR,8,false,false,false,positioning,rushing-out
+,GK,R,25,SUR,8,false,false,false,positioning,rushing-out
 Liam Bossin,GK,R,30,IRL,5,false,false,false,penalty-saving,reflexes
 Thomas Beelen,CB,R,25,NED,10,true,false,false,pace,tackling
 Tsuyoshi Watanabe,CB,L,29,JPN,5,true,false,false,marking,tackling

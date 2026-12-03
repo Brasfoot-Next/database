@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Khalifa Ababacar,GK,R,37,SEN,4,false,false,false,positioning,rushing-out
-Ahmed Kone,GK,R,23,ENG,5,false,false,false,positioning,reflexes
-Mahmood Gamal,GK,R,26,QAT,4,true,false,false,reflexes,positioning
+Ahmed Kone,GK,R,24,ENG,5,false,false,false,positioning,reflexes
+Mahmood Gamal,GK,R,27,QAT,4,true,false,false,reflexes,positioning
 Seydou Sano,CB,R,22,SEN,8,true,false,false,tackling,marking
 Dame Traoré,CB,R,40,QAT,4,false,false,false,marking,passing
 Jang Hyun-soo,CB,R,35,KOR,4,false,false,false,marking,pace
 Rayyan Al-Ali,CB,R,20,QAT,5,false,false,false,tackling,stamina
 Mason Holgate,CB,L,30,JAM,5,true,false,false,tackling,heading
-Abdulrahman Al-Rashidi,FB,L,33,QAT,5,false,false,false,passing,pace
+Abdulrahman Al-Rashidi,FB,L,34,QAT,5,false,false,false,passing,pace
 Ayoub Al-Oui,FB,L,21,QAT,5,true,false,false,pace,tackling
-Saifeldeen Fadlalla,FB,L,25,QAT,6,false,false,false,pace,tackling
-Mostafa Essam,FB,R,26,QAT,1,true,false,false,stamina,pace
+Saifeldeen Fadlalla,FB,L,26,QAT,6,false,false,false,pace,tackling
+Mostafa Essam,FB,R,27,QAT,1,true,false,false,stamina,pace
 Florinel Coman,MF,R,28,ROU,6,true,false,false,finishing,pace
 Yacine Brahimi,MF,R,36,ALG,6,false,false,false,playmaking,pace
 Ismaël Bennacer,MF,R,29,ALG,9,false,false,false,tackling,passing
 Amro Surag,MF,R,28,QAT,4,true,false,false,dribbling,pace
 Ferjani Sassi,MF,R,34,TUN,9,false,false,false,playmaking,finishing
-Yousef Al-Khalif,MF,R,25,SYR,3,true,false,false,tackling,marking
-Jamil Friakh,MF,R,25,QAT,4,false,false,false,tackling,heading
-Abdirashid Saeed,MF,R,25,SOM,8,false,false,false,tackling,heading
+Yousef Al-Khalif,MF,R,26,SYR,3,true,false,false,tackling,marking
+Jamil Friakh,MF,R,26,QAT,4,false,false,false,tackling,heading
+Abdirashid Saeed,MF,R,26,SOM,8,false,false,false,tackling,heading
 Fabricio Díaz,MF,R,23,URU,7,true,false,false,dribbling,passing
 Adam Ounas,MF,R,30,ALG,4,false,false,false,finishing,playmaking
-Amjad Nassar,MF,R,25,QAT,6,false,false,false,tackling,passing
+Amjad Nassar,MF,R,26,QAT,6,false,false,false,tackling,passing
 Jamal Hamed,MF,R,24,PLE,7,false,false,false,finishing,dribbling
 Mohammed Muntari,FW,R,33,QAT,5,true,false,false,finishing,heading
 Frank Magri,FW,R,27,CMR,6,true,false,false,pace,finishing
-Yousef Saeed Aymen,FW,R,25,QAT,9,false,false,false,pace,finishing
+Yousef Saeed Aymen,FW,R,26,QAT,9,false,false,false,pace,finishing
 Alaa Aldeen Hassan,FW,R,26,PLE,8,false,false,false,finishing,stamina

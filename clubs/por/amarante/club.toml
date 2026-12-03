@@ -1,0 +1,13 @@
+name = "Amarante"
+country = "POR"
+level = 1
+reputation = 2
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Estádio Municipal de Amarante"
+capacity = 5000
+
+[coach]
+name = "Renato Coimbra"
+country = "POR"

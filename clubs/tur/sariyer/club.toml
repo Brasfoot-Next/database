@@ -1,0 +1,13 @@
+name = "Sarıyer"
+country = "TUR"
+level = 1
+reputation = 3
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Yusuf Ziya Öniş Stadium"
+capacity = 4100
+
+[coach]
+name = "Umut Eskiköy"
+country = "TUR"

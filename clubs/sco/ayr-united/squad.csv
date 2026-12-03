@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Harry Stone,GK,R,25,SCO,7,true,false,false,penalty-saving,reflexes
+Liam Russell,GK,R,25,SCO,8,false,false,false,rushing-out,penalty-saving
+Nick McAllister,CB,R,25,SCO,6,true,false,false,heading,stamina
+Liam Dick,CB,R,31,SCO,5,true,false,false,tackling,pace
+Leon King,CB,R,22,SCO,7,false,false,false,tackling,finishing
+Luke McBeth,FB,L,27,SCO,7,true,false,false,tackling,marking
+Kevin Holt,FB,R,33,SCO,9,true,false,false,marking,finishing
+Dylan Watret,FB,R,25,SCO,5,false,false,false,tackling,marking
+Scott McMann,FB,R,30,SCO,9,false,false,false,tackling,pace
+Reece Lyon,MF,R,26,SCO,4,true,false,false,marking,passing
+Ross Taylor,MF,R,25,SCO,5,true,false,false,tackling,passing
+Olly Whyte,MF,R,20,SCO,3,true,false,false,dribbling,passing
+Ben Summers,MF,R,22,SCO,7,true,false,false,tackling,finishing
+Ethan Walker,MF,R,24,ENG,6,false,false,false,playmaking,pace
+Marco Rus,MF,R,23,ROU,6,false,false,false,finishing,playmaking
+Kenzie Mitchell,MF,R,25,SCO,6,false,false,false,tackling,marking
+Jamie Douglas,MF,R,25,SCO,4,false,false,false,tackling,passing
+Jack Simpson,MF,R,25,SCO,9,false,false,false,marking,passing
+Josh Carson,MF,R,25,SCO,3,false,false,false,dribbling,passing
+Owen Stirton,FW,R,19,SCO,9,true,false,false,finishing,pace
+Josh Landers,FW,R,19,SCO,6,true,false,false,finishing,dribbling
+Kieran Shanks,FW,R,25,SCO,5,false,false,false,pace,finishing
+Jamie Murphy,FW,R,37,SCO,6,false,false,false,finishing,passing
+Thomas Hatton,FW,R,25,SCO,7,false,false,false,heading,pace
+Mark McKenzie,FW,R,26,SCO,4,false,false,false,finishing,dribbling
+Matthew Warbrick,FW,R,25,NZL,9,false,false,false,finishing,passing

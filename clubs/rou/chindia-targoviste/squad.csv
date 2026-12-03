@@ -1,0 +1,31 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Arsenie Mocan,GK,R,25,ROU,7,true,false,false,positioning,penalty-saving
+Nicolas Căușanu,GK,R,25,ROU,7,false,false,false,positioning,rushing-out
+George Isvoranu,GK,R,25,ROU,3,false,false,false,positioning,penalty-saving
+Florin Gașpăr,CB,R,19,ROU,9,true,false,false,tackling,pace
+Raul Gherman,CB,R,25,ROU,3,true,false,false,tackling,stamina
+Dylan Mboumbouni,CB,R,30,CTA,3,false,false,false,tackling,marking
+Daniel Celea,CB,R,31,ROU,5,false,false,false,marking,pace
+Saeed Issah,CB,R,26,GHA,5,false,false,false,tackling,stamina
+Cristian Costin,CB,R,28,ROU,5,false,false,false,tackling,marking
+Mario Brumă,CB,R,25,ROU,4,false,false,false,tackling,marking
+Amir Bilali,FB,L,32,ALB,4,true,false,false,tackling,stamina
+Marius Briceag,FB,R,34,ROU,9,true,false,false,marking,pace
+Xavi Estacio,FB,R,25,ESP,7,false,false,false,tackling,heading
+Răzvan Tamași,FB,R,25,ROU,4,false,false,false,tackling,stamina
+Alexandru Băluță,MF,R,33,ROU,9,true,false,false,marking,passing
+Totti,MF,R,25,ESP,7,true,false,false,playmaking,passing
+Georgian Honciu,MF,R,37,ROU,4,true,false,false,marking,passing
+Kevin Doukouré,MF,R,27,CIV,7,true,false,false,marking,passing
+Bogdan Petre,MF,R,25,ROU,3,false,false,false,playmaking,passing
+Iulian Roșu,MF,R,32,ROU,8,false,false,false,tackling,passing
+Doru Popadiuc,MF,R,31,ROU,8,false,false,false,dribbling,passing
+David Constantin,MF,R,25,ROU,4,false,false,false,playmaking,dribbling
+Samuel Asamoah,MF,R,32,TOG,8,false,false,false,tackling,passing
+Rareș Mihai,FW,R,25,ROU,4,true,false,false,heading,pace
+Cristian Neguț,FW,R,31,ROU,4,true,false,false,finishing,heading
+Sekou Camara,FW,R,29,GUI,4,false,false,false,dribbling,finishing
+Vlad Bogdan,FW,R,25,ROU,5,false,false,false,finishing,passing
+Răzvan Bozieru,FW,R,25,ROU,5,false,false,false,finishing,dribbling
+Valentin Dumitrache,FW,R,23,ROU,4,false,false,false,finishing,heading
+Mario Vladu,FW,R,25,ROU,8,false,false,false,finishing,stamina

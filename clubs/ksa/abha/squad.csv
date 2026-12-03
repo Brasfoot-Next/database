@@ -1,0 +1,32 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Donovan Léon,GK,R,34,FRA,4,true,false,false,positioning,rushing-out
+Abdulrahman Al-Bouq,GK,R,25,KSA,6,false,false,false,rushing-out,penalty-saving
+Mustafa Malayekah,GK,R,40,KSA,8,false,false,false,positioning,reflexes
+Juriën Gaari,CB,R,33,CUW,6,true,false,false,marking,pace
+Muayad Bunayan,CB,R,25,KSA,5,true,false,false,tackling,marking
+Khaled Al-Shamrani,CB,R,25,KSA,3,false,false,false,tackling,pace
+Abdullah Al-Fahad,CB,R,32,KSA,3,false,false,false,marking,pace
+Abdou Diallo,CB,R,30,SEN,4,false,false,false,tackling,marking
+Abdulbassit Hindi,FB,L,25,KSA,8,true,false,false,tackling,heading
+Mohammed Al-Dossari,FB,R,27,KSA,7,true,false,false,marking,pace
+Nawaf Al-Ghulaimish,FB,R,21,KSA,7,false,false,false,tackling,pace
+Safwan Al-Johani,FB,R,25,KSA,7,false,false,false,tackling,marking
+Basil Al-Sayyali,MF,R,25,KSA,6,true,false,false,tackling,pace
+Faisal Al-Subiani,MF,R,23,KSA,5,true,false,false,passing,finishing
+Firas Al-Ghamdi,MF,R,27,KSA,8,true,false,false,tackling,marking
+Nasser Al-Daajani,MF,R,29,KSA,4,true,false,false,tackling,passing
+Nabil Fekir,MF,R,33,FRA,7,false,false,false,passing,finishing
+Abdulkarim Darisi,MF,R,23,KSA,8,false,false,false,marking,pace
+Mohammed Al Hamsal,MF,R,25,KSA,5,false,false,false,tackling,marking
+Bader Al-Mutairi,MF,R,25,KSA,9,false,false,false,tackling,marking
+Majed Dawran,MF,R,23,KSA,7,false,false,false,tackling,passing
+Loreintz Rosier,MF,R,28,FRA,3,false,false,false,playmaking,passing
+Mohammed Al-Zaid,MF,R,25,KSA,4,false,false,false,tackling,marking
+Mateo Borrell,MF,R,25,ARG,6,false,false,false,tackling,finishing
+Amar Al-Yuhaybi,MF,R,25,KSA,8,false,false,false,tackling,passing
+Ali Mubarki,MF,R,25,KSA,7,false,false,false,dribbling,passing
+Kamil Boumedmed,FW,R,25,FRA,8,true,false,false,dribbling,passing
+Alimami Gory,FW,R,30,FRA,5,true,false,false,finishing,stamina
+Kévin Nkoudou,FW,R,31,CMR,7,false,false,false,finishing,heading
+Keshim Al-Qahtani,FW,R,25,KSA,8,false,false,false,finishing,dribbling
+Michy Batshuayi,FW,R,33,BEL,5,false,false,false,dribbling,finishing

@@ -1,0 +1,13 @@
+name = "Alianza Universidad"
+country = "PER"
+level = 1
+reputation = 1
+colors = ["#0233B3", "#FFFFFF"]
+
+[stadium]
+name = "Heraclio Tapia"
+capacity = 25000
+
+[coach]
+name = "Roberto Mosquera"
+country = "PER"

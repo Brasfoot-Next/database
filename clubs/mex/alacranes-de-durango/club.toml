@@ -1,0 +1,13 @@
+name = "Alacranes de Durango"
+country = "MEX"
+level = 1
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Estadio Francisco Zarco"
+capacity = 18000
+
+[coach]
+name = "Héctor Jair Real"
+country = "MEX"

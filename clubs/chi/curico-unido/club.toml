@@ -1,0 +1,13 @@
+name = "Curicó Unido"
+country = "CHI"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "La Granja"
+capacity = 12000
+
+[coach]
+name = "Héctor Almandoz"
+country = "CHI"

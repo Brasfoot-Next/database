@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Justin Treichel,GK,R,23,GER,6,true,false,false,positioning,rushing-out
+Martin Stojcevic,GK,R,25,GER,3,false,false,false,positioning,penalty-saving
+Jay-Jay Vandamme,GK,R,25,NED,9,false,false,false,positioning,penalty-saving
+Luuk Verheij,CB,R,21,NED,3,true,false,false,tackling,heading
+Marco Tol,CB,R,28,NED,4,true,false,false,tackling,marking
+Koen Jansen,CB,R,22,NED,4,false,false,false,tackling,stamina
+Xander van den Berg,CB,R,25,NED,4,false,false,false,tackling,heading
+Bram Marsman,FB,L,23,NED,3,true,false,false,tackling,heading
+Guilherme Peixoto,FB,R,25,POR,6,true,false,false,tackling,marking
+Keanu Van Mieghem,FB,R,25,BEL,8,false,false,false,tackling,marking
+Dario Van den Buijs,FB,R,31,BEL,5,false,false,false,tackling,stamina
+Josh Nisbet,MF,R,27,AUS,4,true,false,false,marking,stamina
+Mitchel Paulissen,MF,R,33,NED,7,true,false,false,finishing,playmaking
+Jeremiah Mensah,MF,R,18,GER,5,true,false,false,tackling,passing
+Dyon Dorenbosch,MF,R,25,NED,7,true,false,false,tackling,pace
+Lucas Beerten,MF,R,23,BEL,8,false,false,false,marking,stamina
+Mokrane Bentoumi,MF,R,21,ALG,6,false,false,false,playmaking,pace
+Rayan Khoums,MF,R,25,NED,4,false,false,false,marking,pace
+Jérôme Déom,MF,R,27,BEL,6,false,false,false,marking,passing
+Nadir Maoujoudi,MF,R,25,NED,5,false,false,false,passing,pace
+Cain Seedorf,FW,R,26,NED,4,true,false,false,dribbling,finishing
+Anthony van den Hurk,FW,R,33,CUW,3,true,false,false,pace,dribbling
+Fynn Schenten,FW,R,19,GER,4,false,false,false,finishing,heading
+Noah Crabu,FW,R,25,NED,5,false,false,false,dribbling,passing
+Joey Sleegers,FW,R,32,NED,7,false,false,false,finishing,dribbling
+Zakarya Khaldi,FW,R,25,FRA,4,false,false,false,pace,finishing

@@ -1,0 +1,13 @@
+name = "Huachipato"
+country = "CHI"
+level = 15
+reputation = 2
+colors = ["#0000FF", "#000000"]
+
+[stadium]
+name = "Huachipato-CAP Acero"
+capacity = 10032
+
+[coach]
+name = "Jaime García"
+country = "CHI"

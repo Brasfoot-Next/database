@@ -1,0 +1,13 @@
+name = "O'Higgins"
+country = "CHI"
+level = 15
+reputation = 2
+colors = ["#83CCF9", "#FFFFFF"]
+
+[stadium]
+name = "El Teniente"
+capacity = 12476
+
+[coach]
+name = "Lucas Bovaglio"
+country = "ARG"

@@ -1,0 +1,13 @@
+name = "Feirense"
+country = "POR"
+level = 1
+reputation = 2
+colors = ["#0033FF", "#FFFFFF"]
+
+[stadium]
+name = "Estádio Marcolino Castro"
+capacity = 5401
+
+[coach]
+name = "Rui Ferreira"
+country = "POR"

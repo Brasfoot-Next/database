@@ -1,0 +1,13 @@
+name = "Tijuana"
+country = "MEX"
+level = 2
+reputation = 2
+colors = ["#F00000", "#000000"]
+
+[stadium]
+name = "Caliente"
+capacity = 31158
+
+[coach]
+name = "Sebastián Abreu"
+country = "URU"

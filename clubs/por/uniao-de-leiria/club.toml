@@ -1,0 +1,13 @@
+name = "União de Leiria"
+country = "POR"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Estádio Dr. Magalhães Pessoa"
+capacity = 23888
+
+[coach]
+name = "Fábio Pereira"
+country = "POR"

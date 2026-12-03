@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Dany da Silva,GK,R,33,SUI,9,true,false,false,rushing-out,penalty-saving
+Kevin Martin,GK,R,31,SUI,9,false,false,false,rushing-out,penalty-saving
+Laurent Seji,GK,R,25,KVX,4,false,false,false,positioning,penalty-saving
+Julen Carrasco,CB,R,25,SUI,4,true,false,false,tackling,marking
+Bastien Conus,CB,R,25,SUI,3,true,false,false,tackling,marking
+Djamal Moussadek,CB,R,25,MAR,8,false,false,false,tackling,stamina
+Lavdrim Hajrulahu,CB,R,28,SUI,8,false,false,false,tackling,marking
+Issa Kaloga,FB,L,25,SUI,3,true,false,false,tackling,heading
+Théo Barbet,FB,R,25,FRA,7,true,false,false,tackling,finishing
+Nicola Sutter,FB,R,31,SUI,4,false,false,false,tackling,pace
+Hénoc Lukembila,FB,R,25,SUI,7,false,false,false,tackling,heading
+Théo Bouchlarhem,MF,R,25,FRA,6,true,false,false,tackling,heading
+Néhemie Lusuena,MF,R,25,SUI,6,true,false,false,playmaking,passing
+Ronaldo Freitas,MF,R,25,FRA,4,true,false,false,tackling,finishing
+Johan Nkama,MF,R,25,SUI,4,true,false,false,passing,finishing
+Ronaldo Dantas Fernandes,MF,R,25,SUI,9,false,false,false,tackling,pace
+Fabio Morello,MF,R,25,SUI,6,false,false,false,tackling,heading
+Vasco Tritten,MF,R,25,SUI,4,false,false,false,tackling,pace
+Jordi Tur,MF,R,28,ESP,3,false,false,false,finishing,playmaking
+Malko Sartoretti,FW,R,25,SUI,8,true,false,false,dribbling,passing
+Ayo Akinola,FW,R,26,CAN,7,true,false,false,dribbling,passing
+François Mendy,FW,R,26,FRA,7,false,false,false,pace,finishing
+Cobel Sow García,FW,R,25,ESP,3,false,false,false,dribbling,finishing
+Jonathan Dula,FW,R,25,SUI,6,false,false,false,finishing,heading
+Jamie Atangana,FW,R,25,SUI,6,false,false,false,dribbling,passing
+Noam Emeran,FW,L,24,RWA,4,false,false,false,finishing,heading
+Loïc Socka Bongué,FW,R,25,FRA,4,false,false,false,finishing,stamina

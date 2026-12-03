@@ -1,8 +1,8 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Gonzalo Crettaz,GK,R,26,ESP,4,true,false,false,rushing-out,reflexes
 Nikolas Polster,GK,R,24,AUT,6,false,false,false,reflexes,penalty-saving
-Freek Entius,GK,R,21,NED,2,false,false,false,reflexes,penalty-saving
-Joep Geneste,GK,R,24,NED,8,false,false,false,positioning,reflexes
+Freek Entius,GK,R,22,NED,2,false,false,false,reflexes,penalty-saving
+Joep Geneste,GK,R,25,NED,8,false,false,false,positioning,reflexes
 Philippe Sandler,CB,R,29,NED,4,true,false,false,passing,tackling
 Perr Schuurs,CB,R,27,NED,6,false,false,false,tackling,marking
 Bram Nuytinck,CB,L,36,NED,7,false,false,false,marking,heading
@@ -10,7 +10,7 @@ Tobias Storm,CB,R,22,DEN,6,false,false,false,heading,stamina
 Ahmetcan Kaplan,CB,L,23,TUR,6,true,false,false,marking,passing
 Deveron Fonville,FB,L,23,CUW,5,true,false,false,pace,tackling
 Almugera Kabar,FB,L,20,GER,8,false,false,false,pace,crossing
-Yassin Moslih,FB,R,20,NED,7,false,false,false,pace,heading
+Yassin Moslih,FB,R,21,NED,7,false,false,false,pace,heading
 Gabriel Brás,FB,R,22,POR,6,true,false,false,tackling,marking
 Mitchel Bakker,MF,L,26,NED,6,true,false,false,stamina,pace
 Darko Nejasmic,MF,R,27,CRO,6,true,false,false,stamina,passing
@@ -24,7 +24,7 @@ Jamiro Monteiro,MF,L,33,CPV,5,false,false,false,stamina,pace
 ,MF,R,24,NED,8,false,false,false,playmaking,passing
 Dušan Tadić,FW,R,38,NED,8,true,false,false,finishing,heading
 Kaj Sierhuis,FW,R,28,NED,6,true,false,false,pace,finishing
-,FW,R,24,MAR,8,false,false,false,finishing,dribbling
+,FW,R,25,MAR,8,false,false,false,finishing,dribbling
 Bryan Linssen,FW,L,36,NED,6,false,false,false,heading,stamina
 ,FW,R,24,NED,8,false,false,false,finishing,dribbling
 Ayodele Thomas,FW,L,19,NED,6,false,false,false,finishing,dribbling

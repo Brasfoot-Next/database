@@ -2,15 +2,15 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Haruki Saruta,GK,R,27,JPN,6,false,false,false,reflexes,rushing-out
 Ryosuke Kojima,GK,R,29,JPN,6,true,false,false,reflexes,positioning
 Kengo Nagai,GK,L,32,JPN,5,false,false,false,positioning,rushing-out
-Kenta Matsumoto,GK,L,31,JPN,7,false,false,false,positioning,reflexes
+Kenta Matsumoto,GK,L,32,JPN,7,false,false,false,positioning,reflexes
 Tomoya Wakahara,GK,R,27,JPN,2,false,false,false,positioning,penalty-saving
 Shogo Asada,CB,R,28,JPN,5,false,false,false,marking,passing
 Taiyo Koga,CB,R,28,JPN,7,true,false,false,passing,marking
 Tomoya Inukai,CB,R,33,JPN,6,false,false,false,tackling,heading
-Raku Sato Type 2,CB,R,25,JPN,9,false,false,false,tackling,stamina
-Kanade Tsuneto DSP,CB,R,25,JPN,3,false,false,false,tackling,marking
+Raku Sato Type 2,CB,R,26,JPN,9,false,false,false,tackling,stamina
+Kanade Tsuneto DSP,CB,R,26,JPN,3,false,false,false,tackling,marking
 Seiya Baba,CB,R,25,JPN,2,true,false,false,marking,heading
-Yusei Yamanouchi,FB,L,24,JPN,5,false,false,false,tackling,pace
+Yusei Yamanouchi,FB,L,25,JPN,5,false,false,false,tackling,pace
 Wataru Harada,FB,L,30,JPN,6,true,false,false,crossing,pace
 Hiromu Mitsumaru,FB,R,33,JPN,2,false,false,false,tackling,stamina
 Daiki Sugioka,FB,R,28,JPN,7,true,false,false,crossing,pace
@@ -24,18 +24,18 @@ Kohei Tezuka,MF,R,30,JPN,2,false,false,false,passing,finishing
 Hayato Nakama,MF,L,34,JPN,1,false,false,false,pace,crossing
 Yusuke Segawa,MF,L,32,JPN,7,false,false,false,playmaking,finishing
 Yudai Konishi,MF,L,28,JPN,7,false,false,false,tackling,passing
-Kaiji Chonan,MF,R,19,JPN,5,false,false,false,pace,crossing
+Kaiji Chonan,MF,R,20,JPN,5,false,false,false,pace,crossing
 Tojiro Kubo,MF,R,27,JPN,10,true,false,false,pace,crossing
 Koki Kumasaka,MF,R,25,JPN,7,false,false,false,finishing,passing
 Sachiro Toshima,MF,R,31,JPN,3,false,false,false,marking,passing
-Shusuke Furuya,MF,L,23,JPN,5,false,false,false,heading,stamina
-Sota Iwanaga,MF,R,25,JPN,8,false,false,false,tackling,heading
-Nobuteru Nakagawa,MF,R,26,JPN,6,false,false,false,tackling,passing
+Shusuke Furuya,MF,L,24,JPN,5,false,false,false,heading,stamina
+Sota Iwanaga,MF,R,26,JPN,8,false,false,false,tackling,heading
+Nobuteru Nakagawa,MF,R,27,JPN,6,false,false,false,tackling,passing
 Riki Harakawa,MF,R,33,JPN,6,false,false,false,stamina,passing
-Yuito Kamo Type 2,MF,R,25,JPN,7,false,false,false,dribbling,passing
-Kenshin Yuba,MF,R,27,JPN,4,false,false,false,pace,crossing
-Ryo Igarashi Type 2,MF,R,25,JPN,7,false,false,false,finishing,playmaking
-Hinata Yamauchi,MF,L,27,JPN,7,false,false,false,pace,crossing
+Yuito Kamo Type 2,MF,R,26,JPN,7,false,false,false,dribbling,passing
+Kenshin Yuba,MF,R,28,JPN,4,false,false,false,pace,crossing
+Ryo Igarashi Type 2,MF,R,26,JPN,7,false,false,false,finishing,playmaking
+Hinata Yamauchi,MF,L,28,JPN,7,false,false,false,pace,crossing
 Mao Hosoya,FW,R,25,JPN,6,true,false,false,dribbling,pace
 Shota Fujio,FW,R,25,JPN,6,true,false,false,dribbling,finishing
 Yuki Kakita,FW,R,29,JPN,7,false,false,false,heading,pace

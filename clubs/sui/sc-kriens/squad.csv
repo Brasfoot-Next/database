@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Ruben Salchli,GK,R,25,SUI,3,true,false,false,positioning,penalty-saving
+Patrick Zajac,GK,R,25,GER,4,false,false,false,positioning,penalty-saving
+Tobias Mauch,GK,R,25,SUI,8,false,false,false,rushing-out,penalty-saving
+Kevin Tröndle,CB,R,25,GER,6,true,false,false,tackling,marking
+Manuel Fäh,CB,R,25,SUI,6,true,false,false,tackling,marking
+Mauricio Willimann,CB,R,23,MEX,5,false,false,false,tackling,stamina
+Marvin Akahomen,CB,R,19,SUI,5,false,false,false,tackling,finishing
+Enea Heiniger,CB,R,25,SUI,8,false,false,false,tackling,heading
+Bleron Mulliqi,CB,R,25,SUI,8,false,false,false,tackling,stamina
+Lorin Jetzer,FB,L,25,SUI,6,true,false,false,tackling,marking
+Julian Hermann,FB,R,24,SUI,9,true,false,false,tackling,marking
+Yuro Bohon Diet,FB,R,25,SUI,5,false,false,false,tackling,marking
+Daoud Touré,FB,R,25,FRA,7,false,false,false,tackling,marking
+Lukas Riedmann,MF,R,25,SUI,7,true,false,false,playmaking,passing
+Alejandro Willimann,MF,R,25,SUI,6,true,false,false,passing,finishing
+Malek Ishuayed,MF,R,25,SUI,9,true,false,false,playmaking,dribbling
+Martin François,MF,R,30,FRA,4,true,false,false,tackling,pace
+Luca Romano,MF,R,25,SUI,9,false,false,false,dribbling,passing
+Elio Rufener,MF,R,25,SUI,5,false,false,false,playmaking,dribbling
+Nico Siegrist,MF,R,35,SUI,6,false,false,false,playmaking,passing
+Luka Slišković,FW,R,31,SUI,6,true,false,false,finishing,passing
+Leandro Maksutaj,FW,R,25,KVX,9,true,false,false,pace,finishing
+Albin Krasniqi,FW,R,23,SUI,9,false,false,false,finishing,heading
+Rrezart Hoxha,FW,R,25,SUI,7,false,false,false,finishing,heading
+Célien Wicht,FW,R,25,SUI,6,false,false,false,finishing,stamina
+Pascal Utz,FW,R,25,SUI,3,false,false,false,pace,dribbling

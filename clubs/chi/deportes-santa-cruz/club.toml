@@ -1,0 +1,13 @@
+name = "Deportes Santa Cruz"
+country = "CHI"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Joaquín Muñoz García"
+capacity = 4500
+
+[coach]
+name = "Nelson Garrido"
+country = "CHI"

@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+David Sánchez,GK,R,25,MEX,6,true,false,false,reflexes,positioning
+Humberto Hernández,GK,R,41,MEX,5,false,false,false,positioning,reflexes
+Juan Pablo Gómez,GK,R,25,MEX,7,false,false,false,reflexes,positioning
+Adrián Mantilla,CB,R,25,MEX,8,true,false,false,tackling,heading
+Kenneth Jaime,CB,R,25,MEX,7,true,false,false,tackling,pace
+Ángel López,CB,R,25,MEX,5,false,false,false,tackling,finishing
+Diego Cruz,CB,R,25,MEX,7,false,false,false,tackling,heading
+Rolando González,CB,R,33,MEX,4,false,false,false,marking,pace
+Eduardo Ochoa,FB,L,25,MEX,7,true,false,false,heading,stamina
+Ramón Palomares,FB,R,25,MEX,8,true,false,false,tackling,stamina
+Uziel García,FB,R,25,MEX,6,false,false,false,tackling,heading
+José Clemente,FB,R,27,MEX,7,false,false,false,tackling,heading
+Omar Soto,MF,R,25,MEX,5,true,false,false,playmaking,finishing
+Brian Figueroa,MF,R,27,MEX,4,true,false,false,tackling,passing
+Gabriel López,MF,R,23,MEX,6,true,false,false,passing,pace
+Antonio Álvarez,MF,R,23,MEX,5,true,false,false,finishing,passing
+Diego Sánchez,MF,R,25,MEX,8,false,false,false,marking,pace
+Christian Fernández,MF,R,25,MEX,8,false,false,false,tackling,passing
+Edwin Vargas,MF,R,25,MEX,6,false,false,false,passing,finishing
+Jesús Venegas,MF,R,25,MEX,6,false,false,false,playmaking,finishing
+Daniel Lajud,MF,R,27,LBN,7,false,false,false,marking,stamina
+Martín Jiménez,MF,R,25,MEX,8,false,false,false,playmaking,pace
+Juan Gamboa,MF,R,25,MEX,8,false,false,false,tackling,marking
+Roberto Hidalgo,MF,R,25,MEX,4,false,false,false,marking,passing
+Francisco García,FW,R,23,MEX,5,true,false,false,pace,dribbling
+Ricardo Cuevas,FW,R,25,MEX,5,true,false,false,finishing,heading
+Antón Enciso,FW,R,25,MEX,8,false,false,false,finishing,stamina
+Ibe Doumbouya,FW,R,25,ESP,5,false,false,false,dribbling,passing

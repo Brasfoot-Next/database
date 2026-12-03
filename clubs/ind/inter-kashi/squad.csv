@@ -1,0 +1,23 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Shubham Dhas,GK,R,25,IND,5,true,false,false,penalty-saving,reflexes
+Mohit Singh Dhami,GK,R,25,IND,8,false,false,false,positioning,penalty-saving
+Albino Gomes,GK,R,32,IND,6,false,false,false,rushing-out,penalty-saving
+Nishchal Chandan,CB,R,27,IND,4,true,false,false,heading,stamina
+Aritra Das,CB,R,25,IND,6,true,false,false,tackling,heading
+Pratik Chaudhari,CB,R,40,IND,5,false,false,false,tackling,heading
+Sajad Hussain Parray,CB,R,23,IND,7,false,false,false,tackling,pace
+Leewan Castanha,FB,L,23,IND,7,true,false,false,tackling,marking
+Tanush Pandey,FB,R,25,IND,7,true,false,false,tackling,heading
+Laldinliana Renthlei,FB,R,28,IND,6,false,false,false,marking,pace
+Gursimrat Singh Gill,FB,R,29,IND,6,false,false,false,tackling,finishing
+Wayne Vaz,MF,R,32,IND,6,true,false,false,tackling,passing
+Jitendra Singh,MF,R,25,IND,7,true,false,false,marking,stamina
+Karthik Panicker,MF,R,25,IND,9,true,false,false,tackling,passing
+Hitesh Sharma,MF,R,29,IND,4,true,false,false,playmaking,finishing
+Manvir Singh,FW,R,25,IND,6,true,false,false,finishing,heading
+Ashangbam Aphaoba Singh,FW,R,25,IND,9,true,false,false,dribbling,passing
+Rosenberg Gabriel,FW,R,25,IND,8,false,false,false,finishing,passing
+Thoi Singh Huidrom,FW,R,22,IND,7,false,false,false,finishing,heading
+Sumeet Passi,FW,R,32,IND,4,false,false,false,finishing,heading
+Ayush Chhikara,FW,R,25,IND,6,false,false,false,heading,pace
+Sreekuttan VS,FW,R,28,IND,5,false,false,false,finishing,dribbling

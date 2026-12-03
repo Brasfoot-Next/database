@@ -1,0 +1,13 @@
+name = "Vizela"
+country = "POR"
+level = 1
+reputation = 2
+colors = ["#66D2FD", "#000066"]
+
+[stadium]
+name = "Estádio do Futebol Clube de Vizela"
+capacity = 6000
+
+[coach]
+name = "Ronald Molina"
+country = "POR"

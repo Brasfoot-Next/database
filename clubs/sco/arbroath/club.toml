@@ -1,0 +1,13 @@
+name = "Arbroath"
+country = "SCO"
+level = 1
+reputation = 2
+colors = ["#800000", "#FFFFFF"]
+
+[stadium]
+name = "Gayfield Park, Arbroath"
+capacity = 6056
+
+[coach]
+name = "David Gold"
+country = "SCO"

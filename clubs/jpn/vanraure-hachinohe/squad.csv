@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Koichi Yoshimura,GK,R,25,JPN,5,false,false,false,positioning,penalty-saving
+Koichi Yoshimura,GK,R,26,JPN,5,false,false,false,positioning,penalty-saving
 Shogo Onishi,GK,R,36,JPN,6,false,false,false,reflexes,rushing-out
-Yusuke Taniguchi,GK,R,32,JPN,7,true,false,false,positioning,rushing-out
+Yusuke Taniguchi,GK,R,33,JPN,7,true,false,false,positioning,rushing-out
 Kaung Zan Mara,GK,R,24,MYA,4,false,false,false,positioning,penalty-saving
-Wataru Hiramatsu,CB,R,28,JPN,6,true,false,false,stamina,heading
-Yudai Sawada,CB,R,29,JPN,5,true,false,false,marking,stamina
+Wataru Hiramatsu,CB,R,29,JPN,6,true,false,false,stamina,heading
+Yudai Sawada,CB,R,30,JPN,5,true,false,false,marking,stamina
 Hiroto Yukie,FB,L,30,JPN,7,true,false,false,heading,tackling
-Haruki Shirai,FB,R,27,JPN,4,false,false,false,tackling,stamina
-Kirato Sasaki,FB,R,24,JPN,6,true,false,false,marking,stamina
-Senri Hosaka DSP,FB,R,25,JPN,7,false,false,false,tackling,stamina
-Shinnosuke Suzuki,MF,R,25,JPN,8,false,false,false,heading,stamina
+Haruki Shirai,FB,R,28,JPN,4,false,false,false,tackling,stamina
+Kirato Sasaki,FB,R,25,JPN,6,true,false,false,marking,stamina
+Senri Hosaka DSP,FB,R,26,JPN,7,false,false,false,tackling,stamina
+Shinnosuke Suzuki,MF,R,26,JPN,8,false,false,false,heading,stamina
 Daisuke Inazumi,MF,L,29,JPN,6,true,false,false,marking,pace
 Fumiya Unoki,MF,R,25,JPN,7,false,false,false,heading,finishing
-Aoi Sato,MF,R,30,JPN,5,true,false,false,dribbling,passing
+Aoi Sato,MF,R,31,JPN,5,true,false,false,dribbling,passing
 Shoma Otoizumi,MF,R,30,JPN,7,false,false,false,pace,crossing
 Yuta Sato,MF,R,31,JPN,6,false,false,false,playmaking,dribbling
-Riku Kurisawa,MF,R,25,JPN,4,false,false,false,marking,passing
+Riku Kurisawa,MF,R,26,JPN,4,false,false,false,marking,passing
 Kohei Takahashi,MF,R,27,JPN,5,true,false,false,stamina,passing
-Tsubasa Tanaka,MF,R,25,JPN,5,false,false,false,tackling,finishing
-Yuma Igari,MF,R,25,JPN,6,true,false,false,tackling,marking
-Shoma Takayoshi,MF,R,27,JPN,8,false,false,false,playmaking,finishing
-Kazuma Nagata,MF,R,28,JPN,4,false,false,false,marking,passing
-Ryusei Takao,FW,R,24,JPN,7,false,false,false,dribbling,playmaking
+Tsubasa Tanaka,MF,R,26,JPN,5,false,false,false,tackling,finishing
+Yuma Igari,MF,R,26,JPN,6,true,false,false,tackling,marking
+Shoma Takayoshi,MF,R,28,JPN,8,false,false,false,playmaking,finishing
+Kazuma Nagata,MF,R,29,JPN,4,false,false,false,marking,passing
+Ryusei Takao,FW,R,25,JPN,7,false,false,false,dribbling,playmaking
 Ryuji Sawakami,FW,R,33,JPN,6,false,false,false,finishing,stamina
-Kenta Oka,FW,R,28,JPN,3,true,false,false,heading,finishing
-Yuta Inami,FW,R,25,JPN,3,false,false,false,finishing,pace
-William Owie,FW,L,24,JPN,4,false,false,false,finishing,dribbling
-Masaki Shintani,FW,L,30,JPN,7,true,false,false,finishing,pace
+Kenta Oka,FW,R,29,JPN,3,true,false,false,heading,finishing
+Yuta Inami,FW,R,26,JPN,3,false,false,false,finishing,pace
+William Owie,FW,L,25,JPN,4,false,false,false,finishing,dribbling
+Masaki Shintani,FW,L,31,JPN,7,true,false,false,finishing,pace
 Seiya Nakano,FW,L,31,JPN,6,false,false,false,dribbling,playmaking

@@ -1,0 +1,13 @@
+name = "Den Bosch"
+country = "NED"
+level = 1
+reputation = 2
+colors = ["#0052AD", "#FFFFFF"]
+
+[stadium]
+name = "Stadion De Vliert"
+capacity = 8713
+
+[coach]
+name = "Bart Schreuder"
+country = "NED"

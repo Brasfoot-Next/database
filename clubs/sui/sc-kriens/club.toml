@@ -1,0 +1,13 @@
+name = "SC Kriens"
+country = "SUI"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Stadion Kleinfeld"
+capacity = 3500
+
+[coach]
+name = "Michael Winsauer"
+country = "AUT"

@@ -1,0 +1,13 @@
+name = "Concordia Chiajna"
+country = "ROU"
+level = 6
+reputation = 1
+colors = ["#00782F", "#FFFFFF"]
+
+[stadium]
+name = "Concordia"
+capacity = 5123
+
+[coach]
+name = "Adrian Scarlatache"
+country = "ROU"

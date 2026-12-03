@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Simon Simoni,GK,R,22,ALB,7,true,false,false,penalty-saving,reflexes
-Tim Hottiger,GK,R,22,SUI,6,false,false,false,penalty-saving,reflexes
+Tim Hottiger,GK,R,23,SUI,6,false,false,false,penalty-saving,reflexes
 Karlo Letica,GK,R,29,CRO,5,false,false,false,positioning,reflexes
-Jérôme Bieler,GK,R,24,SUI,7,false,false,false,reflexes,positioning
-Raphael Radtke,GK,R,24,SUI,7,false,false,false,reflexes,positioning
+Jérôme Bieler,GK,R,25,SUI,7,false,false,false,reflexes,positioning
+Raphael Radtke,GK,R,25,SUI,7,false,false,false,reflexes,positioning
 Stefan Knezevic,CB,R,30,SUI,6,true,false,false,stamina,heading
-Bung Hua Freimann,CB,R,24,SUI,4,true,false,false,tackling,marking
-Loic Luthi,CB,R,23,SUI,6,false,false,false,passing,stamina
-Erblin Sadikaj,CB,R,24,SUI,4,false,false,false,tackling,marking
+Bung Hua Freimann,CB,R,25,SUI,4,true,false,false,tackling,marking
+Loic Luthi,CB,R,24,SUI,6,false,false,false,passing,stamina
+Erblin Sadikaj,CB,R,25,SUI,4,false,false,false,tackling,marking
 Andrejs Ciganiks,FB,L,29,LVA,5,false,false,false,stamina,pace
-Ruben Dantas Fernandes,FB,L,24,SUI,4,true,false,false,pace,tackling
+Ruben Dantas Fernandes,FB,L,25,SUI,4,true,false,false,pace,tackling
 Bung Meng Freimann,FB,R,21,SUI,7,true,false,false,pace,marking
 Leonardo Bertone,MF,L,32,SUI,6,true,false,false,stamina,passing
 Lucas Ferreira,MF,R,20,POR,7,true,false,false,pace,passing
 Matteo Di Giusto,MF,R,26,SUI,6,true,false,false,stamina,pace
 Pius Dorn,MF,R,30,GER,7,false,false,false,stamina,pace
 Tyron Owusu,MF,L,23,SUI,6,true,false,false,passing,stamina
-Levin Winkler,MF,R,24,SUI,7,false,false,false,passing,tackling
+Levin Winkler,MF,R,25,SUI,7,false,false,false,passing,tackling
 Demir Xhemalija,MF,L,20,KVX,5,false,false,false,pace,passing
-Mio Zimmermann,MF,R,20,SUI,5,false,false,false,pace,stamina
+Mio Zimmermann,MF,R,21,SUI,5,false,false,false,pace,stamina
 Aurelio Oehlers,FW,R,22,NED,6,true,false,false,pace,dribbling
 Adrian Grbic,FW,R,30,AUT,5,false,false,false,heading,finishing
-Nando Toggenburger,FW,R,24,SUI,4,false,false,false,finishing,heading
+Nando Toggenburger,FW,R,25,SUI,4,false,false,false,finishing,heading
 Oscar Kabwit,FW,R,21,COD,7,true,false,false,pace,stamina
-Sandro Wyss,FW,R,19,SUI,7,false,false,false,pace,finishing
-Faveurdi Bongeli,FW,R,24,COD,7,false,false,false,finishing,pace
+Sandro Wyss,FW,R,20,SUI,7,false,false,false,pace,finishing
+Faveurdi Bongeli,FW,R,25,COD,7,false,false,false,finishing,pace
 Daniel Mikołajewski,FW,R,20,POL,5,false,false,false,pace,dribbling
 Lars Villiger,FW,R,23,SUI,7,false,false,false,finishing,pace
-Sascha Meyer,FW,R,24,SUI,5,false,false,false,finishing,passing
+Sascha Meyer,FW,R,25,SUI,5,false,false,false,finishing,passing

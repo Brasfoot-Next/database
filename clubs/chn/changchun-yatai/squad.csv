@@ -2,33 +2,33 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 An Zhicheng,GK,R,19,CHN,6,true,false,false,rushing-out,penalty-saving
 Dong Yifan,GK,R,34,CHN,7,false,false,false,positioning,reflexes
 Wu Yake,GK,R,35,CHN,6,false,false,false,positioning,penalty-saving
-Wei Kaile,GK,R,24,CHN,8,false,false,false,positioning,penalty-saving
+Wei Kaile,GK,R,25,CHN,8,false,false,false,positioning,penalty-saving
 Chen Guoliang,CB,R,27,CHN,4,true,false,false,tackling,finishing
-Du Kaile,CB,R,24,CHN,5,true,false,false,heading,stamina
+Du Kaile,CB,R,25,CHN,5,true,false,false,heading,stamina
 Wang Weipu,CB,R,33,CHN,7,false,false,false,heading,stamina
-Lin Chuanbin,CB,R,24,CHN,3,false,false,false,tackling,pace
+Lin Chuanbin,CB,R,25,CHN,3,false,false,false,tackling,pace
 Li Qiang,CB,R,28,CHN,7,false,false,false,marking,pace
-Jing Boxi,CB,R,21,CHN,5,false,false,false,stamina,pace
-Fan Houtai,CB,R,24,CHN,8,false,false,false,marking,pace
-Clement Benhaddouche,CB,R,24,HKG,8,false,false,false,heading,stamina
-Lu Yiming,CB,R,24,CHN,4,false,false,false,tackling,stamina
+Jing Boxi,CB,R,22,CHN,5,false,false,false,stamina,pace
+Fan Houtai,CB,R,25,CHN,8,false,false,false,marking,pace
+Clement Benhaddouche,CB,R,25,HKG,8,false,false,false,heading,stamina
+Lu Yiming,CB,R,25,CHN,4,false,false,false,tackling,stamina
 Constantin Reiner,CB,R,29,AUT,8,false,false,false,tackling,heading
-Liu Ziheng,FB,L,24,CHN,5,true,false,false,tackling,finishing
-Tian Ziyi,FB,R,26,CHN,4,true,false,false,pace,stamina
+Liu Ziheng,FB,L,25,CHN,5,true,false,false,tackling,finishing
+Tian Ziyi,FB,R,27,CHN,4,true,false,false,pace,stamina
 Sun Guoliang,FB,R,35,CHN,7,false,false,false,tackling,stamina
-Wu Junjie,FB,R,24,CHN,4,false,false,false,tackling,marking
+Wu Junjie,FB,R,25,CHN,4,false,false,false,tackling,marking
 Juan Camilo Salazar,MF,R,29,COL,4,true,false,false,pace,dribbling
 Wu Zhicheng,MF,R,19,CHN,4,true,false,false,pace,stamina
 Dilyimit Tudi,MF,R,27,CHN,5,true,false,false,finishing,playmaking
-Muhamet,MF,R,24,CHN,5,true,false,false,tackling,heading
+Muhamet,MF,R,25,CHN,5,true,false,false,tackling,heading
 Lü Pin,MF,R,31,CHN,5,false,false,false,dribbling,passing
-He Xin,MF,R,24,CHN,8,false,false,false,marking,passing
-Chen Xuhuang,MF,R,24,CHN,6,false,false,false,stamina,pace
+He Xin,MF,R,25,CHN,8,false,false,false,marking,passing
+Chen Xuhuang,MF,R,25,CHN,6,false,false,false,stamina,pace
 Jiang Zilei,MF,R,29,CHN,8,false,false,false,tackling,finishing
 Zhou Dadi,MF,R,30,CHN,4,false,false,false,tackling,passing
 Ohi Omoijuanfo,FW,R,32,NOR,7,true,false,false,stamina,pace
 Geng Taili,FW,R,26,CHN,9,true,false,false,heading,pace
 Tan Long,FW,L,38,CHN,6,false,false,false,pace,stamina
-Lü Kaiwen,FW,R,24,CHN,9,false,false,false,heading,pace
+Lü Kaiwen,FW,R,25,CHN,9,false,false,false,heading,pace
 Sun Xipeng,FW,R,27,CHN,6,false,false,false,finishing,pace
 Fan Chao,FW,R,22,CHN,5,false,false,false,finishing,passing

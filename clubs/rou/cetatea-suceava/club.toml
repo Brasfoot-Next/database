@@ -1,0 +1,13 @@
+name = "Cetatea Suceava"
+country = "ROU"
+level = 6
+reputation = 1
+colors = ["#FFFFFF", "#0033FF"]
+
+[stadium]
+name = "Areni"
+capacity = 7000
+
+[coach]
+name = "Petre Grigoraș"
+country = "ROU"

@@ -1,0 +1,32 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Jared Muñoz,GK,R,25,MEX,3,true,false,false,positioning,penalty-saving
+Erick de Loa,GK,R,25,MEX,6,false,false,false,rushing-out,penalty-saving
+Dylan Flores,GK,R,25,MEX,8,false,false,false,reflexes,positioning
+Jair Peláez,GK,R,25,MEX,5,false,false,false,positioning,rushing-out
+Andy García,CB,R,31,USA,3,true,false,false,tackling,marking
+Jesús González,CB,R,28,MEX,6,true,false,false,tackling,heading
+Osmar Múñoz,CB,R,25,MEX,6,false,false,false,tackling,pace
+Miguel Lozano,CB,R,25,MEX,6,false,false,false,tackling,pace
+Jan Ontiveros,CB,R,25,MEX,5,false,false,false,tackling,stamina
+David Oteo,FB,L,25,MEX,9,true,false,false,tackling,heading
+Eduardo Castillo,FB,R,25,MEX,6,true,false,false,heading,stamina
+Iñaki Castillo,FB,R,25,MEX,8,false,false,false,tackling,pace
+Alonso Escoboza,FB,R,33,MEX,4,false,false,false,tackling,stamina
+Éric Cantú,MF,R,27,MEX,7,true,false,false,dribbling,passing
+César Vega,MF,R,25,MEX,7,true,false,false,marking,passing
+Luis Gutiérrez,MF,R,25,MEX,7,true,false,false,tackling,passing
+Tomás Montano,MF,R,25,MEX,8,true,false,false,playmaking,passing
+Jair González,MF,R,24,MEX,7,false,false,false,tackling,passing
+Luís Morales,MF,R,34,MEX,8,false,false,false,finishing,playmaking
+Rubén Domínguez,MF,R,25,MEX,8,false,false,false,playmaking,dribbling
+Jesús Torres,MF,R,25,MEX,8,false,false,false,playmaking,finishing
+Aldieri Valenzuela,MF,R,25,MEX,5,false,false,false,playmaking,passing
+Brayan Muñóz,MF,R,25,MEX,5,false,false,false,passing,finishing
+Jared Torres,MF,R,25,MEX,8,false,false,false,playmaking,dribbling
+Sergio Flores,MF,R,31,MEX,4,false,false,false,tackling,heading
+Saúl Ramírez,FW,R,28,MEX,7,true,false,false,finishing,heading
+Luis Loroña,FW,R,33,MEX,6,true,false,false,finishing,heading
+José Reyes,FW,R,25,MEX,7,false,false,false,pace,finishing
+Carlos Siqueiros,FW,R,25,MEX,8,false,false,false,finishing,heading
+Juan David Angulo,FW,R,25,COL,4,false,false,false,finishing,stamina
+Diego Alvarado,FW,R,25,MEX,9,false,false,false,dribbling,passing

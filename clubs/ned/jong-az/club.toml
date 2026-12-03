@@ -1,0 +1,13 @@
+name = "Jong AZ"
+country = "NED"
+level = 1
+reputation = 2
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "AFAS Trainingscomplex"
+capacity = 1000
+
+[coach]
+name = "Frank Peereboom"
+country = "NED"

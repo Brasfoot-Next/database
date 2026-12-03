@@ -1,0 +1,13 @@
+name = "Dorados de Sinaloa"
+country = "MEX"
+level = 1
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "El Encanto"
+capacity = 20195
+
+[coach]
+name = "Luis Orozco"
+country = "MEX"

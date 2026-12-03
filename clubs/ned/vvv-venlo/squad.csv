@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Trevor Doornbusch,GK,R,27,CUW,3,true,false,false,positioning,penalty-saving
+Youri Schoonderwaldt,GK,R,26,NED,7,false,false,false,penalty-saving,reflexes
+Zidane Taylan,GK,R,25,NED,3,false,false,false,positioning,reflexes
+Éanna Clancy,CB,R,22,IRL,4,true,false,false,tackling,pace
+Lars de Blok,CB,R,22,NED,7,true,false,false,tackling,finishing
+Andreas Verstraeten,CB,R,25,BEL,6,false,false,false,tackling,pace
+Tijn Joosten,CB,R,25,NED,4,false,false,false,tackling,heading
+Luis Görlich,CB,R,26,GER,7,false,false,false,tackling,stamina
+Michael Davis,FB,L,24,BEL,6,true,false,false,tackling,pace
+Philip Heise,FB,R,35,GER,8,true,false,false,crossing,marking
+Gabin Blancquart,FB,R,22,FRA,4,false,false,false,heading,stamina
+Yousri El Anbri,FB,R,25,NED,8,false,false,false,tackling,stamina
+Edhy Zuliani,MF,R,22,ALG,4,true,false,false,tackling,heading
+Ismail Oulad M'Hand,MF,R,21,MAR,7,true,false,false,passing,pace
+Alex Schalk,MF,R,34,NED,8,true,false,false,finishing,passing
+Raf Vullers,MF,R,25,NED,7,true,false,false,tackling,marking
+Mohammed Odriss,MF,R,22,NED,6,false,false,false,playmaking,passing
+Amir Rais,MF,R,25,NED,8,false,false,false,tackling,pace
+Tristan Schenkhuizen,MF,R,25,NED,5,false,false,false,dribbling,passing
+Matheos Tsigkas,FW,R,25,GRE,8,true,false,false,dribbling,passing
+Nassim Ait Mouhou,FW,R,22,MAR,9,true,false,false,pace,dribbling
+Gino Schmidt,FW,R,25,GER,8,false,false,false,dribbling,passing
+Thomas Janssen,FW,R,25,NED,6,false,false,false,pace,dribbling
+Devy Hendrikx,FW,R,25,NED,6,false,false,false,finishing,dribbling

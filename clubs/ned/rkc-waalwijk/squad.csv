@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Niek Schiks,GK,R,22,NED,6,true,false,false,reflexes,positioning
+Xander Mulder,GK,R,25,NED,4,false,false,false,rushing-out,penalty-saving
+Mark Spenkelink,GK,R,29,NED,6,false,false,false,reflexes,positioning
+Luuk Vogels,GK,R,23,NED,8,false,false,false,reflexes,positioning
+Bjarn Zorgdrager,CB,R,22,NED,4,true,false,false,tackling,finishing
+Sven van der Plas,CB,R,25,NED,9,true,false,false,marking,pace
+Liam van Gelderen,CB,R,25,SUR,6,false,false,false,heading,stamina
+Juan Castillo,CB,R,26,DOM,8,false,false,false,marking,pace
+Loek Postma,CB,R,23,NED,8,false,false,false,marking,pace
+Navajo Bakboord,CB,R,27,SUR,9,false,false,false,tackling,heading
+Faissal Al Mazyani,FB,L,21,MAR,5,true,false,false,tackling,pace
+Jordy de Wijs,FB,R,31,NED,6,true,false,false,tackling,heading
+Bart Kemmeren,FB,R,25,NED,7,false,false,false,tackling,pace
+Nazjir Held,FB,R,21,CUW,3,false,false,false,tackling,marking
+Ryan Fage,MF,R,23,FRA,7,true,false,false,finishing,playmaking
+Jochem Nap,MF,R,25,NED,8,true,false,false,playmaking,finishing
+Thijs van Leeuwen,MF,R,25,NED,7,true,false,false,playmaking,dribbling
+Rein van Hedel,MF,R,25,NED,4,true,false,false,playmaking,passing
+Tim van de Loo,MF,R,23,NED,7,false,false,false,tackling,heading
+Jesse van de Haar,FW,R,25,NED,9,true,false,false,finishing,stamina
+Yoram van der Veen,FW,R,25,NED,4,true,false,false,pace,dribbling
+Roy Kuijpers,FW,R,26,NED,6,false,false,false,finishing,pace
+Haye van Gemert,FW,R,25,NED,8,false,false,false,finishing,heading
+Keyan Varela,FW,R,20,POR,3,false,false,false,finishing,stamina
+Azzedine Dkidak,FW,R,26,NED,8,false,false,false,finishing,heading
+Finn Stokkers,FW,R,30,NED,5,false,false,false,dribbling,finishing
+Virgil Misidjan,FW,R,33,SUR,8,false,false,false,finishing,pace

@@ -1,0 +1,13 @@
+name = "TOP Oss"
+country = "NED"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Frans Heesenstadion"
+capacity = 4560
+
+[coach]
+name = "Sjors Ultee"
+country = "NED"

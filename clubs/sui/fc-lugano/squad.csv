@@ -1,7 +1,7 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 David Von Ballmoos,GK,R,32,SUI,5,true,false,false,rushing-out,penalty-saving
 Felix Gebhardt,GK,R,24,GER,3,false,false,false,reflexes,penalty-saving
-Diego Mina,GK,R,22,SUI,5,false,false,false,reflexes,rushing-out
+Diego Mina,GK,R,23,SUI,5,false,false,false,reflexes,rushing-out
 Bekhruz Karimov,CB,R,19,UZB,7,false,false,false,tackling,heading
 Hannes Delcroix,CB,R,27,HAI,3,false,false,false,tackling,pace
 Damian Kelvin,CB,R,24,SUI,4,true,false,false,tackling,pace
@@ -17,16 +17,16 @@ Renato Steffen,MF,L,35,SUI,6,false,false,false,pace,crossing
 Ahmed Kendouci,MF,L,27,ALG,6,false,false,false,passing,dribbling
 Claudio Cassano,MF,R,23,ITA,4,false,false,false,playmaking,finishing
 Yanis Cimignani,MF,L,24,FRA,3,true,false,false,pace,dribbling
-Gjan Ajdin,MF,R,24,SWE,3,false,false,false,playmaking,finishing
+Gjan Ajdin,MF,R,25,SWE,3,false,false,false,playmaking,finishing
 Elias Pihlstrom,MF,L,20,SWE,6,false,false,false,stamina,dribbling
 Uran Bislimi,MF,R,27,SUI,5,true,false,false,stamina,dribbling
 Daniel Dos Santos,MF,R,24,SUI,6,true,false,false,playmaking,passing
-Jason Parente,MF,R,24,SUI,7,false,false,false,marking,stamina
+Jason Parente,MF,R,25,SUI,7,false,false,false,marking,stamina
 Albian Ajeti,FW,R,29,SUI,4,true,false,false,heading,pace
 Beckham Castro,FW,R,23,COL,7,true,false,false,playmaking,finishing
 Dereck Moncada,FW,R,19,HON,4,false,false,false,finishing,heading
-Nicolò Puddu,FW,R,24,SUI,3,false,false,false,finishing,heading
-Christian Raffa,FW,R,24,SUI,9,false,false,false,finishing,stamina
-Bryan Zurmühle,FW,R,24,SUI,3,false,false,false,dribbling,passing
-Ian Tiraboschi,FW,R,24,SUI,8,false,false,false,heading,pace
+Nicolò Puddu,FW,R,25,SUI,3,false,false,false,finishing,heading
+Christian Raffa,FW,R,25,SUI,9,false,false,false,finishing,stamina
+Bryan Zurmühle,FW,R,25,SUI,3,false,false,false,dribbling,passing
+Ian Tiraboschi,FW,R,25,SUI,8,false,false,false,heading,pace
 Kevin Behrens,FW,R,35,GER,6,false,false,false,heading,pace

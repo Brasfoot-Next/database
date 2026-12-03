@@ -1,0 +1,13 @@
+name = "Raith Rovers"
+country = "SCO"
+level = 1
+reputation = 2
+colors = ["#181146", "#FFFFFF"]
+
+[stadium]
+name = "Stark's Park, Kirkcaldy"
+capacity = 10000
+
+[coach]
+name = "Dougie Imrie"
+country = "SCO"

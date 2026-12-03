@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Arsha Shakouri,GK,R,21,IRN,7,true,false,false,rushing-out,positioning
-Mohammed Al-Ashwal,GK,R,25,QAT,4,false,false,false,positioning,penalty-saving
-Ayman Abdelrahman,GK,R,25,QAT,4,false,false,false,positioning,rushing-out
-Amir Hassan,GK,L,24,QAT,2,false,false,false,reflexes,positioning
-Ali Malolah,CB,R,25,QAT,4,true,false,false,tackling,finishing
+Arsha Shakouri,GK,R,22,IRN,7,true,false,false,rushing-out,positioning
+Mohammed Al-Ashwal,GK,R,26,QAT,4,false,false,false,positioning,penalty-saving
+Ayman Abdelrahman,GK,R,26,QAT,4,false,false,false,positioning,rushing-out
+Amir Hassan,GK,L,25,QAT,2,false,false,false,reflexes,positioning
+Ali Malolah,CB,R,26,QAT,4,true,false,false,tackling,finishing
 Franco Russo,CB,R,32,ARG,6,true,false,false,tackling,pace
-Abdulhadi Al-Oun,CB,R,25,QAT,9,false,false,false,tackling,marking
-Yaghob Eissa,CB,R,25,QAT,7,false,false,false,tackling,heading
+Abdulhadi Al-Oun,CB,R,26,QAT,9,false,false,false,tackling,marking
+Yaghob Eissa,CB,R,26,QAT,7,false,false,false,tackling,heading
 Husam Kamal,FB,L,30,QAT,7,true,false,false,dribbling,pace
-Amin Pilali,FB,R,25,IRN,5,true,false,false,marking,crossing
+Amin Pilali,FB,R,26,IRN,5,true,false,false,marking,crossing
 Mohammed Ayash,FB,R,25,QAT,4,false,false,false,marking,pace
 Ali Nemati,FB,R,30,IRN,9,false,false,false,tackling,stamina
-Abdullah Makki,MF,R,25,QAT,4,true,false,false,marking,pace
+Abdullah Makki,MF,R,26,QAT,4,true,false,false,marking,pace
 Omid Ebrahimi,MF,R,39,IRN,3,false,false,false,passing,playmaking
 Farhad Zavoshi,MF,R,23,IRN,2,true,false,false,finishing,pace
 Khaled Mohammed,MF,R,26,QAT,7,true,false,false,tackling,pace
-Saud Jibril,MF,R,25,NIG,5,false,false,false,marking,passing
-Hamidreza Firouzi,MF,R,22,IRN,6,false,false,false,heading,pace
-Sattar Rajaeinejad,MF,R,23,IRN,6,false,false,false,heading,stamina
+Saud Jibril,MF,R,26,NIG,5,false,false,false,marking,passing
+Hamidreza Firouzi,MF,R,23,IRN,6,false,false,false,heading,pace
+Sattar Rajaeinejad,MF,R,24,IRN,6,false,false,false,heading,stamina
 Naif Al-Hadhrami,MF,R,25,QAT,5,false,false,false,finishing,playmaking
 Tiago Geralnik,MF,R,23,ARG,7,true,false,false,stamina,passing
-Muhammad Taher Khan,MF,R,25,QAT,7,false,false,false,marking,stamina
-Abdulrahman Rashid,MF,R,26,QAT,6,false,false,false,pace,crossing
-Farid Ali,MF,R,25,JOR,6,false,false,false,tackling,heading
-Georg Stojanovski,FW,R,25,MKD,4,true,false,false,dribbling,finishing
+Muhammad Taher Khan,MF,R,26,QAT,7,false,false,false,marking,stamina
+Abdulrahman Rashid,MF,R,27,QAT,6,false,false,false,pace,crossing
+Farid Ali,MF,R,26,JOR,6,false,false,false,tackling,heading
+Georg Stojanovski,FW,R,26,MKD,4,true,false,false,dribbling,finishing
 Khaled Waleed,FW,R,27,QAT,6,true,false,false,dribbling,passing
 Rodrigo,FW,L,35,ESP,1,false,false,false,heading,stamina
 Amath Ndiaye,FW,R,30,SEN,6,false,false,false,pace,dribbling

@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Leonardo Durán,GK,R,25,MEX,5,true,false,false,penalty-saving,reflexes
+Julio Valenzuela,GK,R,25,MEX,9,false,false,false,positioning,reflexes
+Luis Cervantes,CB,R,25,MEX,5,true,false,false,tackling,pace
+Salvador Manríquez,CB,R,25,MEX,7,true,false,false,tackling,finishing
+Diego Marmolejo,CB,R,25,MEX,4,false,false,false,marking,pace
+Justing Cano,CB,R,25,NCA,7,false,false,false,tackling,pace
+Óscar Mazatán,FB,L,25,MEX,4,true,false,false,tackling,heading
+Luis Hernández,FB,R,28,MEX,3,true,false,false,tackling,heading
+Weymmar Castro,FB,R,25,COL,5,false,false,false,marking,pace
+Alonso García,FB,R,25,MEX,9,false,false,false,tackling,marking
+Paolo Ríos,MF,R,26,MEX,8,true,false,false,marking,passing
+Érick Carballo,MF,R,25,MEX,6,true,false,false,tackling,marking
+Emiliano Trejo,MF,R,25,MEX,8,true,false,false,playmaking,passing
+Andrés Ávila,MF,R,28,MEX,8,true,false,false,playmaking,dribbling
+Alonso Sandoval,MF,R,25,MEX,3,false,false,false,marking,pace
+Joaquín Esquivel,MF,R,28,MEX,9,false,false,false,tackling,heading
+Andrés Mendoza,MF,R,25,MEX,8,false,false,false,tackling,passing
+Kevin Magaña,MF,R,28,MEX,3,false,false,false,playmaking,dribbling
+Pablo Padilla,MF,R,25,MEX,5,false,false,false,playmaking,finishing
+Adrián Villalobos,MF,R,27,MEX,6,false,false,false,tackling,finishing
+Japheth Jiménez,MF,R,25,MEX,3,false,false,false,tackling,finishing
+Juan Machado,FW,R,25,MEX,6,true,false,false,finishing,stamina
+Mauro Pérez,FW,R,25,MEX,4,true,false,false,finishing,heading

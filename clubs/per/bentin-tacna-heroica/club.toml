@@ -1,0 +1,13 @@
+name = "Bentín Tacna Heroica"
+country = "PER"
+level = 1
+reputation = 1
+colors = ["#0000FF", "#FFFFFF"]
+
+[stadium]
+name = "Jorge Basadre"
+capacity = 19850
+
+[coach]
+name = "Walter Sergio Castellanos"
+country = "PER"

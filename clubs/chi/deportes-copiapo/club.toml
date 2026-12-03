@@ -1,0 +1,13 @@
+name = "Deportes Copiapó"
+country = "CHI"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Luis Valenzuela Hermosilla"
+capacity = 8600
+
+[coach]
+name = "Hernán Caputto"
+country = "CHI"

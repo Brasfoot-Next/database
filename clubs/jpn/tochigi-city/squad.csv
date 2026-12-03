@@ -1,31 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Yoshinobu Harada,GK,R,40,JPN,5,true,false,false,positioning,penalty-saving
-Jun Kodama,GK,L,30,JPN,7,false,false,false,reflexes,rushing-out
-Tomoya Murata,GK,R,27,JPN,6,false,false,false,positioning,reflexes
+Jun Kodama,GK,L,31,JPN,7,false,false,false,reflexes,rushing-out
+Tomoya Murata,GK,R,28,JPN,6,false,false,false,positioning,reflexes
 Kim Jin-hyeon,GK,R,39,KOR,3,false,false,false,positioning,reflexes
 Matej Jonjic,CB,R,35,CRO,8,false,false,false,passing,marking
 Hayato Teruyama,CB,R,26,JPN,6,true,false,false,heading,tackling
-Yoshiki Sato,CB,R,30,JPN,6,false,false,false,stamina,heading
+Yoshiki Sato,CB,R,31,JPN,6,false,false,false,stamina,heading
 Tetsuya Chinen,CB,R,29,JPN,4,true,false,false,passing,marking
-Keitaro Konishi,CB,R,26,JPN,5,false,false,false,heading,stamina
+Keitaro Konishi,CB,R,27,JPN,5,false,false,false,heading,stamina
 Aidan Simmons,FB,L,23,AUS,6,true,false,false,stamina,pace
 Yuta Koike,FB,L,30,JPN,9,false,false,false,tackling,marking
 Takaya Inui,FB,L,30,JPN,4,false,false,false,stamina,crossing
 Ryo Okui,FB,R,36,JPN,1,false,false,false,tackling,pace
-Hiroto Suzuki,FB,R,28,JPN,7,true,false,false,tackling,marking
+Hiroto Suzuki,FB,R,29,JPN,7,true,false,false,tackling,marking
 Joe Caletti,MF,R,28,AUS,5,true,false,false,dribbling,passing
 Toshiki Mori,MF,R,29,JPN,6,true,false,false,playmaking,dribbling
 Yuki Okaniwa,MF,R,31,JPN,1,false,false,false,dribbling,playmaking
-Takashi Oshima,MF,R,27,JPN,6,true,false,false,playmaking,finishing
+Takashi Oshima,MF,R,28,JPN,6,true,false,false,playmaking,finishing
 Masaru Kato,MF,R,35,JPN,7,false,false,false,tackling,marking
 Pedro Augusto,MF,R,29,BRA,6,true,false,false,tackling,passing
 Keita Yamashita,FW,L,30,JPN,5,true,false,false,finishing,heading
 Musashi Suzuki,FW,L,32,JPN,6,true,false,false,crossing,pace
 Byron Vásquez,FW,L,26,CHI,1,false,false,false,playmaking,finishing
-Atsushi Yoshida,FW,R,29,JPN,5,false,false,false,finishing,stamina
+Atsushi Yoshida,FW,R,30,JPN,5,false,false,false,finishing,stamina
 Kazuki Nishiya,FW,L,33,JPN,5,false,false,false,pace,crossing
-Towa Nishimura Type 2,FW,R,25,JPN,4,false,false,false,heading,pace
+Towa Nishimura Type 2,FW,R,26,JPN,4,false,false,false,heading,pace
 Paulo Junichi Tanaka,FW,R,33,JPN,6,false,false,false,pace,dribbling
 Yugo Masukake,FW,R,23,JPN,7,false,false,false,finishing,dribbling
 Tokmac Nguen,FW,R,33,NOR,5,false,false,false,pace,dribbling
-Masahide Hiraoka,FW,R,33,JPN,7,false,false,false,finishing,heading
+Masahide Hiraoka,FW,R,34,JPN,7,false,false,false,finishing,heading

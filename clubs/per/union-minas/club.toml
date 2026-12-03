@@ -1,0 +1,13 @@
+name = "Unión Minas"
+country = "PER"
+level = 1
+reputation = 1
+colors = ["#FFFF00", "#2F5FD0"]
+
+[stadium]
+name = "Daniel Alcides Carrión"
+capacity = 12000
+
+[coach]
+name = "Jesús Álvarez"
+country = "PER"

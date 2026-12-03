@@ -1,7 +1,7 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Renato Marin,GK,L,20,ITA,6,true,false,false,penalty-saving,rushing-out
 João Gonçalves,GK,R,26,POR,6,false,false,false,positioning,reflexes
-Kevyn,GK,R,24,BRA,7,false,false,false,rushing-out,penalty-saving
+Kevyn,GK,R,25,BRA,7,false,false,false,rushing-out,penalty-saving
 Daniel de la Cruz,CB,R,22,ECU,4,true,false,false,tackling,stamina
 Ulisses,CB,R,27,BRA,7,true,false,false,tackling,heading
 Ivanildo Fernandes,CB,L,30,CPV,6,false,false,false,stamina,heading
@@ -21,7 +21,7 @@ Joel Silva,MF,R,23,POR,8,false,false,false,stamina,pace
 Igor Liziero,MF,R,28,BRA,5,false,false,false,playmaking,passing
 Martim Watts,MF,R,21,POR,6,false,false,false,pace,dribbling
 Danel Dongmo,MF,R,25,CMR,6,false,false,false,pace,passing
-Deivison,MF,R,21,BRA,7,false,false,false,pace,tackling
+Deivison,MF,R,22,BRA,7,false,false,false,pace,tackling
 Josué,MF,R,21,BRA,5,false,false,false,passing,pace
 Allen Obando,FW,R,20,ECU,6,false,false,false,heading,stamina
 Daniel Júnior,FW,L,24,BRA,5,true,false,false,dribbling,passing
@@ -29,5 +29,5 @@ Stavros Gavriil,FW,R,24,CYP,3,true,false,false,finishing,heading
 Song Min Kyu,FW,L,27,KOR,4,false,false,false,stamina,pace
 Fernando Nava,FW,R,22,BOL,3,false,false,false,heading,stamina
 Matchoi Djaló,FW,R,23,POR,8,false,false,false,pace,dribbling
-Njoya Abdel,FW,R,24,CMR,8,false,false,false,finishing,pace
-Pablo Ruan,FW,R,24,BRA,5,false,false,false,finishing,heading
+Njoya Abdel,FW,R,25,CMR,8,false,false,false,finishing,pace
+Pablo Ruan,FW,R,25,BRA,5,false,false,false,finishing,heading

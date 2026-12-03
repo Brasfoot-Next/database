@@ -1,7 +1,8 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Jakub Vinarcik,GK,R,22,SVK,5,true,false,false,positioning,reflexes
+Jakub Vinarcik,GK,R,23,SVK,5,true,false,false,positioning,reflexes
 Ignacio de Arruabarrena,GK,R,29,URU,9,false,false,false,penalty-saving,reflexes
-Martim Duarte,GK,R,24,POR,3,false,false,false,reflexes,positioning
+Martim Duarte,GK,R,25,POR,3,false,false,false,reflexes,positioning
+Leo Shahar,CB,R,19,ENG,7,false,false,false,pace,dribbling
 José Fontán,CB,L,26,ESP,7,true,false,false,stamina,heading
 Diogo Monteiro,CB,R,21,POR,6,false,false,false,tackling,marking
 Boris Popovic,CB,L,26,SRB,6,true,false,false,tackling,heading
@@ -17,11 +18,10 @@ Lee Hyun Ju,MF,R,23,KOR,5,false,false,false,passing,dribbling
 Gabriel Rukavina,MF,R,22,CRO,6,false,false,false,heading,pace
 Mateo Flores,MF,L,22,ESP,7,false,false,false,passing,pace
 Pedro Santos,MF,L,26,POR,5,false,false,false,stamina,pace
-Leo Shahar,FW,R,19,ENG,7,false,false,false,pace,dribbling
 Fally Mayulu,FW,R,24,FRA,5,true,false,false,pace,finishing
 Miguel Puche,FW,L,25,ESP,5,false,false,false,pace,dribbling
 Iván Barbero,FW,R,28,ESP,8,false,false,false,finishing,heading
 Alfonso Trezza,FW,R,27,URU,3,true,false,false,stamina,pace
 Dylan Nandin,FW,R,24,URU,1,false,false,false,finishing,pace
 Brian Mansilla,FW,L,24,URU,4,false,false,false,pace,dribbling
-Park Si-hoo,FW,R,24,KOR,6,false,false,false,finishing,passing
+Park Si-hoo,FW,R,25,KOR,6,false,false,false,finishing,passing

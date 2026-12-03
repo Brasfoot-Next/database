@@ -1,15 +1,15 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Niklas Steffen,GK,R,25,SUI,4,true,false,false,penalty-saving,reflexes
-Dario Wälti,GK,R,24,SUI,7,false,false,false,positioning,penalty-saving
+Dario Wälti,GK,R,25,SUI,7,false,false,false,positioning,penalty-saving
 Tim Spycher,GK,L,22,SUI,5,false,false,false,reflexes,penalty-saving
-Leo Stucki,GK,R,24,SUI,4,false,false,false,reflexes,positioning
+Leo Stucki,GK,R,25,SUI,4,false,false,false,reflexes,positioning
 Olivier Mambwa,CB,R,18,SUI,7,false,false,false,tackling,marking
 Genís Montolio,CB,R,30,ESP,7,false,false,false,tackling,pace
 Nicolas Burgy,CB,R,31,SUI,5,false,false,false,heading,marking
 Jan Bamert,CB,L,28,SUI,5,true,false,false,marking,tackling
 Marco Burki,CB,L,33,SUI,7,true,false,false,stamina,tackling
-Mats Seiler,CB,L,22,SUI,5,false,false,false,pace,stamina
-Louis Passavant,CB,R,24,SUI,6,false,false,false,tackling,heading
+Mats Seiler,CB,L,23,SUI,5,false,false,false,pace,stamina
+Louis Passavant,CB,R,25,SUI,6,false,false,false,tackling,heading
 Fabio Fehr,FB,L,26,SUI,7,true,false,false,stamina,crossing
 Ashvin Balaruban,FB,R,25,SUI,5,true,false,false,pace,stamina
 Lucien Dahler,FB,R,25,SUI,6,false,false,false,pace,marking
@@ -21,11 +21,11 @@ Justin Roth,MF,R,26,SUI,5,true,false,false,stamina,tackling
 Tom Strannegård,MF,R,24,SWE,5,false,false,false,playmaking,dribbling
 Dorian Derbaci,MF,R,20,SUI,5,false,false,false,tackling,passing
 Nico Maier,MF,L,26,SUI,5,false,false,false,pace,playmaking
-Adam Ilić,MF,R,24,SUI,8,false,false,false,dribbling,passing
+Adam Ilić,MF,R,25,SUI,8,false,false,false,dribbling,passing
 Nils Reichmuth,MF,L,24,CHI,7,true,false,false,passing,pace
 Furkan Dursun,FW,R,21,AUT,5,true,false,false,pace,finishing
 Riccardo Braschi,FW,R,20,ITA,6,true,false,false,pace,finishing
-Noah Christoffersson,FW,R,24,SWE,8,false,false,false,dribbling,passing
+Noah Christoffersson,FW,R,25,SWE,8,false,false,false,dribbling,passing
 Marc Gutbub,FW,L,23,SUI,7,false,false,false,finishing,pace
-Simon Lengen,FW,R,24,SUI,8,false,false,false,pace,finishing
+Simon Lengen,FW,R,25,SUI,8,false,false,false,pace,finishing
 Brighton Labeau,FW,R,30,MTQ,3,false,false,false,stamina,pace

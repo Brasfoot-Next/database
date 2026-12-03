@@ -1,0 +1,13 @@
+name = "San Marcos de Huari"
+country = "PER"
+level = 1
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Rosas Pampa"
+capacity = 18000
+
+[coach]
+name = "Andy Casas"
+country = "PER"

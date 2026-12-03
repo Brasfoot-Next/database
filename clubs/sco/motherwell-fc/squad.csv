@@ -1,6 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Alex Paulsen,GK,R,24,NZL,5,true,false,false,reflexes,penalty-saving
-Matthew Connelly,GK,R,24,SCO,4,false,false,false,reflexes,positioning
+Matthew Connelly,GK,R,25,SCO,4,false,false,false,reflexes,positioning
 Jake Girdwood Reich,CB,R,22,AUS,6,true,false,false,stamina,passing
 Jamie Knight Lebel,CB,R,22,CAN,4,true,false,false,stamina,tackling
 Martin Moormann,CB,L,25,AUT,2,false,false,false,stamina,pace

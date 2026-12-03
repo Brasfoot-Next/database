@@ -1,24 +1,34 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Dorukhan Tokoz,MF,R,30,TUR,7,false,false,false,marking,stamina
-Laszlo Benes,MF,L,28,SVK,1,true,false,false,crossing,passing
-Carlos Mané,FW,R,32,GNB,5,false,false,false,pace,dribbling
-João Mendes,MF,R,31,POR,6,true,false,false,playmaking,passing
-Stefano Denswil,CB,L,33,SUR,2,false,false,false,tackling,heading
-Ramazan Civelek,FB,R,30,TUR,5,true,false,false,pace,marking
-Ali Karimi,MF,R,32,TUR,7,true,false,false,heading,passing
-Lionel Carole,FB,L,35,FRA,2,true,false,false,pace,marking
-Burak Kapacak,FW,R,26,TUR,7,false,false,false,pace,dribbling
-Gideon Jung,CB,R,31,GER,8,false,false,false,tackling,pace
-Yaw Ackah,MF,R,27,GHA,4,false,false,false,pace,tackling
-Majid Hosseini,CB,R,30,TUR,6,true,false,false,stamina,heading
-Eray Ozbek,MF,L,23,TUR,7,false,false,false,stamina,pace
-Yigit Emre Celtik,MF,L,23,TUR,1,false,false,false,pace,dribbling
-Abdulsamet Burak,CB,L,30,TUR,7,false,false,false,tackling,marking
-Talha Sariarslan,FW,R,22,TUR,3,false,false,false,heading,dribbling
-Kayra Cihan,CB,L,18,TUR,5,false,false,false,stamina,pace
-Arif Kocaman,CB,L,22,TUR,6,true,false,false,marking,tackling
-Nurettin Korkmaz,FW,L,24,TUR,7,false,false,false,pace,dribbling
-Enes Melih Gokcek,FB,R,19,TUR,3,false,false,false,tackling,dribbling
-Bilal Bayazit,GK,R,27,TUR,5,false,false,false,reflexes,positioning
-Onurcan Piri,GK,R,31,TUR,6,true,false,false,reflexes,penalty-saving
-Ş. Öztürk,GK,R,21,TUR,6,false,false,false,penalty-saving,rushing-out
+Hasan Kaan Yalçı,GK,R,24,TUR,8,true,false,false,rushing-out,penalty-saving
+Deniz Dönmezer,GK,R,18,TUR,8,false,false,false,rushing-out,penalty-saving
+Gökhan Değirmenci,GK,R,37,TUR,8,false,false,false,positioning,rushing-out
+Jemal Tabidze,CB,R,30,GEO,6,true,false,false,tackling,finishing
+Semih Güler,CB,R,32,TUR,5,true,false,false,tackling,pace
+Kayra Cihan,CB,L,19,TUR,5,false,false,false,stamina,pace
+Murat Uçar,CB,R,24,TUR,6,false,false,false,tackling,heading
+Muhammed Eren Arıkan,CB,R,24,TUR,6,false,false,false,tackling,pace
+Mert Göçkan,CB,R,24,TUR,9,false,false,false,tackling,pace
+Fethi Özer,CB,R,24,TUR,5,false,false,false,tackling,finishing
+Abdulsamet Burak,FB,L,31,TUR,7,true,false,false,tackling,marking
+Joshua Brenet,FB,R,32,TUR,8,true,false,false,marking,pace
+Enes Tulgay,FB,R,24,TUR,4,false,false,false,tackling,stamina
+Cenk Şen,FB,R,24,TUR,5,false,false,false,tackling,marking
+Murat Akpınar,MF,R,27,TUR,8,true,false,false,marking,stamina
+Sinan Kurt,MF,R,31,TUR,8,true,false,false,tackling,pace
+Ensar Kemaloğlu,MF,R,24,TUR,7,true,false,false,finishing,playmaking
+Malik Hayvalı,MF,R,24,TUR,3,true,false,false,tackling,passing
+Denis Radu,MF,R,23,TUR,8,false,false,false,marking,passing
+Mamadi Camará,MF,R,23,GNB,5,false,false,false,playmaking,pace
+Aras Çelik,MF,R,24,TUR,4,false,false,false,marking,passing
+Ataol Taylan Karapınar,MF,R,24,TUR,6,false,false,false,finishing,playmaking
+Efe Arslan Düzgün,MF,R,24,TUR,9,false,false,false,finishing,playmaking
+Enes Melih Gokcek,MF,R,20,TUR,3,false,false,false,tackling,dribbling
+Görkem Sağlam,MF,R,28,TUR,7,false,false,false,marking,pace
+Oğulcan Çağlayan,MF,R,30,TUR,7,false,false,false,tackling,marking
+Marco Dulca,MF,R,27,TUR,8,false,false,false,playmaking,finishing
+Florent Hasani,FW,R,29,KVX,4,true,false,false,dribbling,finishing
+Benhur Keser,FW,R,30,TUR,7,true,false,false,finishing,passing
+Daniel Moreno,FW,R,31,COL,7,false,false,false,pace,dribbling
+Burak Erkan,FW,R,24,TUR,6,false,false,false,finishing,heading
+Taulant Seferi,FW,R,30,ALB,6,false,false,false,finishing,pace
+Talha Sarıarslan,FW,R,22,TUR,6,false,false,false,finishing,heading

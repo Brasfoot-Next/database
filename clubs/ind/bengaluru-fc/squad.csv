@@ -1,32 +1,32 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Gurpreet Singh Sandhu,GK,R,34,IND,5,true,false,false,positioning,rushing-out
 Lalthuammawia Ralte,GK,R,34,IND,6,false,false,false,reflexes,rushing-out
-Sahil Poonia,GK,R,22,IND,6,false,false,false,penalty-saving,reflexes
-Aheibam Suraj Singh,GK,R,25,IND,4,false,false,false,rushing-out,penalty-saving
+Sahil Poonia,GK,R,23,IND,6,false,false,false,penalty-saving,reflexes
+Aheibam Suraj Singh,GK,R,26,IND,4,false,false,false,rushing-out,penalty-saving
 Menno Koch,CB,R,32,NED,1,true,false,false,heading,marking
 Chinglensana Singh Konsham,CB,R,30,IND,9,true,false,false,marking,pace
 Sandro Sakho,CB,R,30,POR,6,false,false,false,tackling,finishing
-Ricky Meetei Haobam,CB,R,25,IND,5,false,false,false,tackling,stamina
-Harsh Palande,CB,R,23,IND,4,false,false,false,finishing,stamina
-Naorem Roshan Singh,FB,L,25,IND,4,true,false,false,marking,pace
+Ricky Meetei Haobam,CB,R,26,IND,5,false,false,false,tackling,stamina
+Harsh Palande,CB,R,24,IND,4,false,false,false,finishing,stamina
+Naorem Roshan Singh,FB,L,26,IND,4,true,false,false,marking,pace
 Nikhil Poojary,FB,R,31,IND,6,true,false,false,stamina,pace
-Takhellambam Bungson Singh,FB,R,25,IND,8,false,false,false,tackling,stamina
-Yaipharemba Chingakham,FB,R,25,IND,6,false,false,false,tackling,stamina
+Takhellambam Bungson Singh,FB,R,26,IND,8,false,false,false,tackling,stamina
+Yaipharemba Chingakham,FB,R,26,IND,6,false,false,false,tackling,stamina
 Manuel de Iriondo,MF,R,33,ARG,9,true,false,false,tackling,heading
 Suresh Singh Wangjam,MF,L,26,IND,7,true,false,false,stamina,pace
-Soham Varshneya,MF,R,25,IND,3,true,false,false,tackling,passing
+Soham Varshneya,MF,R,26,IND,3,true,false,false,tackling,passing
 Ashique Kuruniyan,MF,L,29,IND,6,false,false,false,pace,stamina
 Lalremtluanga Fanai,MF,R,22,IND,5,false,false,false,stamina,passing
 Vinith Venkatesh,MF,R,21,IND,7,true,false,false,pace,passing
-Ningthoukhongjam Rishi Singh,MF,R,25,IND,4,false,false,false,tackling,pace
-MD Arbash,MF,R,25,IND,5,false,false,false,marking,stamina
-Takhellambam Bobbish,MF,R,25,IND,5,false,false,false,finishing,passing
+Ningthoukhongjam Rishi Singh,MF,R,26,IND,4,false,false,false,tackling,pace
+MD Arbash,MF,R,26,IND,5,false,false,false,marking,stamina
+Takhellambam Bobbish,MF,R,26,IND,5,false,false,false,finishing,passing
 Borja Martínez,FW,R,32,IND,8,true,false,false,dribbling,finishing
 Mihailo Perović,FW,R,29,MNE,5,false,false,false,dribbling,finishing
 Ryan Williams,FW,R,33,IND,5,false,false,false,stamina,pace
 Sunil Chhetri,FW,L,42,IND,6,false,false,false,stamina,finishing
-Monirul Molla,FW,R,23,IND,2,false,false,false,pace,stamina
-Serto Worneilen Kom,FW,R,25,IND,8,false,false,false,heading,pace
-Taorem Kelvin Singh,FW,R,22,IND,8,false,false,false,finishing,stamina
+Monirul Molla,FW,R,24,IND,2,false,false,false,pace,stamina
+Serto Worneilen Kom,FW,R,26,IND,8,false,false,false,heading,pace
+Taorem Kelvin Singh,FW,R,23,IND,8,false,false,false,finishing,stamina
 Sivasakthi Narayanan,FW,R,25,IND,5,true,false,false,pace,stamina
 Chingambam Shivaldo Singh,FW,R,22,IND,4,false,false,false,dribbling,passing

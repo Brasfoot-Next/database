@@ -1,5 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Rakan Al-Menhali,GK,R,25,UAE,4,false,false,false,positioning,penalty-saving
+Rakan Al-Menhali,GK,R,26,UAE,4,false,false,false,positioning,penalty-saving
 Hassan Hamza,GK,R,32,UAE,7,false,false,false,reflexes,positioning
 Khaled Al-Senani,GK,L,37,UAE,6,false,false,false,rushing-out,positioning
 Hamad Al-Meqbaali,GK,R,23,UAE,6,true,false,false,positioning,penalty-saving
@@ -7,7 +7,7 @@ Matheus Donelli,GK,R,24,BRA,7,false,false,false,penalty-saving,reflexes
 Igor Gomes,CB,L,25,BRA,6,true,false,false,marking,heading
 Renan,CB,R,24,BRA,7,false,false,false,heading,passing
 Kaiky,CB,R,22,BRA,6,false,false,false,heading,stamina
-Hamad Al-Qayoudhi,CB,R,25,UAE,5,false,false,false,tackling,pace
+Hamad Al-Qayoudhi,CB,R,26,UAE,5,false,false,false,tackling,pace
 Ahmed Jamil,CB,R,27,UAE,4,false,false,false,tackling,pace
 Jorge Fernandes,CB,R,29,POR,2,true,false,false,tackling,marking
 Rikelme,FB,L,23,BRA,8,true,false,false,passing,crossing
@@ -15,17 +15,17 @@ Mateus Henrique,FB,L,24,BRA,7,false,false,false,pace,crossing
 Mersad Seifi,FB,R,23,IRN,6,true,false,false,stamina,pace
 Kauan Santos,FB,R,22,BRA,7,false,false,false,tackling,pace
 Bader Nasser,FB,R,25,UAE,8,false,false,false,crossing,pace
-Elián Irala,MF,R,24,ARG,5,true,false,false,passing,finishing
+Elián Irala,MF,R,25,ARG,5,true,false,false,passing,finishing
 Saeid Ezatolahi,MF,R,30,IRN,5,false,false,false,passing,finishing
-Mohammed Juma,MF,R,25,UAE,5,false,false,false,passing,finishing
+Mohammed Juma,MF,R,26,UAE,5,false,false,false,passing,finishing
 Federico Cartabia,MF,R,33,ARG,8,false,false,false,marking,pace
 Yahya Al-Ghassani,MF,R,28,UAE,6,false,false,false,heading,pace
 Damián García,MF,R,23,URU,6,true,false,false,stamina,tackling
 Jahnoah Markelo,MF,L,23,NED,5,false,false,false,pace,dribbling
-Eid Khamis,MF,R,29,UAE,8,true,false,false,marking,passing
-Oumar Keita,MF,R,25,MLI,7,false,false,false,marking,passing
+Eid Khamis,MF,R,30,UAE,8,true,false,false,marking,passing
+Oumar Keita,MF,R,26,MLI,7,false,false,false,marking,passing
 Yuri César,MF,R,26,UAE,8,false,false,false,tackling,heading
-Thiago Scarpino,MF,R,23,ITA,6,false,false,false,finishing,stamina
+Thiago Scarpino,MF,R,24,ITA,6,false,false,false,finishing,stamina
 Breno,MF,R,23,BRA,6,false,false,false,passing,pace
 Nemanja Maksimovic,MF,R,31,SRB,5,true,false,false,stamina,tackling
 Reza Ghandipour,FW,L,20,IRN,6,false,false,false,finishing,heading

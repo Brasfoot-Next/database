@@ -1,21 +1,21 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Cosmin Dur Bozoanca,GK,L,28,ROU,7,true,false,false,reflexes,penalty-saving
-Darius Paharnicu,GK,R,24,ROU,7,false,false,false,penalty-saving,reflexes
+Darius Paharnicu,GK,R,25,ROU,7,false,false,false,penalty-saving,reflexes
 Mario Contra,GK,R,27,ROU,3,false,false,false,positioning,penalty-saving
 Giannis Christopoulos⁠,CB,R,26,GRE,5,false,false,false,tackling,marking
 Né Lopes,CB,R,26,POR,6,true,false,false,marking,tackling
 Habib Sylla⁠,CB,R,27,CIV,5,false,false,false,tackling,heading
 Paul Iacob,CB,L,30,ROU,4,true,false,false,tackling,marking
 Dan Neicu,CB,R,24,ROU,8,false,false,false,marking,pace
-Robert Olteanu,CB,R,24,ROU,4,false,false,false,tackling,heading
+Robert Olteanu,CB,R,25,ROU,4,false,false,false,tackling,heading
 Miguel Silva,FB,L,31,POR,1,true,false,false,stamina,pace
 Kazu,FB,L,26,BRA,1,false,false,false,pace,passing
 Milen Zhelev,FB,R,34,BUL,7,true,false,false,stamina,marking
 Dominick Zator,FB,R,32,CAN,6,false,false,false,stamina,pace
 Rafael Brito,MF,R,24,POR,8,true,false,false,passing,tackling
-Robert Cojoc,MF,R,24,ROU,9,true,false,false,finishing,playmaking
+Robert Cojoc,MF,R,25,ROU,9,true,false,false,finishing,playmaking
 Andrei Ciobanu,MF,R,28,ROU,6,true,false,false,passing,playmaking
-Dragoș Aftene,MF,R,24,ROU,6,false,false,false,playmaking,finishing
+Dragoș Aftene,MF,R,25,ROU,6,false,false,false,playmaking,finishing
 Pedro Nuno,MF,R,31,POR,7,true,false,false,dribbling,stamina
 Matei Frunza,MF,R,20,ROU,6,false,false,false,pace,passing
 Teodor Lungu,MF,R,31,MDA,10,false,false,false,tackling,marking
@@ -24,6 +24,6 @@ Patrick,FW,L,33,CPV,6,true,false,false,heading,finishing
 Andrezinho,FW,R,30,POR,5,true,false,false,pace,dribbling
 Zé Turbo⁠,FW,R,30,GNB,6,false,false,false,finishing,heading
 Cristian Neicu,FW,R,22,ROU,5,false,false,false,finishing,heading
-Radu Postelnicu,FW,R,19,ROU,6,false,false,false,pace,dribbling
+Radu Postelnicu,FW,R,20,ROU,6,false,false,false,pace,dribbling
 Denis Bordun,FW,R,21,ROU,6,false,false,false,pace,dribbling
-Viorel Bălănică,FW,R,24,ROU,6,false,false,false,dribbling,finishing
+Viorel Bălănică,FW,R,25,ROU,6,false,false,false,dribbling,finishing

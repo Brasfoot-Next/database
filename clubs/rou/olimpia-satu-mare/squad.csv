@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Ionuț Pop,GK,R,29,ROU,7,true,false,false,penalty-saving,reflexes
+Vlad Muțiu,GK,R,31,ROU,5,false,false,false,rushing-out,penalty-saving
+Bence Villi,GK,R,25,ROU,5,false,false,false,reflexes,positioning
+Cornel Ardei,CB,R,25,ROU,3,true,false,false,tackling,marking
+Matei Marin,CB,R,25,ROU,7,true,false,false,tackling,stamina
+Paul Copaci,CB,R,25,ROU,8,false,false,false,tackling,marking
+Mihai Kereki,FB,L,25,ROU,6,true,false,false,tackling,marking
+José Elo,FB,R,26,ROU,8,true,false,false,tackling,finishing
+Cătălin Oanea,FB,R,25,ROU,5,false,false,false,tackling,stamina
+Constantin Trip,FB,R,25,ROU,8,false,false,false,marking,pace
+Amir Jorza,MF,R,25,ROU,8,true,false,false,finishing,playmaking
+Cosmin Zamfir,MF,R,25,ROU,7,true,false,false,tackling,finishing
+Marian Drăghiceanu,MF,R,27,ROU,3,true,false,false,finishing,passing
+Eduard Ardeiu,MF,R,25,ROU,5,true,false,false,playmaking,dribbling
+Alin Văsălie,MF,R,25,ROU,7,false,false,false,marking,passing
+Levente Bara,MF,R,25,ROU,6,false,false,false,marking,passing
+Kristopher Vida,MF,R,31,HUN,6,false,false,false,finishing,passing
+Eduard Dănilă,MF,R,25,ROU,5,false,false,false,marking,passing
+Alin Boțogan,MF,R,22,ROU,4,false,false,false,tackling,passing
+Mickaël Panos,MF,R,29,FRA,6,false,false,false,tackling,passing
+Sergiu Jurj,FW,R,25,ROU,3,true,false,false,finishing,heading
+Denis Golda,FW,R,25,ROU,4,true,false,false,finishing,heading
+Gheorghe Cârpă,FW,R,25,ROU,6,false,false,false,finishing,heading
+Jimmy Kwanga,FW,R,25,IRL,8,false,false,false,finishing,passing
+Nicholas Andone,FW,R,25,ROU,7,false,false,false,pace,finishing

@@ -5,9 +5,9 @@ reputation = 3
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Kadir Has Stadium"
+capacity = 32856
 
 [coach]
-name = "German Hosseini"
-country = "BRA"
+name = "Atila Gerin"
+country = "TUR"

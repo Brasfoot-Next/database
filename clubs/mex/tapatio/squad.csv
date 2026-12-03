@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Eduardo García,GK,R,24,MEX,7,true,false,false,positioning,rushing-out
+Axel Leyva,GK,R,25,MEX,6,false,false,false,positioning,reflexes
+Diego Delgadillo,CB,R,25,MEX,8,true,false,false,marking,pace
+Rodrigo Parra,CB,R,23,MEX,5,true,false,false,tackling,heading
+Carlos Hernández,CB,R,25,MEX,3,false,false,false,tackling,heading
+Carlo Soldati,CB,R,21,MEX,6,false,false,false,tackling,pace
+Sebastián Esparza,FB,L,25,MEX,3,true,false,false,tackling,pace
+Raúl Nuño,FB,R,25,MEX,4,true,false,false,tackling,heading
+Ángel Chávez,FB,R,25,MEX,5,false,false,false,tackling,marking
+Matías Cendejas,FB,R,25,MEX,7,false,false,false,marking,pace
+Saúl Zamora,MF,R,23,MEX,6,true,false,false,passing,pace
+Leonardo Jiménez,MF,R,25,MEX,7,true,false,false,passing,pace
+Cruz Medina,MF,R,20,USA,7,true,false,false,playmaking,passing
+Juan Pablo Uribe,MF,R,25,MEX,9,true,false,false,tackling,pace
+Samir Inda,MF,R,25,MEX,3,false,false,false,finishing,passing
+Luis Ledesma,MF,R,25,MEX,4,false,false,false,marking,pace
+Brandon Téllez,MF,R,21,MEX,4,false,false,false,tackling,finishing
+Carlos Corona,MF,R,25,MEX,8,false,false,false,tackling,heading
+Gael García,FW,R,25,MEX,4,true,false,false,finishing,pace
+Vladimir Moragrega,FW,R,28,MEX,7,true,false,false,dribbling,finishing
+Jesús Hernández,FW,R,22,MEX,6,false,false,false,dribbling,passing
+Diego Latorre,FW,R,25,MEX,4,false,false,false,finishing,passing
+Daniel Villaseca,FW,R,23,CZE,9,false,false,false,finishing,pace
+Leo Torres,FW,R,25,USA,8,false,false,false,heading,pace

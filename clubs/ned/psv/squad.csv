@@ -1,12 +1,8 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Nick Olij,GK,R,31,NED,6,false,false,false,penalty-saving,reflexes
 Matej Kovar,GK,R,26,CZE,6,true,false,false,positioning,rushing-out
-Tijn Smolenaars,GK,R,21,NED,7,false,false,false,positioning,penalty-saving
 Lutsharel Geertruida,CB,R,26,NED,6,false,false,false,tackling,heading
-Yarek Gasiorowski,CB,R,21,ESP,3,false,false,false,tackling,heading
 Armando Obispo,CB,L,27,CUW,7,true,false,false,passing,heading
 Ryan Flamingo,CB,R,24,NED,8,true,false,false,tackling,stamina
-Fabian Merién,CB,R,18,NED,6,false,false,false,marking,pace
 Adamo Nagalo,CB,R,24,BFA,8,false,false,false,tackling,stamina
 Mauro Júnior,FB,L,27,BRA,6,true,false,false,stamina,pace
 Sergino Dest,FB,R,26,USA,7,true,false,false,pace,dribbling
@@ -18,15 +14,9 @@ Guus Til,MF,R,29,NED,2,true,false,false,pace,heading
 Sven Mijnans,MF,L,26,NED,6,false,false,false,stamina,playmaking
 Jerdy Schouten,MF,R,29,NED,6,true,false,false,marking,passing
 Kodai Sano,MF,L,23,JPN,4,false,false,false,stamina,passing
-Noah Fernandez,MF,L,18,BEL,6,false,false,false,pace,dribbling
-Ayoni Santos,MF,R,21,CPV,8,false,false,false,tackling,heading
-Shuryjano Cornecion,MF,R,24,CUW,3,false,false,false,playmaking,passing
 Ruben Van Bommel,FW,L,22,NED,9,false,false,false,pace,dribbling
 Ricardo Pepi,FW,R,23,USA,6,true,false,false,finishing,stamina
 Sami Ouaissa,FW,L,22,NED,5,false,false,false,stamina,pace
 Alassane Plea,FW,R,33,FRA,6,false,false,false,playmaking,dribbling
-Esmir Bajraktarevic,FW,L,21,BIH,7,false,false,false,dribbling,pace
-Mikkel Bro Hansen,FW,R,17,DEN,5,false,false,false,finishing,heading
 Dennis Man,FW,L,28,ROU,5,true,false,false,pace,dribbling
 Sam Lammers,FW,L,29,NED,6,false,false,false,dribbling,stamina
-Amir Bouhamdi,FW,R,18,MAR,9,false,false,false,finishing,pace

@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Connor van den Berg,GK,R,25,NED,7,true,false,false,reflexes,positioning
+Jayden Siecker,GK,R,25,NED,6,false,false,false,penalty-saving,reflexes
+Tyrick Bodak,GK,R,24,CUW,4,false,false,false,positioning,reflexes
+Maximilian Brüll,GK,R,25,GER,5,false,false,false,penalty-saving,reflexes
+Solomon Bonnah,CB,R,23,NED,7,true,false,false,tackling,marking
+Omar Achouitar,CB,R,25,NED,7,true,false,false,tackling,heading
+Luuk Wouters,CB,R,27,NED,6,false,false,false,tackling,heading
+Pontus Dahbo,CB,R,21,SWE,5,false,false,false,tackling,stamina
+Valon Zumberi,CB,R,24,KVX,4,false,false,false,tackling,stamina
+Xiamaro Thenu,CB,R,25,NED,7,false,false,false,tackling,stamina
+Alexander Büttner,FB,L,37,NED,9,true,false,false,crossing,marking
+Nathan Markelo,FB,R,27,CUW,4,true,false,false,tackling,stamina
+Chiel Olde Keizer,FB,R,25,NED,6,false,false,false,heading,stamina
+Marcus Steffen,FB,R,25,NED,6,false,false,false,tackling,pace
+Marco Schikora,MF,R,32,GER,4,true,false,false,tackling,heading
+Ricardo-Felipe Schwarz,MF,R,25,GER,6,true,false,false,tackling,passing
+Yuval Ranon,MF,R,20,ISR,6,true,false,false,playmaking,finishing
+Filipe de Carvalho,MF,R,25,SUI,7,true,false,false,passing,pace
+Mathijs Marschalk,MF,R,25,NED,9,false,false,false,tackling,passing
+Youssef Ouallil,MF,R,25,NED,7,false,false,false,playmaking,dribbling
+Koen te Veluwe,MF,R,25,NED,5,false,false,false,marking,passing
+Teun Bosch,MF,R,25,NED,8,false,false,false,passing,pace
+Nino Zonneveld,FW,R,25,NED,6,true,false,false,dribbling,finishing
+Naoufal Bannis,FW,R,24,NED,5,true,false,false,heading,pace
+João Pinto,FW,R,25,POR,5,false,false,false,heading,pace
+Jeredy Hilterman,FW,R,28,NED,8,false,false,false,dribbling,passing
+Ayman Sellouf,FW,R,26,NED,6,false,false,false,finishing,dribbling
+Eduard Probst,FW,R,25,GER,6,false,false,false,finishing,heading

@@ -6,8 +6,8 @@ colors = ["#F07000", "#000000"]
 
 [stadium]
 name = "Kras Stadion"
-capacity = 6800
+capacity = 7384
 
 [coach]
-name = "Mawouna Ideho"
-country = "BRA"
+name = "Erwin van de Looi"
+country = "NED"

@@ -1,0 +1,34 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Özgün Köklü,GK,R,25,TUR,5,true,false,false,reflexes,positioning
+Kerem Ersunar,GK,R,25,TUR,6,false,false,false,rushing-out,penalty-saving
+Cihan Topaloğlu,GK,R,34,TUR,3,false,false,false,positioning,rushing-out
+Mustafa Eser,CB,R,25,TUR,6,true,false,false,tackling,heading
+Murat Alas,CB,R,25,TUR,3,true,false,false,tackling,stamina
+Batuhan Çakır,CB,R,25,TUR,4,false,false,false,tackling,finishing
+Tomislav Glumac,CB,R,35,CRO,9,false,false,false,tackling,heading
+Yiğit Yasin Yüksel,CB,R,25,TUR,4,false,false,false,tackling,marking
+Burak Öksüz,CB,R,30,TUR,5,false,false,false,tackling,finishing
+Mustafa Kartal,CB,R,25,TUR,5,false,false,false,tackling,stamina
+Yunus Emre Yılmaz,CB,R,25,TUR,7,false,false,false,tackling,pace
+Oğuz Yıldırım,FB,L,25,TUR,8,true,false,false,tackling,stamina
+Ali Yaşar,FB,R,31,TUR,5,true,false,false,tackling,marking
+Yağız Can,FB,R,25,TUR,6,false,false,false,tackling,heading
+Emre Gedik,FB,R,25,TUR,5,false,false,false,tackling,finishing
+David Chisom Otugo,MF,R,25,NGA,6,true,false,false,playmaking,dribbling
+Serkan Göksu,MF,R,33,TUR,7,true,false,false,tackling,heading
+Andrej Đokanović,MF,R,25,BIH,7,true,false,false,marking,pace
+Kerem Şen,MF,R,24,TUR,5,true,false,false,marking,stamina
+Berat Yılmaz,MF,R,25,TUR,4,false,false,false,playmaking,dribbling
+Atalay Babacan,MF,R,26,TUR,4,false,false,false,tackling,finishing
+Oğuzhan Aydoğan,MF,R,29,GER,4,false,false,false,passing,finishing
+Yusuf Deniz Şaş,MF,R,25,TUR,7,false,false,false,dribbling,passing
+Abdulkadir Parmak,MF,R,32,TUR,8,false,false,false,dribbling,passing
+Santeri Hostikka,FW,R,29,FIN,3,true,false,false,finishing,stamina
+Melih Bostan,FW,R,22,TUR,9,true,false,false,dribbling,passing
+Álex Blanco,FW,R,28,ESP,5,false,false,false,finishing,pace
+Toheeb Adeola Kosoko,FW,R,25,NGA,8,false,false,false,finishing,dribbling
+Talha Özdemir,FW,R,25,TUR,8,false,false,false,pace,dribbling
+Cebio Soukou,FW,R,34,BEN,8,false,false,false,finishing,heading
+Deniz Aksoy,FW,R,25,TUR,5,false,false,false,finishing,heading
+Bengali-Fodé Koita,FW,R,36,GUI,8,false,false,false,heading,pace
+Tunahan Taşçı,FW,R,24,TUR,8,false,false,false,dribbling,passing

@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Mehdi El Jourbaoui,GK,R,25,MAR,7,true,false,false,reflexes,positioning
-Yahia El Filali,GK,R,25,MAR,8,false,false,false,positioning,penalty-saving
-Abdelilah Madkour,CB,R,25,MAR,7,true,false,false,tackling,pace
-Ayoub Chabboud,CB,R,25,MAR,8,false,false,false,tackling,heading
-Ismaïla Simpara,CB,R,25,MLI,3,false,false,false,tackling,pace
-Houssam Ben Youssef,CB,R,25,MAR,3,false,false,false,tackling,marking
-Yassine Karraz,CB,R,24,MAR,5,true,false,false,marking,tackling
-Akram Mejdoub,CB,R,25,MAR,7,false,false,false,marking,pace
-Mohamed Dades,FB,L,24,MAR,6,true,false,false,pace,tackling
-Yassine El Ghazouani,FB,R,25,MAR,9,true,false,false,tackling,heading
-Mohamed Rahim,FB,R,25,MAR,4,false,false,false,tackling,finishing
-Mohamed Cheikhi,FB,R,25,MAR,8,false,false,false,tackling,pace
+Mehdi El Jourbaoui,GK,R,26,MAR,7,true,false,false,reflexes,positioning
+Yahia El Filali,GK,R,26,MAR,8,false,false,false,positioning,penalty-saving
+Abdelilah Madkour,CB,R,26,MAR,7,true,false,false,tackling,pace
+Ayoub Chabboud,CB,R,26,MAR,8,false,false,false,tackling,heading
+Ismaïla Simpara,CB,R,26,MLI,3,false,false,false,tackling,pace
+Houssam Ben Youssef,CB,R,26,MAR,3,false,false,false,tackling,marking
+Yassine Karraz,CB,R,25,MAR,5,true,false,false,marking,tackling
+Akram Mejdoub,CB,R,26,MAR,7,false,false,false,marking,pace
+Mohamed Dades,FB,L,25,MAR,6,true,false,false,pace,tackling
+Yassine El Ghazouani,FB,R,26,MAR,9,true,false,false,tackling,heading
+Mohamed Rahim,FB,R,26,MAR,4,false,false,false,tackling,finishing
+Mohamed Cheikhi,FB,R,26,MAR,8,false,false,false,tackling,pace
 Mohammed El Fakih,MF,R,36,MAR,6,true,false,false,playmaking,finishing
-Ouail el Merabet,MF,R,25,NED,6,true,false,false,tackling,passing
-El Mehdi El Khamlichi,MF,R,25,MAR,4,true,false,false,marking,pace
+Ouail el Merabet,MF,R,26,NED,6,true,false,false,tackling,passing
+El Mehdi El Khamlichi,MF,R,26,MAR,4,true,false,false,marking,pace
 Zaid Krouch,MF,R,35,MAR,6,true,false,false,passing,finishing
-Diae-Eddine Eddaoudi,MF,R,22,MAR,7,false,false,false,marking,passing
-Zaid Ben Khajjou,MF,R,25,MAR,7,false,false,false,finishing,playmaking
-Imad Errahouli,MF,L,34,MAR,6,false,false,false,finishing,dribbling
-Mouad Karmoun,MF,R,26,MAR,3,false,false,false,dribbling,playmaking
-Roshdi Wahabi,MF,L,33,MAR,5,false,false,false,pace,dribbling
-Salaheddine Ben Merzouka,MF,R,25,MAR,4,false,false,false,playmaking,pace
-Hamza Darai,FW,R,27,MAR,6,true,false,false,heading,pace
+Diae-Eddine Eddaoudi,MF,R,23,MAR,7,false,false,false,marking,passing
+Zaid Ben Khajjou,MF,R,26,MAR,7,false,false,false,finishing,playmaking
+Imad Errahouli,MF,L,35,MAR,6,false,false,false,finishing,dribbling
+Mouad Karmoun,MF,R,27,MAR,3,false,false,false,dribbling,playmaking
+Roshdi Wahabi,MF,L,34,MAR,5,false,false,false,pace,dribbling
+Salaheddine Ben Merzouka,MF,R,26,MAR,4,false,false,false,playmaking,pace
+Hamza Darai,FW,R,28,MAR,6,true,false,false,heading,pace
 Bilal El Megri,FW,R,36,MAR,5,false,false,false,playmaking,finishing
 Abraham Wayo,FW,R,23,GHA,8,false,false,false,finishing,heading
-Mohamed Kamal,FW,R,32,MAR,5,false,false,false,pace,finishing
-Youssef El Houari,FW,R,29,MAR,5,true,false,false,pace,finishing
+Mohamed Kamal,FW,R,33,MAR,5,false,false,false,pace,finishing
+Youssef El Houari,FW,R,30,MAR,5,true,false,false,pace,finishing
 Ayoub Lakhal,FW,R,30,MAR,4,false,false,false,finishing,heading

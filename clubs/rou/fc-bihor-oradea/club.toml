@@ -1,0 +1,13 @@
+name = "FC Bihor Oradea"
+country = "ROU"
+level = 6
+reputation = 1
+colors = ["#FFFFFF", "#122560"]
+
+[stadium]
+name = "Iuliu Bodola"
+capacity = 12376
+
+[coach]
+name = "Erik Lincar"
+country = "ROU"

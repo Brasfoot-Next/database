@@ -1,13 +1,13 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Andreas Gianniotis,GK,R,34,GRE,7,true,false,false,reflexes,penalty-saving
 Ali Emre Yanar,GK,R,28,TUR,10,false,false,false,penalty-saving,positioning
-Ege Albayrak,GK,R,19,TUR,6,false,false,false,positioning,rushing-out
+Ege Albayrak,GK,R,20,TUR,6,false,false,false,positioning,rushing-out
 Adem Arous,CB,R,22,TUN,1,true,false,false,tackling,pace
 Ömer Bayram,CB,R,35,TUR,7,false,false,false,tackling,heading
-Salih Arıcı,CB,R,24,TUR,4,false,false,false,tackling,heading
+Salih Arıcı,CB,R,25,TUR,4,false,false,false,tackling,heading
 Matei Ilie,CB,L,24,ROU,6,true,false,false,stamina,tackling
-Ahmet Taha Dağbaşı,CB,R,22,TUR,5,false,false,false,marking,heading
-Sercan Deniz,CB,R,20,TUR,7,false,false,false,finishing,heading
+Ahmet Taha Dağbaşı,CB,R,23,TUR,5,false,false,false,marking,heading
+Sercan Deniz,CB,R,21,TUR,7,false,false,false,finishing,heading
 Jakob Jessen,FB,L,22,DEN,6,false,false,false,pace,stamina
 Ayberk Karapo,FB,L,22,TUR,7,true,false,false,stamina,pace
 Cláudio Winck,FB,R,32,BRA,4,false,false,false,stamina,crossing
@@ -23,11 +23,11 @@ Marcus Rafferty,MF,L,22,SWE,5,false,false,false,pace,stamina
 Kerem Demirbay,MF,L,33,GER,6,true,false,false,playmaking,passing
 Fousseni Diabaté,MF,L,31,MLI,5,false,false,false,pace,dribbling
 Elson Mendes,MF,R,21,CPV,7,false,false,false,passing,playmaking
-Emirhan Boz,MF,L,21,TUR,6,false,false,false,passing,playmaking
+Emirhan Boz,MF,L,22,TUR,6,false,false,false,passing,playmaking
 Adrian Benedyczak,FW,L,26,POL,6,true,false,false,pace,finishing
 Thiemoko Diarra,FW,L,23,MLI,7,true,false,false,pace,finishing
 Jesurun Rak-Sakyi,FW,R,24,GHA,9,false,false,false,finishing,stamina
-Sinan Alkaş,FW,R,24,TUR,9,false,false,false,finishing,heading
+Sinan Alkaş,FW,R,25,TUR,9,false,false,false,finishing,heading
 Güven Yalçın,FW,R,27,TUR,3,false,false,false,pace,dribbling
-Muhammed Emin Bektaş,FW,R,24,TUR,8,false,false,false,pace,finishing
-Emirhan Yiğit,FW,R,24,TUR,7,false,false,false,dribbling,passing
+Muhammed Emin Bektaş,FW,R,25,TUR,8,false,false,false,pace,finishing
+Emirhan Yiğit,FW,R,25,TUR,7,false,false,false,dribbling,passing

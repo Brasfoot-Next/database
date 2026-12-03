@@ -1,0 +1,30 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Furkan Onur Akyüz,GK,R,21,TUR,8,true,false,false,reflexes,positioning
+Ibrahim Šehić,GK,R,38,BIH,4,false,false,false,positioning,rushing-out
+Ahmet Göcen,GK,R,25,TUR,6,false,false,false,positioning,rushing-out
+Joseph Larweh Attamah,CB,R,32,GHA,7,true,false,false,tackling,marking
+Erdi Dikmen,CB,R,29,TUR,4,true,false,false,tackling,heading
+Eşref Korkmazoğlu,CB,R,25,TUR,8,false,false,false,heading,stamina
+Üzeyir Ergün,CB,R,25,TUR,7,false,false,false,tackling,marking
+Hasan Berat Kayalı,FB,L,25,TUR,7,true,false,false,tackling,marking
+Işık Kaan Arslan,FB,R,25,TUR,7,true,false,false,tackling,marking
+Cebrail Karayel,FB,R,32,TUR,4,false,false,false,marking,pace
+Caner Osmanpaşa,FB,R,38,TUR,5,false,false,false,tackling,marking
+Marcos Silva,MF,R,25,ANG,6,true,false,false,marking,stamina
+Tunahan Ergül,MF,R,25,TUR,4,true,false,false,tackling,finishing
+Doğan Can Davas,MF,R,29,TUR,8,true,false,false,finishing,playmaking
+Yağız Şen,MF,R,25,TUR,4,true,false,false,playmaking,passing
+Mahmut Celal Yücel,MF,R,25,TUR,8,false,false,false,playmaking,pace
+Hasan Emre Yeşilyurt,MF,R,26,TUR,7,false,false,false,finishing,passing
+Furkan Gedik,MF,R,25,TUR,5,false,false,false,marking,stamina
+André Biyogo Poko,MF,R,33,GAB,7,false,false,false,tackling,pace
+Emirhan Özkan,MF,R,25,TUR,4,false,false,false,playmaking,passing
+İsmail Korkut,MF,R,25,TUR,4,false,false,false,playmaking,finishing
+Barış Alıcı,FW,R,29,TUR,4,true,false,false,finishing,heading
+Batuhan Kör,FW,R,25,TUR,7,true,false,false,finishing,passing
+Efecan Karaca,FW,R,37,TUR,5,false,false,false,heading,pace
+Eren Karadağ,FW,R,26,TUR,5,false,false,false,pace,finishing
+Berke Sanlitürk,FW,R,25,GER,9,false,false,false,finishing,dribbling
+Emeka Eze,FW,R,30,TUR,5,false,false,false,heading,pace
+Mamadou Thiam,FW,R,31,SEN,3,false,false,false,finishing,heading
+Stann Élysée Dalo,FW,R,25,CIV,6,false,false,false,finishing,dribbling

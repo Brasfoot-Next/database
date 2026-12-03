@@ -1,0 +1,13 @@
+name = "Palestino"
+country = "CHI"
+level = 15
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Municipal de La Cisterna"
+capacity = 8000
+
+[coach]
+name = "Roberto Ávalos"
+country = "CHI"

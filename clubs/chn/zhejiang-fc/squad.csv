@@ -1,6 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Dong Chunyu,GK,L,35,CHN,10,false,false,false,positioning,rushing-out
-Zhao Peicheng,GK,R,25,CHN,7,false,false,false,penalty-saving,reflexes
+Zhao Peicheng,GK,R,26,CHN,7,false,false,false,penalty-saving,reflexes
 Huo Shenping,GK,R,23,CHN,7,false,false,false,positioning,penalty-saving
 Zhao Bo,GK,R,33,CHN,5,true,false,false,reflexes,penalty-saving
 Wang Yang,CB,R,31,CHN,4,true,false,false,stamina,tackling
@@ -9,7 +9,7 @@ Liu Haofan,CB,L,23,CHN,5,false,false,false,stamina,pace
 Wang Shiqin,CB,L,23,CHN,8,true,false,false,stamina,pace
 Xu Junchi,CB,R,21,CHN,4,false,false,false,tackling,pace
 Sun Guowen,CB,L,33,CHN,7,false,false,false,stamina,pace
-Wang Pengbo,FB,L,24,CHN,1,true,false,false,pace,tackling
+Wang Pengbo,FB,L,25,CHN,1,true,false,false,pace,tackling
 Tong Lei,FB,R,29,CHN,6,true,false,false,stamina,pace
 Lucas Possignolo,FB,R,32,BRA,5,false,false,false,stamina,heading
 Zhang Aihui,FB,R,21,CHN,6,false,false,false,stamina,pace
@@ -17,16 +17,16 @@ Bao Shengxin,MF,R,23,CHN,5,true,false,false,stamina,pace
 Alexander N'Doumbou,MF,R,34,GAB,9,false,false,false,finishing,playmaking
 Marko Tolić,MF,R,30,CRO,8,true,false,false,tackling,heading
 Wu Wei,MF,R,29,CHN,3,true,false,false,stamina,pace
-Qian Yuanfan,MF,R,25,CHN,5,false,false,false,tackling,passing
+Qian Yuanfan,MF,R,26,CHN,5,false,false,false,tackling,passing
 Cheng Jin,MF,R,31,CHN,5,true,false,false,stamina,pace
 Zhang Jiaqi,MF,R,35,CHN,2,false,false,false,heading,stamina
 Jiang Yuxuan,MF,R,21,CHN,3,false,false,false,marking,pace
 Tao Qianglong,FW,R,25,CHN,7,true,false,false,pace,stamina
 Gao Di,FW,R,36,CHN,7,false,false,false,stamina,heading
 Wang Yudong,FW,L,20,CHN,6,false,false,false,pace,stamina
-Ma Haoqi,FW,R,23,CHN,6,false,false,false,dribbling,finishing
+Ma Haoqi,FW,R,24,CHN,6,false,false,false,dribbling,finishing
 Fang Hao,FW,R,26,CHN,6,false,false,false,pace,stamina
-Ning Fangze,FW,R,25,CHN,7,false,false,false,finishing,passing
+Ning Fangze,FW,R,26,CHN,7,false,false,false,finishing,passing
 Felippe Cardoso,FW,R,28,BRA,10,false,false,false,heading,stamina
 Alexandru Mitrita,FW,R,31,ROU,6,true,false,false,pace,dribbling
-Zhou Wentao,FW,R,25,CHN,5,false,false,false,finishing,heading
+Zhou Wentao,FW,R,26,CHN,5,false,false,false,finishing,heading

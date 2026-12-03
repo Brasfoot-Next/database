@@ -2,7 +2,7 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Raphael Sallinger,GK,R,31,AUT,7,true,false,false,reflexes,rushing-out
 Jordan Smith,GK,L,32,ENG,4,false,false,false,rushing-out,penalty-saving
 Murray Johnson,GK,L,22,SCO,5,false,false,false,reflexes,penalty-saving
-Freddie Owens,GK,R,24,SCO,5,false,false,false,reflexes,positioning
+Freddie Owens,GK,R,25,SCO,5,false,false,false,reflexes,positioning
 Grant Hanley,CB,R,35,SCO,5,false,false,false,heading,tackling
 Marko Ivezic,CB,L,25,SRB,7,false,false,false,pace,tackling
 Jason Kerr,CB,R,29,SCO,5,false,false,false,stamina,pace

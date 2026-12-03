@@ -1,0 +1,13 @@
+name = "Felgueiras"
+country = "POR"
+level = 1
+reputation = 2
+colors = ["#0000FF", "#FFFFFF"]
+
+[stadium]
+name = "Estádio Dr. Machado de Matos"
+capacity = 7540
+
+[coach]
+name = "Moreno"
+country = "POR"

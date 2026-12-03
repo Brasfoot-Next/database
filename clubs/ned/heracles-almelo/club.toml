@@ -6,8 +6,8 @@ colors = ["#000000", "#F0F0F0"]
 
 [stadium]
 name = "Asito Stadion"
-capacity = 12242
+capacity = 12080
 
 [coach]
-name = "Sava Sanches"
-country = "BRA"
+name = "Vincent Heilmann"
+country = "NED"

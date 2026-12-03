@@ -1,0 +1,13 @@
+name = "Inter Kashi"
+country = "IND"
+level = 2
+reputation = 1
+colors = ["#FA5628", "#000000"]
+
+[stadium]
+name = "Shree Shiv Chhatrapati Sports Complex"
+capacity = 11900
+
+[coach]
+name = "Carlos Vaz Pinto"
+country = "POR"

@@ -1,0 +1,13 @@
+name = "Cobreloa"
+country = "CHI"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Zorros del Desierto"
+capacity = 12102
+
+[coach]
+name = "Mario Salas"
+country = "CHI"

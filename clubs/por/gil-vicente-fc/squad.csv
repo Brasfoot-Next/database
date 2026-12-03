@@ -1,13 +1,13 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Andre Picornell,GK,L,22,SWE,10,true,false,false,penalty-saving,rushing-out
 Lucão,GK,R,25,BRA,6,false,false,false,reflexes,positioning
-Tiago Ferreira,GK,R,24,POR,7,false,false,false,positioning,penalty-saving
+Tiago Ferreira,GK,R,25,POR,7,false,false,false,positioning,penalty-saving
 Samuel Portugal,GK,L,32,BRA,5,false,false,false,reflexes,penalty-saving
 José Silva,CB,R,21,POR,6,false,false,false,marking,pace
 Antonio Espigares,CB,R,22,ESP,6,true,false,false,tackling,marking
 Marvin Elimbi,CB,L,23,FRA,4,true,false,false,tackling,heading
 Weverson,CB,R,26,BRA,6,false,false,false,tackling,pace
-Arthur Tchaptchet,FB,L,24,FRA,4,true,false,false,heading,stamina
+Arthur Tchaptchet,FB,L,25,FRA,4,true,false,false,heading,stamina
 Jonathan Buatu,FB,R,33,ANG,4,false,false,false,heading,stamina
 David Moreira,FB,R,22,CPV,4,true,false,false,heading,stamina
 Ricardo Esgaio,FB,R,33,POR,8,false,false,false,crossing,passing
@@ -16,9 +16,9 @@ Mohamed Bamba,MF,L,22,CIV,7,true,false,false,tackling,passing
 Santi García,MF,R,25,ESP,5,true,false,false,stamina,passing
 Andreas Lausen,MF,R,24,DEN,6,true,false,false,tackling,passing
 Guilherme Gomes,MF,R,20,BRA,8,false,false,false,playmaking,finishing
-Gil Martins,MF,R,24,POR,6,false,false,false,marking,stamina
+Gil Martins,MF,R,25,POR,6,false,false,false,marking,stamina
 Martin Fernandez,MF,R,23,URU,5,false,false,false,passing,stamina
-Gonçalo Maia,MF,R,21,POR,6,false,false,false,playmaking,pace
+Gonçalo Maia,MF,R,22,POR,6,false,false,false,playmaking,pace
 Diogo Prioste,MF,R,22,POR,6,false,false,false,playmaking,passing
 Bassco Soyer,MF,R,20,PER,9,false,false,false,tackling,marking
 Tidjany Toure,FW,L,24,FRA,6,true,false,false,pace,dribbling
@@ -28,4 +28,4 @@ Sergio Bermejo,FW,R,29,ESP,8,false,false,false,finishing,heading
 Héctor Hernández,FW,R,31,ESP,8,false,false,false,finishing,passing
 Agustin Moreira,FW,R,25,URU,7,true,false,false,pace,dribbling
 Murilo Costa,FW,R,32,BRA,3,false,false,false,finishing,stamina
-Mohamed Kaba,FW,R,24,MLI,8,false,false,false,dribbling,finishing
+Mohamed Kaba,FW,R,25,MLI,8,false,false,false,dribbling,finishing

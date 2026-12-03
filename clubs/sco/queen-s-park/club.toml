@@ -1,0 +1,13 @@
+name = "Queen's Park"
+country = "SCO"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Lesser Hampden, Glasgow"
+capacity = 1000
+
+[coach]
+name = "Louis Longridge (interim player/manager)"
+country = "SCO"

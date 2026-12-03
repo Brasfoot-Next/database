@@ -1,0 +1,13 @@
+name = "SCM Râmnicu Vâlcea"
+country = "ROU"
+level = 6
+reputation = 1
+colors = ["#FFFFFF", "#FF0000"]
+
+[stadium]
+name = "Municipal"
+capacity = 12000
+
+[coach]
+name = "Constantin Schumacher"
+country = "ROU"

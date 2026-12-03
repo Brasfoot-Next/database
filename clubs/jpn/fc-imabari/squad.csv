@@ -1,20 +1,20 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Kotaro Tachikawa,GK,R,29,JPN,5,false,false,false,reflexes,penalty-saving
-Toi Yamamoto,GK,R,27,JPN,6,false,false,false,penalty-saving,reflexes
-Genta Ito,GK,R,28,JPN,2,true,false,false,positioning,penalty-saving
-Yosuke Yamada,GK,R,24,JPN,5,false,false,false,positioning,reflexes
+Toi Yamamoto,GK,R,28,JPN,6,false,false,false,penalty-saving,reflexes
+Genta Ito,GK,R,29,JPN,2,true,false,false,positioning,penalty-saving
+Yosuke Yamada,GK,R,25,JPN,5,false,false,false,positioning,reflexes
 Toru Takagiwa,GK,L,31,JPN,7,false,false,false,reflexes,positioning
 Taiga Son,CB,L,27,KOR,6,true,false,false,heading,tackling
 Ryota Ichihara,CB,R,28,JPN,2,true,false,false,marking,heading
-Lee Young Jun,CB,R,25,KOR,7,false,false,false,heading,finishing
-Yuri Takeuchi,CB,R,26,JPN,6,false,false,false,heading,stamina
-Kei Hagihara DSP,CB,R,25,JPN,7,false,false,false,tackling,marking
-Yamato Maruyama,CB,R,24,JPN,5,false,false,false,heading,passing
-Ren Shiraishi DSP,CB,R,25,JPN,5,false,false,false,tackling,stamina
-Kenta Kikuchi,FB,L,28,JPN,7,true,false,false,tackling,marking
-Rei Umeki,FB,R,22,JPN,7,true,false,false,pace,tackling
+Lee Young Jun,CB,R,26,KOR,7,false,false,false,heading,finishing
+Yuri Takeuchi,CB,R,27,JPN,6,false,false,false,heading,stamina
+Kei Hagihara DSP,CB,R,26,JPN,7,false,false,false,tackling,marking
+Yamato Maruyama,CB,R,25,JPN,5,false,false,false,heading,passing
+Ren Shiraishi DSP,CB,R,26,JPN,5,false,false,false,tackling,stamina
+Kenta Kikuchi,FB,L,29,JPN,7,true,false,false,tackling,marking
+Rei Umeki,FB,R,23,JPN,7,true,false,false,pace,tackling
 Kazuki Kushibiki,FB,R,33,JPN,5,false,false,false,tackling,pace
-Gabriel Gomes,FB,R,28,BRA,7,false,false,false,tackling,pace
+Gabriel Gomes,FB,R,29,BRA,7,false,false,false,tackling,pace
 Hikaru Arai,MF,R,27,JPN,1,true,false,false,dribbling,passing
 Yuki Kajiura,MF,L,22,JPN,6,false,false,false,passing,playmaking
 Takafumi Yamada,MF,R,34,JPN,3,false,false,false,marking,passing
@@ -22,16 +22,16 @@ Kota Mori,MF,R,29,JPN,6,true,false,false,finishing,dribbling
 Takatora Kondo,MF,L,29,JPN,4,false,false,false,pace,crossing
 Yoshiaki Komai,MF,R,34,JPN,5,false,false,false,dribbling,pace
 Kyota Mochii,MF,R,27,JPN,7,true,false,false,playmaking,finishing
-Riki Sato,MF,R,24,JPN,5,false,false,false,pace,crossing
+Riki Sato,MF,R,25,JPN,5,false,false,false,pace,crossing
 Aleksandar Paločević,MF,R,33,SRB,7,false,false,false,stamina,tackling
-Hayato Shibano,MF,R,20,JPN,5,false,false,false,passing,playmaking
-Keito Kubo,MF,L,21,JPN,6,false,false,false,pace,crossing
-Hikaru Umakoshi,MF,R,25,JPN,4,false,false,false,tackling,heading
+Hayato Shibano,MF,R,21,JPN,5,false,false,false,passing,playmaking
+Keito Kubo,MF,L,22,JPN,6,false,false,false,pace,crossing
+Hikaru Umakoshi,MF,R,26,JPN,4,false,false,false,tackling,heading
 Takumi Tsuchiya,MF,R,23,JPN,3,true,false,false,pace,dribbling
 Junya Kato,MF,L,32,JPN,5,false,false,false,pace,crossing
 Takuhiro Nakai,MF,R,23,JPN,6,false,false,false,finishing,playmaking
 Edigar Junio,FW,L,36,BRA,2,true,false,false,dribbling,playmaking
-Wesley Tanque,FW,R,32,BRA,7,true,false,false,finishing,dribbling
-Kengo Furuyama,FW,R,26,JPN,3,false,false,false,finishing,stamina
+Wesley Tanque,FW,R,33,BRA,7,true,false,false,finishing,dribbling
+Kengo Furuyama,FW,R,27,JPN,3,false,false,false,finishing,stamina
 Hiroki Abe,FW,R,27,JPN,6,false,false,false,pace,dribbling
-Kiseki Kikuchi,FW,R,25,JPN,4,false,false,false,dribbling,passing
+Kiseki Kikuchi,FW,R,26,JPN,4,false,false,false,dribbling,passing

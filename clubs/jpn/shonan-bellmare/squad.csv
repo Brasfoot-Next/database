@@ -1,7 +1,7 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Tatsunari Nagai,GK,R,33,JPN,7,false,false,false,positioning,reflexes
-Kota Sanada,GK,R,29,JPN,6,true,false,false,positioning,reflexes
-Hikaru Iwase,GK,R,24,JPN,1,false,false,false,reflexes,rushing-out
+Tatsunari Nagai,GK,R,34,JPN,7,false,false,false,positioning,reflexes
+Kota Sanada,GK,R,30,JPN,6,true,false,false,positioning,reflexes
+Hikaru Iwase,GK,R,25,JPN,1,false,false,false,reflexes,rushing-out
 Naoto Kamifukumoto,GK,L,37,JPN,5,false,false,false,positioning,reflexes
 Sere Matsumura,CB,R,23,JPN,7,true,false,false,tackling,pace
 Koki Tachi,CB,R,29,JPN,2,false,false,false,passing,marking
@@ -9,28 +9,28 @@ Kazunari Ono,CB,R,37,JPN,5,false,false,false,stamina,heading
 Naoya Takahashi,CB,R,25,JPN,5,false,false,false,tackling,heading
 Kazuki Dohana,CB,R,28,JPN,5,true,false,false,heading,passing
 Wakaba Shimoguchi,FB,L,28,JPN,6,true,false,false,stamina,crossing
-Naru Yasuda,FB,L,23,JPN,4,false,false,false,marking,pace
+Naru Yasuda,FB,L,24,JPN,4,false,false,false,marking,pace
 Yuto Suzuki,FB,L,33,JPN,5,false,false,false,stamina,crossing
-Yutaro Hakamata,FB,R,32,JPN,7,true,false,false,dribbling,pace
+Yutaro Hakamata,FB,R,33,JPN,7,true,false,false,dribbling,pace
 Hiroya Matsumoto,MF,R,26,JPN,6,true,false,false,passing,stamina
-Shohei Takeda,MF,R,34,JPN,7,false,false,false,playmaking,finishing
+Shohei Takeda,MF,R,35,JPN,7,false,false,false,playmaking,finishing
 Kosuke Onose,MF,R,33,JPN,3,false,false,false,pace,crossing
 Arthur Silva,MF,R,31,BRA,5,false,false,false,marking,passing
-Soki Tamura,MF,L,26,JPN,7,false,false,false,pace,crossing
+Soki Tamura,MF,L,27,JPN,7,false,false,false,pace,crossing
 Masaki Ikeda,MF,R,27,JPN,3,true,false,false,marking,passing
-Sena Ishibashi,MF,L,22,JPN,6,false,false,false,pace,crossing
+Sena Ishibashi,MF,L,23,JPN,6,false,false,false,pace,crossing
 Hiroaki Okuno,MF,R,37,JPN,6,false,false,false,passing,playmaking
-Yuta Fukazawa,MF,L,27,JPN,4,true,false,false,dribbling,playmaking
-Gota Yamaguchi,MF,R,21,JPN,5,false,false,false,pace,crossing
-Ryu Nakamura Type 2,MF,R,25,JPN,7,false,false,false,playmaking,pace
-Hideaki Matsumura Type 2,MF,R,25,JPN,6,false,false,false,marking,stamina
+Yuta Fukazawa,MF,L,28,JPN,4,true,false,false,dribbling,playmaking
+Gota Yamaguchi,MF,R,22,JPN,5,false,false,false,pace,crossing
+Ryu Nakamura Type 2,MF,R,26,JPN,7,false,false,false,playmaking,pace
+Hideaki Matsumura Type 2,MF,R,26,JPN,6,false,false,false,marking,stamina
 Soichiro Kozuki,MF,R,26,JPN,3,true,false,false,pace,dribbling
-Aoi Oshita Type 2,MF,R,25,JPN,8,false,false,false,marking,passing
-Naoki Kase,MF,R,28,JPN,7,false,false,false,pace,crossing
+Aoi Oshita Type 2,MF,R,26,JPN,8,false,false,false,marking,passing
+Naoki Kase,MF,R,29,JPN,7,false,false,false,pace,crossing
 Fabián González,FW,R,34,COL,3,true,false,false,pace,dribbling
 Yutaro Oda,FW,R,25,JPN,5,true,false,false,finishing,pace
 Taiyo Nishino,FW,R,24,JPN,6,false,false,false,pace,crossing
 Shusuke Ota,FW,R,30,JPN,6,false,false,false,crossing,pace
-Keigo Watanabe,FW,R,25,JPN,7,false,false,false,pace,crossing
-Hiroto Yamada,FW,R,28,JPN,6,false,false,false,pace,dribbling
+Keigo Watanabe,FW,R,26,JPN,7,false,false,false,pace,crossing
+Hiroto Yamada,FW,R,29,JPN,6,false,false,false,pace,dribbling
 Hisatsugu Ishii,FW,R,21,JPN,5,false,false,false,finishing,dribbling

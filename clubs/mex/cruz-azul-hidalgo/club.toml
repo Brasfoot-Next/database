@@ -1,0 +1,13 @@
+name = "Cruz Azul Hidalgo"
+country = "MEX"
+level = 1
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Refundación"
+capacity = 7761
+
+[coach]
+name = "Esteban Landazábal"
+country = "COL"

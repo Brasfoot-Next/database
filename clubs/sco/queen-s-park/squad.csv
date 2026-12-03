@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+David Mitchell,GK,R,36,SCO,9,true,false,false,positioning,rushing-out
+Jack Wills,GK,R,25,SCO,4,false,false,false,rushing-out,penalty-saving
+Zach Mauchin,CB,R,25,SCO,4,true,false,false,heading,stamina
+Magnus Mackenzie,CB,R,25,SCO,4,true,false,false,tackling,pace
+Euan Murray,CB,R,32,SCO,8,false,false,false,tackling,marking
+Ricki Lamie,CB,R,33,SCO,8,false,false,false,marking,pace
+Carlo Pignatiello,CB,R,26,SCO,9,false,false,false,marking,pace
+Kyle Rodger,FB,L,25,SCO,6,true,false,false,tackling,pace
+Oliver Fisher,FB,R,25,SCO,4,true,false,false,tackling,heading
+Matthew Shiels,FB,R,26,SCO,8,false,false,false,tackling,pace
+Ben Brannan,FB,R,20,SCO,4,false,false,false,tackling,finishing
+Scott Martin,MF,R,29,SCO,7,true,false,false,tackling,heading
+Aidan Connolly,MF,R,31,SCO,8,true,false,false,finishing,playmaking
+Lewis Stewart,MF,R,25,SCO,4,true,false,false,dribbling,passing
+Tyrece McDonnell,MF,R,25,SCO,8,true,false,false,passing,finishing
+Cole Goldie,MF,R,25,SCO,5,false,false,false,tackling,passing
+Ross Mclean,MF,R,25,SCO,3,false,false,false,playmaking,passing
+Aiden McCallion,MF,R,25,SCO,5,false,false,false,passing,pace
+Joseph Lafferty,MF,R,25,SCO,8,false,false,false,finishing,playmaking
+Louis Longridge,FW,R,35,SCO,6,true,false,false,dribbling,passing
+Michael Ruth,FW,R,24,SCO,9,true,false,false,dribbling,finishing
+Jack Hamilton,FW,R,26,SCO,8,false,false,false,pace,dribbling
+Daniel Edzii,FW,R,25,GHA,6,false,false,false,dribbling,finishing
+Zebedee Lawson,FW,R,25,ENG,6,false,false,false,finishing,pace
+Callum Smith,FW,R,27,SCO,8,false,false,false,finishing,dribbling
+Nikolay Todorov,FW,R,30,BUL,5,false,false,false,finishing,stamina

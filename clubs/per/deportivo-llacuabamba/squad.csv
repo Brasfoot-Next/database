@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+José Cruz,GK,R,25,CUB,5,true,false,false,rushing-out,penalty-saving
+Octavio Ramos,GK,R,25,PER,4,false,false,false,positioning,rushing-out
+Marcos Díaz,GK,R,42,ARG,7,false,false,false,penalty-saving,reflexes
+Quembol Guadalupe,CB,R,25,PER,4,true,false,false,tackling,finishing
+Jonathan Segura,CB,R,25,COL,5,true,false,false,tackling,stamina
+Pirlo Oba,CB,R,25,PER,3,false,false,false,tackling,pace
+Neiton Alejandría,CB,R,25,PER,5,false,false,false,tackling,heading
+Ricar Rodríguez,FB,L,25,PER,7,true,false,false,tackling,pace
+Aarón Icaza,FB,R,25,PER,8,false,false,false,tackling,heading
+Erick Rossi,FB,R,25,PER,6,false,false,false,tackling,pace
+Roger Chinga,MF,R,25,PER,5,true,false,false,passing,finishing
+Adriel Trelles,MF,R,25,PER,5,true,false,false,playmaking,passing
+Josue Tunqui,MF,R,25,PER,5,true,false,false,finishing,playmaking
+Farik Ventura,MF,R,25,PER,7,false,false,false,playmaking,dribbling
+Caleb Guzmán,MF,R,25,PER,8,false,false,false,marking,passing
+Anghelo Agurto,MF,R,25,PER,5,false,false,false,playmaking,pace
+José David Leudo,MF,R,36,COL,7,false,false,false,tackling,heading
+Diego Sánchez,MF,R,25,PER,8,false,false,false,marking,pace
+Jorge Agüero,MF,R,25,PER,8,false,false,false,playmaking,passing
+Anthony Osorio,FW,R,25,PER,9,true,false,false,finishing,heading
+Angel Cabrera,FW,R,25,PER,3,false,false,false,finishing,stamina
+Junior Paredes,FW,R,25,PER,6,false,false,false,finishing,dribbling
+Alex Pullchz,FW,R,25,PER,8,false,false,false,finishing,heading
+Maximiliano Zárate,FW,R,25,ARG,4,false,false,false,dribbling,finishing

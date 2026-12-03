@@ -1,16 +1,16 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Mohammed Al-Bakri,GK,R,29,QAT,7,true,false,false,positioning,penalty-saving
-Yousef Ramadan,GK,R,24,EGY,7,false,false,false,reflexes,penalty-saving
-Abdulaziz Othman,GK,R,25,QAT,7,false,false,false,penalty-saving,reflexes
-Omair Al-Sayed,GK,R,25,QAT,4,false,false,false,positioning,penalty-saving
+Yousef Ramadan,GK,R,25,EGY,7,false,false,false,reflexes,penalty-saving
+Abdulaziz Othman,GK,R,26,QAT,7,false,false,false,penalty-saving,reflexes
+Omair Al-Sayed,GK,R,26,QAT,4,false,false,false,positioning,penalty-saving
 Lucas Mendes,CB,L,36,QAT,3,true,false,false,stamina,heading
-Paolo Calione,CB,R,22,URU,1,true,false,false,tackling,marking
+Paolo Calione,CB,R,23,URU,1,true,false,false,tackling,marking
 Al-Mahdi Ali Mukhtar,CB,R,34,QAT,9,false,false,false,tackling,stamina
-Simo,CB,R,25,ESP,4,false,false,false,tackling,stamina
+Simo,CB,R,26,ESP,4,false,false,false,tackling,stamina
 Murad Naji,FB,L,35,QAT,8,true,false,false,pace,tackling
-Yousef El-Khatib,FB,L,23,QAT,4,false,false,false,passing,pace
-Nabil Irfan,FB,R,24,QAT,6,true,false,false,crossing,passing
-Abdullah Al-Saei,MF,R,25,QAT,4,true,false,false,tackling,pace
+Yousef El-Khatib,FB,L,24,QAT,4,false,false,false,passing,pace
+Nabil Irfan,FB,R,25,QAT,6,true,false,false,crossing,passing
+Abdullah Al-Saei,MF,R,26,QAT,4,true,false,false,tackling,pace
 Ahmed Fadhel,MF,R,33,QAT,8,false,false,false,tackling,passing
 Omar Salah,MF,R,23,JOR,5,false,false,false,tackling,passing
 Ayoub Assal,MF,R,24,MAR,4,false,false,false,finishing,heading
@@ -18,7 +18,7 @@ Hamdy Fathy,MF,R,32,EGY,8,true,false,false,finishing,playmaking
 Abdelrahman Raafat,MF,R,24,QAT,5,false,false,false,dribbling,passing
 Rabh Boussafi,MF,R,26,QAT,8,false,false,false,tackling,marking
 Nasser Al-Yazidi,MF,L,26,QAT,5,false,false,false,dribbling,playmaking
-Abdollah Ali Saei,MF,R,29,QAT,5,true,false,false,passing,tackling
+Abdollah Ali Saei,MF,R,30,QAT,5,true,false,false,passing,tackling
 Amin Zahzouh,MF,R,26,MAR,4,false,false,false,passing,pace
 Aïssa Laïdouni,MF,L,30,TUN,6,true,false,false,dribbling,pace
 Tameem Al-Abdullah,FW,R,24,QAT,3,false,false,false,finishing,heading

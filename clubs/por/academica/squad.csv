@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Nuno Macedo,GK,R,27,POR,8,true,false,false,rushing-out,penalty-saving
+Victor Braga,GK,R,34,BRA,6,false,false,false,reflexes,positioning
+Carlos Alves,GK,R,25,POR,6,false,false,false,penalty-saving,reflexes
+Xavi Grande,CB,R,21,ESP,5,true,false,false,tackling,stamina
+Ricardo Teixeira,CB,R,25,POR,3,true,false,false,tackling,heading
+Gui Silva,CB,R,25,BRA,6,false,false,false,tackling,pace
+Kauan,CB,R,25,BRA,7,false,false,false,tackling,marking
+Hélder Lopes,FB,L,37,POR,6,true,false,false,tackling,finishing
+Káká,FB,R,34,POR,4,true,false,false,heading,stamina
+Pontus Texel,FB,R,22,DEN,6,false,false,false,marking,pace
+Ni Rodrigues,FB,R,25,POR,3,false,false,false,tackling,finishing
+Leandro Silva,MF,R,32,POR,8,true,false,false,finishing,passing
+Edson Paraíba,MF,R,34,BRA,4,true,false,false,marking,pace
+Marcos Paulo,MF,R,38,BRA,8,true,false,false,tackling,pace
+Jean Sinisterra,MF,R,25,COL,8,true,false,false,tackling,marking
+Leverton Pierre,MF,R,28,HAI,6,false,false,false,passing,pace
+Tiago Soares,MF,R,25,POR,7,false,false,false,dribbling,passing
+Hugo Nunes,MF,R,25,POR,4,false,false,false,finishing,playmaking
+João Oliveira,MF,R,34,POR,5,false,false,false,marking,pace
+Alioune Mané,FW,R,25,SEN,3,true,false,false,finishing,heading
+Kévin Zohi,FW,R,30,MLI,5,true,false,false,pace,finishing
+Martim Tavares,FW,R,26,POR,8,false,false,false,heading,pace
+Ilies Faure,FW,R,25,FRA,8,false,false,false,heading,pace
+Afonso Rodrigues,FW,R,24,POR,5,false,false,false,dribbling,passing
+Rui Gomes,FW,R,29,POR,6,false,false,false,finishing,dribbling
+Amadou Coundoul,FW,R,24,SEN,8,false,false,false,pace,dribbling

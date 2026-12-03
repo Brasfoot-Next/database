@@ -1,7 +1,7 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Joel Robles,GK,R,36,ESP,4,true,false,false,reflexes,penalty-saving
 Martin Turk,GK,L,23,SVN,7,false,false,false,reflexes,penalty-saving
-Diogo Dias,GK,R,24,POR,3,false,false,false,rushing-out,reflexes
+Diogo Dias,GK,R,25,POR,3,false,false,false,rushing-out,reflexes
 Fletcher Smythe-Lowe,GK,R,19,RSA,5,false,false,false,positioning,reflexes
 Ricard Sánchez,CB,R,26,ESP,8,true,false,false,tackling,pace
 Fernando Medrano,CB,R,26,ESP,7,true,false,false,tackling,finishing
@@ -20,13 +20,13 @@ Xeka,MF,R,32,POR,2,true,false,false,playmaking,passing
 Jordan Holsgrove,MF,L,27,SCO,6,true,false,false,passing,stamina
 João Carvalho,MF,L,29,POR,6,true,false,false,dribbling,passing
 Milan Robin,MF,R,27,FRA,7,true,false,false,stamina,pace
-Luís Gomes,MF,R,23,POR,5,false,false,false,dribbling,pace
+Luís Gomes,MF,R,24,POR,5,false,false,false,dribbling,pace
 Tiago Brito,MF,R,22,POR,6,false,false,false,pace,tackling
 André Lacximicant,FW,L,25,POR,4,false,false,false,heading,finishing
 Axel Camblan,FW,R,23,FRA,5,false,false,false,pace,passing
 Nail Omerović,FW,R,24,BIH,7,false,false,false,finishing,passing
 Yanis Begraoui,FW,R,25,MAR,5,true,false,false,stamina,dribbling
-Peixinho,FW,L,23,POR,5,false,false,false,pace,dribbling
+Peixinho,FW,L,24,POR,5,false,false,false,pace,dribbling
 Israel Salazar,FW,R,23,ESP,7,false,false,false,dribbling,passing
 Rafik Guitane,FW,L,27,ALG,5,true,false,false,pace,dribbling
 Khayon Edwards,FW,R,23,ENG,4,false,false,false,pace,finishing

@@ -1,34 +1,34 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Khaled Tawhid,GK,R,24,UAE,7,false,false,false,positioning,reflexes
-Mayed Mohsen,GK,R,25,UAE,3,false,false,false,positioning,rushing-out
-Darwish Bin Habib,GK,R,25,UAE,4,false,false,false,reflexes,positioning
+Khaled Tawhid,GK,R,25,UAE,7,false,false,false,positioning,reflexes
+Mayed Mohsen,GK,R,26,UAE,3,false,false,false,positioning,rushing-out
+Darwish Bin Habib,GK,R,26,UAE,4,false,false,false,reflexes,positioning
 Adel Al-Hosani,GK,R,37,UAE,8,true,false,false,reflexes,positioning
 Shahin Abdulrahman,CB,L,34,UAE,2,true,false,false,heading,passing
 Maro Katinic,CB,R,22,CRO,2,true,false,false,marking,tackling
 Khaled Ibrahim,CB,R,29,UAE,5,false,false,false,tackling,pace
 Diney,CB,R,31,CPV,9,false,false,false,tackling,marking
-Ali Taher,CB,R,25,UAE,8,false,false,false,tackling,heading
+Ali Taher,CB,R,26,UAE,8,false,false,false,tackling,heading
 Al Hassan Saleh,FB,L,35,UAE,4,true,false,false,crossing,marking
 Leandrinho,FB,L,21,BRA,6,false,false,false,stamina,pace
 Abdullah Ghanem,FB,R,31,UAE,7,false,false,false,crossing,passing
 Vladimir Prijovic,FB,R,24,SRB,2,true,false,false,pace,crossing
 Charles Pickel,MF,L,29,UAE,2,true,false,false,tackling,passing
-Agner,MF,L,23,BRA,7,true,false,false,passing,stamina
+Agner,MF,L,24,BRA,7,true,false,false,passing,stamina
 Igor Coronado,MF,R,34,ITA,6,false,false,false,finishing,playmaking
 Luanzinho,MF,R,26,UAE,3,false,false,false,tackling,heading
 Majid Rashid,MF,R,26,UAE,6,true,false,false,playmaking,passing
 Harib Abdalla,MF,R,24,UAE,6,false,false,false,tackling,marking
-Arshia Sarshogh,MF,L,25,IRN,6,true,false,false,dribbling,passing
-Léo Azevedo,MF,R,25,BRA,6,false,false,false,dribbling,passing
-Khalifa Sembaij,MF,R,25,UAE,7,false,false,false,marking,stamina
-Dhari Fahad,MF,R,25,UAE,5,false,false,false,tackling,marking
+Arshia Sarshogh,MF,L,26,IRN,6,true,false,false,dribbling,passing
+Léo Azevedo,MF,R,26,BRA,6,false,false,false,dribbling,passing
+Khalifa Sembaij,MF,R,26,UAE,7,false,false,false,marking,stamina
+Dhari Fahad,MF,R,26,UAE,5,false,false,false,tackling,marking
 Majed Hassan,MF,R,34,UAE,7,false,false,false,passing,playmaking
 Caio Lucas,FW,R,32,UAE,5,true,false,false,heading,finishing
 Kodjo Fo-Doh Laba,FW,R,34,TOG,7,false,false,false,pace,finishing
 Julimar,FW,R,25,BRA,6,false,false,false,dribbling,playmaking
-Mayed Al-Kass,FW,R,25,UAE,5,false,false,false,finishing,passing
-Ousmane Camara,FW,R,27,UAE,8,true,false,false,heading,finishing
-Badr Al-Sowaidi,FW,R,25,UAE,9,false,false,false,finishing,stamina
-Carlos André,FW,R,22,BRA,6,false,false,false,finishing,heading
+Mayed Al-Kass,FW,R,26,UAE,5,false,false,false,finishing,passing
+Ousmane Camara,FW,R,28,UAE,8,true,false,false,heading,finishing
+Badr Al-Sowaidi,FW,R,26,UAE,9,false,false,false,finishing,stamina
+Carlos André,FW,R,23,BRA,6,false,false,false,finishing,heading
 Cheickna Doumbia,FW,R,23,MLI,6,false,false,false,finishing,pace
-Sultan Al-Saadi,FW,R,25,UAE,5,false,false,false,dribbling,finishing
+Sultan Al-Saadi,FW,R,26,UAE,5,false,false,false,dribbling,finishing

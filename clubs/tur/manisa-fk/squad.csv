@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Vedat Karakuş,GK,R,28,TUR,7,true,false,false,reflexes,positioning
+Egemen Yaylı,GK,R,25,TUR,5,false,false,false,penalty-saving,reflexes
+Metehan Başar,GK,R,25,TUR,5,false,false,false,penalty-saving,reflexes
+Yunus Köse,CB,R,25,TUR,7,true,false,false,tackling,heading
+Osman Kaynak,CB,R,25,TUR,5,true,false,false,tackling,marking
+Fırat İnal,CB,R,25,TUR,8,false,false,false,tackling,pace
+Christophe Hérelle,CB,R,34,MTQ,8,false,false,false,tackling,stamina
+Atakan Çankaya,CB,R,28,TUR,4,false,false,false,tackling,stamina
+Yasin Güreler,FB,L,35,TUR,9,true,false,false,tackling,heading
+Yusuf Talum,FB,R,25,TUR,4,true,false,false,tackling,marking
+Ada İbik,FB,R,25,TUR,8,false,false,false,tackling,stamina
+Bican Tibukoğlu,FB,R,25,TUR,7,false,false,false,tackling,marking
+Kerem Arık,MF,R,25,TUR,6,true,false,false,tackling,pace
+Jonathan Lindseth,MF,R,30,NOR,6,true,false,false,tackling,pace
+Noha Lemina,MF,R,21,GAB,6,true,false,false,finishing,playmaking
+Yassine Benrahou,MF,R,27,MAR,9,true,false,false,passing,pace
+Emre Akboğa,MF,R,25,TUR,5,false,false,false,passing,pace
+Kadir Yurdakul,MF,R,25,TUR,8,false,false,false,passing,pace
+Julien Anziani,MF,R,27,FRA,4,false,false,false,marking,pace
+Yunus Emre Dursun,MF,R,25,TUR,5,false,false,false,tackling,passing
+Ahmet Şen,MF,R,25,TUR,6,false,false,false,tackling,heading
+Birama Touré,MF,R,34,MLI,8,false,false,false,passing,finishing
+Cheikne Sylla,FW,R,25,MLI,8,true,false,false,finishing,dribbling
+Osman Kahraman,FW,R,25,TUR,9,true,false,false,pace,finishing
+Alenis Vargas,FW,R,23,HON,7,false,false,false,finishing,passing

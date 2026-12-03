@@ -1,0 +1,13 @@
+name = "Deportes Puerto Montt"
+country = "CHI"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#009242"]
+
+[stadium]
+name = "Regional de Chinquihue"
+capacity = 10000
+
+[coach]
+name = "Emilio Mancilla"
+country = "CHI"

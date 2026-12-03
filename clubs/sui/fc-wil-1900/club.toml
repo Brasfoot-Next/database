@@ -1,0 +1,13 @@
+name = "FC Wil 1900"
+country = "SUI"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Lidl Arena"
+capacity = 6958
+
+[coach]
+name = "Marco Hämmerli"
+country = "SUI"

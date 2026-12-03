@@ -1,0 +1,13 @@
+name = "Chindia Târgoviște"
+country = "ROU"
+level = 6
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Eugen Popescu"
+capacity = 8400
+
+[coach]
+name = "Leontin Grozavu"
+country = "ROU"

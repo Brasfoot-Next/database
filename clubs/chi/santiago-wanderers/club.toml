@@ -1,0 +1,13 @@
+name = "Santiago Wanderers"
+country = "CHI"
+level = 1
+reputation = 2
+colors = ["#66DECE", "#0C3433"]
+
+[stadium]
+name = "Elías Figueroa Brander"
+capacity = 25500
+
+[coach]
+name = "Héctor Robles"
+country = "CHI"

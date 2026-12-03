@@ -1,12 +1,1 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Abdulhadi Al-Alwan,GK,R,26,KSA,5,false,false,false,reflexes,positioning
-Abdulrahman Al-Otaibi,GK,R,26,KSA,3,false,false,false,rushing-out,penalty-saving
-Mubarak Al-Buainain,GK,R,26,KSA,9,false,false,false,positioning,penalty-saving
-Sultan Almas,GK,R,26,KSA,7,false,false,false,positioning,reflexes
-Youssef Al-Tahan,CB,R,26,KSA,5,false,false,false,tackling,heading
-Rakan Al Ghamdi,CB,R,24,KSA,9,false,false,false,pace,crossing
-Awad Aman,FB,L,24,KSA,5,false,false,false,pace,stamina
-Yassine Sallem,MF,R,26,TUN,5,false,false,false,tackling,marking
-Bassam Hazazi,MF,R,24,KSA,7,false,false,false,pace,stamina
-Saad Haqawi,FW,R,26,KSA,7,false,false,false,finishing,dribbling
-Abdulrahaman Sufyani,FW,R,26,KSA,7,false,false,false,finishing,pace

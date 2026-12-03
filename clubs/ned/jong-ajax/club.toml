@@ -1,0 +1,13 @@
+name = "Jong Ajax"
+country = "NED"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Sportpark De Toekomst"
+capacity = 2250
+
+[coach]
+name = "Carlos García"
+country = "NED"

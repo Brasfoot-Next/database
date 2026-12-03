@@ -1,0 +1,32 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Emre Koyuncu,GK,R,25,TUR,6,true,false,false,positioning,rushing-out
+Hüseyin İşlek,GK,R,25,TUR,4,false,false,false,penalty-saving,reflexes
+Emir Dadük,GK,R,25,TUR,9,false,false,false,rushing-out,penalty-saving
+Utku Yuvakuran,GK,R,29,TUR,5,false,false,false,positioning,rushing-out
+Taha Emre İnce,CB,R,25,TUR,9,true,false,false,tackling,marking
+Ahmet Özkaya,CB,R,25,TUR,4,true,false,false,tackling,heading
+Berkay Sülüngöz,CB,R,25,TUR,8,false,false,false,tackling,stamina
+Vinko Soldo,CB,R,28,CRO,3,false,false,false,tackling,finishing
+Samuel Abifade,CB,R,25,GER,7,false,false,false,marking,pace
+Erdem Gökçe,FB,L,25,TUR,5,true,false,false,tackling,marking
+Kerem Kalafat,FB,R,25,TUR,8,true,false,false,crossing,marking
+Favour Fomujang,FB,R,25,CMR,5,false,false,false,tackling,pace
+Furkan Doğan,FB,R,25,TUR,3,false,false,false,tackling,marking
+Hakan Yeşil,MF,R,24,TUR,6,true,false,false,finishing,passing
+Baran Demiroğlu,MF,R,21,TUR,6,true,false,false,marking,stamina
+Yekta Sönmez,MF,R,25,TUR,7,true,false,false,tackling,heading
+Safa Yıldırım,MF,R,25,TUR,8,true,false,false,tackling,passing
+Ismaila Manga,MF,R,25,SEN,5,false,false,false,tackling,marking
+Efehan Pekdemir,MF,R,25,TUR,3,false,false,false,playmaking,dribbling
+Mesut Özdemir,MF,R,25,TUR,3,false,false,false,marking,stamina
+Mirko Sušak,MF,R,25,CRO,8,false,false,false,playmaking,dribbling
+Bekir Karadeniz,MF,R,25,TUR,4,false,false,false,finishing,playmaking
+Adnan Uğur,MF,R,25,BEL,8,false,false,false,passing,finishing
+Burak Gültekin,MF,R,25,TUR,6,false,false,false,playmaking,pace
+Emrah Başsan,FW,R,34,TUR,5,true,false,false,pace,dribbling
+Jonson Clarke-Harris,FW,R,32,JAM,3,true,false,false,finishing,heading
+Thuram,FW,R,35,BRA,6,false,false,false,finishing,passing
+Onuralp Çakıroğlu,FW,R,25,TUR,5,false,false,false,pace,dribbling
+Oğulcan Aşıkcı,FW,R,25,TUR,5,false,false,false,finishing,passing
+Damir Hrelja,FW,R,25,BIH,3,false,false,false,finishing,pace
+Muhammed Kiprit,FW,R,27,TUR,7,false,false,false,pace,dribbling

@@ -1,0 +1,13 @@
+name = "Ayr United"
+country = "SCO"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Somerset Park"
+capacity = 10000
+
+[coach]
+name = "Gary Naysmith"
+country = "SCO"

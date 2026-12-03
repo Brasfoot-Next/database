@@ -1,11 +1,11 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Márcio Rosa,GK,R,29,CPV,9,false,false,false,reflexes,positioning
-Alexandru Popescu,GK,R,24,ROU,7,false,false,false,positioning,penalty-saving
+Alexandru Popescu,GK,R,25,ROU,7,false,false,false,positioning,penalty-saving
 Andrei Gorcea,GK,R,25,ROU,6,true,false,false,reflexes,rushing-out
 Din Alomerovikj,CB,R,29,MKD,5,true,false,false,tackling,marking
 Alexandru Benga,CB,R,37,ROU,6,true,false,false,stamina,heading
 Peter Ouaneh,CB,R,28,FRA,6,false,false,false,stamina,tackling
-Roland Sabău,CB,R,24,ROU,3,false,false,false,marking,pace
+Roland Sabău,CB,R,25,ROU,3,false,false,false,marking,pace
 Dmytro Pospyelov,CB,R,35,UKR,5,false,false,false,tackling,marking
 Robert Badescu,FB,L,21,ROU,6,true,false,false,pace,tackling
 Andrea Padula,FB,L,30,ITA,6,false,false,false,stamina,tackling
@@ -16,11 +16,11 @@ Alin Roman,MF,L,32,ROU,6,true,false,false,pace,passing
 Marinos Tzionis,MF,L,25,CYP,5,true,false,false,pace,dribbling
 Samuel Gueulette,MF,R,26,RWA,6,false,false,false,tackling,finishing
 Richard Odada,MF,R,26,KEN,4,false,false,false,tackling,passing
-Deean Picioruș,MF,R,24,ROU,9,false,false,false,tackling,passing
-Denis Ile,MF,R,24,ROU,9,false,false,false,tackling,marking
+Deean Picioruș,MF,R,25,ROU,9,false,false,false,tackling,passing
+Denis Ile,MF,R,25,ROU,9,false,false,false,tackling,marking
 Denis Taroi,MF,R,18,ROU,6,false,false,false,pace,dribbling
-Andrei Tolcea,MF,R,24,ROU,8,false,false,false,marking,pace
-Alexandru Matei,MF,R,19,ROU,7,false,false,false,pace,dribbling
+Andrei Tolcea,MF,R,25,ROU,8,false,false,false,marking,pace
+Alexandru Matei,MF,R,20,ROU,7,false,false,false,pace,dribbling
 Razvan Oaida,MF,R,28,ROU,2,false,false,false,stamina,tackling
 Omar El Sawy,MF,R,22,ROU,6,false,false,false,pace,dribbling
 Alexi Pitu,MF,L,24,ROU,7,false,false,false,pace,passing

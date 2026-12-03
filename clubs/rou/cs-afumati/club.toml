@@ -1,0 +1,13 @@
+name = "CS Afumați"
+country = "ROU"
+level = 6
+reputation = 1
+colors = ["#FFFFFF", "#F0B905"]
+
+[stadium]
+name = "CNAF"
+capacity = 1600
+
+[coach]
+name = "Vasile Neagu"
+country = "ROU"

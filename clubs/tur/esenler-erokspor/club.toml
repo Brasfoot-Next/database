@@ -1,0 +1,13 @@
+name = "Esenler Erokspor"
+country = "TUR"
+level = 1
+reputation = 3
+colors = ["#32CD32", "#FFFFFF"]
+
+[stadium]
+name = "Esenler Stadium"
+capacity = 5296
+
+[coach]
+name = "Hikmet Karaman"
+country = "TUR"

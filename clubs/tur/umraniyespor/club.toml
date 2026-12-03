@@ -1,0 +1,13 @@
+name = "Ümraniyespor"
+country = "TUR"
+level = 1
+reputation = 3
+colors = ["#DC143C", "#FFFFFF"]
+
+[stadium]
+name = "Ümraniye Municipality City Stadium"
+capacity = 3513
+
+[coach]
+name = "Bülent Bölükbaşı"
+country = "TUR"

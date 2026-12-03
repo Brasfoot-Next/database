@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Darren Jamieson,GK,R,35,SCO,4,true,false,false,reflexes,positioning
+Robbie Hemfrey,GK,R,24,SCO,9,false,false,false,positioning,reflexes
+Ross Meechan,CB,R,25,SCO,6,true,false,false,tackling,stamina
+Gregor Buchanan,CB,R,36,SCO,9,true,false,false,tackling,finishing
+Sam Young,CB,R,25,SCO,5,false,false,false,tackling,marking
+Kinlay Bilham,CB,R,25,SCO,4,false,false,false,tackling,marking
+Scott Bright,CB,R,25,SCO,8,false,false,false,tackling,marking
+Leyton Grant,CB,R,25,SCO,5,false,false,false,tackling,heading
+Callum Penman,FB,L,25,SCO,4,true,false,false,tackling,finishing
+Nicky Jamieson,FB,R,30,SCO,6,true,false,false,tackling,finishing
+Oscar MacIntyre,FB,R,22,SCO,7,false,false,false,tackling,pace
+Matthew Gillies,FB,R,25,SCO,8,false,false,false,marking,pace
+Euan O'Reilly,MF,R,25,SCO,8,true,false,false,tackling,finishing
+Finn Robson,MF,R,25,SCO,5,true,false,false,playmaking,dribbling
+Andrew Shinnie,MF,R,37,SCO,5,true,false,false,marking,passing
+Lewis O'Donnell,MF,R,25,SCO,7,true,false,false,marking,passing
+Michael Anderson,MF,R,25,SCO,8,false,false,false,tackling,heading
+Gus Stevenson,MF,R,25,SCO,4,false,false,false,tackling,finishing
+Lewis Hodgkiss,MF,R,25,SCO,6,false,false,false,passing,pace
+Miller Thomson,MF,R,22,SCO,8,false,false,false,playmaking,passing
+Dale Carrick,FW,R,32,SCO,6,true,false,false,finishing,pace
+Hamzad Kargbo,FW,R,24,ENG,7,true,false,false,finishing,passing
+Louis Lloyd,FW,R,23,WAL,3,false,false,false,finishing,heading

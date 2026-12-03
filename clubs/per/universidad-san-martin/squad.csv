@@ -1,0 +1,30 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Julio Aliaga,GK,R,25,PER,3,false,false,false,rushing-out,penalty-saving
+Diego Minaya,CB,R,25,PER,7,true,false,false,tackling,heading
+Brian Flores,CB,R,25,ARG,6,true,false,false,tackling,marking
+Antonio Yáñez,CB,R,25,PER,5,false,false,false,tackling,marking
+Jean Pierre Mendoza,CB,R,25,PER,5,false,false,false,tackling,marking
+Iván Chumpitaz,FB,L,25,PER,6,true,false,false,tackling,stamina
+Rodrigo Cuba,FB,R,34,PER,3,true,false,false,crossing,pace
+Rodrigo Vargas,FB,R,25,PER,9,false,false,false,tackling,heading
+Faride Vera,FB,R,25,PER,5,false,false,false,tackling,marking
+Santiago Cortes,MF,R,25,COL,8,true,false,false,finishing,playmaking
+Tarek Carranza,MF,R,34,PER,5,true,false,false,playmaking,pace
+Joel Sánchez,MF,R,37,PER,4,true,false,false,playmaking,passing
+Cristian Vega,MF,R,25,PER,6,true,false,false,playmaking,passing
+Raziel García,MF,R,32,PER,9,false,false,false,tackling,heading
+José Romero,MF,R,25,PER,6,false,false,false,marking,passing
+Fabrizio Mezarina,MF,R,25,PER,9,false,false,false,dribbling,passing
+Diego Huacachin,MF,R,25,PER,6,false,false,false,passing,finishing
+Armando Alfageme,MF,R,36,PER,4,false,false,false,tackling,passing
+Héctor Bazán,FW,R,25,PER,6,true,false,false,finishing,passing
+Héctor Zeta,FW,R,25,PER,3,true,false,false,pace,finishing
+Mauricio Matzuda,FW,R,25,PER,5,false,false,false,finishing,passing
+Jeanpiero Falconi,FW,R,25,PER,6,false,false,false,finishing,pace
+Juan Fernando Caicedo,FW,R,37,COL,6,false,false,false,finishing,stamina
+Austing Arteaga,FW,R,25,PER,3,false,false,false,finishing,heading
+Homali Ruiz,FW,R,25,PER,8,false,false,false,heading,pace
+Dennis Reyes,FW,R,25,PER,6,false,false,false,heading,pace
+Johan Gonzales,FW,R,25,PER,6,false,false,false,finishing,heading
+Damián Ísmodes,FW,R,37,PER,7,false,false,false,finishing,heading
+Sebastián Cornejo,FW,R,25,PER,4,false,false,false,finishing,passing

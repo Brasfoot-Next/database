@@ -1,12 +1,13 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Gökhan Akkan,GK,R,31,TUR,3,false,false,false,penalty-saving,reflexes
-Berk Deniz Çukurcu,GK,R,19,TUR,5,true,false,false,reflexes,penalty-saving
+Berk Deniz Çukurcu,GK,R,20,TUR,5,true,false,false,reflexes,penalty-saving
 İrfan Can Eğribayat,GK,R,28,TUR,5,false,false,false,reflexes,penalty-saving
+Thalisson,CB,R,28,BRA,7,true,false,false,tackling,marking
 Dimitrios Goutas,CB,R,32,GRE,6,true,false,false,heading,stamina
-Arda Çağan Çelik,CB,R,22,TUR,5,false,false,false,tackling,pace
-Ensar Çavuşoğlu,CB,R,24,TUR,6,false,false,false,tackling,marking
+Arda Çağan Çelik,CB,R,23,TUR,5,false,false,false,tackling,pace
+Ensar Çavuşoğlu,CB,R,25,TUR,6,false,false,false,tackling,marking
 Metehan Baltacı,CB,R,24,TUR,6,false,false,false,tackling,stamina
-Hamza Aydar,FB,L,18,TUR,4,false,false,false,passing,crossing
+Hamza Aydar,FB,L,19,TUR,4,false,false,false,passing,crossing
 Kévin Rodrigues,FB,L,32,POR,6,true,false,false,crossing,passing
 Abdurrahim Dursun,FB,L,28,TUR,7,false,false,false,pace,tackling
 Pedro Pereira,FB,R,28,POR,5,true,false,false,marking,stamina
@@ -19,11 +20,11 @@ Cheikh Niasse,MF,R,26,SEN,4,false,false,false,stamina,passing
 Oğulcan Ülgün,MF,R,28,TUR,7,true,false,false,passing,stamina
 Ousmane Diabate,MF,R,19,GUI,8,true,false,false,pace,dribbling
 Salih Ucan,MF,R,32,TUR,6,false,false,false,playmaking,crossing
-Göktuğ Erdem,MF,R,24,TUR,8,false,false,false,tackling,heading
+Göktuğ Erdem,MF,R,25,TUR,8,false,false,false,tackling,heading
 Rafael Luís,MF,L,21,POR,7,false,false,false,passing,dribbling
 Pedro Mendes,FW,R,27,POR,5,true,false,false,pace,finishing
 Victor Orakpo,FW,R,20,NGA,7,false,false,false,pace,heading
-Erk Aslan,FW,R,24,TUR,7,false,false,false,finishing,dribbling
+Erk Aslan,FW,R,25,TUR,7,false,false,false,finishing,dribbling
 Sékou Koïta,FW,L,27,MLI,8,true,false,false,pace,dribbling
 Prince Martor Jr.,FW,R,19,LBR,9,false,false,false,finishing,passing
-Ayaz Özcan,FW,R,26,TUR,4,false,false,false,crossing,pace
+Ayaz Özcan,FW,R,27,TUR,4,false,false,false,crossing,pace

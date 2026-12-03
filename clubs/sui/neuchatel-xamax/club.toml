@@ -1,0 +1,13 @@
+name = "Neuchâtel Xamax"
+country = "SUI"
+level = 1
+reputation = 2
+colors = ["#FF0000", "#000000"]
+
+[stadium]
+name = "Stade de la Maladière"
+capacity = 11997
+
+[coach]
+name = "Bruno Berner"
+country = "SUI"

@@ -1,0 +1,13 @@
+name = "RKC Waalwijk"
+country = "NED"
+level = 1
+reputation = 2
+colors = ["#FFFF00", "#0000AA"]
+
+[stadium]
+name = "Mandemakers Stadion"
+capacity = 7508
+
+[coach]
+name = "Sander Duits"
+country = "NED"

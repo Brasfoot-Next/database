@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Mehmet Erdoğan,GK,R,25,TUR,5,true,false,false,positioning,reflexes
+Emre Satılmış,GK,R,30,TUR,6,false,false,false,positioning,rushing-out
+Efe Kaan Yıldız,GK,R,25,TUR,6,false,false,false,positioning,reflexes
+Yunus Bahadır,CB,R,24,TUR,5,true,false,false,tackling,heading
+Wellington,CB,R,31,BRA,8,true,false,false,tackling,pace
+Abdullah Çelik,CB,R,25,AUT,8,false,false,false,tackling,finishing
+Oğuzcan Çalışkan,CB,R,25,TUR,6,false,false,false,marking,pace
+Yunus Emre Metin,FB,L,25,TUR,4,true,false,false,tackling,marking
+Berkan Keskin,FB,R,25,TUR,4,true,false,false,tackling,heading
+Süleyman Luş,FB,R,25,TUR,8,false,false,false,tackling,stamina
+Duhan Aksu,FB,R,29,TUR,3,false,false,false,tackling,finishing
+Erkam Develi,MF,R,25,TUR,7,true,false,false,tackling,finishing
+Odise Roshi,MF,R,35,ALB,5,true,false,false,marking,stamina
+İshak Karaoğul,MF,R,25,TUR,4,true,false,false,tackling,passing
+Jefferson,MF,R,32,BRA,6,true,false,false,tackling,finishing
+İbrahim Akdağ,MF,R,35,TUR,5,false,false,false,passing,finishing
+Oğuzhan Ayaydın,MF,R,25,TUR,3,false,false,false,playmaking,finishing
+Recep Taşbakır,MF,R,25,TUR,5,false,false,false,playmaking,passing
+Enes Yılmaz,MF,R,25,TUR,4,false,false,false,passing,pace
+Halil Can Ayan,MF,R,25,TUR,7,false,false,false,passing,pace
+Ömer Faruk Demirel,FW,R,25,TUR,7,true,false,false,dribbling,passing
+Alcídio Raice,FW,R,25,MOZ,5,true,false,false,heading,pace
+Francis Ezeh,FW,R,29,TUR,7,false,false,false,finishing,pace
+Herculano Nabian,FW,R,22,POR,7,false,false,false,pace,finishing
+Mame Biram Diouf,FW,R,39,SEN,8,false,false,false,dribbling,passing
+Moryké Fofana,FW,R,35,CIV,3,false,false,false,dribbling,passing

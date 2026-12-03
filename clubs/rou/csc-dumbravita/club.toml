@@ -1,0 +1,13 @@
+name = "CSC Dumbrăvița"
+country = "ROU"
+level = 6
+reputation = 1
+colors = ["#FFFFFF", "#008000"]
+
+[stadium]
+name = "Ștefan Dobay"
+capacity = 1000
+
+[coach]
+name = "Florin Fabian"
+country = "ROU"

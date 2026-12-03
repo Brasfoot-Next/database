@@ -1,0 +1,13 @@
+name = "Leones Negros UdeG"
+country = "MEX"
+level = 1
+reputation = 1
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Jalisco"
+capacity = 56713
+
+[coach]
+name = "Alfonso Sosa"
+country = "MEX"

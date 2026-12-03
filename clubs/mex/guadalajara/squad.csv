@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Raúl Rangel,GK,R,26,MEX,9,true,false,false,reflexes,positioning
+Óscar Whalley,GK,R,32,ESP,8,false,false,false,positioning,penalty-saving
+Sebastián Liceaga,GK,R,25,MEX,7,false,false,false,positioning,reflexes
+José Castillo,CB,R,25,MEX,5,true,false,false,tackling,finishing
+Diego Campillo,CB,R,25,MEX,4,true,false,false,tackling,heading
+Miguel Tapias,CB,R,29,MEX,5,false,false,false,tackling,marking
+Bryan González,CB,R,23,MEX,8,false,false,false,tackling,stamina
+Daniel Aguirre,FB,L,27,USA,4,true,false,false,tackling,stamina
+Luis Rey,FB,R,24,MEX,5,true,false,false,tackling,stamina
+Miguel Gómez,FB,R,24,MEX,3,false,false,false,tackling,heading
+Richard Ledezma,FB,R,26,MEX,7,false,false,false,tackling,stamina
+Omar Govea,MF,R,30,MEX,8,true,false,false,finishing,playmaking
+Luis Romo,MF,R,31,MEX,3,true,false,false,passing,pace
+Efraín Álvarez,MF,R,24,MEX,3,true,false,false,playmaking,passing
+Brian Gutiérrez,MF,R,23,MEX,7,true,false,false,marking,passing
+Hugo Camberos,MF,R,19,MEX,4,false,false,false,tackling,passing
+Jonathan Pérez,MF,R,23,MEX,8,false,false,false,playmaking,dribbling
+Kevin Castañeda,MF,R,27,MEX,9,false,false,false,dribbling,passing
+Roberto Alvarado,MF,R,28,MEX,6,false,false,false,finishing,passing
+Fernando González,MF,R,32,MEX,3,false,false,false,tackling,marking
+Santiago Sandoval,MF,R,19,MEX,4,false,false,false,marking,stamina
+Jordán Carrillo,MF,R,25,MEX,6,false,false,false,tackling,finishing
+Ángel Sepúlveda,FW,R,35,MEX,5,true,false,false,finishing,heading
+Ricardo Marín,FW,R,28,MEX,7,true,false,false,pace,dribbling

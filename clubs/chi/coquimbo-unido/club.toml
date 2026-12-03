@@ -1,0 +1,13 @@
+name = "Coquimbo Unido"
+country = "CHI"
+level = 15
+reputation = 2
+colors = ["#FFDE00", "#000000"]
+
+[stadium]
+name = "Francisco Sánchez Rumoroso"
+capacity = 15809
+
+[coach]
+name = "Hernán Caputto"
+country = "CHI"

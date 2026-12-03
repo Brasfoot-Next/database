@@ -1,6 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Bogdan Ștefan,GK,R,24,ROU,6,true,false,false,positioning,reflexes
-Eduard Chioveanu,GK,R,24,ROU,9,false,false,false,positioning,rushing-out
+Bogdan Ștefan,GK,R,25,ROU,6,true,false,false,positioning,reflexes
+Eduard Chioveanu,GK,R,25,ROU,9,false,false,false,positioning,rushing-out
 Metod Jurhar,GK,R,29,SVN,5,false,false,false,positioning,reflexes
 Daniel Dumbrăvanu,CB,R,25,MDA,8,true,false,false,heading,stamina
 Denis Haruț,CB,R,27,ROU,6,true,false,false,marking,pace
@@ -9,8 +9,8 @@ Andrei Pițian,CB,R,31,ROU,7,false,false,false,tackling,marking
 Alexandru Gîț,CB,R,29,ROU,5,false,false,false,tackling,heading
 Matej Mamić,CB,R,24,CRO,6,false,false,false,heading,stamina
 Radu Crișan,CB,R,30,ROU,7,false,false,false,tackling,stamina
-David Kiki,FB,R,33,BEN,7,true,false,false,marking,passing
-Mario Ștefan,FB,R,24,ROU,8,true,false,false,tackling,marking
+David Kiki,FB,L,33,BEN,7,true,false,false,marking,passing
+Mario Ștefan,FB,R,25,ROU,8,true,false,false,tackling,marking
 Alexandru Șuteu,FB,R,22,ROU,4,false,false,false,tackling,marking
 Mihael Onișa,FB,R,26,ROU,4,false,false,false,marking,pace
 Ion Gheorghe,MF,R,27,ROU,4,true,false,false,playmaking,passing

@@ -1,0 +1,13 @@
+name = "CSL Ștefănești"
+country = "ROU"
+level = 6
+reputation = 1
+colors = ["#FFFFFF", "#FFFF00"]
+
+[stadium]
+name = "Dumitru Mătărău"
+capacity = 1150
+
+[coach]
+name = "Laurenţiu Tudor"
+country = "ROU"

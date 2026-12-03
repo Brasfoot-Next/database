@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Keisuke Osako,GK,L,27,JPN,5,true,false,false,positioning,rushing-out
 Yudai Tanaka,GK,R,31,JPN,7,false,false,false,penalty-saving,reflexes
-Hikaru Ogawa,GK,R,21,JPN,3,false,false,false,rushing-out,positioning
+Hikaru Ogawa,GK,R,22,JPN,3,false,false,false,rushing-out,positioning
 Issei Ouchi,GK,R,26,JPN,6,false,false,false,reflexes,rushing-out
-Taichi Yamasaki,CB,R,27,JPN,2,true,false,false,heading,stamina
+Taichi Yamasaki,CB,R,28,JPN,2,true,false,false,heading,stamina
 Hayato Araki,CB,R,30,JPN,5,true,false,false,tackling,pace
 Sho Sasaki,CB,L,37,JPN,5,false,false,false,tackling,heading
 Tsukasa Shiotani,CB,R,38,JPN,6,false,false,false,marking,tackling
 Kim Ju-sung,CB,R,26,KOR,6,false,false,false,tackling,pace
 Naoto Arai,FB,L,30,JPN,6,true,false,false,passing,pace
 Shuto Nakano,FB,R,26,JPN,5,true,false,false,tackling,marking
-Hiroto Ota Type 2,FB,R,25,JPN,5,false,false,false,tackling,marking
-Leedo Morii Type 2,FB,R,25,JPN,4,false,false,false,tackling,pace
+Hiroto Ota Type 2,FB,R,26,JPN,5,false,false,false,tackling,marking
+Leedo Morii Type 2,FB,R,26,JPN,4,false,false,false,tackling,pace
 Hayao Kawabe,MF,R,31,JPN,5,true,false,false,pace,dribbling
 Shunki Higashi,MF,L,26,JPN,5,true,false,false,pace,crossing
 Takumu Kawamura,MF,L,27,JPN,5,false,false,false,passing,playmaking
 Taishi Matsumoto,MF,L,28,JPN,8,true,false,false,passing,tackling
 Daiki Suga,MF,L,28,JPN,6,false,false,false,pace,crossing
 Sota Koshimichi,MF,R,22,JPN,9,false,false,false,pace,crossing
-Yotaro Nakajima,MF,R,22,JPN,6,true,false,false,tackling,passing
-Shimon Kobayashi,MF,L,20,JPN,7,false,false,false,finishing,playmaking
-Rento Noguchi,MF,L,20,JPN,4,false,false,false,dribbling,pace
-Minato Hara Type 2,MF,R,25,JPN,7,false,false,false,tackling,finishing
+Yotaro Nakajima,MF,R,23,JPN,6,true,false,false,tackling,passing
+Shimon Kobayashi,MF,L,21,JPN,7,false,false,false,finishing,playmaking
+Rento Noguchi,MF,L,21,JPN,4,false,false,false,dribbling,pace
+Minato Hara Type 2,MF,R,26,JPN,7,false,false,false,tackling,finishing
 Kusini Yengi,FW,R,27,AUS,7,false,false,false,pace,dribbling
 Akito Suzuki,FW,R,23,JPN,6,true,false,false,pace,dribbling
 Mutsuki Kato,FW,R,29,JPN,6,false,false,false,finishing,dribbling
@@ -29,4 +29,4 @@ Sébastien Haller,FW,R,32,CIV,1,false,false,false,heading,finishing
 Shun Ayukawa,FW,R,25,JPN,5,false,false,false,finishing,dribbling
 Takuma Asano,FW,R,32,JPN,9,true,false,false,pace,dribbling
 Naoki Maeda,FW,R,32,JPN,4,false,false,false,dribbling,pace
-Narumi Takahashi Type 2,FW,R,25,JPN,7,false,false,false,finishing,dribbling
+Narumi Takahashi Type 2,FW,R,26,JPN,7,false,false,false,finishing,dribbling

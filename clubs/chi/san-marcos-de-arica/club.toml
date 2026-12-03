@@ -1,0 +1,13 @@
+name = "San Marcos de Arica"
+country = "CHI"
+level = 1
+reputation = 2
+colors = ["#14ABF9", "#003399"]
+
+[stadium]
+name = "Carlos Dittborn"
+capacity = 10000
+
+[coach]
+name = "Paul Vial"
+country = "CHI"

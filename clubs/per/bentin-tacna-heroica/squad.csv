@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Luis Pretel,GK,R,25,PER,8,true,false,false,positioning,rushing-out
+Michael Sotillo,GK,R,42,PER,5,false,false,false,positioning,rushing-out
+Elliot Chipana,GK,R,25,PER,7,false,false,false,rushing-out,penalty-saving
+Oscar Sainz,CB,R,25,ARG,6,true,false,false,tackling,pace
+Renato Suárez,CB,R,25,PER,7,true,false,false,marking,pace
+Kevin Flores,FB,L,25,PER,8,true,false,false,tackling,marking
+John Fajardo,FB,R,25,PER,5,true,false,false,tackling,pace
+Michael Kaufman,FB,R,25,PER,4,false,false,false,tackling,pace
+José Manzaneda,FB,R,32,PER,4,false,false,false,tackling,marking
+Félix Banega,MF,R,30,ARG,3,true,false,false,marking,passing
+Jeremi Escate,MF,R,24,PER,8,true,false,false,playmaking,pace
+Julio García,MF,R,25,PER,5,true,false,false,tackling,passing
+Piero León,MF,R,25,PER,5,true,false,false,tackling,pace
+Diego López,MF,R,32,URU,7,false,false,false,tackling,heading
+Kleiber Palomino,MF,R,25,PER,3,false,false,false,tackling,pace
+Diego Ricra,MF,R,25,PER,4,false,false,false,marking,stamina
+Alfredo Rojas,MF,R,35,PER,8,false,false,false,finishing,playmaking
+Edgar Santillán,MF,R,25,PER,6,false,false,false,passing,finishing
+Sebastián Enciso,MF,R,25,PER,6,false,false,false,finishing,passing
+Claudio García,FW,R,25,PER,8,true,false,false,finishing,pace
+Kevin Laura,FW,R,25,PER,6,true,false,false,pace,finishing
+Luís Leal,FW,R,39,STP,6,false,false,false,finishing,heading
+Mauricio Malpartida,FW,R,25,PER,8,false,false,false,dribbling,finishing
+Josmar Murillo,FW,R,25,PER,8,false,false,false,pace,finishing
+Germán Pacheco,FW,R,35,ARG,7,false,false,false,finishing,heading
+Joseph Plasencia,FW,R,25,PER,6,false,false,false,pace,dribbling

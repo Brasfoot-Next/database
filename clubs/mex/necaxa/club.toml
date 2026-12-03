@@ -1,0 +1,13 @@
+name = "Necaxa"
+country = "MEX"
+level = 2
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Victoria"
+capacity = 23851
+
+[coach]
+name = "Martín Varini"
+country = "URU"

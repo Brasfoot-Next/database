@@ -1,0 +1,13 @@
+name = "FC Rapperswil-Jona"
+country = "SUI"
+level = 1
+reputation = 2
+colors = ["#CC3300", "#000000"]
+
+[stadium]
+name = "Stadion Grünfeld"
+capacity = 3200
+
+[coach]
+name = "Selcuk Sasivari"
+country = "SUI"

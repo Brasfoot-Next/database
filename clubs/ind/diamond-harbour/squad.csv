@@ -1,0 +1,20 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Dheeraj Singh,GK,R,26,IND,6,true,false,false,positioning,reflexes
+Susnata Malik,GK,R,25,IND,9,false,false,false,positioning,rushing-out
+Mohammed Arbaz,GK,R,25,IND,3,false,false,false,positioning,penalty-saving
+Robilal Mandi,CB,R,25,IND,8,true,false,false,tackling,stamina
+Ajith Kumar,CB,R,30,IND,5,true,false,false,tackling,heading
+Nitesh Darjee,CB,R,25,IND,8,false,false,false,tackling,marking
+Sunday Afolabi,MF,R,27,NGA,5,true,false,false,tackling,finishing
+Mohit Mittal,MF,R,25,IND,4,true,false,false,playmaking,finishing
+Wahengbam Angousana,MF,R,25,IND,6,true,false,false,marking,passing
+Amzard Khan,MF,R,25,IND,7,true,false,false,marking,passing
+Paul Ramfangzauva,MF,R,27,IND,3,true,false,false,passing,finishing
+Pintu Mahata,MF,R,29,IND,9,false,false,false,playmaking,passing
+Akash Hemram,MF,R,25,IND,6,false,false,false,dribbling,passing
+Samuel Lalmuanpuia,MF,R,28,IND,7,false,false,false,tackling,heading
+Girik Khosla,MF,R,31,IND,5,false,false,false,tackling,marking
+Sahil Harijan,FW,R,25,IND,7,true,false,false,pace,dribbling
+Bright Enobakhare,FW,R,28,NGA,5,true,false,false,dribbling,finishing
+Aimar Adam,FW,R,25,IND,4,false,false,false,finishing,dribbling
+Luka Majcen,FW,R,37,IND,3,false,false,false,finishing,pace

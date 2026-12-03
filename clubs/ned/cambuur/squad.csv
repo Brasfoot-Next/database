@@ -1,28 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Thijs Jansen,GK,R,25,NED,7,true,false,false,penalty-saving,reflexes
-Jasper Meijster,GK,R,24,NED,7,false,false,false,reflexes,positioning
+Jasper Meijster,GK,R,25,NED,7,false,false,false,reflexes,positioning
 Luca Plogmann,GK,R,26,GER,3,false,false,false,reflexes,positioning
-Matthijs Kalisvaart,GK,R,24,NED,5,false,false,false,rushing-out,penalty-saving
+Matthijs Kalisvaart,GK,R,25,NED,5,false,false,false,rushing-out,penalty-saving
 Devid Eugene Bouah,CB,R,25,ITA,4,true,false,false,heading,stamina
 Jorn Berkhout,CB,R,24,NED,6,true,false,false,marking,pace
 Ismaël Baouf,CB,R,20,MAR,6,false,false,false,tackling,pace
 Jamal Amofa,CB,R,28,NED,5,false,false,false,tackling,heading
 Billy van Duijl,CB,R,21,NED,4,false,false,false,tackling,marking
+,CB,R,24,FRA,8,false,false,false,tackling,heading
+Lucas Jetten,FB,L,19,NED,8,true,false,false,tackling,pace
 Rik Mulders,FB,R,26,NED,8,true,false,false,tackling,marking
-Lucas Jetten,FB,R,19,NED,8,true,false,false,tackling,pace
 Wiebe Kooistra,FB,R,20,NED,5,false,false,false,tackling,stamina
-,FB,R,24,FRA,8,false,false,false,tackling,heading
-Wout Asselman,MF,R,24,BEL,6,true,false,false,passing,finishing
+Wout Asselman,MF,R,25,BEL,6,true,false,false,passing,finishing
 Nicky Souren,MF,R,27,CUW,3,true,false,false,passing,pace
-,MF,R,24,MAR,8,true,false,false,playmaking,passing
+,MF,R,25,MAR,8,true,false,false,finishing,dribbling
 ,MF,R,24,FRA,8,true,false,false,playmaking,passing
-Wiebe van der Heide,MF,R,24,NED,4,false,false,false,passing,finishing
+Wiebe van der Heide,MF,R,25,NED,4,false,false,false,passing,finishing
 ,MF,R,24,NED,8,false,false,false,playmaking,passing
 Mathieu Maertens,MF,R,31,BEL,5,false,false,false,tackling,marking
 Sami Bouhoudane,FW,R,18,MAR,9,true,false,false,finishing,pace
 Skye Vink,FW,R,20,NED,4,true,false,false,pace,finishing
+Ilyes Hamache,FW,L,23,FRA,6,false,false,false,pace,dribbling
 Nicolas Binder,FW,R,24,AUT,7,false,false,false,finishing,heading
 ,FW,R,24,NOR,8,false,false,false,finishing,dribbling
-Danyello Look,FW,R,24,NED,7,false,false,false,finishing,heading
+Danyello Look,FW,R,25,NED,7,false,false,false,finishing,heading
 Iwan Henstra,FW,R,20,NED,4,false,false,false,finishing,stamina
 Jason Ceka,FW,R,27,GER,4,false,false,false,finishing,heading

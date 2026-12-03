@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Kiyani Zeggen,GK,R,25,CUW,8,true,false,false,positioning,penalty-saving
+Koen Schilder,GK,R,25,NED,6,false,false,false,rushing-out,penalty-saving
+Nick Homan,GK,R,25,NED,6,false,false,false,reflexes,positioning
+Ismail Ka,GK,R,25,NED,7,false,false,false,penalty-saving,reflexes
+Kevin van Ouytsel,CB,R,25,NED,3,true,false,false,tackling,heading
+Iain de Jongh,CB,R,25,NED,8,true,false,false,heading,stamina
+Frej Elkjær Andersen,CB,R,25,DEN,9,false,false,false,tackling,heading
+Jeremiah Esajas,CB,R,25,NED,9,false,false,false,tackling,finishing
+Saviola Simons,CB,R,25,NED,3,false,false,false,tackling,pace
+Kiani Inge,FB,L,25,NED,5,true,false,false,marking,pace
+Jesper Zwart,FB,R,25,NED,4,true,false,false,tackling,stamina
+Rayan Atikallah,FB,R,25,NED,9,false,false,false,tackling,pace
+Mathijs Menu,FB,R,25,NED,4,false,false,false,tackling,pace
+Bogdan Budko,MF,R,25,UKR,7,true,false,false,passing,finishing
+Hessel de Wit,MF,R,25,NED,7,true,false,false,tackling,passing
+Julian Sijbrands,MF,R,25,NED,7,true,false,false,dribbling,passing
+Julian Oerip,MF,R,20,NED,4,true,false,false,playmaking,passing
+Tómas Johannessen,MF,R,25,ISL,5,false,false,false,marking,pace
+Rick Luijer,MF,R,25,NED,8,false,false,false,playmaking,pace
+Enoch Mastoras,MF,R,25,NED,6,false,false,false,playmaking,finishing
+Rio Robbemond,MF,R,25,NED,4,false,false,false,passing,finishing
+Jasper Hartog,FW,R,25,NED,7,true,false,false,pace,finishing
+Yoël van den Ban,FW,R,25,NED,5,true,false,false,pace,dribbling
+Kevin Toppenberg,FW,R,25,NED,8,false,false,false,finishing,heading
+Tycho de Wit,FW,R,25,NED,6,false,false,false,pace,dribbling
+Melle Roede,FW,R,25,NED,7,false,false,false,finishing,pace
+Jerolldino Bergraaf,FW,R,20,CUW,4,false,false,false,finishing,heading
+Maximilian Ibrahimović,FW,L,20,SWE,8,false,false,false,finishing,heading

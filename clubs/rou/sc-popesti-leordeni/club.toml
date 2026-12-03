@@ -1,0 +1,13 @@
+name = "SC Popești-Leordeni"
+country = "ROU"
+level = 6
+reputation = 1
+colors = ["#FFFFFF", "#FF0000"]
+
+[stadium]
+name = "Clinceni"
+capacity = 4500
+
+[coach]
+name = "Cătălin Gheorghe"
+country = "ROU"

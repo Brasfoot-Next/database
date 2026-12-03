@@ -1,0 +1,13 @@
+name = "Mardin 1969"
+country = "TUR"
+level = 1
+reputation = 3
+colors = ["#00008B", "#FFFFFF"]
+
+[stadium]
+name = "21 Kasım Stadium"
+capacity = 5700
+
+[coach]
+name = "Ivaylo Petev"
+country = "TUR"

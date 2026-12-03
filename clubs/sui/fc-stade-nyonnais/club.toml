@@ -1,0 +1,13 @@
+name = "FC Stade Nyonnais"
+country = "SUI"
+level = 1
+reputation = 2
+colors = ["#FFEE00", "#000000"]
+
+[stadium]
+name = "Stade de Colovray"
+capacity = 7200
+
+[coach]
+name = "Aurélien Mioch"
+country = "FRA"

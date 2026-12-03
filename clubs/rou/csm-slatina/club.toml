@@ -1,0 +1,13 @@
+name = "CSM Slatina"
+country = "ROU"
+level = 6
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "1 Mai"
+capacity = 12000
+
+[coach]
+name = "Adrian Dulcea"
+country = "ROU"

@@ -1,0 +1,32 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Jort Borgmans,GK,R,25,NED,5,true,false,false,rushing-out,penalty-saving
+Nino Fancito,GK,R,25,CUW,5,false,false,false,reflexes,positioning
+Niek Janssen,GK,R,25,NED,3,false,false,false,positioning,penalty-saving
+Tyrese Simons,CB,R,25,NED,3,true,false,false,marking,pace
+Junior Poortvliet,CB,R,25,NED,7,true,false,false,tackling,stamina
+Rens Boon,CB,R,25,NED,9,false,false,false,heading,stamina
+Bram Rovers,CB,R,25,BEL,7,false,false,false,tackling,marking
+Luc Netten,CB,R,25,NED,7,false,false,false,tackling,marking
+Raf van de Riet,CB,R,25,NED,6,false,false,false,tackling,heading
+Clint Essers,CB,R,29,NED,8,false,false,false,heading,stamina
+Hyman Ali,FB,L,25,NED,8,true,false,false,tackling,finishing
+Ryan Meijer,FB,R,25,NED,5,true,false,false,heading,stamina
+Jens Elbers,FB,R,25,NED,6,false,false,false,tackling,heading
+Owen Renfrum,FB,R,25,NED,8,false,false,false,tackling,marking
+Guus Beaumont,MF,R,25,NED,8,true,false,false,finishing,playmaking
+Xander Blomme,MF,R,24,BEL,7,true,false,false,marking,passing
+Lasse Abildgaard,MF,R,25,DEN,6,true,false,false,marking,pace
+Mika de Jonge,MF,R,25,NED,7,true,false,false,tackling,passing
+Niek Munsters,MF,R,25,NED,5,false,false,false,playmaking,passing
+Zakaria Haddaoui,MF,R,25,NED,8,false,false,false,marking,passing
+Antonio Baždarić,MF,R,25,CRO,8,false,false,false,playmaking,finishing
+Lennon Smulders,MF,R,25,NED,7,false,false,false,tackling,marking
+Emre Eksi,MF,R,25,NED,3,false,false,false,playmaking,finishing
+Hugo Deenen,FW,R,25,NED,5,true,false,false,dribbling,finishing
+Kevin van Veen,FW,R,35,NED,4,true,false,false,heading,pace
+Amir Bryson,FW,R,25,NED,8,false,false,false,pace,dribbling
+Siegert Baartmans,FW,R,25,NED,6,false,false,false,pace,finishing
+Akin Ozcan,FW,R,25,NED,8,false,false,false,heading,pace
+Rayan Buifrahi,FW,R,21,BEL,7,false,false,false,finishing,heading
+Milan Hoek,FW,R,25,NED,5,false,false,false,finishing,heading
+Vicente Besuijen,FW,R,25,NED,8,false,false,false,dribbling,finishing

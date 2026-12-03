@@ -1,0 +1,13 @@
+name = "Correcaminos UAT"
+country = "MEX"
+level = 1
+reputation = 1
+colors = ["#FD5200", "#FFFFFF"]
+
+[stadium]
+name = "Marte R. Gómez"
+capacity = 10520
+
+[coach]
+name = "Gabriel Pereyra"
+country = "ARG"

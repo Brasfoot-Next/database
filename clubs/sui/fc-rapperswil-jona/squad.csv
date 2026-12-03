@@ -1,0 +1,30 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Cyrill Emch,GK,R,25,SUI,3,true,false,false,positioning,reflexes
+Alan Omerovic,GK,R,25,SUI,4,false,false,false,positioning,penalty-saving
+Arlind Doga,GK,R,25,SUI,3,false,false,false,positioning,penalty-saving
+Bruno Morgado,CB,R,29,SUI,4,true,false,false,tackling,marking
+Ismajl Beka,CB,R,27,KVX,5,true,false,false,marking,pace
+Guillermo Padula,CB,R,29,URU,8,false,false,false,marking,pace
+Stevan Raicevic,CB,R,25,SUI,4,false,false,false,tackling,marking
+Evann Senaya,CB,R,25,FRA,7,false,false,false,tackling,stamina
+Ruben Pousa,CB,R,25,SUI,8,false,false,false,tackling,heading
+Joseph Ambassa,CB,R,25,CMR,7,false,false,false,tackling,marking
+William Le Pogam,FB,L,33,FRA,4,true,false,false,heading,stamina
+Anthony Susnja,FB,R,25,SUI,8,true,false,false,marking,pace
+Noah Gjokaj,FB,R,25,SUI,5,false,false,false,tackling,stamina
+Dion Lecaj,FB,R,25,SUI,5,false,false,false,tackling,heading
+Adrian Durrer,MF,R,25,SUI,7,true,false,false,tackling,finishing
+Lois Ndema,MF,R,25,SUI,6,true,false,false,tackling,finishing
+Yannis Ryter,MF,R,25,SUI,4,true,false,false,tackling,passing
+Valon Hamdiu,MF,R,28,KVX,5,true,false,false,playmaking,passing
+Salifou Diarrassouba,MF,R,25,CIV,5,false,false,false,passing,pace
+Ilija Maslarov,MF,R,25,MKD,7,false,false,false,playmaking,passing
+Alexis Charveys,MF,R,25,FRA,6,false,false,false,playmaking,finishing
+Lorik Emini,MF,R,27,KVX,4,false,false,false,passing,finishing
+Malik Deme,MF,R,25,SUI,9,false,false,false,finishing,passing
+Muhamed Kurtishi,MF,R,25,MKD,5,false,false,false,marking,passing
+Noa Mupemba,FW,R,25,FRA,4,true,false,false,pace,finishing
+Evan Rossier,FW,R,25,SUI,5,true,false,false,finishing,dribbling
+Raúl Bobadilla,FW,R,39,PAR,8,false,false,false,pace,finishing
+Davide Muzzi,FW,R,25,SUI,7,false,false,false,finishing,pace
+Axel Bakayoko,FW,R,28,FRA,8,false,false,false,dribbling,finishing

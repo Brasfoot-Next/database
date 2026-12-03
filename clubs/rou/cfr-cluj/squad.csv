@@ -1,15 +1,15 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Rares Gal,GK,R,26,ROU,6,true,false,false,reflexes,rushing-out
+Rares Gal,GK,R,27,ROU,6,true,false,false,reflexes,rushing-out
 Octavian Vâlceanu,GK,R,30,ROU,8,false,false,false,penalty-saving,reflexes
-Cătălin Pușcaș,GK,R,24,ROU,4,false,false,false,positioning,penalty-saving
-Emanuel Ilaș,GK,R,24,ROU,7,false,false,false,positioning,rushing-out
-Marc Filip,GK,R,24,ROU,6,false,false,false,positioning,rushing-out
+Cătălin Pușcaș,GK,R,25,ROU,4,false,false,false,positioning,penalty-saving
+Emanuel Ilaș,GK,R,25,ROU,7,false,false,false,positioning,rushing-out
+Marc Filip,GK,R,25,ROU,6,false,false,false,positioning,rushing-out
 Árpád Tordai,GK,R,29,ROU,8,false,false,false,rushing-out,penalty-saving
 Iva Gelashvili,CB,R,25,GEO,6,true,false,false,stamina,heading
 Cristian Ignat,CB,R,23,ROU,7,true,false,false,stamina,pace
 Leo Saca,CB,R,19,ROU,5,false,false,false,tackling,heading
 Renato Pantalon,CB,R,29,CRO,7,false,false,false,heading,stamina
-David Avram,CB,R,24,ROU,6,false,false,false,marking,pace
+David Avram,CB,R,25,ROU,6,false,false,false,marking,pace
 Simão Rocha,FB,L,26,POR,7,true,false,false,stamina,pace
 Camora,FB,L,40,ROU,5,false,false,false,crossing,passing
 Alexandru Tirlea,FB,R,26,ROU,6,true,false,false,pace,passing
@@ -21,13 +21,13 @@ Alin Fica,MF,L,25,ROU,6,true,false,false,stamina,passing
 Adrian Paun,MF,R,31,ROU,6,false,false,false,stamina,pace
 Ervin Omić,MF,R,23,AUT,6,false,false,false,playmaking,pace
 Cristian Perea,MF,R,21,ESP,4,false,false,false,playmaking,passing
-Denis Crișan,MF,R,24,ROU,3,false,false,false,marking,passing
+Denis Crișan,MF,R,25,ROU,3,false,false,false,marking,passing
 Stefan Dražić,FW,R,34,SRB,6,true,false,false,pace,dribbling
 Andrei Cordea,FW,L,27,ROU,5,true,false,false,pace,stamina
 Lorenzo Biliboc,FW,R,20,ROU,8,false,false,false,pace,stamina
 Sergiu Bus,FW,R,34,ROU,7,false,false,false,heading,stamina
-Amin Ziblim,FW,R,24,GHA,8,false,false,false,finishing,heading
+Amin Ziblim,FW,R,25,GHA,8,false,false,false,finishing,heading
 Billel Omrani,FW,R,33,ALG,4,false,false,false,dribbling,finishing
 Andres Sfait,FW,L,22,ROU,4,false,false,false,pace,dribbling
-Nicolae Sula,FW,R,24,ROU,5,false,false,false,finishing,heading
+Nicolae Sula,FW,R,25,ROU,5,false,false,false,finishing,heading
 Jelani Trevisan,FW,R,21,BEL,5,false,false,false,dribbling,passing

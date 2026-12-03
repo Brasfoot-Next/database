@@ -1,0 +1,13 @@
+name = "Jong PSV"
+country = "NED"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "PSV Campus De Herdgang"
+capacity = 2500
+
+[coach]
+name = "Stijn Schaars"
+country = "NED"

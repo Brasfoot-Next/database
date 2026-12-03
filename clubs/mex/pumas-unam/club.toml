@@ -1,0 +1,13 @@
+name = "Pumas UNAM"
+country = "MEX"
+level = 2
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Olímpico Universitario"
+capacity = 58445
+
+[coach]
+name = "Esteban Solari"
+country = "ARG"

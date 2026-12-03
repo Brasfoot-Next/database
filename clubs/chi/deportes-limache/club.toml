@@ -1,0 +1,13 @@
+name = "Deportes Limache"
+country = "CHI"
+level = 15
+reputation = 2
+colors = ["#D5303E", "#000000"]
+
+[stadium]
+name = "Lucio Fariña Fernández"
+capacity = 7680
+
+[coach]
+name = "Víctor Rivero"
+country = "CHI"

@@ -1,0 +1,13 @@
+name = "Al-Faisaly"
+country = "KSA"
+level = 10
+reputation = 2
+colors = ["#600020", "#FFFFFF"]
+
+[stadium]
+name = "Al-Majma'ah Sports City Stadium"
+capacity = 6266
+
+[coach]
+name = "Mohamed Dahmane"
+country = "TUN"

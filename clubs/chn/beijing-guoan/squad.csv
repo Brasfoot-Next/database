@@ -1,5 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Lu Tongyun,GK,R,25,CHN,8,false,false,false,reflexes,positioning
+Lu Tongyun,GK,R,26,CHN,8,false,false,false,reflexes,positioning
 Han Jiaqi,GK,R,27,CHN,4,true,false,false,positioning,rushing-out
 Liu Shaoziyang,GK,R,23,CHN,7,false,false,false,penalty-saving,reflexes
 Nureli Abbas,GK,R,22,CHN,3,false,false,false,positioning,penalty-saving
@@ -11,9 +11,9 @@ Uros Spajic,CB,R,33,SRB,2,true,false,false,heading,marking
 Bai Yang,CB,L,28,CHN,7,false,false,false,stamina,heading
 Wang Gang,CB,L,37,CHN,7,false,false,false,pace,stamina
 Fan Shuangjie,CB,R,21,CHN,6,false,false,false,stamina,tackling
-Lin Hanqi,CB,R,25,CHN,5,false,false,false,tackling,stamina
+Lin Hanqi,CB,R,26,CHN,5,false,false,false,tackling,stamina
 Deng Jiefu,CB,R,19,CHN,8,false,false,false,heading,stamina
-Luo Zixiang,CB,R,25,CHN,5,false,false,false,tackling,finishing
+Luo Zixiang,CB,R,26,CHN,5,false,false,false,tackling,finishing
 Li Lei,FB,L,34,CHN,6,true,false,false,pace,stamina
 He Yupeng,FB,R,27,CHN,2,true,false,false,stamina,pace
 Abduhamit Abdugheni,FB,R,28,CHN,6,false,false,false,stamina,pace
@@ -25,17 +25,17 @@ Wang Yu,MF,R,24,CHN,7,false,false,false,stamina,pace
 Béni Nkololo,MF,R,30,FRA,5,false,false,false,finishing,playmaking
 Dawhan,MF,R,30,BRA,7,true,false,false,stamina,passing
 Jeremy Dudziak,MF,R,31,TUN,7,false,false,false,playmaking,passing
-Wang Size,MF,R,25,CHN,4,false,false,false,tackling,heading
+Wang Size,MF,R,26,CHN,4,false,false,false,tackling,heading
 Jia Feifan,MF,R,25,CHN,5,false,false,false,pace,stamina
 Cao Yongjing,MF,R,29,CHN,5,true,false,false,pace,stamina
-Cheng Xi,MF,R,25,CHN,6,false,false,false,tackling,finishing
-Xia Xiaoyu,MF,R,25,CHN,3,false,false,false,dribbling,passing
-Zhang Haoran,MF,R,22,CHN,5,false,false,false,penalty-saving,rushing-out
-Liu Junze,MF,R,25,CHN,4,false,false,false,tackling,pace
+Cheng Xi,MF,R,26,CHN,6,false,false,false,tackling,finishing
+Xia Xiaoyu,MF,R,26,CHN,3,false,false,false,dribbling,passing
+Zhang Haoran,MF,R,23,CHN,5,false,false,false,penalty-saving,rushing-out
+Liu Junze,MF,R,26,CHN,4,false,false,false,tackling,pace
 Jiang Zicheng,MF,R,19,CHN,7,false,false,false,tackling,passing
-Chen Kangyue,MF,R,25,CHN,5,false,false,false,tackling,passing
+Chen Kangyue,MF,R,26,CHN,5,false,false,false,tackling,passing
 Zhang Yuning,FW,R,29,CHN,5,true,false,false,pace,stamina
 Lin Liangming,FW,L,29,CHN,6,true,false,false,pace,finishing
 Yang Liyu,FW,R,29,CHN,3,false,false,false,pace,stamina
 Fábio Abreu,FW,R,33,ANG,3,false,false,false,stamina,pace
-Ma Mingyang,FW,R,25,CHN,8,false,false,false,finishing,heading
+Ma Mingyang,FW,R,26,CHN,8,false,false,false,finishing,heading

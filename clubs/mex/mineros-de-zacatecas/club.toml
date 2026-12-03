@@ -1,0 +1,13 @@
+name = "Mineros de Zacatecas"
+country = "MEX"
+level = 1
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Carlos Vega Villalba"
+capacity = 20777
+
+[coach]
+name = "Luis Ángel Muñoz"
+country = "MEX"

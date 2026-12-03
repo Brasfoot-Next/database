@@ -1,0 +1,31 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Cristóbal Montenegro,GK,R,25,CHI,6,true,false,false,positioning,penalty-saving
+José Narr,GK,R,25,CHI,4,false,false,false,rushing-out,penalty-saving
+Jaime Vargas,GK,R,22,CHI,3,false,false,false,positioning,rushing-out
+Álvaro Salazar,GK,R,33,CHI,5,false,false,false,reflexes,positioning
+Francisco Lara,CB,R,25,CHI,4,true,false,false,tackling,stamina
+Nicolás Arismendy,CB,R,25,CHI,5,true,false,false,tackling,pace
+Fabrizio Tomarelli,CB,R,25,CHI,5,false,false,false,tackling,pace
+Francisco Alarcón,CB,R,36,CHI,4,false,false,false,tackling,heading
+Daniel Viveros,CB,R,25,CHI,7,false,false,false,tackling,pace
+,CB,R,25,CHI,8,false,false,false,playmaking,passing
+,CB,R,24,CHI,8,false,false,false,tackling,heading
+Martín Esparza,FB,L,25,CHI,5,true,false,false,tackling,marking
+Christian Cepeda,FB,R,35,ARG,6,true,false,false,tackling,marking
+Camilo Rodríguez,FB,R,31,CHI,5,false,false,false,heading,stamina
+Javier Espinoza,MF,R,25,CHI,9,true,false,false,passing,pace
+Branco Provoste,MF,R,26,CHI,8,true,false,false,playmaking,pace
+Federico Martin,MF,R,35,ARG,6,true,false,false,marking,stamina
+Mikel Arguinarena,MF,R,35,CHI,3,true,false,false,tackling,passing
+José Sapiain,MF,R,25,CHI,8,false,false,false,passing,finishing
+,MF,R,24,CHI,8,false,false,false,playmaking,passing
+,MF,R,24,CHI,8,false,false,false,playmaking,passing
+Benjamín Fuentes,MF,R,25,CHI,6,false,false,false,finishing,playmaking
+Simón Quevedo,MF,R,25,CHI,5,false,false,false,marking,stamina
+Germán Estigarribia,FW,R,29,ARG,8,true,false,false,heading,pace
+Pedro Sánchez,FW,R,28,CHI,8,true,false,false,finishing,heading
+Carlos González,FW,R,25,CHI,3,false,false,false,finishing,passing
+Gonzalo Álvarez,FW,R,29,CHI,7,false,false,false,heading,pace
+Felipe Flores,FW,R,39,CHI,5,false,false,false,finishing,heading
+Thomás Valenzuela,FW,R,25,CHI,8,false,false,false,dribbling,finishing
+Roberto Riveros,FW,R,30,CHI,4,false,false,false,heading,pace

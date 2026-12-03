@@ -1,0 +1,23 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Toño Rodríguez,GK,R,34,MEX,6,true,false,false,positioning,penalty-saving
+Salim Hernández,GK,R,28,MEX,4,false,false,false,positioning,rushing-out
+Rafael Fernández,CB,R,26,MEX,4,true,false,false,marking,pace
+Unai Bilbao,CB,R,32,ESP,6,true,false,false,tackling,marking
+Alejandro Gómez,CB,R,24,MEX,6,false,false,false,tackling,stamina
+Alan Vega,FB,L,26,MEX,3,true,false,false,tackling,marking
+Jackson Porozo,FB,R,26,ECU,8,true,false,false,tackling,heading
+Aarón Mejía,FB,R,25,MEX,4,false,false,false,tackling,heading
+Pablo Ortíz,FB,R,24,MEX,5,false,false,false,tackling,heading
+Iván Tona,MF,R,26,MEX,4,true,false,false,tackling,pace
+Gilberto Mora,MF,R,18,MEX,7,true,false,false,marking,passing
+Ignacio Rivero,MF,R,34,URU,7,true,false,false,passing,pace
+Ramiro Árciga,MF,R,22,MEX,9,true,false,false,tackling,marking
+Ángel Zapata,MF,R,25,MEX,8,false,false,false,playmaking,passing
+Aldahir Pérez,MF,R,22,MEX,5,false,false,false,playmaking,passing
+Yael Padilla,MF,R,21,MEX,5,false,false,false,tackling,heading
+Frank Boya,MF,R,30,CMR,7,false,false,false,finishing,passing
+Adonis Preciado,FW,R,29,ECU,5,true,false,false,finishing,dribbling
+Mourad El Ghezouani,FW,R,28,MAR,9,true,false,false,finishing,passing
+Francisco González,FW,R,25,ARG,6,false,false,false,finishing,heading
+Elias,FW,R,25,BRA,5,false,false,false,heading,pace
+Diego Abreu,FW,R,23,URU,8,false,false,false,dribbling,passing

@@ -1,0 +1,13 @@
+name = "Comerciantes FC"
+country = "PER"
+level = 1
+reputation = 1
+colors = ["#00EA00", "#FFFFFF"]
+
+[stadium]
+name = "Max Augustín"
+capacity = 24576
+
+[coach]
+name = "Juan Carlos Bazalar"
+country = "PER"

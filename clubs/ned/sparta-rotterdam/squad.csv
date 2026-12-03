@@ -1,7 +1,7 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Filip Bednarek,GK,R,34,POL,5,false,false,false,positioning,reflexes
 Michael Brouwer,GK,R,33,NED,2,false,false,false,penalty-saving,rushing-out
-,GK,R,24,NED,8,true,false,false,positioning,rushing-out
+,GK,R,25,NED,8,true,false,false,tackling,heading
 Teo Quintero,CB,L,27,VEN,5,true,false,false,heading,stamina
 Boyd Reith,CB,R,27,NED,8,false,false,false,tackling,finishing
 ,CB,R,24,NED,8,false,false,false,tackling,heading

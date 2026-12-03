@@ -1,0 +1,13 @@
+name = "Magallanes"
+country = "CHI"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Municipal Luis Navarro Avilés"
+capacity = 3516
+
+[coach]
+name = "Braulio Leal"
+country = "CHI"

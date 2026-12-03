@@ -1,9 +1,9 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Michael Vonja,GK,R,24,AUS,7,false,false,false,penalty-saving,reflexes
+Michael Vonja,GK,R,25,AUS,7,false,false,false,penalty-saving,reflexes
 Tomoki Imai,CB,R,36,JPN,5,true,false,false,tackling,marking
 Khoder Kaddour,FB,L,23,LBN,3,true,false,false,tackling,pace
-Luka Coveny,FB,R,24,NZL,7,false,false,false,tackling,pace
+Luka Coveny,FB,R,25,NZL,7,false,false,false,tackling,pace
 Sebastian Pasquali,MF,R,27,AUS,4,true,false,false,marking,stamina
 Rhys Bozinovski,MF,R,22,AUS,6,true,false,false,tackling,marking
-James York,MF,R,24,AUS,7,false,false,false,finishing,passing
+James York,MF,R,25,AUS,7,true,false,false,finishing,passing
 Luke Vickery,FW,R,21,IDN,3,false,false,false,dribbling,finishing

@@ -1,12 +1,12 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Ivan Zlobin,GK,R,29,RUS,5,false,false,false,reflexes,positioning
-Gabriel Cabral,GK,R,24,BRA,6,false,false,false,penalty-saving,positioning
+Gabriel Cabral,GK,R,25,BRA,6,false,false,false,penalty-saving,positioning
 Lazar Carevic,GK,R,27,MNE,6,true,false,false,reflexes,positioning
 Leonardo Realpe,CB,R,25,ECU,7,true,false,false,passing,tackling
 Finn Van Breemen,CB,L,23,NED,7,true,false,false,stamina,passing
 Víctor Rofino,CB,R,24,GNB,5,false,false,false,heading,stamina
 Vojin Serafimović,CB,R,21,SRB,4,false,false,false,heading,stamina
-Matheus Mattara,CB,R,24,BRA,9,false,false,false,tackling,marking
+Matheus Mattara,CB,R,25,BRA,9,false,false,false,tackling,marking
 Leny Meyer,FB,L,22,SUI,3,false,false,false,stamina,marking
 Pedro Bondo,FB,L,22,ANG,6,true,false,false,pace,stamina
 Gustavo Garcia,FB,R,24,BRA,7,false,false,false,stamina,pace
@@ -18,6 +18,7 @@ Mathias De Amorim,MF,L,22,POR,5,true,false,false,dribbling,passing
 Paulo Moreira,MF,R,26,POR,4,false,false,false,passing,pace
 Tamás Szűcs,MF,R,21,HUN,4,false,false,false,finishing,playmaking
 Mathis Jangéal,MF,R,18,FRA,7,false,false,false,tackling,passing
+Sorriso,FW,R,25,BRA,4,true,false,false,finishing,dribbling
 Umar Abubakar,FW,R,20,NGA,5,false,false,false,pace,heading
 Óscar Aranda,FW,L,24,ESP,2,true,false,false,dribbling,pace
 Romeo Beney,FW,R,21,SUI,4,false,false,false,finishing,pace

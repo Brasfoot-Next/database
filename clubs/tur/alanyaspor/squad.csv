@@ -1,12 +1,12 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Mahmut Can Kara,GK,R,24,TUR,5,false,false,false,positioning,rushing-out
-Mert Bayram,GK,R,22,TUR,6,true,false,false,rushing-out,penalty-saving
+Mahmut Can Kara,GK,R,25,TUR,5,false,false,false,positioning,rushing-out
+Mert Bayram,GK,R,23,TUR,6,true,false,false,rushing-out,penalty-saving
 Paulo Victor,GK,L,39,BRA,1,false,false,false,reflexes,penalty-saving
 Nuno Lima,CB,R,25,POR,1,true,false,false,tackling,heading
-Bedirhan Özyurt,CB,R,24,TUR,6,true,false,false,tackling,heading
+Bedirhan Özyurt,CB,R,25,TUR,6,true,false,false,tackling,heading
 Fidan Aliti,FB,L,33,KVX,5,true,false,false,stamina,tackling
 Fatih Aksoy,FB,R,29,TUR,5,true,false,false,stamina,tackling
-Bilal Demirağ,FB,R,24,TUR,5,false,false,false,tackling,marking
+Bilal Demirağ,FB,R,25,TUR,5,false,false,false,tackling,marking
 Florent Hadergjonaj,FB,R,32,KVX,5,false,false,false,stamina,pace
 İbrahim Kaya,MF,R,25,TUR,7,false,false,false,tackling,passing
 Enes Keskin,MF,R,25,TUR,6,false,false,false,tackling,passing
@@ -14,15 +14,15 @@ Ianis Hagi,MF,R,28,ROU,5,true,false,false,playmaking,passing
 Ruan,MF,R,21,BRA,5,true,false,false,pace,dribbling
 Emre Demir,MF,R,22,TUR,8,false,false,false,tackling,marking
 İzzet Çelik,MF,R,22,TUR,4,false,false,false,passing,finishing
-Arouna Soro,MF,R,24,CIV,4,false,false,false,passing,pace
+Arouna Soro,MF,R,25,CIV,4,false,false,false,passing,pace
 Gaius Makouta,MF,R,29,CGO,7,true,false,false,stamina,dribbling
 Baran Ali Gezek,MF,R,21,TUR,7,false,false,false,passing,playmaking
 Maestro,MF,L,23,ANG,7,true,false,false,dribbling,passing
 Yusuf Ozdemir,MF,L,25,TUR,4,false,false,false,pace,stamina
-Omar Ben Ali,FW,R,24,TUN,9,true,false,false,dribbling,finishing
+Omar Ben Ali,FW,R,25,TUN,9,true,false,false,dribbling,finishing
 Meschak Elia,FW,R,29,COD,5,true,false,false,finishing,passing
 Hwang Ui Jo,FW,R,34,KOR,3,false,false,false,pace,stamina
-Arda Usluoğlu,FW,R,24,TUR,5,false,false,false,dribbling,passing
+Arda Usluoğlu,FW,R,25,TUR,5,false,false,false,dribbling,passing
 Iván Cédric,FW,R,25,CMR,5,false,false,false,pace,dribbling
 Paolo Fernandes,FW,L,28,ESP,2,false,false,false,dribbling,pace
-Şahin Dik,FW,R,24,TUR,8,false,false,false,finishing,pace
+Şahin Dik,FW,R,25,TUR,8,false,false,false,finishing,pace

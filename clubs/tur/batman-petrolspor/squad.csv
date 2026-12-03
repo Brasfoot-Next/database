@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Birkan Tetik,GK,R,31,TUR,8,true,false,false,positioning,penalty-saving
+Çağlar Akbaba,GK,R,31,TUR,4,false,false,false,positioning,rushing-out
+Yusuf Bakır,GK,R,25,TUR,4,false,false,false,positioning,penalty-saving
+Metehan Mert,CB,R,27,TUR,7,true,false,false,tackling,marking
+Omar Imeri,CB,R,27,ALB,9,true,false,false,tackling,stamina
+Dória,CB,R,32,BRA,7,false,false,false,tackling,marking
+Ömürcan Artan,CB,R,27,TUR,6,false,false,false,tackling,stamina
+Murat Sipahioğlu,CB,R,25,TUR,7,false,false,false,tackling,heading
+Devran Bozardiç,CB,R,25,TUR,3,false,false,false,tackling,marking
+Mücahit Albayrak,FB,L,35,TUR,3,true,false,false,heading,stamina
+Yasir Subaşı,FB,R,30,TUR,7,true,false,false,crossing,passing
+Turgut Arda Görmüş,FB,R,25,TUR,8,false,false,false,tackling,stamina
+Ali İmran Işık,FB,R,25,TUR,9,false,false,false,marking,pace
+Emirhan Aydoğan,MF,R,29,TUR,4,true,false,false,tackling,passing
+Jo Jin-ho,MF,R,23,KOR,5,true,false,false,playmaking,passing
+Oğuz Gürbulak,MF,R,34,TUR,4,true,false,false,playmaking,finishing
+Pedrinho,MF,R,30,BRA,5,true,false,false,passing,pace
+David Kaiki,MF,R,25,BRA,6,false,false,false,tackling,passing
+Gökhan Karadeniz,MF,R,36,TUR,4,false,false,false,playmaking,dribbling
+Rahman Buğra Çağıran,MF,R,31,TUR,4,false,false,false,dribbling,passing
+Mamadou Cissokho,MF,R,25,SEN,7,false,false,false,tackling,heading
+Benny,MF,R,26,POR,5,false,false,false,marking,pace
+Mickaël Biron,FW,R,29,MTQ,5,true,false,false,pace,dribbling
+Sergio Córdova,FW,R,29,VEN,8,true,false,false,finishing,stamina
+Karan Topdemir,FW,R,25,TUR,6,false,false,false,finishing,heading
+Polat Yaldır,FW,R,23,TUR,5,false,false,false,dribbling,passing
+Gökhan Altıparmak,FW,R,25,TUR,8,false,false,false,dribbling,finishing

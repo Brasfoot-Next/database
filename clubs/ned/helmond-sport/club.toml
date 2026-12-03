@@ -1,0 +1,13 @@
+name = "Helmond Sport"
+country = "NED"
+level = 1
+reputation = 2
+colors = ["#FF0000", "#000000"]
+
+[stadium]
+name = "GS Staalwerken Stadion"
+capacity = 3600
+
+[coach]
+name = "Frédéric Frans"
+country = "NED"

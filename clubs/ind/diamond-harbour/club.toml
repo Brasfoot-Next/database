@@ -1,0 +1,13 @@
+name = "Diamond Harbour"
+country = "IND"
+level = 2
+reputation = 1
+colors = ["#191970", "#000000"]
+
+[stadium]
+name = "Kishore Bharati Krirangan"
+capacity = 12000
+
+[coach]
+name = "Ammar Akkineni"
+country = "IND"

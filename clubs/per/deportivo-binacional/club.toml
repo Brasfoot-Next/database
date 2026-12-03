@@ -1,0 +1,13 @@
+name = "Deportivo Binacional"
+country = "PER"
+level = 1
+reputation = 1
+colors = ["#061CAE", "#FFFFFF"]
+
+[stadium]
+name = "Guillermo Briceño Rosamedina"
+capacity = 20030
+
+[coach]
+name = "Claudio Bustamante"
+country = "PER"

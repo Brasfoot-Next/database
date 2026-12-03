@@ -1,0 +1,13 @@
+name = "MVV Maastricht"
+country = "NED"
+level = 1
+reputation = 2
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Stadion De Geusselt"
+capacity = 9500
+
+[coach]
+name = "Andries Jonker"
+country = "NED"

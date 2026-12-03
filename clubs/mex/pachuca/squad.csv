@@ -1,0 +1,23 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Carlos Moreno,GK,R,28,MEX,7,true,false,false,positioning,reflexes
+José Eulogio,GK,R,25,MEX,7,false,false,false,rushing-out,penalty-saving
+Sergio Barreto,CB,R,27,ARG,7,true,false,false,heading,stamina
+Eduardo Bauermann,CB,R,30,BRA,8,true,false,false,tackling,marking
+Mauricio Isais,CB,R,25,MEX,4,false,false,false,tackling,marking
+Carlos Sánchez,FB,L,24,MEX,4,true,false,false,heading,stamina
+Jorge Berlanga,FB,R,23,MEX,6,true,false,false,tackling,pace
+Francisco Venegas,FB,R,28,MEX,4,false,false,false,tackling,stamina
+Pedro Budib,FB,R,22,LBN,5,false,false,false,tackling,marking
+Rodolfo Pizarro,MF,R,32,MEX,8,true,false,false,passing,pace
+Alexéi Domínguez,MF,R,21,MEX,6,true,false,false,marking,passing
+Oussama Idrissi,MF,R,30,MAR,6,true,false,false,playmaking,dribbling
+Sebastián Santos,MF,R,23,MEX,8,true,false,false,tackling,finishing
+Christian Rivera,MF,R,30,COL,7,false,false,false,playmaking,passing
+Alan Bautista,MF,R,24,MEX,3,false,false,false,tackling,passing
+Andrés Arroyo,MF,R,24,COL,4,false,false,false,tackling,marking
+Kenedy,MF,R,30,BRA,9,false,false,false,passing,pace
+Lenin Rodríguez,MF,R,22,MEX,7,false,false,false,marking,stamina
+Adrián Alcaraz,FW,R,27,PAR,9,true,false,false,finishing,passing
+Illian Hernández,FW,R,26,MEX,5,true,false,false,finishing,heading
+Nicolás Vallejo,FW,R,22,ARG,3,false,false,false,heading,pace
+Salomón Rondón,FW,R,37,VEN,8,false,false,false,pace,dribbling

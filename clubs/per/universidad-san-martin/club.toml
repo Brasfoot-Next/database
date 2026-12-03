@@ -1,0 +1,13 @@
+name = "Universidad San Martín"
+country = "PER"
+level = 1
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Villa Deportiva USMP"
+capacity = 1249
+
+[coach]
+name = "Víctor Rivera"
+country = "PER"

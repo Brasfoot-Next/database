@@ -1,0 +1,13 @@
+name = "Piratas de Campeche"
+country = "MEX"
+level = 1
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Luis \"Pirata\" Fuente"
+capacity = 28703
+
+[coach]
+name = "Mario García"
+country = "MEX"

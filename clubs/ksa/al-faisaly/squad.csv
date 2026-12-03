@@ -1,0 +1,33 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Fernando Pacheco,GK,R,34,ESP,4,true,false,false,rushing-out,penalty-saving
+Abdulelah Nassief,GK,R,25,KSA,5,false,false,false,penalty-saving,reflexes
+Mohammed Al-Hassawi,GK,R,25,KSA,7,false,false,false,rushing-out,penalty-saving
+Khaled Al-Harbi,CB,R,25,KSA,3,true,false,false,tackling,marking
+Abdoulaye Seck,CB,R,34,SEN,7,true,false,false,tackling,pace
+Andrei Girotto,CB,R,34,BRA,9,false,false,false,tackling,marking
+Mohammed Al-Shammari,CB,R,25,KSA,9,false,false,false,tackling,heading
+Moayad Saleem,CB,R,25,KSA,5,false,false,false,tackling,marking
+Meshari Shetaimi,CB,R,25,KSA,8,false,false,false,tackling,pace
+Faisal Al-Fahad,CB,R,25,KSA,4,false,false,false,tackling,stamina
+Mohammed Al-Shanqiti,CB,R,25,KSA,5,false,false,false,marking,pace
+Mohammed Jahfali,CB,R,36,KSA,6,false,false,false,tackling,marking
+Hussain Al-Zarie,FB,L,25,KSA,4,true,false,false,tackling,heading
+Yassin Barnawi,FB,R,33,KSA,8,true,false,false,crossing,pace
+Abdullah Bin Subayt,FB,R,25,KSA,6,false,false,false,heading,stamina
+Saoud Haddad,FB,R,25,KSA,4,false,false,false,tackling,stamina
+Eid Al-Muwallad,MF,R,25,KSA,9,true,false,false,marking,stamina
+Flávio Medeiros,MF,R,30,BRA,7,true,false,false,tackling,heading
+Théo Bongonda,MF,R,31,KSA,6,true,false,false,tackling,passing
+André-Jordy Ella,MF,R,25,GAB,5,true,false,false,playmaking,pace
+Abdullah Al-Mogren,MF,R,30,KSA,5,false,false,false,tackling,heading
+Abdulrahman Al-Safri,MF,R,33,KSA,5,false,false,false,playmaking,dribbling
+Jaime Seoane,MF,R,29,ESP,4,false,false,false,tackling,heading
+Abdulaziz Al-Bishi,MF,R,32,KSA,6,false,false,false,playmaking,passing
+Wael Kedan,MF,R,25,KSA,6,false,false,false,tackling,passing
+Abdulrahman Al-Shareef,MF,R,25,KSA,8,false,false,false,playmaking,pace
+Ayman Fallatah,MF,R,23,KSA,3,false,false,false,marking,pace
+Yousef Al-Shammari,FW,R,29,KSA,7,true,false,false,finishing,stamina
+Christian Bassogog,FW,R,31,CMR,6,true,false,false,pace,dribbling
+Alexandre Mendy,FW,R,32,KSA,9,false,false,false,finishing,heading
+Dayo Joyce,FW,R,25,KSA,4,false,false,false,dribbling,passing
+Ahmed Abdu Jaber,FW,R,30,KSA,3,false,false,false,finishing,pace

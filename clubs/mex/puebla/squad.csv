@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Ricardo Gutiérrez,GK,R,29,MEX,7,true,false,false,reflexes,positioning
+Jesús Rodríguez,GK,R,33,MEX,9,false,false,false,positioning,penalty-saving
+Ángel Leyva,CB,R,20,MEX,7,true,false,false,tackling,marking
+Juan Pablo Vargas,CB,R,31,CRC,8,true,false,false,heading,stamina
+Facundo Almada,CB,R,28,ARG,6,false,false,false,tackling,pace
+Eduardo Navarro,FB,L,22,MEX,7,true,false,false,tackling,marking
+Iker Moreno,FB,R,23,MEX,4,true,false,false,marking,pace
+Óscar Villa,FB,R,25,MEX,7,false,false,false,tackling,heading
+Rodrigo Pachuca,FB,R,21,MEX,6,false,false,false,tackling,pace
+Alberto Herrera,MF,R,25,MEX,4,true,false,false,playmaking,dribbling
+Fernando Monárrez,MF,R,27,MEX,7,true,false,false,marking,pace
+Omar Moreno,MF,R,21,MEX,8,true,false,false,passing,pace
+Mathías Tomás,MF,R,25,URU,3,true,false,false,tackling,passing
+Eduardo Armenta,MF,R,25,MEX,4,false,false,false,tackling,passing
+Alonso Ramírez,MF,R,25,MEX,5,false,false,false,tackling,finishing
+Raúl Castillo,MF,R,25,MEX,5,false,false,false,passing,pace
+Sergio Sanabria,MF,R,25,PAR,3,false,false,false,playmaking,passing
+Carlos Baltazar,MF,R,29,MEX,7,false,false,false,marking,passing
+Alejandro Organista,MF,R,26,MEX,6,false,false,false,playmaking,pace
+Heriberto Jurado,MF,R,21,MEX,4,false,false,false,finishing,passing
+Kevin Velasco,MF,R,29,COL,7,false,false,false,tackling,finishing
+Brayan Garnica,MF,R,35,MEX,9,false,false,false,playmaking,pace
+Lucas Camilo,MF,R,25,BRA,6,false,false,false,passing,pace
+Jordan Sierra,MF,R,29,ECU,7,false,false,false,playmaking,passing
+Luifer Hernández,FW,R,25,VEN,8,true,false,false,pace,dribbling
+Eduardo Mustre,FW,R,23,MEX,4,true,false,false,finishing,stamina

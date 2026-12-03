@@ -1,0 +1,13 @@
+name = "Stenhousemuir"
+country = "SCO"
+level = 1
+reputation = 2
+colors = ["#640414", "#FFFFFF"]
+
+[stadium]
+name = "Ochilview Park"
+capacity = 10000
+
+[coach]
+name = "Marvin Bartley"
+country = "ENG"

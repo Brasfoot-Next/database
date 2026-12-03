@@ -1,0 +1,13 @@
+name = "Abha"
+country = "KSA"
+level = 10
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Al-Mahalah Stadium"
+capacity = 25000
+
+[coach]
+name = "Teo Pirija"
+country = "CRO"

@@ -1,0 +1,13 @@
+name = "Keçiörengücü"
+country = "TUR"
+level = 1
+reputation = 3
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Ankara Aktepe Stadium"
+capacity = 4883
+
+[coach]
+name = "Osman Zeki Korkmaz"
+country = "TUR"

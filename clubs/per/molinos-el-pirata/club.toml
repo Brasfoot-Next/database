@@ -1,0 +1,13 @@
+name = "Molinos El Pirata"
+country = "PER"
+level = 1
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Municipal de la Juventud"
+capacity = 2500
+
+[coach]
+name = "Jahir Butrón"
+country = "PER"

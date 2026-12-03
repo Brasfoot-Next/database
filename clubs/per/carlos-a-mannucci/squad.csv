@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Juniors Barbieri,GK,R,25,PER,5,true,false,false,rushing-out,penalty-saving
+Manuel Heredia,GK,R,40,PER,5,false,false,false,rushing-out,penalty-saving
+Emile Franco,GK,R,25,PER,8,false,false,false,rushing-out,penalty-saving
+Luis Reategui,GK,R,25,PER,4,false,false,false,positioning,reflexes
+Alexis Cossio,CB,R,31,PER,4,true,false,false,tackling,marking
+Emilio Saba,CB,R,25,PER,5,true,false,false,tackling,stamina
+Marcelo Gaona,CB,R,25,PER,8,false,false,false,tackling,pace
+Mathías Llontop,CB,R,25,PER,9,false,false,false,tackling,pace
+Matías Cortave,CB,R,34,ARG,5,false,false,false,tackling,marking
+Gonzalo Rizzo,FB,L,31,URU,3,true,false,false,tackling,heading
+Pablo Míguez,FB,R,39,URU,8,true,false,false,tackling,heading
+Eduardo Rabanal,FB,R,25,PER,5,false,false,false,tackling,marking
+Victor Salazar,FB,R,25,PER,7,false,false,false,tackling,marking
+Gustavo Viera,MF,R,31,PAR,5,true,false,false,marking,pace
+Nicolás Albarracín,MF,R,33,URU,7,true,false,false,tackling,finishing
+Christian Velarde,MF,R,25,PER,6,true,false,false,tackling,finishing
+Ángel Benítez,MF,R,25,PAR,5,true,false,false,marking,pace
+Luis Urruti,MF,R,44,URU,8,false,false,false,marking,pace
+Willyan Mimbela,MF,R,34,PER,5,false,false,false,finishing,playmaking
+Paolo Hurtado,MF,R,36,PER,8,false,false,false,finishing,playmaking
+Celso Rojas,MF,R,25,PER,7,false,false,false,passing,finishing
+Bryan Urrutia,MF,R,25,PER,5,false,false,false,tackling,heading
+Alexander Succar,FW,R,31,LBN,8,true,false,false,finishing,passing
+Percy Liza,FW,R,26,PER,9,true,false,false,dribbling,passing
+Jhonny Vidales,FW,R,34,PER,4,false,false,false,finishing,pace

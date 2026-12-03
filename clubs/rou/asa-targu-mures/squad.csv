@@ -1,0 +1,30 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Robert Geantă,GK,R,29,ROU,7,true,false,false,positioning,reflexes
+Daniel Barabás,GK,R,25,ROU,8,false,false,false,reflexes,positioning
+Florin Iacob,GK,R,33,ROU,9,false,false,false,reflexes,positioning
+Cosmin Achim,CB,R,31,ROU,4,true,false,false,tackling,marking
+Adrian Horșia,CB,R,25,ROU,4,true,false,false,heading,stamina
+Adrian Iancu,CB,R,25,ROU,6,false,false,false,tackling,heading
+Mihai Dohatcă,CB,R,25,ROU,8,false,false,false,tackling,marking
+Gabriel Avram,CB,R,25,ROU,7,false,false,false,tackling,marking
+Răzvan Călugăr,CB,R,25,ROU,6,false,false,false,tackling,marking
+Okan Chatziterzoglou,CB,R,30,GRE,5,false,false,false,tackling,finishing
+Luca Galdea,FB,L,25,ROU,5,true,false,false,tackling,stamina
+Gabriel Dumitru,FB,R,25,ROU,5,true,false,false,tackling,finishing
+Zsombor Demeter,FB,R,25,ROU,6,false,false,false,tackling,pace
+Tudor Oltean,FB,R,25,ROU,4,false,false,false,marking,pace
+Ciprian Biceanu,MF,R,32,ROU,7,true,false,false,tackling,passing
+Jair,MF,R,32,BRA,3,true,false,false,tackling,passing
+Denis Fărăgău,MF,R,25,ROU,6,true,false,false,playmaking,finishing
+Cosmin Bîrnoi,MF,R,29,ROU,7,true,false,false,tackling,finishing
+Serges Ekollo,MF,R,25,CMR,4,false,false,false,playmaking,finishing
+Marius Cioiu,MF,R,27,ROU,5,false,false,false,marking,stamina
+Eric Vînău,MF,R,25,ROU,4,false,false,false,finishing,playmaking
+Rareș Trif,MF,R,25,ROU,5,false,false,false,playmaking,pace
+Andrei Moga,MF,R,25,ROU,4,false,false,false,passing,finishing
+Óscar Siafá,FW,R,29,ROU,7,true,false,false,dribbling,passing
+Moussa Samaké,FW,R,25,MLI,8,true,false,false,finishing,heading
+Ianis Fărăgău,FW,R,25,ROU,9,false,false,false,finishing,stamina
+Bence Kocsis,FW,R,25,HUN,4,false,false,false,pace,finishing
+Raul Haiduc,FW,R,25,ROU,5,false,false,false,pace,dribbling
+Alexandru Capac,FW,R,25,ROU,3,false,false,false,finishing,heading

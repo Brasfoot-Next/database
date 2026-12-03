@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Anıl Atağ,GK,R,25,TUR,5,true,false,false,positioning,reflexes
+Efe Halaçlar,GK,R,25,TUR,9,false,false,false,positioning,penalty-saving
+Ahmet Kıvanç,GK,R,25,TUR,8,false,false,false,positioning,rushing-out
+Kerem Matışlı,GK,R,25,TUR,3,false,false,false,positioning,rushing-out
+Ertuğrul Ersoy,CB,R,29,TUR,4,true,false,false,tackling,heading
+Emirhan Başyiğit,CB,R,25,TUR,7,true,false,false,tackling,pace
+Alperen Babacan,CB,R,29,TUR,9,false,false,false,tackling,stamina
+Toral Bayramov,CB,R,25,AZE,7,false,false,false,tackling,marking
+Batuhan Yayıkcı,CB,R,25,TUR,3,false,false,false,tackling,marking
+Hüseyin Maldar,FB,L,25,TUR,6,true,false,false,marking,pace
+Zeki Yavru,FB,R,35,TUR,7,true,false,false,marking,passing
+Rahmetullah Berişbek,FB,R,27,TUR,8,false,false,false,tackling,marking
+Barış Gök,FB,R,25,TUR,3,false,false,false,tackling,heading
+Juergen Elitim,MF,R,27,COL,6,true,false,false,marking,pace
+Halil Akbunar,MF,R,34,TUR,4,true,false,false,tackling,finishing
+Soner Aydoğdu,MF,R,35,TUR,6,true,false,false,playmaking,finishing
+Lincoln,MF,R,28,BRA,5,true,false,false,finishing,passing
+Eyüp Akcan,MF,R,25,TUR,9,false,false,false,playmaking,finishing
+Lewis Baker,MF,R,31,ENG,7,false,false,false,playmaking,passing
+Tayfun Aydoğan,MF,R,30,TUR,6,false,false,false,playmaking,pace
+Emir Kaan Gültekin,FW,R,26,TUR,4,true,false,false,finishing,heading
+Kelechi Iheanacho,FW,R,30,TUR,7,true,false,false,heading,pace
+Baran Başyiğit,FW,R,25,TUR,5,false,false,false,finishing,heading
+Amine Boutrah,FW,R,26,FRA,7,false,false,false,finishing,heading
+Ivan Šaranić,FW,R,23,CRO,5,false,false,false,dribbling,finishing

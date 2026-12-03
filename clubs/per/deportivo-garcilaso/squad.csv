@@ -1,25 +1,25 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Patrick Zubczuk,GK,R,33,PER,2,false,false,false,reflexes,rushing-out
-Mallki Marmanillo,GK,L,24,PER,6,false,false,false,positioning,reflexes
-Juniors Barbieri,GK,R,32,PER,5,true,false,false,penalty-saving,reflexes
+Patrick Zubczuk,GK,R,34,PER,2,false,false,false,reflexes,rushing-out
+Mallki Marmanillo,GK,L,25,PER,6,false,false,false,positioning,reflexes
+Juniors Barbieri,GK,R,33,PER,5,true,false,false,penalty-saving,reflexes
 Aldair Salazar,CB,R,32,PER,6,false,false,false,stamina,heading
 Claudio Torrejón,CB,R,33,PER,3,false,false,false,passing,finishing
 Agustín Gómez,CB,R,30,ARG,7,false,false,false,marking,tackling
-Jefferson Portales,CB,R,30,PER,2,true,false,false,stamina,heading
+Jefferson Portales,CB,R,31,PER,2,true,false,false,stamina,heading
 Xavi Moreno,CB,R,23,PER,5,true,false,false,marking,stamina
-Anthony Rosell,FB,L,33,PER,7,true,false,false,dribbling,pace
-Samir Villacorta,FB,L,23,PER,4,false,false,false,tackling,pace
-Erick Canales,FB,R,27,PER,7,true,false,false,stamina,pace
-Inti Garrafa,MF,R,25,PER,9,true,false,false,playmaking,finishing
+Anthony Rosell,FB,L,34,PER,7,true,false,false,dribbling,pace
+Samir Villacorta,FB,L,24,PER,4,false,false,false,tackling,pace
+Erick Canales,FB,R,28,PER,7,true,false,false,stamina,pace
+Inti Garrafa,MF,R,26,PER,9,true,false,false,playmaking,finishing
 Agustín González,MF,L,29,URU,7,true,false,false,stamina,pace
-Sharif Ramírez,MF,R,25,PER,2,false,false,false,finishing,stamina
+Sharif Ramírez,MF,R,26,PER,2,false,false,false,finishing,stamina
 Carlos Ramos,MF,L,27,VEN,5,true,false,false,stamina,tackling
 Adrián Ascues,MF,R,24,PER,6,true,false,false,stamina,tackling
-Lucas Ríos,FW,R,26,ARG,7,true,false,false,finishing,heading
+Lucas Ríos,FW,R,27,ARG,7,true,false,false,finishing,heading
 Kevin Sandoval,FW,R,29,PER,5,false,false,false,finishing,dribbling
 Francisco Arancibia,FW,R,30,CHI,5,false,false,false,pace,dribbling
 Christopher Olivares,FW,R,27,PER,5,true,false,false,pace,stamina
 Beto da Silva,FW,R,30,PER,6,false,false,false,dribbling,pace
-Bryan Yupanqui,FW,L,21,PER,7,false,false,false,finishing,stamina
-Joao Mendoza,FW,R,21,PER,4,false,false,false,dribbling,passing
+Bryan Yupanqui,FW,L,22,PER,7,false,false,false,finishing,stamina
+Joao Mendoza,FW,R,22,PER,4,false,false,false,dribbling,passing
 Fernando Pacheco,FW,R,27,PER,4,false,false,false,finishing,stamina

@@ -1,0 +1,13 @@
+name = "Partick Thistle"
+country = "SCO"
+level = 1
+reputation = 2
+colors = ["#FF0000", "#000000"]
+
+[stadium]
+name = "Firhill Stadium"
+capacity = 10887
+
+[coach]
+name = "Mark Wilson"
+country = "SCO"

@@ -2,7 +2,7 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Lars Unnerstall,GK,R,36,GER,8,true,false,false,reflexes,positioning
 Joel Drommel,GK,R,30,NED,4,false,false,false,reflexes,penalty-saving
 Remko Pasveer,GK,R,43,NED,6,false,false,false,positioning,rushing-out
-Yannick Gerritsen,GK,R,21,NED,5,false,false,false,reflexes,positioning
+Yannick Gerritsen,GK,R,22,NED,5,false,false,false,reflexes,positioning
 Michał Rosiak,CB,R,21,POL,8,false,false,false,marking,pace
 Robin Propper,CB,L,33,NED,5,false,false,false,marking,heading
 Ruud Nijstad,CB,L,18,NED,5,true,false,false,pace,dribbling
@@ -14,7 +14,7 @@ Max Bruns,FB,R,24,NED,6,false,false,false,passing,tackling
 Ramiz Zerrouki,MF,R,28,ALG,6,true,false,false,stamina,passing
 Daouda Weidmann,MF,R,23,FRA,6,true,false,false,stamina,passing
 Kristian Hlynsson,MF,R,22,ISL,6,true,false,false,stamina,dribbling
-,MF,R,24,BEL,8,false,false,false,playmaking,passing
+,MF,R,25,BEL,8,false,false,false,playmaking,passing
 Thomas Van Den Belt,MF,L,25,NED,4,true,false,false,stamina,passing
 Sondre Ørjasæter,MF,R,23,NOR,4,false,false,false,passing,finishing
 Gijs Besselink,MF,R,22,NED,4,false,false,false,finishing,playmaking

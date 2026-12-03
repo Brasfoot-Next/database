@@ -1,26 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Ahmed Asiri,GK,R,24,KSA,6,true,false,false,penalty-saving,reflexes
-Nasser Al Ghamdi,GK,R,26,KSA,5,false,false,false,penalty-saving,positioning
+Ahmed Asiri,GK,R,25,KSA,6,true,false,false,penalty-saving,reflexes
+Nasser Al Ghamdi,GK,R,27,KSA,5,false,false,false,penalty-saving,positioning
 Moataz Al-Baqaawi,GK,R,28,KSA,5,false,false,false,reflexes,positioning
-Ahmed Al-Rashidi,GK,R,24,KSA,7,false,false,false,penalty-saving,reflexes
+Ahmed Al-Rashidi,GK,R,25,KSA,7,false,false,false,penalty-saving,reflexes
 Abdelkader Bedrane,CB,L,34,ALG,6,true,false,false,stamina,heading
 Noor Al Rashidi,CB,R,31,KSA,3,true,false,false,stamina,tackling
-Hassan Rabei,CB,R,24,KSA,7,false,false,false,tackling,pace
-Jawad Al Hassan,CB,R,23,KSA,5,false,false,false,dribbling,stamina
-Riyadh Yami,FB,L,24,KSA,3,true,false,false,tackling,stamina
+Hassan Rabei,CB,R,25,KSA,7,false,false,false,tackling,pace
+Jawad Al Hassan,CB,R,24,KSA,5,false,false,false,dribbling,stamina
+Riyadh Yami,FB,L,25,KSA,3,true,false,false,tackling,stamina
 Sanousi Hawsawi,FB,R,28,KSA,2,true,false,false,pace,stamina
 Abdullah Al-Yousef,FB,R,29,KSA,7,false,false,false,marking,passing
-Ali Al-Shaqiqi,FB,R,24,KSA,6,false,false,false,heading,stamina
+Ali Al-Shaqiqi,FB,R,25,KSA,6,false,false,false,heading,stamina
 Morlaye Sylla,MF,R,28,GUI,5,true,false,false,stamina,pace
 Issam Al-Qarni,MF,R,31,KSA,7,true,false,false,tackling,pace
 Yahya Sunbul,MF,R,28,KSA,7,true,false,false,playmaking,dribbling
-Naif Al-Ghamdi,MF,R,24,KSA,7,true,false,false,passing,finishing
+Naif Al-Ghamdi,MF,R,25,KSA,7,true,false,false,passing,finishing
 Ibrahim Al-Harbi,MF,R,31,KSA,5,false,false,false,marking,passing
-Ahmed Omar,MF,R,24,KSA,5,false,false,false,tackling,heading
-Ahmed Namazi,MF,R,24,KSA,5,false,false,false,tackling,finishing
+Ahmed Omar,MF,R,25,KSA,5,false,false,false,tackling,heading
+Ahmed Namazi,MF,R,25,KSA,5,false,false,false,tackling,finishing
 Osama Al-Khalaf,MF,R,30,KSA,5,false,false,false,marking,stamina
 Yakou Meite,FW,L,30,CIV,6,true,false,false,pace,heading
 Mohammad Alsalkhadi,FW,R,25,SYR,3,true,false,false,finishing,stamina
-Mohammed Al-Amri,FW,R,24,KSA,5,false,false,false,finishing,heading
+Mohammed Al-Amri,FW,R,25,KSA,5,false,false,false,finishing,heading
 Yahya Al-Najei,FW,R,27,KSA,5,false,false,false,dribbling,passing
-Freej Al-Jizani,FW,R,24,KSA,7,false,false,false,finishing,heading
+Freej Al-Jizani,FW,R,25,KSA,7,false,false,false,finishing,heading

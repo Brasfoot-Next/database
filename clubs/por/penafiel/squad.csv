@@ -1,0 +1,30 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Miguel Oliveira,GK,R,32,POR,3,true,false,false,rushing-out,penalty-saving
+Alexéi Rojas,GK,R,21,COL,4,false,false,false,positioning,reflexes
+Eric Puerto,GK,R,24,ESP,5,false,false,false,penalty-saving,reflexes
+Tiago Ribeiro,GK,R,25,POR,8,false,false,false,positioning,reflexes
+Iano Simão,CB,R,27,POR,6,true,false,false,heading,stamina
+Cláudio Silva,CB,R,25,POR,8,true,false,false,heading,stamina
+João Miguel,CB,R,33,POR,6,false,false,false,tackling,pace
+Jaime Sánchez,CB,R,31,ESP,6,false,false,false,tackling,marking
+Adrián Pica,CB,R,24,ESP,8,false,false,false,tackling,heading
+Douglas Borel,CB,R,24,BRA,5,false,false,false,tackling,marking
+Jorge Meré,CB,R,29,ESP,5,false,false,false,tackling,stamina
+Martim Alberto,CB,R,25,POR,5,false,false,false,marking,pace
+Duarte Oliveira,CB,R,25,POR,7,false,false,false,tackling,marking
+Meireles Injai,FB,L,25,POR,9,true,false,false,tackling,stamina
+Gonçalo Negrão,FB,R,25,POR,5,true,false,false,tackling,heading
+Teddy Alloh,FB,R,24,FRA,7,false,false,false,tackling,stamina
+Tomás Teixeira,FB,R,25,POR,6,false,false,false,tackling,finishing
+Álex Carbonell,MF,R,29,ESP,6,true,false,false,playmaking,finishing
+Pedro Sá,MF,R,33,POR,5,true,false,false,tackling,pace
+Mairlon Oliveira,MF,R,25,BRA,9,true,false,false,playmaking,passing
+Francisco Varela,MF,R,26,POR,5,true,false,false,finishing,passing
+Carlinhos Augusto,MF,R,25,POR,7,false,false,false,passing,pace
+Max Svensson,FW,R,25,ESP,6,true,false,false,heading,pace
+Davo,FW,R,32,ESP,7,true,false,false,heading,pace
+Juanda Fuentes,FW,R,23,COL,6,false,false,false,finishing,heading
+Konrad Sinyam,FW,R,25,CMR,5,false,false,false,finishing,passing
+Nuninho,FW,R,25,POR,7,false,false,false,dribbling,passing
+Ricardo Schutte,FW,R,28,POR,8,false,false,false,finishing,dribbling
+Claudio Mendes,FW,R,26,POR,6,false,false,false,dribbling,finishing

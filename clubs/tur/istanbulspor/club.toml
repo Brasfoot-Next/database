@@ -1,0 +1,13 @@
+name = "İstanbulspor"
+country = "TUR"
+level = 1
+reputation = 3
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Esenyurt Necmi Kadıoğlu Stadium"
+capacity = 7500
+
+[coach]
+name = "Özer Hurmacı"
+country = "TUR"

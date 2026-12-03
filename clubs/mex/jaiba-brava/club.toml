@@ -1,0 +1,13 @@
+name = "Jaiba Brava"
+country = "MEX"
+level = 1
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Tamaulipas"
+capacity = 19667
+
+[coach]
+name = "Miguel Ángel Martínez"
+country = "ARG"

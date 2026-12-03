@@ -1,0 +1,30 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Hugo Wentges,GK,R,24,NED,5,true,false,false,penalty-saving,reflexes
+Sep van der Heijden,GK,R,25,NED,9,false,false,false,penalty-saving,reflexes
+Sebastiaan Timmers,GK,R,25,NED,5,false,false,false,penalty-saving,reflexes
+Victor Goffings,GK,R,25,NED,9,false,false,false,positioning,rushing-out
+Milan Hofland,CB,R,25,NED,9,true,false,false,marking,pace
+Wout Coomans,CB,R,25,BEL,6,true,false,false,tackling,stamina
+Dylan Timber,CB,R,26,CUW,7,false,false,false,tackling,finishing
+Lars Schenk,CB,R,24,NED,9,false,false,false,heading,stamina
+Finn Dicke,CB,R,22,NED,6,false,false,false,tackling,pace
+Sven Bouland,FB,L,20,NED,6,true,false,false,marking,pace
+Djairo Tehubijuluw,FB,R,25,NED,3,true,false,false,tackling,marking
+Yaël Liesdek,FB,R,25,NED,6,false,false,false,tackling,stamina
+Yanis Bourard,FB,R,25,MAR,6,false,false,false,tackling,pace
+Stan Van Dessel,MF,R,25,BEL,4,true,false,false,tackling,pace
+Olivier Dumont,MF,R,24,BEL,8,true,false,false,tackling,marking
+Robert Klaasen,MF,R,33,NED,7,true,false,false,tackling,pace
+Sil van der Wegen,MF,R,25,NED,4,true,false,false,finishing,playmaking
+Elias Sierra,MF,R,25,BEL,8,false,false,false,finishing,playmaking
+Mika Luijendijk,MF,R,25,NED,7,false,false,false,playmaking,dribbling
+Amine Amgar,MF,R,25,MAR,4,false,false,false,tackling,passing
+Noa el Hamdaoui,MF,R,25,NED,3,false,false,false,marking,passing
+Adriano Mansala-Mpudi,MF,R,25,BEL,7,false,false,false,playmaking,dribbling
+Naïm Matoug,MF,R,23,NED,5,false,false,false,marking,passing
+Lennerd Daneels,FW,R,28,BEL,8,true,false,false,finishing,heading
+Toni Vinogradac,FW,R,25,CRO,3,true,false,false,dribbling,passing
+Thijme Verheijen,FW,R,23,NED,5,false,false,false,heading,pace
+Mats Kuipers,FW,R,25,BEL,6,false,false,false,finishing,pace
+Delano Asante,FW,R,25,NED,9,false,false,false,finishing,heading
+Onesime Zimuangana,FW,R,20,NED,4,false,false,false,finishing,heading

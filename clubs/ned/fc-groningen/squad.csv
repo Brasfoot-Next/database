@@ -1,6 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Etienne Vaessen,GK,R,31,SUR,1,true,false,false,reflexes,positioning
-,GK,R,24,SVN,8,false,false,false,positioning,rushing-out
+,GK,R,25,SVN,8,false,false,false,finishing,dribbling
 Pelle Boevink,GK,R,28,NED,7,false,false,false,reflexes,positioning
 ,GK,R,24,NED,8,false,false,false,positioning,rushing-out
 Thijmen Blokzijl,CB,R,21,NED,6,true,false,false,marking,tackling
@@ -9,7 +9,7 @@ Nikolas Brandis,CB,R,21,SVK,8,false,false,false,marking,pace
 Elvis Van Der Laan,CB,R,18,SWE,5,false,false,false,stamina,tackling
 Malcolm Jeng,CB,L,21,SWE,5,false,false,false,pace,stamina
 Hans Hateboer,CB,R,32,NED,8,false,false,false,heading,tackling
-Jesper Mosselaar,CB,R,24,NED,8,false,false,false,tackling,stamina
+Jesper Mosselaar,CB,R,25,NED,8,false,false,false,tackling,stamina
 Wouter Prins,FB,L,22,NED,7,false,false,false,pace,stamina
 Tyrique Mercera,FB,L,23,CUW,7,true,false,false,pace,stamina
 Marco Rente,FB,R,29,GER,7,true,false,false,pace,tackling
@@ -25,4 +25,4 @@ Jacob Ondrejka,FW,L,24,SWE,5,false,false,false,pace,dribbling
 Oskar Zawada,FW,R,30,POL,2,false,false,false,stamina,heading
 ,FW,R,24,NED,8,false,false,false,finishing,dribbling
 Thom Van Bergen,FW,R,22,NED,6,true,false,false,stamina,pace
-Ryan Metu,FW,R,24,NED,8,false,false,false,dribbling,passing
+Ryan Metu,FW,R,25,NED,8,false,false,false,dribbling,passing

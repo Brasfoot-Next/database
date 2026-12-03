@@ -1,0 +1,13 @@
+name = "Universidad de Concepción"
+country = "CHI"
+level = 15
+reputation = 2
+colors = ["#FFFF00", "#010633"]
+
+[stadium]
+name = "Ester Roa Rebolledo"
+capacity = 30448
+
+[coach]
+name = "Cristián Muñoz"
+country = "CHI"

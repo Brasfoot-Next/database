@@ -1,0 +1,13 @@
+name = "US Amal Tiznit"
+country = "MAR"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Berrechid Municipal Stadium"
+capacity = 10000
+
+[coach]
+name = "Abderrahim Chkilit"
+country = "MAR"

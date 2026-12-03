@@ -1,0 +1,20 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Oziel Cantú,GK,R,25,MEX,3,true,false,false,positioning,reflexes
+Sebastián Martín,GK,R,25,MEX,5,false,false,false,positioning,rushing-out
+Luis Flores,CB,R,25,MEX,7,true,false,false,tackling,heading
+Olaf González,CB,R,25,MEX,6,true,false,false,tackling,finishing
+Ulíses Meza,FB,L,25,MEX,5,true,false,false,tackling,marking
+Juan Aguayo,FB,R,29,MEX,9,true,false,false,tackling,marking
+Alejandro Bravo,FB,R,25,MEX,7,false,false,false,tackling,stamina
+Leonardo Sepúlveda,FB,R,25,MEX,4,false,false,false,marking,pace
+Ulises Torres,MF,R,28,MEX,5,true,false,false,passing,finishing
+Jahaziel Marchand,MF,R,25,MEX,8,true,false,false,playmaking,dribbling
+Jesús Brígido,MF,R,25,MEX,7,true,false,false,passing,pace
+Joel Pérez,MF,R,25,MEX,4,true,false,false,playmaking,pace
+Alejandro Carreón,MF,R,25,MEX,7,false,false,false,tackling,pace
+Mauro Valenzuela,MF,R,25,MEX,5,false,false,false,tackling,passing
+Sergio Hernández,MF,R,24,MEX,5,false,false,false,tackling,passing
+Juan Cázares,MF,R,21,MEX,4,false,false,false,marking,stamina
+Luis Razo,FW,R,25,MEX,3,true,false,false,pace,dribbling
+Kevin Loera,FW,R,25,MEX,3,true,false,false,dribbling,passing
+Óscar Gil,FW,R,25,ESP,6,false,false,false,finishing,dribbling

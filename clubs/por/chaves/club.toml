@@ -1,0 +1,13 @@
+name = "Chaves"
+country = "POR"
+level = 1
+reputation = 2
+colors = ["#191970", "#FFFFFF"]
+
+[stadium]
+name = "Estádio Municipal Eng.° Manuel Branco Teixeira"
+capacity = 8400
+
+[coach]
+name = "Vítor Martins"
+country = "POR"

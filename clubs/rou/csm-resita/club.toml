@@ -1,0 +1,13 @@
+name = "CSM Reșița"
+country = "ROU"
+level = 6
+reputation = 1
+colors = ["#FF0000", "#000000"]
+
+[stadium]
+name = "Mircea Chivu"
+capacity = 12500
+
+[coach]
+name = "Dorinel Munteanu"
+country = "ROU"

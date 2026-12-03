@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Reda Asmama,GK,R,25,MAR,4,true,false,false,rushing-out,penalty-saving
+Houssam Bouelainine,GK,R,25,MAR,7,false,false,false,positioning,reflexes
+Walid Hasbi,GK,R,25,MAR,9,false,false,false,positioning,rushing-out
+Youness Akharraz,CB,R,25,MAR,8,true,false,false,heading,stamina
+Anas Nanah,CB,R,25,MAR,5,true,false,false,tackling,pace
+Tahar El Khalej,CB,R,25,POR,9,false,false,false,tackling,pace
+Yassine El Khalej,CB,R,25,MAR,7,false,false,false,tackling,marking
+Youssef Kajai,CB,R,25,MAR,5,false,false,false,tackling,heading
+Khalid Kasbi,FB,L,25,MAR,4,true,false,false,tackling,pace
+Hamza Regragui,FB,R,29,MAR,7,true,false,false,tackling,pace
+Oussama Jalfate,FB,R,25,MAR,6,false,false,false,tackling,stamina
+Mehdi Ashabi,FB,R,25,MAR,6,false,false,false,tackling,pace
+Danny,MF,R,25,POR,8,true,false,false,tackling,pace
+Omar Arjoune,MF,R,30,MAR,6,true,false,false,marking,pace
+Redouan Ait Lamkadem,MF,R,25,MAR,7,true,false,false,playmaking,finishing
+Walid Rhailouf,MF,R,25,MAR,4,true,false,false,marking,pace
+Adam Chakir,MF,R,25,MAR,5,false,false,false,marking,passing
+Konan Gatou Koffi,MF,R,25,CIV,7,false,false,false,tackling,finishing
+Nasreddine Moustaghfir,FW,R,25,MAR,5,true,false,false,pace,finishing
+Abdelkabir El Ouadi,FW,R,33,MAR,3,true,false,false,finishing,heading
+Samuel Tebily,FW,R,25,CIV,6,false,false,false,pace,dribbling
+Saad Lotfi,FW,R,25,MAR,7,false,false,false,dribbling,finishing
+Mouad Dahak,FW,R,25,MAR,7,false,false,false,pace,dribbling
+Ayoub Ajerrar,FW,R,25,MAR,8,false,false,false,dribbling,passing
+Abdeljalil Chaynane,FW,R,25,MAR,8,false,false,false,pace,dribbling
+Salim Ghazzani,FW,R,25,MAR,3,false,false,false,finishing,heading

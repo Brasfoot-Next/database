@@ -1,17 +1,17 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Diego Enríquez,GK,R,24,PER,3,true,false,false,penalty-saving,rushing-out
 Renato Solís,GK,R,28,PER,5,false,false,false,penalty-saving,rushing-out
-César Bautista,GK,R,21,PER,6,false,false,false,reflexes,penalty-saving
-Tomás Dulanto,GK,R,20,PER,7,false,false,false,positioning,penalty-saving
-Anderson Villacorta,CB,R,25,PER,9,false,false,false,tackling,stamina
+César Bautista,GK,R,22,PER,6,false,false,false,reflexes,penalty-saving
+Tomás Dulanto,GK,R,21,PER,7,false,false,false,positioning,penalty-saving
+Anderson Villacorta,CB,R,26,PER,9,false,false,false,tackling,stamina
 Rafael Lutiger,CB,L,25,PER,5,false,false,false,stamina,tackling
-Carlos Salgado,CB,L,20,PER,3,false,false,false,marking,tackling
+Carlos Salgado,CB,L,21,PER,3,false,false,false,marking,tackling
 Miguel Araujo,CB,R,32,PER,6,true,false,false,stamina,heading
-Leonardo Díaz,CB,R,24,PER,7,false,false,false,tackling,heading
+Leonardo Díaz,CB,R,25,PER,7,false,false,false,tackling,heading
 Luis Abram,CB,R,30,PER,3,true,false,false,heading,marking
-Duham Ballumbrosio,FB,L,21,PER,5,true,false,false,stamina,crossing
+Duham Ballumbrosio,FB,L,22,PER,5,true,false,false,stamina,crossing
 Fabrizio Lora,FB,L,21,PER,5,false,false,false,passing,pace
-Joao Cuenca,FB,L,21,PER,4,false,false,false,crossing,pace
+Joao Cuenca,FB,L,22,PER,4,false,false,false,crossing,pace
 Juan González,FB,R,30,ARG,7,true,false,false,crossing,passing
 Leandro Sosa,MF,R,32,URU,6,false,false,false,playmaking,dribbling
 Christofer Gonzales,MF,L,34,PER,7,true,false,false,dribbling,passing
@@ -19,15 +19,15 @@ Cristian Benavente,MF,R,32,PER,5,true,false,false,tackling,marking
 Yoshimar Yotún,MF,L,36,PER,5,true,false,false,crossing,passing
 Catriel Cabellos,MF,R,22,PER,5,false,false,false,stamina,pace
 Ian Wisdom,MF,R,21,PER,6,false,false,false,pace,playmaking
-Yamir del Valle,MF,R,22,PER,6,false,false,false,playmaking,passing
-Lionel Herrera,MF,R,20,PER,6,false,false,false,playmaking,finishing
-Gerson Castillo,MF,L,19,PER,7,false,false,false,playmaking,dribbling
+Yamir del Valle,MF,R,23,PER,6,false,false,false,playmaking,passing
+Lionel Herrera,MF,R,21,PER,6,false,false,false,playmaking,finishing
+Gerson Castillo,MF,L,20,PER,7,false,false,false,playmaking,dribbling
 Santiago González,FW,R,27,ARG,5,true,false,false,pace,dribbling
 Írven Ávila,FW,R,36,PER,6,false,false,false,finishing,dribbling
 Luis Iberico,FW,L,28,PER,6,false,false,false,pace,finishing
 Michael Hoyos,FW,R,35,ARG,1,false,false,false,pace,stamina
 Maxloren Castro,FW,L,19,PER,6,true,false,false,pace,dribbling
 Hernán Barcos,FW,R,42,ARG,7,false,false,false,heading,finishing
-Jair Moretti,FW,R,21,PER,5,false,false,false,heading,stamina
-Josemaría Mellán,FW,R,21,PER,4,false,false,false,heading,stamina
+Jair Moretti,FW,R,22,PER,5,false,false,false,heading,stamina
+Josemaría Mellán,FW,R,22,PER,4,false,false,false,heading,stamina
 Juan Manuel Cuesta,FW,R,24,COL,8,false,false,false,dribbling,pace

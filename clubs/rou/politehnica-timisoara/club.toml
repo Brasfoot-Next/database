@@ -1,0 +1,13 @@
+name = "Politehnica Timișoara"
+country = "ROU"
+level = 6
+reputation = 1
+colors = ["#FFFFFF", "#5B2F89"]
+
+[stadium]
+name = "Electrica"
+capacity = 5000
+
+[coach]
+name = "Dan Alexa"
+country = "ROU"

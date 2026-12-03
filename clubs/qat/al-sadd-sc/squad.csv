@@ -1,13 +1,13 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Saad Al-Sheeb,GK,R,36,QAT,7,false,false,false,positioning,reflexes
 Meshaal Barsham,GK,R,28,QAT,6,true,false,false,reflexes,positioning
-Youssef Baliadeh,GK,R,25,QAT,8,false,false,false,reflexes,positioning
-Karim Haider,GK,R,25,QAT,5,false,false,false,positioning,reflexes
+Youssef Baliadeh,GK,R,26,QAT,8,false,false,false,reflexes,positioning
+Karim Haider,GK,R,26,QAT,5,false,false,false,positioning,reflexes
 Pedro Miguel,CB,R,36,QAT,5,true,false,false,stamina,heading
 Tarek Salman,CB,R,29,QAT,5,true,false,false,heading,passing
 Abdullah Al-Yazidi,CB,R,24,QAT,4,false,false,false,tackling,finishing
 Boualem Khoukhi,CB,R,36,QAT,9,false,false,false,tackling,stamina
-Abdulrahman Bakri,CB,R,24,QAT,6,false,false,false,heading,passing
+Abdulrahman Bakri,CB,R,25,QAT,6,false,false,false,heading,passing
 Abdessamed Bounacer,CB,R,22,ALG,6,false,false,false,heading,marking
 Alessio Romagnoli,CB,L,31,ITA,6,false,false,false,tackling,marking
 Younes El Hannach,FB,L,22,FRA,5,true,false,false,dribbling,pace
@@ -18,16 +18,16 @@ Mohammed Waad,MF,L,27,QAT,5,true,false,false,marking,crossing
 Guilherme Torres,MF,R,35,QAT,6,false,false,false,playmaking,finishing
 Hassan Al-Haydos,MF,R,36,QAT,7,false,false,false,passing,playmaking
 Mostafa Meshaal,MF,R,25,QAT,4,false,false,false,marking,passing
-Anas Abweny,MF,R,23,QAT,9,false,false,false,playmaking,passing
+Anas Abweny,MF,R,24,QAT,9,false,false,false,playmaking,passing
 Mohamed Manai,MF,R,24,QAT,7,false,false,false,stamina,tackling
 Hashim Ali,MF,L,26,QAT,5,false,false,false,finishing,dribbling
 Claudinho,MF,R,29,BRA,6,true,false,false,passing,playmaking
-Moaz El-Wadie,MF,R,25,QAT,6,false,false,false,playmaking,dribbling
+Moaz El-Wadie,MF,R,26,QAT,6,false,false,false,playmaking,dribbling
 Marcelo Brozovic,MF,L,34,CRO,8,false,false,false,stamina,tackling
 Agustín Soria,MF,R,22,URU,6,true,false,false,stamina,tackling
 Roberto Firmino,FW,R,35,BRA,5,true,false,false,finishing,heading
 Giovani,FW,R,22,BRA,7,false,false,false,dribbling,playmaking
 Yusuf Abdurisag,FW,R,27,QAT,8,false,false,false,playmaking,finishing
-Rafa Mujica,FW,R,29,ESP,7,false,false,false,playmaking,finishing
+Rafa Mujica,FW,R,30,ESP,7,false,false,false,playmaking,finishing
 Akram Afif,FW,R,30,QAT,5,true,false,false,crossing,pace
 Cristo González,FW,R,29,ESP,5,false,false,false,finishing,stamina

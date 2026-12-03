@@ -1,0 +1,13 @@
+name = "Estudiantil CNI"
+country = "PER"
+level = 1
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Max Augustín"
+capacity = 24576
+
+[coach]
+name = "José Flores"
+country = "PER"

@@ -1,6 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Sean Johnson,GK,R,37,USA,4,true,false,false,reflexes,positioning
-Grant Leveille,GK,R,25,HAI,8,false,false,false,positioning,reflexes
+Grant Leveille,GK,R,26,HAI,8,false,false,false,positioning,reflexes
 Lucas Bartlett,CB,R,29,USA,2,true,false,false,heading,tackling
 Keisuke Kurokawa,CB,R,29,JPN,5,true,false,false,tackling,marking
 Sean Nealis,CB,R,29,USA,6,false,false,false,stamina,heading
@@ -11,14 +11,14 @@ Nikola Markovic,FB,R,22,CAN,7,false,false,false,tackling,marking
 Matti Peltola,MF,R,24,FIN,5,true,false,false,marking,tackling
 Andre Dozzell,MF,L,27,ENG,5,true,false,false,stamina,passing
 Jackson Hopkins,MF,R,22,USA,5,true,false,false,passing,stamina
-Kamil Castillo,MF,R,25,DOM,5,true,false,false,playmaking,finishing
+Kamil Castillo,MF,R,26,DOM,5,true,false,false,playmaking,finishing
 Gavin Turner,MF,R,19,USA,3,false,false,false,passing,pace
 Hosei Kijima,MF,R,24,JPN,7,false,false,false,pace,passing
 João Peglow,FW,L,24,BRA,7,true,false,false,pace,finishing
 Tai Baribo,FW,R,28,ISR,8,true,false,false,pace,finishing
 Louis Munteanu,FW,R,24,ROU,6,false,false,false,pace,stamina
 Gabriel Segal,FW,R,25,USA,6,false,false,false,finishing,pace
-Richie Aman,FW,R,25,USA,5,false,false,false,pace,dribbling
-Hakim Karamoko,FW,R,25,USA,7,false,false,false,finishing,heading
+Richie Aman,FW,R,26,USA,5,false,false,false,pace,dribbling
+Hakim Karamoko,FW,R,26,USA,7,false,false,false,finishing,heading
 Nathan Ordaz,FW,R,22,SLV,7,false,false,false,finishing,heading
-Oscar Avilez,FW,R,25,USA,8,false,false,false,dribbling,finishing
+Oscar Avilez,FW,R,26,USA,8,false,false,false,dribbling,finishing

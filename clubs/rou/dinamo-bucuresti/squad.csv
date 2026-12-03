@@ -1,6 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Devis Epassy,GK,R,33,CMR,5,false,false,false,reflexes,penalty-saving
-Costin Ungureanu,GK,R,24,ROU,4,false,false,false,positioning,rushing-out
+Costin Ungureanu,GK,R,25,ROU,4,false,false,false,positioning,rushing-out
 Alaa Bellaarouch,GK,R,24,MAR,8,false,false,false,positioning,rushing-out
 Alexandru Rosca,GK,R,23,ROU,6,true,false,false,reflexes,penalty-saving
 Imran Fetai,CB,R,24,MKD,9,true,false,false,tackling,marking

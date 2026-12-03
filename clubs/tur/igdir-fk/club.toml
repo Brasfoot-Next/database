@@ -1,0 +1,13 @@
+name = "Iğdır FK"
+country = "TUR"
+level = 1
+reputation = 3
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Iğdır City Stadium"
+capacity = 2700
+
+[coach]
+name = "Kenan Koçak"
+country = "TUR"

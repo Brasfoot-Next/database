@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Andrés Sánchez,GK,R,29,MEX,3,true,false,false,penalty-saving,reflexes
+César López,GK,R,25,MEX,6,false,false,false,positioning,penalty-saving
+Gibrán Lajud,GK,R,33,MEX,4,false,false,false,penalty-saving,reflexes
+Román Torres,CB,R,22,MEX,3,true,false,false,tackling,stamina
+Robson,CB,R,29,BRA,6,true,false,false,tackling,stamina
+Juanpe,CB,R,35,ESP,4,false,false,false,tackling,pace
+Aldo Cruz,FB,L,29,MEX,6,true,false,false,tackling,stamina
+Lucas Esteves,FB,R,26,BRA,8,true,false,false,tackling,heading
+Benjamín Galindo,FB,R,27,MEX,7,false,false,false,tackling,heading
+Eduardo Águila,FB,R,24,MEX,4,false,false,false,tackling,finishing
+Roberto Meraz,MF,R,27,MEX,9,true,false,false,tackling,passing
+Benjamín Galdames,MF,R,25,MEX,5,true,false,false,passing,pace
+Ronaldo Nájera,MF,R,23,MEX,8,true,false,false,tackling,passing
+Sébastien Salles-Lamonge,MF,R,30,FRA,4,true,false,false,marking,passing
+David Rodríguez,MF,R,24,USA,8,false,false,false,playmaking,passing
+Johan Caicedo,MF,R,22,COL,7,false,false,false,dribbling,passing
+Miguel García,MF,R,25,MEX,3,false,false,false,playmaking,passing
+Óscar Macías,MF,R,28,MEX,7,false,false,false,finishing,passing
+Sebastián Pérez Bouquet,MF,R,23,MEX,4,false,false,false,playmaking,pace
+Jesús Medina,MF,R,29,PAR,9,false,false,false,tackling,passing
+Anderson Duarte,FW,R,22,URU,4,true,false,false,dribbling,passing
+Santiago Muñoz,FW,R,24,MEX,7,true,false,false,finishing,stamina
+Leonardo Flores,FW,R,23,MEX,6,false,false,false,pace,finishing
+Rafa Llorente,FW,R,24,ESP,5,false,false,false,finishing,dribbling
+Felipe Mora,FW,R,33,CHI,4,false,false,false,pace,finishing

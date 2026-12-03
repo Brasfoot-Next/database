@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Hugo González,GK,R,36,MEX,6,true,false,false,penalty-saving,reflexes
+Ronaldo Beltrán,GK,R,25,MEX,9,false,false,false,rushing-out,penalty-saving
+David Shrem,GK,R,25,MEX,6,false,false,false,reflexes,positioning
+Luis García,GK,R,34,MEX,4,false,false,false,positioning,rushing-out
+Diego Barbosa,CB,R,30,MEX,4,true,false,false,tackling,marking
+Antonio Briseño,CB,R,32,MEX,5,true,false,false,heading,stamina
+Bruno Méndez,CB,R,27,URU,9,false,false,false,tackling,marking
+Federico Pereira,CB,R,26,URU,8,false,false,false,tackling,heading
+Luan,FB,L,33,BRA,5,true,false,false,tackling,finishing
+Brian García,FB,R,29,MEX,8,true,false,false,heading,stamina
+Jesús Gallardo,FB,R,32,MEX,5,false,false,false,tackling,finishing
+Everardo López,FB,R,21,MEX,4,false,false,false,tackling,pace
+Franco Romero,MF,R,26,ARG,6,true,false,false,tackling,passing
+Víctor Guzmán,MF,R,31,MEX,8,true,false,false,playmaking,passing
+Nicolás Castro,MF,R,26,ARG,5,true,false,false,passing,finishing
+Jesús Ricardo Angulo,MF,R,29,MEX,9,true,false,false,marking,pace
+Marcel Ruiz,MF,R,26,MEX,6,false,false,false,tackling,marking
+Pável Pérez,MF,R,28,MEX,3,false,false,false,playmaking,passing
+Santiago Simón,MF,R,24,ARG,5,false,false,false,playmaking,passing
+Fernando Arce Jr.,MF,R,30,USA,5,false,false,false,tackling,pace
+Jorge Díaz,MF,R,28,MEX,8,false,false,false,tackling,passing
+Érick Gutiérrez,MF,R,31,MEX,7,false,false,false,playmaking,dribbling
+Alexis Vega,FW,R,29,MEX,8,true,false,false,finishing,pace
+Helinho,FW,R,26,BRA,8,true,false,false,pace,finishing
+Federico Viñas,FW,R,28,URU,5,false,false,false,finishing,passing
+Iván López,FW,R,27,MEX,8,false,false,false,pace,dribbling
+Oswaldo Virgen,FW,R,21,MEX,5,false,false,false,finishing,heading
+Paulinho,FW,R,34,POR,9,false,false,false,dribbling,passing

@@ -1,13 +1,13 @@
 name = "Unión Española"
 country = "CHI"
-level = 16
+level = 14
 reputation = 2
 colors = ["#cc0000", "#ffffff"]
 
 [stadium]
-name = "Santa Laura"
-capacity = 22000
+name = "Santa Laura-Universidad SEK"
+capacity = 19887
 
 [coach]
-name = "César Bravo"
+name = "Miguel Ponce"
 country = "CHI"

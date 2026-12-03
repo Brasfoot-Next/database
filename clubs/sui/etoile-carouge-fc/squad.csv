@@ -1,0 +1,30 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Mussa Diallo,GK,R,25,GUI,4,true,false,false,positioning,penalty-saving
+Benjamin Christin,GK,R,25,SUI,5,false,false,false,positioning,rushing-out
+Lionel Huwiler,GK,R,25,SUI,6,false,false,false,reflexes,positioning
+Devran Cavus,GK,R,25,SUI,4,false,false,false,reflexes,positioning
+Diogo Neves,CB,R,25,POR,5,true,false,false,tackling,marking
+Florian Hoxha,CB,R,25,KVX,8,true,false,false,marking,pace
+Ivann Strohbach,CB,R,25,SUI,4,false,false,false,tackling,stamina
+Emilien Biku,CB,R,25,SUI,4,false,false,false,tackling,heading
+Guilain Zrankeon,CB,R,25,CIV,6,false,false,false,tackling,marking
+Maxime Dubosson,CB,R,25,SUI,9,false,false,false,tackling,stamina
+Vincent Felder,CB,R,25,FRA,9,false,false,false,tackling,marking
+Leart Zuka,FB,L,25,ALB,5,true,false,false,marking,pace
+Rayan Kadima,FB,R,29,FRA,4,true,false,false,tackling,finishing
+Nour Boulkous,FB,R,25,SUI,8,false,false,false,tackling,stamina
+Marc Tsoungui,FB,R,24,CMR,3,false,false,false,tackling,finishing
+Boris Céspedes,MF,R,31,BOL,8,true,false,false,marking,passing
+Madyen El Jaouhari,MF,R,27,MAR,7,true,false,false,passing,pace
+Oscar Correia,MF,R,25,SUI,7,true,false,false,playmaking,finishing
+Ricardo Alves,MF,R,25,SUI,4,true,false,false,finishing,passing
+Bruno Caslei,MF,R,25,SUI,9,false,false,false,marking,stamina
+Sidiki Camara,MF,R,24,CIV,6,false,false,false,dribbling,passing
+Ousseynou Sene,MF,R,25,SEN,7,false,false,false,finishing,passing
+Mathis Holcbecher,MF,R,25,SUI,8,false,false,false,playmaking,pace
+Samuel Bossiwa,MF,R,25,FRA,6,false,false,false,tackling,passing
+Tiago Escorza,MF,R,29,FRA,6,false,false,false,marking,pace
+Eder Januário,MF,R,25,SUI,3,false,false,false,tackling,pace
+Luc Essiena,MF,R,25,FRA,6,false,false,false,tackling,pace
+Arda Balikci,FW,R,25,FRA,7,true,false,false,dribbling,passing
+Itaitinga,FW,R,28,BRA,6,true,false,false,finishing,heading

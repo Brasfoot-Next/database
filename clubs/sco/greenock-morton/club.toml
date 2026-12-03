@@ -1,0 +1,13 @@
+name = "Greenock Morton"
+country = "SCO"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Cappielow Park"
+capacity = 10000
+
+[coach]
+name = "Alonso Martini"
+country = "SCO"

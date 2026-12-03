@@ -1,0 +1,13 @@
+name = "Bursaspor"
+country = "TUR"
+level = 1
+reputation = 3
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Bursa Metropolitan Stadium"
+capacity = 43361
+
+[coach]
+name = "Mustafa Er"
+country = "TUR"

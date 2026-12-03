@@ -1,36 +1,36 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Marek Rodak,GK,R,30,SVK,3,true,false,false,reflexes,penalty-saving
-Abdulbasit Hawsawi,GK,R,31,KSA,5,false,false,false,reflexes,penalty-saving
+Abdulbasit Hawsawi,GK,R,32,KSA,5,false,false,false,reflexes,penalty-saving
 Ahmed Al-Rehaili,GK,R,32,KSA,7,false,false,false,positioning,rushing-out
-Turki Ba Al-Jawsh,GK,R,25,KSA,8,false,false,false,rushing-out,penalty-saving
+Turki Ba Al-Jawsh,GK,R,26,KSA,8,false,false,false,rushing-out,penalty-saving
 Abdullah Madu,CB,L,33,KSA,6,false,false,false,heading,tackling
 Jack Hendry,CB,R,31,SCO,7,true,false,false,pace,stamina
 Pedro Henrique,CB,R,31,BRA,1,true,false,false,pace,heading
-Mishal Al-Alaeli,CB,R,25,KSA,7,false,false,false,tackling,heading
-Abdullah Al-Bishi,CB,R,25,KSA,3,false,false,false,marking,pace
-Turki Al-Madani,CB,R,25,KSA,4,false,false,false,heading,stamina
+Mishal Al-Alaeli,CB,R,26,KSA,7,false,false,false,tackling,heading
+Abdullah Al-Bishi,CB,R,26,KSA,3,false,false,false,marking,pace
+Turki Al-Madani,CB,R,26,KSA,4,false,false,false,heading,stamina
 Meshal Al-Sebyani,CB,R,25,KSA,7,false,false,false,playmaking,dribbling
 Madallah Al Olayan,FB,L,32,KSA,7,true,false,false,stamina,pace
 Radhi Al Otaibi,FB,R,26,KSA,5,true,false,false,pace,stamina
 Abdullah Al-Khateeb,FB,R,31,KSA,7,false,false,false,tackling,finishing
-Marzouq Tambakti,FB,R,25,KSA,5,false,false,false,tackling,pace
+Marzouq Tambakti,FB,R,26,KSA,5,false,false,false,tackling,pace
 Khalid Al Ghannam,MF,L,26,KSA,7,true,false,false,dribbling,pace
 Álvaro Medrán,MF,R,32,ESP,7,true,false,false,tackling,finishing
 Ondrej Duda,MF,R,32,SVK,5,true,false,false,stamina,dribbling
-Abdulhakim Maghfori,MF,R,25,KSA,6,true,false,false,playmaking,passing
+Abdulhakim Maghfori,MF,R,26,KSA,6,true,false,false,playmaking,passing
 Riyadh Sharahili,MF,L,33,KSA,5,false,false,false,stamina,tackling
-Hassan Al-Musallam,MF,R,25,KSA,4,false,false,false,finishing,passing
-Ziyad Al Ghamdi,MF,R,23,KSA,5,false,false,false,pace,stamina
-Wafi Sherfi,MF,R,25,KSA,7,false,false,false,passing,finishing
+Hassan Al-Musallam,MF,R,26,KSA,4,false,false,false,finishing,passing
+Ziyad Al Ghamdi,MF,R,24,KSA,5,false,false,false,pace,stamina
+Wafi Sherfi,MF,R,26,KSA,7,false,false,false,passing,finishing
 Abdoulaye Kante,MF,R,21,CIV,7,false,false,false,stamina,tackling
 Bersant Celina,MF,R,30,KVX,8,false,false,false,tackling,finishing
-Yasser Al-Shammari,MF,R,25,KSA,9,false,false,false,marking,passing
+Yasser Al-Shammari,MF,R,26,KSA,9,false,false,false,marking,passing
 Abdulelah Hawsawi,MF,R,25,KSA,9,false,false,false,passing,pace
 Moussa Dembele,FW,R,30,FRA,5,true,false,false,heading,pace
 Jordan Larsson,FW,L,29,SWE,7,true,false,false,pace,stamina
-Jalal Al Salem,FW,L,23,KSA,5,false,false,false,pace,dribbling
+Jalal Al Salem,FW,L,24,KSA,5,false,false,false,pace,dribbling
 Matija Gluscevic,FW,L,22,SRB,6,false,false,false,pace,dribbling
 Rayane Messi,FW,L,19,FRA,6,false,false,false,dribbling,pace
-Ali Al-Eisa,FW,R,25,KSA,6,false,false,false,dribbling,finishing
+Ali Al-Eisa,FW,R,26,KSA,6,false,false,false,dribbling,finishing
 Talal Haji,FW,L,19,KSA,5,false,false,false,finishing,heading
-Sultan Harun,FW,R,25,KSA,8,false,false,false,pace,finishing
+Sultan Harun,FW,R,26,KSA,8,false,false,false,pace,finishing

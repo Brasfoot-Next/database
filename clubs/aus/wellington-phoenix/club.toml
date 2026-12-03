@@ -1,13 +1,13 @@
 name = "Wellington Phoenix"
 country = "AUS"
-level = 6
+level = 7
 reputation = 1
 colors = ["#D0A000", "#FFFFFF"]
 
 [stadium]
 name = "Hnry Stadium"
-capacity = 36000
+capacity = 34500
 
 [coach]
 name = "Chris Greenacre"
-country = "AUS"
+country = "ENG"

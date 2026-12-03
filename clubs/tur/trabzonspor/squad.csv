@@ -2,9 +2,10 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Ahmet Doğan Yıldırım,GK,R,20,TUR,7,false,false,false,rushing-out,penalty-saving
 Andre Onana,GK,R,30,CMR,5,true,false,false,reflexes,penalty-saving
 Onuralp Cevikkan,GK,R,20,TUR,6,false,false,false,reflexes,penalty-saving
-Erol Can Çolak,GK,R,24,TUR,3,false,false,false,positioning,reflexes
+Erol Can Çolak,GK,R,25,TUR,3,false,false,false,positioning,reflexes
 Samet Akaydin,CB,L,32,TUR,4,true,false,false,heading,tackling
 Stefan Savic,CB,R,35,MNE,5,true,false,false,heading,tackling
+Arseniy Batahov,CB,R,24,UKR,4,false,false,false,marking,stamina
 Chibuike Nwaiwu,FB,L,23,NGA,7,true,false,false,heading,tackling
 Cenk Ozkacar,FB,L,26,TUR,5,false,false,false,heading,tackling
 Wagner Pina,FB,R,24,CPV,6,true,false,false,stamina,pace
@@ -18,11 +19,10 @@ Ozan Tufan,MF,R,31,TUR,7,true,false,false,pace,dribbling
 Ruslan Malinovskyi,MF,L,33,UKR,7,false,false,false,crossing,playmaking
 Mustafa Eskihellac,MF,L,29,TUR,6,true,false,false,pace,stamina
 Tim Jabol Folcarelli,MF,R,27,FRA,5,false,false,false,stamina,passing
-Arseniy Batahov,MF,R,24,UKR,4,false,false,false,marking,stamina
 Melih Kabasakal,MF,R,30,TUR,2,false,false,false,stamina,passing
 Cihan Canak,MF,L,21,TUR,5,false,false,false,pace,dribbling
 Metehan Mimaroğlu,MF,R,32,TUR,8,false,false,false,finishing,passing
-Ali Habeşoğlu,MF,R,24,TUR,7,false,false,false,tackling,passing
+Ali Habeşoğlu,MF,R,25,TUR,7,false,false,false,tackling,passing
 Franculino,FW,R,22,GNB,9,true,false,false,pace,dribbling
 Mohamed Salah,FW,L,34,EGY,9,true,true,true,finishing,dribbling
 Umut Nayir,FW,R,33,TUR,4,false,false,false,heading,finishing

@@ -1,0 +1,13 @@
+name = "Olimpia Satu Mare"
+country = "ROU"
+level = 6
+reputation = 1
+colors = ["#FFFFFF", "#FFEF00"]
+
+[stadium]
+name = "Daniel Prodan"
+capacity = 18000
+
+[coach]
+name = "Róbert Ilyés"
+country = "ROU"

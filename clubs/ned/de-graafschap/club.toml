@@ -1,0 +1,13 @@
+name = "De Graafschap"
+country = "NED"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Stadion De Vijverberg"
+capacity = 12600
+
+[coach]
+name = "Thomas Duivenvoorden"
+country = "NED"

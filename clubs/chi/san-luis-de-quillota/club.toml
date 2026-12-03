@@ -1,0 +1,13 @@
+name = "San Luis de Quillota"
+country = "CHI"
+level = 1
+reputation = 2
+colors = ["#FFDF00", "#000000"]
+
+[stadium]
+name = "Municipal Lucio Fariña Fernández"
+capacity = 7700
+
+[coach]
+name = "Damián Muñoz"
+country = "CHI"

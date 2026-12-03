@@ -1,0 +1,32 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Lucas Paes,GK,R,29,BRA,8,true,false,false,reflexes,positioning
+Lisandru Olmeta,GK,R,21,FRA,4,false,false,false,positioning,reflexes
+Adriel,GK,R,25,BRA,6,false,false,false,rushing-out,penalty-saving
+Stopira,CB,R,38,CPV,9,true,false,false,tackling,finishing
+Juan María Alcedo,CB,R,25,ESP,9,true,false,false,tackling,heading
+Volnei,CB,R,26,BRA,5,false,false,false,tackling,stamina
+Mohamed Ali Diadié,CB,R,22,MTN,4,false,false,false,tackling,pace
+David Bruno,CB,R,34,POR,6,false,false,false,tackling,marking
+Javi Vázquez,CB,R,26,ESP,7,false,false,false,tackling,finishing
+Jérémy Mounsesse,CB,R,25,CGO,3,false,false,false,tackling,finishing
+Jonathan Mutombo,FB,L,24,FRA,8,true,false,false,tackling,marking
+Hugo Pérez,FB,R,24,ESP,6,true,false,false,tackling,marking
+Brian Agbor,FB,R,25,CMR,4,false,false,false,tackling,marking
+Amine Oudrhiri,MF,R,34,MAR,6,true,false,false,marking,stamina
+Álex Alfaro,MF,R,24,ESP,3,true,false,false,tackling,finishing
+Costinha,MF,R,34,POR,7,true,false,false,playmaking,passing
+Carlos Reina,MF,R,25,ESP,5,true,false,false,playmaking,finishing
+Nuha Jatta,MF,R,20,GER,6,false,false,false,playmaking,finishing
+Patrick Injai,MF,R,25,FRA,8,false,false,false,tackling,passing
+André Simões,MF,R,25,POR,7,false,false,false,tackling,finishing
+Joel Romero,MF,R,25,COL,6,false,false,false,playmaking,pace
+Dany Jean,FW,R,24,HAI,7,true,false,false,dribbling,finishing
+Manu Pozo,FW,R,25,ESP,7,true,false,false,dribbling,finishing
+Jorge Aguirre,FW,R,26,CUB,8,false,false,false,heading,pace
+Musa Drammeh,FW,R,25,ESP,7,false,false,false,finishing,passing
+Karem Zoabi,FW,R,20,ISR,6,false,false,false,finishing,heading
+Malik Abubakari,FW,R,26,GHA,5,false,false,false,pace,dribbling
+Luis Quintero,FW,R,22,COL,5,false,false,false,finishing,passing
+João Marques,FW,R,24,POR,7,false,false,false,finishing,heading
+Adama Baradji,FW,R,25,FRA,3,false,false,false,pace,dribbling
+Vando Félix,FW,R,24,GNB,7,false,false,false,finishing,pace

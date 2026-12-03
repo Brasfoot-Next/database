@@ -1,0 +1,13 @@
+name = "Batman Petrolspor"
+country = "TUR"
+level = 1
+reputation = 3
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Batman Stadium"
+capacity = 15000
+
+[coach]
+name = "Selçuk Şahin"
+country = "TUR"

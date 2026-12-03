@@ -1,0 +1,13 @@
+name = "Portimonense"
+country = "POR"
+level = 1
+reputation = 2
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Estádio Municipal de Portimão"
+capacity = 4961
+
+[coach]
+name = "Alex Costa"
+country = "POR"

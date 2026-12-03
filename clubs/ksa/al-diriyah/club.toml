@@ -1,0 +1,13 @@
+name = "Al-Diriyah"
+country = "KSA"
+level = 10
+reputation = 2
+colors = ["#D2BA9C", "#FFFFFF"]
+
+[stadium]
+name = "SHG Arena"
+capacity = 25000
+
+[coach]
+name = "Bruno Lage"
+country = "POR"

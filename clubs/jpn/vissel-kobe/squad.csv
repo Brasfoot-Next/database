@@ -1,8 +1,8 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Daiya Maekawa,GK,R,32,JPN,6,true,false,false,reflexes,penalty-saving
 Shota Arai,GK,R,38,JPN,3,false,false,false,reflexes,positioning
-Richard Monday Ubong,GK,R,22,NGA,6,false,false,false,rushing-out,reflexes
-Shioki Takayama,GK,R,27,JPN,5,false,false,false,positioning,penalty-saving
+Richard Monday Ubong,GK,R,23,NGA,6,false,false,false,rushing-out,reflexes
+Shioki Takayama,GK,R,28,JPN,5,false,false,false,positioning,penalty-saving
 Shuichi Gonda,GK,R,37,JPN,7,false,false,false,rushing-out,reflexes
 Matheus Thuler,CB,R,27,BRA,6,true,false,false,passing,marking
 Tetsushi Yamakawa,CB,L,29,JPN,8,true,false,false,passing,marking
@@ -20,21 +20,21 @@ Yosuke Ideguchi,MF,R,30,JPN,1,true,false,false,stamina,tackling
 Issei Takahashi,MF,R,28,JPN,5,false,false,false,stamina,crossing
 Haruya Ide,MF,L,32,JPN,7,false,false,false,dribbling,passing
 Kota Watanabe,MF,R,28,JPN,6,false,false,false,dribbling,pace
-Yuan Iwamoto DSP,MF,R,25,JPN,5,false,false,false,tackling,heading
+Yuan Iwamoto DSP,MF,R,26,JPN,5,false,false,false,tackling,heading
 Yuya Kuwasaki,MF,R,28,JPN,5,false,false,false,pace,dribbling
-Kento Hamasaki,MF,R,21,JPN,5,false,false,false,playmaking,finishing
+Kento Hamasaki,MF,R,22,JPN,5,false,false,false,playmaking,finishing
 Rikuto Hashimoto,MF,L,21,JPN,6,false,false,false,pace,crossing
-Juzo Ura,MF,R,24,JPN,1,false,false,false,pace,crossing
-Mitsuki Hidaka,MF,R,25,JPN,5,false,false,false,marking,passing
-Sota Onishi,MF,R,21,JPN,5,false,false,false,pace,crossing
+Juzo Ura,MF,R,25,JPN,1,false,false,false,pace,crossing
+Mitsuki Hidaka,MF,R,26,JPN,5,false,false,false,marking,passing
+Sota Onishi,MF,R,22,JPN,5,false,false,false,pace,crossing
 Anderson Lopes,FW,R,33,BRA,7,false,false,false,heading,stamina
 Yuya Osako,FW,L,36,JPN,6,false,false,false,finishing,heading
 Yoshinori Muto,FW,R,34,JPN,4,true,false,false,dribbling,finishing
 Daiju Sasaki,FW,R,27,JPN,2,true,false,false,passing,stamina
 Jean Patric,FW,R,29,BRA,4,false,false,false,pace,crossing
 Ren Komatsu,FW,R,28,JPN,5,false,false,false,finishing,heading
-Niina Tominaga,FW,R,23,JPN,7,false,false,false,finishing,dribbling
-Sota Ito,FW,L,20,JPN,5,false,false,false,pace,dribbling
-Hayato Watanabe,FW,R,21,JPN,7,false,false,false,heading,finishing
-Yuta Miyahara,FW,R,23,JPN,6,false,false,false,pace,dribbling
+Niina Tominaga,FW,R,24,JPN,7,false,false,false,finishing,dribbling
+Sota Ito,FW,L,21,JPN,5,false,false,false,pace,dribbling
+Hayato Watanabe,FW,R,22,JPN,7,false,false,false,heading,finishing
+Yuta Miyahara,FW,R,24,JPN,6,false,false,false,pace,dribbling
 Erik,FW,R,32,BRA,5,false,false,false,finishing,heading

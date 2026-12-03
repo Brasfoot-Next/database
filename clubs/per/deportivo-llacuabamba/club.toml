@@ -1,0 +1,13 @@
+name = "Deportivo Llacuabamba"
+country = "PER"
+level = 1
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Municipal de Huamachuco"
+capacity = 5000
+
+[coach]
+name = "Fernando Nogara"
+country = "ARG"

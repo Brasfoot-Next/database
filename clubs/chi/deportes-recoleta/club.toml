@@ -1,0 +1,13 @@
+name = "Deportes Recoleta"
+country = "CHI"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#02286F"]
+
+[stadium]
+name = "Municipal Leonel Sánchez Lineros"
+capacity = 2000
+
+[coach]
+name = "Felipe Núñez"
+country = "CHI"

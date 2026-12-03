@@ -6,7 +6,7 @@ colors = ["#ffffff", "#000000"]
 
 [stadium]
 name = "McDonald Jones Stadium"
-capacity = 33000
+capacity = 30000
 
 [coach]
 name = "Mark Milligan"

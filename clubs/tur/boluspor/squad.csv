@@ -1,0 +1,34 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Angelo Tafas,GK,R,25,ALB,7,true,false,false,positioning,penalty-saving
+Orkun Özdemir,GK,R,31,TUR,4,false,false,false,reflexes,positioning
+Muhammet Özkan,GK,R,25,TUR,6,false,false,false,positioning,reflexes
+Kaan Alp Dizbay,GK,R,25,TUR,7,false,false,false,rushing-out,penalty-saving
+Furkan Metin,CB,R,25,TUR,7,true,false,false,tackling,finishing
+Kevin Cuesta,CB,R,25,COL,5,true,false,false,tackling,heading
+Ali Çırak,CB,R,25,TUR,6,false,false,false,tackling,finishing
+Abdulsamet Kırım,CB,R,25,TUR,8,false,false,false,tackling,finishing
+Arda Saygı,CB,R,25,TUR,5,false,false,false,tackling,marking
+Juan Argüello,CB,R,26,ARG,7,false,false,false,marking,pace
+Uğurhan Uğurlu,CB,R,25,TUR,8,false,false,false,tackling,heading
+Elvin Yunuszade,CB,R,34,AZE,6,false,false,false,tackling,stamina
+Canberk Özdemir,FB,L,25,TUR,7,true,false,false,marking,pace
+Bartu Göçmen,FB,R,25,TUR,6,true,false,false,tackling,finishing
+Ahmet Can Özdemir,FB,R,25,TUR,3,false,false,false,tackling,marking
+Yusuf Can Esendemir,FB,R,25,TUR,6,false,false,false,tackling,pace
+Can Arda Yılmaz,MF,R,25,TUR,8,true,false,false,tackling,pace
+Tolunay Artuç,MF,R,25,TUR,6,true,false,false,playmaking,passing
+Burak Topçu,MF,R,25,TUR,8,true,false,false,tackling,finishing
+Temel Çakmak,MF,R,25,TUR,6,true,false,false,playmaking,pace
+Hosue Díaz,MF,R,25,PAR,4,false,false,false,passing,finishing
+Deniz Yıldız,MF,R,25,TUR,7,false,false,false,playmaking,passing
+Muhammed Mert,MF,R,31,TUR,4,false,false,false,passing,pace
+Zeki Dursun,MF,R,25,TUR,5,false,false,false,tackling,marking
+Bertu Özyürek,MF,R,25,TUR,5,false,false,false,marking,pace
+Emmanuel Aderinola,MF,R,25,TUR,6,false,false,false,tackling,pace
+Erdem Can Polat,FW,R,25,TUR,8,true,false,false,finishing,heading
+Rodrigo Rivas,FW,R,29,COL,3,true,false,false,pace,dribbling
+Fernando Escobar,FW,R,25,PAR,4,false,false,false,finishing,heading
+Furkan Kaçmaz,FW,R,25,TUR,6,false,false,false,dribbling,passing
+Alptekin Çaylı,FW,R,25,TUR,5,false,false,false,dribbling,passing
+Ege Özkayımoğlu,FW,R,25,TUR,5,false,false,false,finishing,heading
+Nurettin Korkmaz,FW,R,24,TUR,9,false,false,false,pace,finishing

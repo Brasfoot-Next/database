@@ -1,0 +1,13 @@
+name = "Querétaro"
+country = "MEX"
+level = 2
+reputation = 2
+colors = ["#21497A", "#000000"]
+
+[stadium]
+name = "Corregidora"
+capacity = 34107
+
+[coach]
+name = "Esteban González"
+country = "CHI"

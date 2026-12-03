@@ -1,0 +1,13 @@
+name = "Carlos A. Mannucci"
+country = "PER"
+level = 1
+reputation = 1
+colors = ["#0030BF", "#FFFFFF"]
+
+[stadium]
+name = "Mansiche"
+capacity = 25036
+
+[coach]
+name = "Mario Viera"
+country = "PER"

@@ -2,22 +2,22 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Matheus Vidotto,GK,R,33,BRA,7,true,false,false,penalty-saving,reflexes
 Yuya Nagasawa,GK,R,30,JPN,4,false,false,false,reflexes,positioning
 Hiroki Mawatari,GK,R,32,JPN,5,false,false,false,rushing-out,reflexes
-Keisuke Nakamura,GK,R,23,JPN,6,false,false,false,reflexes,positioning
-Koki Takahashi DSP,GK,R,25,JPN,7,false,false,false,penalty-saving,reflexes
+Keisuke Nakamura,GK,R,24,JPN,6,false,false,false,reflexes,positioning
+Koki Takahashi DSP,GK,R,26,JPN,7,false,false,false,penalty-saving,reflexes
 Naoki Hayashi,CB,R,28,JPN,5,false,false,false,heading,marking
-Ryota Inoue,CB,R,27,JPN,8,true,false,false,tackling,heading
+Ryota Inoue,CB,R,28,JPN,8,true,false,false,tackling,heading
 Kaito Suzuki,CB,R,24,JPN,4,true,false,false,marking,heading
 Maaya Sako,CB,R,24,JPN,6,false,false,false,marking,stamina
-Yoshiki Takushima DSP,CB,R,25,JPN,8,false,false,false,marking,pace
-Haruki Watanabe Type 2,CB,R,25,JPN,8,false,false,false,tackling,marking
-Cheick Sezar Camara Type 2,CB,R,25,JPN,4,false,false,false,tackling,heading
+Yoshiki Takushima DSP,CB,R,26,JPN,8,false,false,false,marking,pace
+Haruki Watanabe Type 2,CB,R,26,JPN,8,false,false,false,tackling,marking
+Cheick Sezar Camara Type 2,CB,R,26,JPN,4,false,false,false,tackling,heading
 Cho Yu-min,CB,R,30,KOR,5,false,false,false,tackling,pace
 Kazuya Miyahara,FB,L,30,JPN,7,true,false,false,passing,pace
 Shuhei Mizoguchi,FB,L,22,JPN,4,false,false,false,passing,pace
 Riku Matsuda,FB,L,27,JPN,5,false,false,false,marking,pace
-Yosuke Uchida,FB,R,25,JPN,1,false,false,false,marking,crossing
+Yosuke Uchida,FB,R,26,JPN,1,false,false,false,marking,crossing
 Shuto Tanabe,FB,R,24,JPN,5,false,false,false,crossing,pace
-Taiju Yoshida,FB,R,28,JPN,9,true,false,false,crossing,passing
+Taiju Yoshida,FB,R,29,JPN,9,true,false,false,crossing,passing
 Kai Shibato,MF,R,31,JPN,8,false,false,false,tackling,finishing
 Yuan Matsuhashi,MF,L,25,JPN,5,true,false,false,pace,crossing
 Kosuke Saito,MF,R,29,JPN,6,true,false,false,passing,tackling
@@ -26,16 +26,16 @@ Yuya Fukuda,MF,L,27,JPN,6,false,false,false,pace,crossing
 Rei Hirakawa,MF,L,26,JPN,8,true,false,false,playmaking,passing
 Kanya Fujimoto,MF,L,27,JPN,5,false,false,false,stamina,pace
 Soma Meshino,MF,R,25,JPN,3,false,false,false,tackling,passing
-Shion Nakayama,MF,L,20,JPN,6,false,false,false,finishing,stamina
-Joi Yamamoto,MF,R,22,JPN,7,false,false,false,passing,stamina
-Gakuto Kawamura,MF,L,22,JPN,7,false,false,false,heading,stamina
-Yuta Arai,MF,L,25,JPN,7,false,false,false,pace,crossing
-Kento Imai,MF,R,25,JPN,8,false,false,false,dribbling,passing
+Shion Nakayama,MF,L,21,JPN,6,false,false,false,finishing,stamina
+Joi Yamamoto,MF,R,23,JPN,7,false,false,false,passing,stamina
+Gakuto Kawamura,MF,L,23,JPN,7,false,false,false,heading,stamina
+Yuta Arai,MF,L,26,JPN,7,false,false,false,pace,crossing
+Kento Imai,MF,R,26,JPN,8,false,false,false,dribbling,passing
 Itsuki Someno,FW,R,25,JPN,2,true,false,false,crossing,pace
 Hiroto Yamami,FW,R,27,JPN,4,true,false,false,finishing,stamina
-Goki Yamada,FW,R,27,JPN,5,false,false,false,heading,finishing
-Kim Hyun-woo,FW,R,25,KOR,6,false,false,false,finishing,heading
-Issei Kumatoriya,FW,R,25,JPN,5,false,false,false,playmaking,finishing
-Ryosuke Shirai,FW,L,23,JPN,6,false,false,false,pace,dribbling
+Goki Yamada,FW,R,28,JPN,5,false,false,false,heading,finishing
+Kim Hyun-woo,FW,R,26,KOR,6,false,false,false,finishing,heading
+Issei Kumatoriya,FW,R,26,JPN,5,false,false,false,playmaking,finishing
+Ryosuke Shirai,FW,L,24,JPN,6,false,false,false,pace,dribbling
 Kazunari Ichimi,FW,L,29,JPN,7,false,false,false,pace,finishing
-Soma Kanda,FW,R,22,JPN,7,false,false,false,finishing,stamina
+Soma Kanda,FW,R,23,JPN,7,false,false,false,finishing,stamina

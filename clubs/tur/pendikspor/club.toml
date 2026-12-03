@@ -1,0 +1,13 @@
+name = "Pendikspor"
+country = "TUR"
+level = 1
+reputation = 3
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Pendik Stadium"
+capacity = 2500
+
+[coach]
+name = "Murat Şahin"
+country = "TUR"

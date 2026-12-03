@@ -1,0 +1,32 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Muhammet Taha Tepe,GK,R,25,TUR,7,true,false,false,rushing-out,penalty-saving
+Jakub Szumski,GK,R,34,POL,3,false,false,false,positioning,rushing-out
+Eren Karataş,GK,R,25,TUR,8,false,false,false,positioning,penalty-saving
+Cem Bagci,GK,R,25,GER,8,false,false,false,positioning,reflexes
+Baran Moğultay,CB,R,22,TUR,6,true,false,false,tackling,stamina
+Emrecan Terzi,CB,R,22,TUR,9,true,false,false,tackling,heading
+Arda Öztürk,CB,R,25,TUR,4,false,false,false,heading,stamina
+Alim Öztürk,CB,R,34,TUR,8,false,false,false,tackling,marking
+Devran Şenyurt,CB,R,25,TUR,4,false,false,false,tackling,heading
+Loïc Kouagba,CB,R,32,FRA,5,false,false,false,tackling,finishing
+Alperen Selvi,CB,R,25,TUR,8,false,false,false,tackling,marking
+Soner Gönül,CB,R,29,TUR,7,false,false,false,tackling,finishing
+Hüseyin Karabey,CB,R,25,TUR,9,false,false,false,tackling,pace
+Ahmet Köse,FB,L,25,TUR,3,true,false,false,tackling,stamina
+Serkan Asan,FB,R,27,TUR,7,true,false,false,marking,pace
+Fahri Pınar,FB,R,25,TUR,6,false,false,false,tackling,marking
+Yiğit Ali Buz,FB,R,25,TUR,4,false,false,false,tackling,marking
+Efe-Kaan Sihlaroglu,MF,R,21,TUR,8,true,false,false,finishing,passing
+Leandro Bacuna,MF,R,35,TUR,8,true,false,false,finishing,passing
+Malik Yılmaz,MF,R,25,TUR,8,true,false,false,passing,pace
+Doğan Erdoğan,MF,R,30,TUR,6,true,false,false,marking,pace
+Giovanni Crociata,MF,R,29,ITA,8,false,false,false,finishing,playmaking
+Leon Çalıskan,MF,R,25,TUR,5,false,false,false,tackling,heading
+Gökcan Kaya,MF,R,31,DEN,5,false,false,false,tackling,heading
+Moustapha Camara,FW,R,25,SEN,4,true,false,false,finishing,pace
+Arda Çolak,FW,R,25,TUR,9,true,false,false,finishing,heading
+Serdar Gürler,FW,R,35,TUR,8,false,false,false,heading,pace
+Özder Özcan,FW,R,25,TUR,3,false,false,false,finishing,dribbling
+Dino Hotić,FW,R,31,BIH,4,false,false,false,dribbling,finishing
+Felix Afena-Gyan,FW,R,23,GHA,3,false,false,false,finishing,heading
+Douglas Tanque,FW,R,33,BRA,6,false,false,false,finishing,heading

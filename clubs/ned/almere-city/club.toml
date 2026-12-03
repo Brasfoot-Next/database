@@ -1,0 +1,13 @@
+name = "Almere City"
+country = "NED"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Yanmar Stadion"
+capacity = 4501
+
+[coach]
+name = "Mateo Montes"
+country = "NED"

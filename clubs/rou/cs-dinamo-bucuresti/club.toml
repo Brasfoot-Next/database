@@ -1,0 +1,13 @@
+name = "CS Dinamo București"
+country = "ROU"
+level = 6
+reputation = 1
+colors = ["#FFFFFF", "#FF0000"]
+
+[stadium]
+name = "Baza Sportivă Oxigen"
+capacity = 6000
+
+[coach]
+name = "Ionuț Chirilă"
+country = "ROU"

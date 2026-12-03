@@ -1,19 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Camacho,FW,L,32,POR,5,false,false,false,pace,dribbling
-David Datro Fofana,FW,R,23,CIV,1,true,false,false,pace,dribbling
-Andre Gray,FW,L,35,JAM,5,false,false,false,pace,finishing
-Atakan Cankaya,FB,R,28,TUR,5,true,false,false,stamina,heading
-Alper Demirol,MF,R,24,SWE,6,false,false,false,passing,stamina
-Tugbey Akgun,MF,R,23,TUR,8,false,false,false,passing,pace
-Tiago Cukur,FW,R,23,TUR,4,false,false,false,pace,heading
-Cagtay Kurukalip,FB,L,24,TUR,5,false,false,false,pace,crossing
-Omer Faruk Gumus,MF,R,23,TUR,6,false,false,false,pace,passing
-Enzo Roco,CB,R,34,CHI,9,true,false,false,heading,tackling
-Baris Kalayci,MF,R,21,TUR,4,false,false,false,pace,dribbling
-Maruis Tresor Doh,MF,R,22,CIV,5,false,false,false,passing,pace
-Ahmet Sivri,FW,L,27,TUR,6,false,false,false,heading,finishing
-Muhammed Kadioglu,CB,R,19,TUR,8,false,false,false,heading,tackling
-Anil Yigit Cinar,CB,R,23,TUR,4,false,false,false,tackling,stamina
-Burhan Ersoy,CB,R,23,TUR,5,false,false,false,stamina,pace
-Kerem Yandal,GK,R,20,TUR,4,false,false,false,reflexes,positioning
-Furkan Beklevic,GK,R,27,TUR,5,false,false,false,penalty-saving,reflexes
+Marco Silvestri,GK,R,35,ITA,5,true,false,false,positioning,reflexes
+Batuhan Şen,GK,R,27,TUR,5,false,false,false,positioning,reflexes
+Berke Can Evli,GK,R,24,TUR,9,false,false,false,positioning,reflexes
+Atınç Nukan,CB,R,33,TUR,4,true,false,false,tackling,stamina
+Davide Biraschi,CB,R,32,ITA,6,true,false,false,tackling,pace
+Burhan Ersoy,CB,R,24,TUR,5,false,false,false,stamina,pace
+Muhammed Kadıoğlu,FB,L,24,TUR,5,true,false,false,tackling,heading
+Ramazan Civelek,FB,R,30,TUR,5,true,false,false,pace,marking
+Anıl Yiğit Çınar,FB,R,24,TUR,3,false,false,false,tackling,heading
+Çağtay Kurukalıp,FB,R,24,TUR,6,false,false,false,tackling,pace
+Emre Akbaba,MF,R,34,TUR,8,true,false,false,passing,pace
+Robin Yalçın,MF,R,32,GER,8,true,false,false,tackling,passing
+Barış Kalaycı,MF,R,21,TUR,4,true,false,false,playmaking,finishing
+Dorukhan Tokoz,MF,R,30,TUR,7,true,false,false,marking,stamina
+Marius Trésor Doh,MF,R,23,CIV,8,false,false,false,playmaking,passing
+Yaya Onogo,MF,R,24,CIV,7,false,false,false,finishing,playmaking
+Manolis Siopis,MF,R,32,GRE,8,false,false,false,marking,stamina
+Candan Başkale,MF,R,24,TUR,3,false,false,false,tackling,passing
+Muhammed Sarıkaya,MF,R,24,TUR,6,false,false,false,playmaking,dribbling
+Josh Esen,MF,R,24,WAL,3,false,false,false,playmaking,finishing
+Cenk Tosun,FW,R,35,TUR,4,false,false,false,finishing,dribbling
+Tiago Cukur,FW,R,24,TUR,4,true,false,false,pace,heading
+Tarık Buğra Kalpaklı,FW,R,24,TUR,4,false,false,false,finishing,heading
+Ahmed Traore,FW,R,24,CIV,7,false,false,false,dribbling,finishing
+Aleksandar Pešić,FW,R,34,SRB,6,false,false,false,finishing,pace

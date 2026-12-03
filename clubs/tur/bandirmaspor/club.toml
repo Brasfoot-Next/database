@@ -1,0 +1,13 @@
+name = "Bandırmaspor"
+country = "TUR"
+level = 1
+reputation = 3
+colors = ["#800000", "#FFFFFF"]
+
+[stadium]
+name = "17 Eylül Stadium"
+capacity = 12725
+
+[coach]
+name = "Ertuğrul Arslan"
+country = "TUR"

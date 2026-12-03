@@ -1,0 +1,22 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+David Dumitrescu,GK,R,25,ROU,8,true,false,false,positioning,rushing-out
+Alberto Cimpoeșu,GK,R,25,ROU,6,false,false,false,reflexes,positioning
+Patrick Strizu,GK,R,25,ROU,4,false,false,false,positioning,rushing-out
+Alexandru Păun,CB,R,25,ROU,3,true,false,false,heading,stamina
+Alin Lazăr,CB,R,25,ROU,8,true,false,false,marking,pace
+Mohamed Diomandé,CB,R,25,CIV,9,false,false,false,tackling,pace
+Onur Kaplan,FB,L,25,FRA,6,true,false,false,tackling,marking
+Costas Sersescu,FB,R,25,ROU,4,true,false,false,tackling,pace
+Constantin Robicek,FB,R,25,ROU,4,false,false,false,marking,pace
+Valerio Gallo,FB,R,25,ROU,8,false,false,false,tackling,marking
+Alexandru Enache,MF,R,25,ROU,8,true,false,false,marking,pace
+Marcos Sacară,MF,R,25,ROU,5,true,false,false,finishing,playmaking
+Ionuț Zaina,MF,R,25,ROU,9,true,false,false,tackling,passing
+Gabriel Mihoreanu,MF,R,25,ROU,4,true,false,false,tackling,pace
+Vlad Marica,MF,R,25,ROU,4,false,false,false,tackling,finishing
+Laurențiu Liș,MF,R,22,ROU,7,false,false,false,tackling,passing
+Vlad Ghineț,MF,R,25,ROU,6,false,false,false,playmaking,finishing
+Alin Raicu,MF,R,25,ROU,5,false,false,false,passing,pace
+Charles McCarthy,MF,R,25,GHA,4,false,false,false,tackling,passing
+Mamourou Sanogo,FW,R,25,CIV,9,true,false,false,dribbling,passing
+Darius Stancu,FW,R,25,ROU,9,true,false,false,dribbling,passing

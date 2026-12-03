@@ -1,0 +1,13 @@
+name = "Alebrijes de Oaxaca"
+country = "MEX"
+level = 1
+reputation = 1
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Tecnológico de Oaxaca"
+capacity = 14598
+
+[coach]
+name = "Gonzalo Bolaños"
+country = "MEX"

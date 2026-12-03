@@ -1,0 +1,41 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+İsa Doğan,GK,R,25,TUR,9,true,false,false,positioning,reflexes
+Mücahit Serbest,GK,R,25,TUR,8,false,false,false,rushing-out,penalty-saving
+Alp Tutar,GK,R,25,TUR,8,false,false,false,penalty-saving,reflexes
+Yusuf Özer,CB,R,25,TUR,4,true,false,false,tackling,marking
+Duran Şahin,CB,R,25,TUR,7,true,false,false,tackling,finishing
+Michael Ologo,CB,R,23,TUR,5,false,false,false,tackling,heading
+Fatih Tultak,CB,R,25,TUR,8,false,false,false,tackling,stamina
+Deniz Tuncer,CB,R,25,TUR,4,false,false,false,tackling,marking
+Özcan Şahan,CB,R,25,TUR,5,false,false,false,tackling,stamina
+Batuhan Yavuz,CB,R,25,TUR,3,false,false,false,tackling,pace
+Umut İslamoğlu,CB,R,25,TUR,5,false,false,false,tackling,pace
+Emrecan Uzunhan,CB,R,25,TUR,8,false,false,false,tackling,heading
+Muhlis Dağaşan,FB,L,22,TUR,3,true,false,false,crossing,marking
+Demeaco Duhaney,FB,R,28,ENG,8,true,false,false,marking,crossing
+İzzet Erdal,FB,R,25,TUR,6,false,false,false,tackling,marking
+Yakuphan Sarıalioğlu,FB,R,25,TUR,6,false,false,false,tackling,marking
+Isa Dayakli,MF,R,25,AUT,7,true,false,false,passing,pace
+Phellipe,MF,R,22,BRA,6,true,false,false,tackling,pace
+Vefa Temel,MF,R,24,TUR,4,true,false,false,dribbling,passing
+Ilian Iliev Jr.,MF,R,27,BUL,4,true,false,false,playmaking,finishing
+Berk Nizam,MF,R,25,TUR,4,false,false,false,dribbling,passing
+Kubilay Sönmez,MF,R,32,TUR,8,false,false,false,playmaking,passing
+Elvin Mendy,MF,R,20,GAM,8,false,false,false,tackling,passing
+Saviour Kagbetor,MF,R,25,GHA,6,false,false,false,tackling,passing
+Abdullah Dıjlan Aydın,MF,R,26,TUR,5,false,false,false,passing,pace
+Furkan Çiftçi,MF,R,25,TUR,5,false,false,false,tackling,pace
+Mamadou Fall,MF,R,35,SEN,8,false,false,false,playmaking,pace
+Yorro Savage,MF,R,25,GAM,5,false,false,false,playmaking,dribbling
+Aytaç Kara,MF,R,33,TUR,4,false,false,false,playmaking,passing
+Erdem Seçgin,MF,R,26,TUR,7,false,false,false,tackling,heading
+Ömer Faruk Duymaz,MF,R,25,TUR,7,false,false,false,marking,pace
+Enver Sarıalioğlu,MF,R,25,TUR,8,false,false,false,tackling,passing
+Mustafa Sol,FW,R,25,TUR,4,true,false,false,finishing,pace
+Essap Njie,FW,R,25,GAM,7,true,false,false,finishing,dribbling
+Alieu Cham,FW,R,25,GAM,5,false,false,false,dribbling,finishing
+Ertuğrul Sandıkcı,FW,R,25,TUR,6,false,false,false,finishing,passing
+Soner Salih Yavuz,FW,R,25,TUR,6,false,false,false,finishing,heading
+Ünal Durmuşhan,FW,R,25,TUR,7,false,false,false,pace,dribbling
+Mario Krstovski,FW,R,28,MKD,6,false,false,false,heading,pace
+Ali Akman,FW,R,24,TUR,4,false,false,false,finishing,heading

@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Jean Carlo Huamanta,GK,R,25,PER,9,true,false,false,positioning,penalty-saving
+José Lozada,GK,R,25,PER,4,false,false,false,reflexes,positioning
+Giovanni Macchiavello,CB,R,25,PER,7,true,false,false,tackling,marking
+Pedro Diez Canseco,CB,R,25,PER,3,true,false,false,tackling,marking
+Gerardo Quiroz,CB,R,25,PER,5,false,false,false,tackling,stamina
+Axel Gadea,CB,R,25,PER,6,false,false,false,tackling,finishing
+Rodrigo Robles,FB,L,25,PER,8,true,false,false,heading,stamina
+Patricio Ramírez,FB,R,25,PER,6,true,false,false,tackling,marking
+Martín Peralta,FB,R,25,PER,4,false,false,false,tackling,marking
+Maycol Súclupe,FB,R,25,PER,9,false,false,false,marking,pace
+Leonardo Carrillo,MF,R,25,PER,6,true,false,false,marking,passing
+Sebastián Hidalgo,MF,R,25,PER,7,true,false,false,dribbling,passing
+Mario Ramírez,MF,R,25,COL,6,true,false,false,playmaking,passing
+Renzo Paredes,MF,R,25,PER,4,false,false,false,tackling,finishing
+Juan Manuel Martínez,MF,R,25,ARG,7,false,false,false,finishing,playmaking
+Salomé Santos,MF,R,25,PER,4,false,false,false,tackling,pace
+Axell Domínguez,FW,R,25,PER,7,true,false,false,finishing,passing
+Paolo Cruzado,FW,R,25,PER,7,true,false,false,finishing,heading
+Siles Martínez,FW,R,25,PER,6,false,false,false,finishing,stamina
+Leandro Díaz,FW,R,25,PER,5,false,false,false,finishing,heading
+Flavio Fernández,FW,R,25,PER,6,false,false,false,finishing,heading
+Tin Lozano,FW,R,25,PER,7,false,false,false,dribbling,finishing
+José Flores,FW,R,25,PER,8,false,false,false,heading,pace
+Maximiliano Zárate,FW,R,33,ARG,4,false,false,false,dribbling,finishing

@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Erdem Canpolat,GK,R,25,TUR,7,true,false,false,reflexes,positioning
+Ertuğrul Çetin,GK,R,23,TUR,6,false,false,false,rushing-out,penalty-saving
+Doğukan Demir,GK,R,25,TUR,4,false,false,false,positioning,penalty-saving
+Oğulcan Kestane,CB,R,25,TUR,4,true,false,false,marking,pace
+Luccas Claro,CB,R,35,BRA,7,true,false,false,tackling,marking
+Onur Ulaş,CB,R,25,TUR,3,false,false,false,tackling,pace
+Bahadır Öztürk,CB,R,31,TUR,5,false,false,false,tackling,marking
+Erkan Kaş,FB,L,35,TUR,4,true,false,false,tackling,stamina
+Enes Alıç,FB,R,25,TUR,6,true,false,false,tackling,heading
+Furkan Orak,FB,R,25,TUR,5,false,false,false,tackling,marking
+Hayrullah Bilazer,FB,R,31,TUR,6,false,false,false,tackling,heading
+Mikail Okyar,MF,R,25,TUR,6,true,false,false,passing,finishing
+Tugay Kacar,MF,R,32,TUR,7,true,false,false,passing,finishing
+Nicolas Janvier,MF,R,28,FRA,5,true,false,false,passing,finishing
+Guélor Kanga,MF,R,36,GAB,4,true,false,false,passing,pace
+Recep Niyaz,MF,R,31,TUR,7,false,false,false,tackling,passing
+Burak Çoban,MF,R,25,TUR,4,false,false,false,tackling,passing
+Muhamed Buljubašić,MF,R,22,BIH,4,false,false,false,tackling,passing
+Ferhat Yazgan,MF,R,34,TUR,6,false,false,false,tackling,marking
+Yusuf Erdoğan,MF,R,34,TUR,8,false,false,false,finishing,playmaking
+Kubilay Kanatsızkuş,FW,R,29,TUR,8,true,false,false,finishing,heading
+Mame Mor Faye,FW,R,25,SEN,7,true,false,false,finishing,stamina
+Braian Samudio,FW,R,31,PAR,6,false,false,false,dribbling,finishing
+Yusuf Özyurt,FW,R,25,TUR,8,false,false,false,finishing,heading
+Altin Zeqiri,FW,R,26,KVX,5,false,false,false,finishing,passing
+Pape Habib Guèye,FW,R,27,SEN,9,false,false,false,finishing,passing

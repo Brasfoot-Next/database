@@ -1,0 +1,13 @@
+name = "Pachuca"
+country = "MEX"
+level = 2
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Hidalgo"
+capacity = 25922
+
+[coach]
+name = "Benjamín Mora"
+country = "MEX"

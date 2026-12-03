@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Gabriel Souza,GK,R,29,BRA,3,true,false,false,rushing-out,penalty-saving
+Marco Sousa,GK,R,31,POR,8,false,false,false,positioning,penalty-saving
+Brian Araújo,GK,R,26,POR,4,false,false,false,positioning,rushing-out
+Josué Sá,CB,R,34,POR,6,true,false,false,heading,stamina
+Dylan Collard,CB,R,26,MRI,8,true,false,false,tackling,marking
+Silvério,CB,R,31,POR,4,false,false,false,tackling,pace
+Luís Rocha,CB,R,33,POR,5,false,false,false,tackling,pace
+Bruno Faria,CB,R,25,POR,4,false,false,false,tackling,heading
+Ricardinho,CB,R,32,POR,7,false,false,false,tackling,stamina
+Guilherme Soares,FB,L,25,POR,6,true,false,false,tackling,pace
+Leonardo Paiva,FB,R,25,POR,3,true,false,false,tackling,marking
+Francisco Machado,FB,R,25,POR,6,false,false,false,tackling,stamina
+Danny,FB,R,25,BRA,8,false,false,false,tackling,stamina
+António Montez,MF,R,25,POR,4,true,false,false,tackling,heading
+André Ricardo,MF,R,26,POR,4,true,false,false,marking,pace
+Arsénio,MF,R,37,POR,4,true,false,false,playmaking,passing
+Diogo Paulo,MF,R,25,POR,6,true,false,false,tackling,passing
+Fabinho,MF,R,32,POR,8,false,false,false,dribbling,passing
+Francisco Reis,MF,R,25,POR,5,false,false,false,passing,finishing
+Miguel Teixeira,MF,R,25,POR,3,false,false,false,tackling,finishing
+Mika Borges,FW,R,29,POR,6,true,false,false,finishing,heading
+João Silva,FW,R,36,POR,4,true,false,false,dribbling,finishing
+Moisés Tablante,FW,R,25,VEN,8,false,false,false,finishing,heading
+João Santos,FW,R,25,POR,4,false,false,false,finishing,heading
+Saliou Mandiang,FW,R,25,SEN,9,false,false,false,dribbling,passing
+Paulité,FW,R,26,POR,6,false,false,false,finishing,pace
+Manel,FW,R,25,POR,5,false,false,false,dribbling,passing
+Iuri Moreira,FW,R,25,POR,8,false,false,false,finishing,pace

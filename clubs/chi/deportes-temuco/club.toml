@@ -1,0 +1,13 @@
+name = "Deportes Temuco"
+country = "CHI"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Municipal Germán Becker"
+capacity = 18000
+
+[coach]
+name = "Emiliano Astorga"
+country = "CHI"

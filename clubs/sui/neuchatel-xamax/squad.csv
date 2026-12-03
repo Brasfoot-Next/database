@@ -1,0 +1,31 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Anthony Ngawi,GK,R,32,COD,3,true,false,false,penalty-saving,reflexes
+Uroš Likar,GK,R,25,SUI,6,false,false,false,penalty-saving,reflexes
+Jean Mayasi,GK,R,25,ANG,8,false,false,false,positioning,penalty-saving
+Ismaël Sidibé,CB,R,25,MLI,3,true,false,false,tackling,pace
+Jonathan Fontana,CB,R,25,SUI,6,true,false,false,tackling,pace
+Niklas Gunnarsson,CB,R,35,NOR,4,false,false,false,tackling,heading
+Léon Bergsma,CB,R,29,NED,5,false,false,false,heading,stamina
+Mathis Dind,CB,R,25,CHA,7,false,false,false,marking,pace
+Shiloh Reinhard,CB,R,25,SUI,4,false,false,false,tackling,marking
+Léo Seydoux,FB,L,28,SUI,6,true,false,false,marking,finishing
+Mickaël Facchinetti,FB,R,35,SUI,4,true,false,false,marking,finishing
+Adonis Bourezak,FB,R,25,MAR,6,false,false,false,tackling,finishing
+Modibo Camara,FB,R,25,SEN,4,false,false,false,marking,pace
+Eris Abedini,MF,R,28,KVX,4,true,false,false,finishing,passing
+Romain Bayard,MF,R,33,FRA,9,true,false,false,tackling,passing
+Jean Unjanque,MF,R,25,SEN,8,true,false,false,dribbling,passing
+Nikola Gjorgjev,MF,R,29,MKD,9,true,false,false,tackling,finishing
+Altin Azemi,MF,R,25,SUI,5,false,false,false,tackling,passing
+Gonçalo Sacramento,MF,R,25,POR,5,false,false,false,tackling,passing
+Badara Diomandé,MF,R,25,CTA,7,false,false,false,tackling,passing
+Yuri Peverelli,MF,R,25,SUI,6,false,false,false,playmaking,finishing
+Diogo Carraco,MF,R,25,POR,3,false,false,false,playmaking,pace
+Liridon Mulaj,FW,R,27,SUI,4,true,false,false,heading,pace
+Nathan Garcia,FW,R,25,ESP,5,true,false,false,dribbling,finishing
+Jonathan De Donno,FW,R,25,SUI,8,false,false,false,finishing,heading
+Janis Lüthi,FW,R,25,SUI,9,false,false,false,finishing,heading
+Ibrahima Keita,FW,R,25,GUI,4,false,false,false,heading,pace
+Peter Ambrose,FW,R,24,NGA,6,false,false,false,dribbling,passing
+Loïc Veya,FW,R,25,SUI,7,false,false,false,finishing,pace
+Vincent Nvendo,FW,R,25,CMR,7,false,false,false,heading,pace

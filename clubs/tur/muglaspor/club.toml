@@ -1,0 +1,13 @@
+name = "Muğlaspor"
+country = "TUR"
+level = 1
+reputation = 3
+colors = ["#228B22", "#FFFFFF"]
+
+[stadium]
+name = "Muğla Atatürk Stadium"
+capacity = 7755
+
+[coach]
+name = "Yalçın Koşukavak"
+country = "TUR"

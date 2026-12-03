@@ -1,6 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Ștefan Lefter,GK,R,22,ROU,6,true,false,false,positioning,reflexes
-Denis Moldovan,GK,R,24,ROU,4,false,false,false,positioning,penalty-saving
+Denis Moldovan,GK,R,25,ROU,4,false,false,false,positioning,penalty-saving
 Vlad Rafailă,GK,R,21,ROU,5,false,false,false,positioning,rushing-out
 Neofytos Michail,GK,R,33,CYP,10,false,false,false,positioning,rushing-out
 Iulian Cristea,CB,L,32,ROU,1,true,false,false,stamina,pace
@@ -17,7 +17,7 @@ Dan Nistor,MF,R,38,ROU,1,false,false,false,stamina,playmaking
 Marius Stefanescu,MF,L,28,ROU,7,true,false,false,pace,stamina
 Pedro Pinho,MF,R,26,POR,5,false,false,false,playmaking,passing
 Alexandru Chipciu,MF,L,37,ROU,5,false,false,false,stamina,pace
-Darius Mihăilă,MF,R,24,ROU,3,false,false,false,tackling,passing
+Darius Mihăilă,MF,R,25,ROU,3,false,false,false,tackling,passing
 Andrei Gheorghita,MF,R,24,ROU,5,false,false,false,pace,dribbling
 Ovidiu Bic,MF,L,32,ROU,5,true,false,false,stamina,pace
 Jovo Lukic,FW,L,28,BIH,6,true,false,false,heading,stamina
@@ -25,4 +25,4 @@ Issouf Macalou,FW,L,28,CIV,6,true,false,false,pace,finishing
 Alibek Aliyev,FW,R,30,SWE,7,false,false,false,finishing,heading
 Oucasse Mendy,FW,L,25,FRA,6,false,false,false,pace,dribbling
 Jug Stanojev,FW,R,27,SRB,8,false,false,false,finishing,passing
-Eduardo Bodnar,FW,R,24,ROU,9,false,false,false,finishing,heading
+Eduardo Bodnar,FW,R,25,ROU,9,false,false,false,finishing,heading

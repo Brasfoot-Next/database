@@ -2,23 +2,23 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Thomas Didillon-Hödl,GK,R,31,FRA,6,true,false,false,penalty-saving,reflexes
 Wouter van der Steen,GK,R,36,NED,7,false,false,false,positioning,penalty-saving
 Maxime Delanghe,GK,R,25,BEL,7,false,false,false,penalty-saving,reflexes
-Karst de Leeuw,GK,R,24,NED,4,false,false,false,positioning,reflexes
+Karst de Leeuw,GK,R,25,NED,4,false,false,false,positioning,reflexes
 Finn Stam,CB,R,23,NED,6,true,false,false,tackling,stamina
 Justin Hoogma,CB,R,28,NED,6,true,false,false,tackling,pace
-,CB,R,24,NED,8,false,false,false,tackling,heading
+,CB,R,25,NED,8,false,false,false,playmaking,passing
 Amine Et-Taïbi,CB,R,23,MAR,6,false,false,false,tackling,stamina
 ,CB,R,24,NED,8,false,false,false,tackling,heading
 Maxim Dekker,CB,R,22,NED,3,false,false,false,tackling,stamina
+,CB,R,24,BEL,8,false,false,false,tackling,heading
+Hidde ter Avest,FB,L,29,NED,6,true,false,false,crossing,pace
 Alessandro Ciranni,FB,R,30,BEL,9,true,false,false,crossing,marking
-Hidde ter Avest,FB,R,29,NED,6,true,false,false,crossing,pace
 Nathan Tjoe-A-On,FB,R,25,IDN,4,false,false,false,tackling,marking
-,FB,R,24,BEL,8,false,false,false,tackling,heading
 Calvin Twigt,MF,R,23,NED,7,true,false,false,tackling,passing
 Kasper Boogaard,MF,R,20,NED,4,true,false,false,finishing,playmaking
 Jari Schuurman,MF,R,29,NED,3,true,false,false,playmaking,dribbling
 ,MF,R,24,NED,8,true,false,false,playmaking,passing
 ,MF,R,24,NED,8,false,false,false,playmaking,passing
-Thijs Muller,MF,R,24,NED,9,false,false,false,marking,pace
+Thijs Muller,MF,R,25,NED,9,false,false,false,marking,pace
 Vito van Crooij,MF,R,30,NED,5,false,false,false,finishing,playmaking
 ,MF,R,24,NED,8,false,false,false,playmaking,passing
 Tonny Vilhena,MF,R,31,NED,4,false,false,false,playmaking,passing

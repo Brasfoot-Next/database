@@ -1,0 +1,34 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Alperen Uysal,GK,R,32,TUR,7,true,false,false,positioning,penalty-saving
+Abdulsamed Damlu,GK,R,27,TUR,6,false,false,false,positioning,reflexes
+Çınar Tuna Benzer,GK,R,25,TUR,8,false,false,false,positioning,rushing-out
+Muhammet Elyesa Çakmak,GK,R,25,TUR,5,false,false,false,rushing-out,penalty-saving
+Kadir Seven,CB,R,23,TUR,5,true,false,false,tackling,pace
+Şahan Aslan,CB,R,25,TUR,5,true,false,false,tackling,stamina
+Sinan Osmanoğlu,CB,R,36,TUR,8,false,false,false,tackling,pace
+Naby Oularé,CB,R,25,GUI,7,false,false,false,tackling,marking
+Emre Aytun,CB,R,25,TUR,8,false,false,false,tackling,stamina
+Batuhan İşçiler,CB,R,25,TUR,7,false,false,false,tackling,heading
+Güvenç Usta,CB,R,25,TUR,5,false,false,false,tackling,finishing
+Medeni Bingöl,FB,L,25,TUR,8,true,false,false,tackling,heading
+Faruk Can Genç,FB,R,26,TUR,8,true,false,false,tackling,stamina
+Celal Hanalp,FB,R,25,TUR,4,false,false,false,tackling,stamina
+Engin Taş,FB,R,25,TUR,7,false,false,false,tackling,finishing
+Anıl Yıldırım,MF,R,25,TUR,6,true,false,false,tackling,passing
+Molik Khan,MF,R,22,TRI,6,true,false,false,dribbling,passing
+Ozan Kökçü,MF,R,28,AZE,7,true,false,false,playmaking,passing
+Hikmet Çiftçi,MF,R,28,TUR,8,true,false,false,marking,pace
+Jurgen Bardhi,MF,R,29,ALB,8,false,false,false,dribbling,passing
+Mehmet Özcan,MF,R,25,TUR,5,false,false,false,playmaking,finishing
+Abdulsamet Kayman,MF,R,25,TUR,5,false,false,false,tackling,heading
+Özkan Yiğiter,MF,R,26,TUR,6,false,false,false,dribbling,passing
+Soran Tümen,MF,R,25,TUR,5,false,false,false,dribbling,passing
+Ilias Alhaft,FW,R,29,NED,9,true,false,false,finishing,stamina
+Álvaro de Oliveira,FW,R,25,UAE,4,true,false,false,finishing,dribbling
+Mehmet Manış,FW,R,25,TUR,6,false,false,false,pace,finishing
+Tenton Yenne,FW,R,26,TUR,9,false,false,false,pace,finishing
+İlkan Sever,FW,R,25,TUR,4,false,false,false,heading,pace
+Furkan Özhan,FW,R,25,TUR,5,false,false,false,finishing,pace
+Richairo Živković,FW,R,30,TUR,6,false,false,false,pace,finishing
+Mehmet Can Davarcıoğlu,FW,R,25,TUR,3,false,false,false,finishing,heading
+Boran Yağızer,FW,R,25,TUR,4,false,false,false,dribbling,finishing

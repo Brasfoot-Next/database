@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Roberto Galán,GK,R,25,ESP,8,true,false,false,positioning,reflexes
+Daniel Fuentes,GK,R,25,MEX,7,false,false,false,penalty-saving,reflexes
+Ramón Pasquel,GK,R,25,MEX,4,false,false,false,positioning,reflexes
+René López,CB,R,24,MEX,3,true,false,false,tackling,pace
+Sebastián Hernández,CB,R,25,MEX,8,true,false,false,tackling,finishing
+Daniel Zamora,CB,R,25,MEX,6,false,false,false,tackling,finishing
+Robert Castellanos,CB,R,28,USA,5,false,false,false,tackling,finishing
+Orlando Botello,CB,R,25,MEX,8,false,false,false,tackling,pace
+Raúl Sandoval,FB,L,26,MEX,5,true,false,false,tackling,marking
+Josecarlos Van Rankin,FB,R,33,MEX,6,true,false,false,marking,finishing
+Gabriel Martínez,FB,R,25,MEX,8,false,false,false,tackling,stamina
+Édgar Sánchez,FB,R,25,MEX,7,false,false,false,tackling,stamina
+Diego de Buen,MF,R,35,MEX,6,true,false,false,finishing,passing
+Paulo Romero,MF,R,25,MEX,4,true,false,false,tackling,finishing
+Josué Martínez,MF,R,24,MEX,9,true,false,false,finishing,passing
+Misael Domínguez,MF,R,27,MEX,7,true,false,false,playmaking,pace
+Víctor López,MF,R,23,MEX,8,false,false,false,tackling,pace
+Alejandro Andrade,MF,R,25,MEX,7,false,false,false,tackling,heading
+Mauro Nambo,MF,R,25,MEX,3,false,false,false,tackling,finishing
+Michell Rodríguez,MF,R,26,MEX,5,false,false,false,dribbling,passing
+Diego Aguilar,MF,R,29,MEX,6,false,false,false,playmaking,pace
+Edson Castellanos,MF,R,25,MEX,9,false,false,false,tackling,passing
+Jaziel Martínez,MF,R,26,MEX,4,false,false,false,marking,passing
+Juan Conejo,MF,R,25,MEX,8,false,false,false,dribbling,passing
+Rubén del Campo,FW,R,26,SUI,4,true,false,false,pace,dribbling
+Alonso Flores,FW,R,25,MEX,4,true,false,false,finishing,heading
+Ander Izarra,FW,R,25,VEN,5,false,false,false,dribbling,passing

@@ -2,8 +2,8 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Ji Jiabao,GK,R,24,CHN,1,false,false,false,reflexes,penalty-saving
 Peng Peng,GK,R,26,CHN,7,true,false,false,reflexes,penalty-saving
 Wei Minzhe,GK,R,28,CHN,7,false,false,false,positioning,reflexes
-Zhang Haonan,GK,R,23,CHN,5,false,false,false,positioning,penalty-saving
-Tian Yifan,CB,R,25,CHN,8,true,false,false,tackling,heading
+Zhang Haonan,GK,R,24,CHN,5,false,false,false,positioning,penalty-saving
+Tian Yifan,CB,R,26,CHN,8,true,false,false,tackling,heading
 Gabriel Xavier,CB,R,25,BRA,4,true,false,false,heading,stamina
 Yu Rui,CB,R,34,CHN,10,false,false,false,stamina,heading
 Xuan Zhijian,CB,R,21,CHN,5,false,false,false,stamina,pace
@@ -11,8 +11,8 @@ Yang Yiming,CB,R,31,CHN,5,false,false,false,stamina,heading
 Zhao Jianfei,CB,R,27,CHN,6,false,false,false,pace,heading
 Jiang Zhipeng,FB,L,37,CHN,6,true,false,false,stamina,playmaking
 Tang Miao,FB,R,36,CHN,6,true,false,false,stamina,pace
-Shen Huanming,FB,R,24,CHN,5,false,false,false,stamina,pace
-Wang Yuheng,FB,R,25,CHN,6,false,false,false,heading,stamina
+Shen Huanming,FB,R,25,CHN,5,false,false,false,stamina,pace
+Wang Yuheng,FB,R,26,CHN,6,false,false,false,heading,stamina
 Yao Junsheng,MF,L,31,CHN,6,true,false,false,pace,marking
 Tim Chow,MF,R,32,TPE,5,true,false,false,finishing,playmaking
 Dai Wai Tsun,MF,R,27,CHN,8,true,false,false,dribbling,passing
@@ -20,9 +20,9 @@ Albion Ademi,MF,L,27,ALB,6,true,false,false,pace,dribbling
 Li Ning,MF,L,25,CHN,6,false,false,false,pace,dribbling
 Zhang Yufeng,MF,R,28,CHN,6,false,false,false,stamina,pace
 Eden Kartsev,MF,R,26,ISR,6,false,false,false,tackling,marking
-Yu Menghui,MF,R,25,CHN,6,false,false,false,playmaking,dribbling
+Yu Menghui,MF,R,26,CHN,6,false,false,false,playmaking,dribbling
 Wesley,FW,R,30,BRA,7,true,false,false,pace,heading
 Li Long,FW,R,28,CHN,7,true,false,false,pace,finishing
 Xia Dalong,FW,R,33,CHN,4,false,false,false,pace,dribbling
 Deabeas Owusu Sekyere,FW,R,27,NED,7,false,false,false,pace,stamina
-Yao Junyi,FW,R,25,CHN,4,false,false,false,pace,finishing
+Yao Junyi,FW,R,26,CHN,4,false,false,false,pace,finishing

@@ -1,0 +1,13 @@
+name = "Sivasspor"
+country = "TUR"
+level = 1
+reputation = 3
+colors = ["#E00000", "#FFFFFF"]
+
+[stadium]
+name = "New Sivas 4 Eylül Stadium"
+capacity = 27734
+
+[coach]
+name = "Çağdaş Çavuş"
+country = "TUR"

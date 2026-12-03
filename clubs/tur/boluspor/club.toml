@@ -1,0 +1,13 @@
+name = "Boluspor"
+country = "TUR"
+level = 1
+reputation = 3
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Bolu Atatürk Stadium"
+capacity = 8456
+
+[coach]
+name = "Mustapha Yatabaré"
+country = "TUR"

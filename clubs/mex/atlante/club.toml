@@ -1,0 +1,13 @@
+name = "Atlante"
+country = "MEX"
+level = 2
+reputation = 2
+colors = ["#1C1C57", "#FFFFFF"]
+
+[stadium]
+name = "Azteca"
+capacity = 87523
+
+[coach]
+name = "Miguel Herrera"
+country = "MEX"

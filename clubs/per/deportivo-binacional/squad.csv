@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Diego Montalvo,GK,R,25,PER,9,true,false,false,penalty-saving,reflexes
+Jean Escalante,GK,R,25,PER,6,false,false,false,positioning,reflexes
+Ángel Azurín,GK,R,25,PER,4,false,false,false,positioning,reflexes
+Nicolás Rodríguez,CB,R,25,URU,4,true,false,false,heading,stamina
+Renato Montufar,CB,R,25,PER,6,true,false,false,tackling,heading
+Denylson Chávez,CB,R,25,PER,6,false,false,false,tackling,marking
+Arthur Gutiérrez,CB,R,25,PER,5,false,false,false,tackling,pace
+Iván Quispe,CB,R,25,PER,9,false,false,false,tackling,pace
+Alex Magallanes,CB,R,33,PER,9,false,false,false,tackling,stamina
+Gabriel Turpo,FB,L,25,PER,4,true,false,false,tackling,marking
+Juan Ayqque,FB,R,25,PER,7,true,false,false,tackling,marking
+Édinson Chávez,FB,R,25,PER,6,false,false,false,tackling,pace
+Carlos Pérez,FB,R,25,PER,9,false,false,false,tackling,stamina
+Hairo Timaná,MF,R,25,PER,6,true,false,false,finishing,passing
+Luis Duque,MF,R,25,PER,7,true,false,false,dribbling,passing
+Juan Pablo Carranza,MF,R,25,PER,6,true,false,false,passing,finishing
+Yorkman Tello,MF,R,25,PER,8,true,false,false,marking,passing
+Róger Torres,MF,R,35,COL,7,false,false,false,marking,pace
+Joaquín Revilla,MF,R,25,PER,6,false,false,false,tackling,passing
+Hoover Crespo,MF,R,25,PER,4,false,false,false,passing,finishing
+Abraham Aguinaga,MF,R,25,PER,4,false,false,false,playmaking,pace
+Michel Rasmussen,FW,R,25,PER,8,true,false,false,finishing,heading
+Nicolás Figueroa,FW,R,25,PER,6,true,false,false,finishing,heading
+Marlon Torres,FW,R,25,COL,6,false,false,false,finishing,heading
+Franchesco Flores,FW,R,25,PER,5,false,false,false,dribbling,passing
+Carlos Meza,FW,R,24,PER,5,false,false,false,finishing,dribbling
+Gabriel Leyes,FW,R,36,URU,6,false,false,false,pace,dribbling

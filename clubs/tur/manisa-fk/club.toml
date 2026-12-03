@@ -1,0 +1,13 @@
+name = "Manisa FK"
+country = "TUR"
+level = 1
+reputation = 3
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Manisa 19 Mayıs Stadium"
+capacity = 16066
+
+[coach]
+name = "Nestor El Maestro"
+country = "TUR"

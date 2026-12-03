@@ -1,17 +1,17 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Kjetil Haug,GK,R,28,NOR,4,true,false,false,reflexes,penalty-saving
 Nick Marsman,GK,R,36,NED,8,false,false,false,penalty-saving,reflexes
-Thomas Hulleman,GK,R,24,NED,8,false,false,false,rushing-out,penalty-saving
-Nando Verdoni,GK,R,24,NED,6,false,false,false,reflexes,penalty-saving
+Thomas Hulleman,GK,R,25,NED,8,false,false,false,rushing-out,penalty-saving
+Nando Verdoni,GK,R,25,NED,6,false,false,false,reflexes,penalty-saving
 Gerrit Nauber,CB,R,34,GER,5,false,false,false,tackling,marking
 Joris Kramer,CB,L,30,NED,4,true,false,false,marking,pace
-,CB,R,24,CRO,8,false,false,false,tackling,heading
+,CB,R,25,CRO,8,false,false,false,finishing,dribbling
 ,CB,R,24,NED,8,false,false,false,tackling,heading
 Giovanni Van Zwam,CB,R,22,NED,5,true,false,false,pace,tackling
 Tomas Galvez,CB,R,21,FIN,4,false,false,false,tackling,heading
 Pim Saathof,CB,R,23,NED,2,false,false,false,tackling,dribbling
-Dani Tijman,CB,R,24,NED,9,false,false,false,tackling,pace
-Terence Lantveld,CB,R,24,NED,6,false,false,false,tackling,pace
+Dani Tijman,CB,R,25,NED,9,false,false,false,tackling,pace
+Terence Lantveld,CB,R,25,NED,6,false,false,false,tackling,pace
 Dean James,FB,L,26,IDN,7,true,false,false,pace,stamina
 Julius Dirksen,FB,L,23,NED,2,false,false,false,pace,tackling
 Alfons Sampsted,FB,R,28,ISL,7,true,false,false,stamina,pace

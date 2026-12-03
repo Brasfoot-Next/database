@@ -1,0 +1,13 @@
+name = "Tepatitlán"
+country = "MEX"
+level = 1
+reputation = 1
+colors = ["#EA0000", "#000040"]
+
+[stadium]
+name = "Gregorio \"Tepa\" Gómez"
+capacity = 8085
+
+[coach]
+name = "Gustavo Olvera"
+country = "MEX"

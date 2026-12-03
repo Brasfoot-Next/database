@@ -1,0 +1,13 @@
+name = "FC Bacău"
+country = "ROU"
+level = 6
+reputation = 1
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Ruși-Ciutea"
+capacity = 1000
+
+[coach]
+name = "Costel Enache"
+country = "ROU"

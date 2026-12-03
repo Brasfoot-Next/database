@@ -1,6 +1,6 @@
 name = "Hyderabad FC"
 country = "IND"
-level = 2
+level = 1
 reputation = 0
 colors = ["#F0D010", "#000000"]
 
@@ -9,5 +9,5 @@ name = "Jawaharlal Nehru Stadium"
 capacity = 60254
 
 [coach]
-name = "Tomasz Tchórz"
+name = "Ashwin Viswanathan"
 country = "IND"

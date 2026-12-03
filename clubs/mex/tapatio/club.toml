@@ -1,0 +1,13 @@
+name = "Tapatío"
+country = "MEX"
+level = 1
+reputation = 1
+colors = ["#CA222F", "#0E235C"]
+
+[stadium]
+name = "Akron"
+capacity = 49850
+
+[coach]
+name = "José Luis Meléndez"
+country = "MEX"

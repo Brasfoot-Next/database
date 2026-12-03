@@ -1,0 +1,13 @@
+name = "Emmen"
+country = "NED"
+level = 1
+reputation = 2
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "De Oude Meerdijk"
+capacity = 8600
+
+[coach]
+name = "Menno van Dam"
+country = "NED"

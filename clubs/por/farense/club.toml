@@ -1,0 +1,13 @@
+name = "Farense"
+country = "POR"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Estádio de São Luís"
+capacity = 7000
+
+[coach]
+name = "José Faria"
+country = "POR"

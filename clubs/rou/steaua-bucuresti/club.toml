@@ -1,0 +1,13 @@
+name = "Steaua București"
+country = "ROU"
+level = 6
+reputation = 1
+colors = ["#FFFFFF", "#0000FF"]
+
+[stadium]
+name = "Steaua"
+capacity = 31254
+
+[coach]
+name = "Daniel Oprița"
+country = "ROU"

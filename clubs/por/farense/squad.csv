@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Jakob Tånnander,GK,R,26,SWE,9,true,false,false,positioning,rushing-out
+Kauã Paes,GK,R,25,BRA,7,false,false,false,rushing-out,penalty-saving
+Fabijan Buntić,GK,R,29,CRO,4,false,false,false,reflexes,positioning
+Lucas D'Agrella,CB,R,25,POR,6,true,false,false,tackling,stamina
+Rodrigo Borges,CB,R,28,POR,7,true,false,false,tackling,marking
+Derick Poloni,CB,R,33,BRA,7,false,false,false,tackling,stamina
+Toni Herrero,CB,R,25,ESP,4,false,false,false,heading,stamina
+Bernardo Antunes,CB,R,25,POR,5,false,false,false,tackling,marking
+Gonçalo Silva,CB,R,35,POR,3,false,false,false,tackling,heading
+Dário Miranda,FB,L,25,POR,4,true,false,false,tackling,heading
+Rodrigo Laranjeira,FB,R,25,POR,5,true,false,false,tackling,heading
+Nermin Zolotić,FB,R,33,BIH,6,false,false,false,tackling,pace
+Alex Pinto,FB,R,28,POR,6,false,false,false,tackling,marking
+Miguel Menino,MF,R,23,POR,5,true,false,false,finishing,playmaking
+Sarpreet Singh,MF,R,27,NZL,6,true,false,false,finishing,passing
+Joseph Nduquidi,MF,R,22,ANG,4,true,false,false,tackling,marking
+Mattheus Oliveira,MF,R,32,BRA,7,true,false,false,passing,finishing
+Claudio Falcão,MF,R,32,BRA,6,false,false,false,tackling,heading
+Rafinha,MF,R,25,POR,5,false,false,false,finishing,passing
+João Resende,FW,R,23,POR,7,true,false,false,finishing,pace
+Gabriel Barbosa,FW,R,27,BRA,9,true,false,false,pace,dribbling
+Nélson Oliveira,FW,R,35,POR,4,false,false,false,dribbling,finishing
+André Candeias,FW,R,25,POR,4,false,false,false,finishing,heading
+Cuba,FW,R,25,POR,8,false,false,false,finishing,passing
+Leonardo Oliveira,FW,R,25,SWE,8,false,false,false,finishing,pace
+Victor Barbara,FW,R,25,BRA,7,false,false,false,pace,dribbling
+João Gastão,FW,R,25,ANG,4,false,false,false,finishing,pace

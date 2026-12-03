@@ -1,0 +1,13 @@
+name = "ADA Agropecuaria"
+country = "PER"
+level = 1
+reputation = 1
+colors = ["#004028", "#FFFFFF"]
+
+[stadium]
+name = "Víctor Montoya Segura"
+capacity = 9000
+
+[coach]
+name = "Marcelo Grioni"
+country = "PER"

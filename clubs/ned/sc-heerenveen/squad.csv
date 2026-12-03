@@ -1,13 +1,13 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Bernt Klaverboer,GK,R,21,NED,7,true,false,false,penalty-saving,reflexes
-Timo Schreuder,GK,R,24,NED,5,false,false,false,positioning,rushing-out
-Jimte Scholten,GK,R,24,NED,3,false,false,false,positioning,reflexes
+Timo Schreuder,GK,R,25,NED,5,false,false,false,positioning,rushing-out
+Jimte Scholten,GK,R,25,NED,3,false,false,false,positioning,reflexes
 Andries Noppert,GK,L,32,NED,5,false,false,false,penalty-saving,positioning
 Sten Kremers,GK,R,22,NED,5,false,false,false,positioning,reflexes
 Mees Hilgers,CB,R,25,IDN,7,false,false,false,tackling,pace
 Maas Willemsen,CB,L,23,NED,5,true,false,false,marking,tackling
 Sam Kersten,CB,R,28,NED,4,true,false,false,pace,passing
-,CB,R,24,NED,8,false,false,false,tackling,heading
+,CB,R,25,NED,8,false,false,false,playmaking,passing
 Vasilios Zagaritis,FB,L,25,GRE,3,true,false,false,pace,stamina
 Hristiyan Petrov,FB,L,24,BUL,10,false,false,false,marking,heading
 Darling Bladi,FB,R,22,FRA,4,false,false,false,tackling,stamina

@@ -1,0 +1,33 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Paolo Izaguirre,GK,R,25,PER,8,true,false,false,rushing-out,penalty-saving
+Fabián Palomino,GK,R,25,PER,6,false,false,false,positioning,reflexes
+Juan Valencia,GK,R,25,COL,7,false,false,false,positioning,rushing-out
+Oscar Cabrera,GK,R,25,PER,6,false,false,false,positioning,rushing-out
+Manuel Ganoza,CB,R,25,PER,7,true,false,false,tackling,heading
+Alonso Yovera,CB,R,25,PER,3,true,false,false,tackling,stamina
+Alonso Tamariz,CB,R,25,PER,4,false,false,false,marking,pace
+Dylan Caro,CB,R,25,PER,5,false,false,false,tackling,finishing
+Jonathan Bilbao,CB,R,27,VEN,9,false,false,false,tackling,marking
+José Ataupillco,CB,R,25,PER,4,false,false,false,tackling,stamina
+Jean Franco Falconí,FB,L,25,PER,8,true,false,false,tackling,finishing
+Hans Aquino,FB,R,25,PER,6,true,false,false,heading,stamina
+Brackson León,FB,R,25,PER,6,false,false,false,tackling,pace
+Sthefano Muñoz,FB,R,25,PER,3,false,false,false,tackling,marking
+Jime Tuesta,MF,R,25,PER,7,true,false,false,playmaking,finishing
+Diego Ramírez,MF,R,25,PER,8,true,false,false,passing,pace
+Marvin Ríos,MF,R,25,PER,6,true,false,false,tackling,passing
+Jean Pier Vílchez,MF,R,25,PER,4,true,false,false,marking,stamina
+Derlis Orué,MF,R,37,PAR,7,false,false,false,tackling,passing
+Carlos Correa,MF,R,25,PER,9,false,false,false,marking,stamina
+Adrián de la Cruz,MF,R,25,PER,5,false,false,false,tackling,heading
+Hideyoshi Arakaki,MF,R,28,PER,5,false,false,false,playmaking,pace
+Pedro Peral,MF,R,25,PER,5,false,false,false,dribbling,passing
+Jiries Salem,FW,R,25,PER,3,true,false,false,dribbling,finishing
+Gustavo Loayza,FW,R,25,PER,6,true,false,false,finishing,dribbling
+Piero Ratto,FW,R,28,PER,8,false,false,false,dribbling,finishing
+Maximiliano Pérez,FW,R,25,URU,5,false,false,false,dribbling,passing
+Kenyi Barrios,FW,R,25,PER,5,false,false,false,finishing,heading
+Royer Salcedo,FW,R,25,PER,3,false,false,false,pace,finishing
+Kevin Ferreyra,FW,R,25,PER,5,false,false,false,finishing,pace
+Juan Lucumí,FW,R,25,COL,7,false,false,false,dribbling,passing
+Franco Caballero,FW,R,25,ARG,7,false,false,false,finishing,pace

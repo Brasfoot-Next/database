@@ -1,0 +1,30 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Akın Alkan,GK,R,37,TUR,5,true,false,false,positioning,penalty-saving
+Bartu Kulbilge,GK,R,25,TUR,6,false,false,false,penalty-saving,reflexes
+Furkan Bekleviç,GK,R,25,TUR,7,false,false,false,penalty-saving,reflexes
+Ahmet Biler,CB,R,25,TUR,7,true,false,false,tackling,pace
+Cédric Hountondji,CB,R,32,BEN,8,true,false,false,tackling,pace
+Yusuf Kocatürk,CB,R,25,TUR,7,false,false,false,tackling,marking
+Arda Midiliç,CB,R,25,TUR,4,false,false,false,tackling,stamina
+Ali Ülgen,CB,R,25,TUR,4,false,false,false,heading,stamina
+Enes Aydın,CB,R,25,TUR,3,false,false,false,tackling,pace
+Cumali Gürsel,FB,L,25,TUR,3,true,false,false,tackling,marking
+Gani Burgaz,FB,R,25,TUR,7,true,false,false,tackling,pace
+Hakan Bilgiç,FB,R,34,TUR,4,false,false,false,tackling,pace
+Burak Bekaroğlu,FB,R,29,TUR,4,false,false,false,tackling,pace
+Lucas Lima,MF,R,35,BRA,7,true,false,false,tackling,marking
+Dean Liço,MF,R,26,ALB,5,true,false,false,dribbling,passing
+Muhammed Gümüşkaya,MF,R,25,TUR,3,true,false,false,playmaking,passing
+Emirhan Ayhan,MF,R,25,TUR,3,true,false,false,marking,stamina
+Cem Türkmen,MF,R,24,TUR,8,false,false,false,playmaking,finishing
+Enes Çinemre,MF,R,25,TUR,4,false,false,false,tackling,heading
+Mehmet Eray Özbek,MF,R,23,TUR,6,false,false,false,marking,stamina
+Kerem Dönertaş,MF,R,25,TUR,7,false,false,false,playmaking,passing
+Atalay Atcı,MF,R,25,TUR,8,false,false,false,marking,passing
+Rémi Mulumba,MF,R,34,COD,5,false,false,false,tackling,marking
+Harun Genç,FW,R,25,TUR,7,true,false,false,finishing,pace
+Gianni Bruno,FW,R,35,BEL,5,true,false,false,finishing,heading
+Tosin Kehinde,FW,R,28,TUR,8,false,false,false,finishing,heading
+Dame Seck,FW,R,25,SEN,6,false,false,false,finishing,heading
+Amidou Badji,FW,R,25,SEN,5,false,false,false,finishing,heading
+Yalın Dilek,FW,R,25,TUR,6,false,false,false,finishing,passing

@@ -1,0 +1,13 @@
+name = "Churchill Brothers"
+country = "IND"
+level = 2
+reputation = 1
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Fatorda Stadium"
+capacity = 19000
+
+[coach]
+name = "Dimitris Dimitriou"
+country = "CYP"

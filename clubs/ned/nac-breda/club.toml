@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#000000", "#F0D000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Rat Verlegh Stadion"
+capacity = 19000
 
 [coach]
-name = "Daniel Candelaria"
-country = "BRA"
+name = "Rick Kruys"
+country = "NED"

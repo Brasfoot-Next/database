@@ -1,26 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 El Mehdi Al Harrar,GK,R,26,MAR,5,true,false,false,positioning,rushing-out
 Khalid Kbiri Alaoui,GK,R,30,MAR,6,false,false,false,positioning,rushing-out
-Saad Antra,GK,R,25,MAR,8,false,false,false,penalty-saving,reflexes
-Yassine Zoubir,GK,R,26,MAR,7,false,false,false,reflexes,penalty-saving
+Saad Antra,GK,R,26,MAR,8,false,false,false,penalty-saving,reflexes
+Yassine Zoubir,GK,R,27,MAR,7,false,false,false,reflexes,penalty-saving
 Marian Huja,CB,R,27,POR,7,true,false,false,tackling,finishing
 Ismael Mokadem,CB,R,31,MAR,3,false,false,false,tackling,pace
 Bouchaib Arrassi,CB,R,26,MAR,5,true,false,false,marking,passing
 Mohamed Boulacsoute,CB,R,28,MAR,7,false,false,false,tackling,pace
 Badr Benoun,CB,R,33,MAR,2,false,false,false,marking,heading
 Amine Khammas,FB,L,27,MAR,6,true,false,false,stamina,pace
-Chemseddine Knaidil,FB,R,25,MAR,8,true,false,false,crossing,pace
+Chemseddine Knaidil,FB,R,26,MAR,8,true,false,false,crossing,pace
 Ayoub El Amloud,FB,R,32,MAR,6,false,false,false,pace,crossing
 Aymen Barkok,MF,R,28,MAR,5,true,false,false,stamina,tackling
-Ishak Zidani,MF,L,27,MAR,5,true,false,false,stamina,passing
+Ishak Zidani,MF,L,28,MAR,5,true,false,false,stamina,passing
 Younes Bakiz,MF,L,27,DEN,8,false,false,false,stamina,pace
-Anas Benomar,MF,R,25,MAR,6,false,false,false,playmaking,finishing
-Othmane Chraibi,MF,R,25,MAR,7,true,false,false,passing,stamina
+Anas Benomar,MF,R,26,MAR,6,false,false,false,playmaking,finishing
+Othmane Chraibi,MF,R,26,MAR,7,true,false,false,passing,stamina
 Mohamed Al-Makahasi,MF,R,31,MAR,2,true,false,false,passing,finishing
 Michael Agbekpornu,MF,R,28,GHA,5,false,false,false,playmaking,passing
 Ismail Khafi,FW,R,31,MAR,5,false,false,false,finishing,pace
-Youness Dahmani,FW,R,25,MAR,5,false,false,false,finishing,heading
-Yahya Iguiz,FW,L,19,MAR,6,false,false,false,finishing,stamina
+Felipinho,FW,R,24,BRA,8,false,false,false,pace,finishing
+Youness Dahmani,FW,R,26,MAR,5,false,false,false,finishing,heading
+Yahya Iguiz,FW,L,20,MAR,6,false,false,false,finishing,stamina
 Adel Bettaieb,FW,R,29,TUN,3,false,false,false,pace,dribbling
 Mohammad Abu Zrayq,FW,L,29,JOR,2,true,false,false,pace,finishing
 Bilal Ould-Chikh,FW,L,29,MAR,5,true,false,false,playmaking,finishing

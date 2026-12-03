@@ -1,0 +1,13 @@
+name = "SC Delhi"
+country = "IND"
+level = 2
+reputation = 1
+colors = ["#DB0000", "#000000"]
+
+[stadium]
+name = "Jawaharlal Nehru Stadium"
+capacity = 60254
+
+[coach]
+name = "Tomasz Tchórz"
+country = "POL"

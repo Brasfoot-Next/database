@@ -1,0 +1,13 @@
+name = "Ayacucho FC"
+country = "PER"
+level = 1
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Las Américas"
+capacity = 6400
+
+[coach]
+name = "Sergio Castellanos"
+country = "PER"

@@ -1,0 +1,13 @@
+name = "Atlético Morelia"
+country = "MEX"
+level = 1
+reputation = 1
+colors = ["#FBF105", "#FFFFFF"]
+
+[stadium]
+name = "Morelos"
+capacity = 35000
+
+[coach]
+name = "Hugo Colace"
+country = "ARG"

@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Menno Bergsen,GK,R,27,NED,3,true,false,false,positioning,rushing-out
+Wessel van der Heijden,GK,R,25,NED,6,false,false,false,rushing-out,penalty-saving
+Adam El Maach,GK,R,25,MAR,6,false,false,false,positioning,reflexes
+Rayen van Bree,CB,R,25,NED,7,true,false,false,tackling,pace
+Flor Van den Eynden,CB,R,26,BEL,4,true,false,false,tackling,marking
+Brian Koglin,CB,R,29,GER,7,false,false,false,tackling,stamina
+Thomas Poll,CB,R,25,NED,7,false,false,false,tackling,marking
+Lovro Golič,FB,L,20,NED,8,true,false,false,tackling,stamina
+Wassim Lantaki,FB,R,25,MAR,4,true,false,false,tackling,pace
+Sem Dekkers,FB,R,22,NED,7,false,false,false,marking,pace
+Tijn Landheer,FB,R,25,NED,6,false,false,false,tackling,pace
+Michel Ludwig,MF,R,25,GER,4,true,false,false,playmaking,dribbling
+Joep van der Sluijs,MF,R,25,NED,4,true,false,false,finishing,playmaking
+Pol Llonch,MF,R,34,ESP,5,true,false,false,finishing,passing
+Dean Huiberts,MF,R,26,NED,3,true,false,false,marking,passing
+Helgi Fródi Ingason,MF,R,25,ISL,5,false,false,false,passing,finishing
+Alen Dizdarević,MF,R,25,CRO,5,false,false,false,finishing,playmaking
+Tarik Essakkati,MF,R,25,NED,6,false,false,false,finishing,playmaking
+Nicolas Meissner,MF,R,25,ESP,7,false,false,false,playmaking,dribbling
+Xander van der Velde,MF,R,25,BEL,6,false,false,false,playmaking,passing
+Dayen Geerts,MF,R,25,NED,3,false,false,false,tackling,marking
+Labinot Bajrami,FW,R,25,SUI,7,true,false,false,pace,finishing
+Livio Cicero,FW,R,25,BEL,6,true,false,false,pace,dribbling
+Kiton Ekoli,FW,R,25,BEL,7,false,false,false,finishing,heading
+Julian Geerts,FW,R,25,NED,4,false,false,false,finishing,heading
+Mauro Lenaerts,FW,R,25,BEL,8,false,false,false,finishing,pace

@@ -1,0 +1,13 @@
+name = "Yverdon-Sport"
+country = "SUI"
+level = 1
+reputation = 2
+colors = ["#008000", "#FFFFFF"]
+
+[stadium]
+name = "Stade Municipal"
+capacity = 4200
+
+[coach]
+name = "Martin Andermatt"
+country = "SUI"

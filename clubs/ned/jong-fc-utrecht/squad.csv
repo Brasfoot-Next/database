@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Justin Eversen,GK,R,25,NED,6,true,false,false,rushing-out,penalty-saving
+Laolu Oladipo,GK,R,25,NED,4,false,false,false,positioning,reflexes
+Martin Tsankov,GK,R,25,NED,6,false,false,false,positioning,rushing-out
+Ferdinand Pohl,CB,R,25,GER,5,true,false,false,tackling,marking
+Thomas Reinders,CB,R,25,NED,8,true,false,false,tackling,heading
+Yousri Sbai,CB,R,25,NED,4,false,false,false,marking,pace
+Jamie Schuldes,CB,R,25,GER,4,false,false,false,marking,pace
+Wessel Kooy,FB,L,25,NED,4,true,false,false,tackling,marking
+Noël Beulens,FB,R,25,NED,6,true,false,false,tackling,stamina
+Driss Laaouina,FB,R,25,NED,4,false,false,false,tackling,pace
+Viggo Plantinga,FB,R,25,NED,4,false,false,false,heading,stamina
+Abdullah Aslani,MF,R,25,MKD,3,true,false,false,dribbling,passing
+Noa Dundas,MF,R,22,NED,6,true,false,false,finishing,playmaking
+Massien Ghaddari,MF,R,25,NED,5,true,false,false,playmaking,passing
+Kenji Goes,MF,R,25,NED,8,true,false,false,dribbling,passing
+Matyáš Havelka,MF,R,25,CZE,8,false,false,false,marking,pace
+Jaygo van Ommeren,MF,R,25,NED,4,false,false,false,tackling,pace
+Jessey Sneijder,MF,R,25,NED,3,false,false,false,passing,finishing
+Tijn den Boggende,FW,R,25,NED,8,true,false,false,finishing,heading
+Nana Gyamfi-Amoah,FW,R,25,GHA,7,true,false,false,pace,dribbling
+Jerayno Hunte,FW,R,25,CUW,6,false,false,false,heading,pace
+Björn Menzo,FW,R,25,NED,4,false,false,false,heading,pace
+Richie Omorowa,FW,R,22,SWE,4,false,false,false,pace,finishing
+Levi Rietveld,FW,R,25,NED,5,false,false,false,dribbling,passing

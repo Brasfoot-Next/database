@@ -1,20 +1,24 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Kiki,FB,L,31,POR,5,true,false,false,pace,stamina
-Bruno Lourenço,FW,L,28,POR,6,false,false,false,pace,passing
-Tiago Galletto,MF,R,24,URU,7,false,false,false,tackling,heading
-Algobia,MF,L,27,ESP,3,true,false,false,passing,playmaking
-Leonardo Rivas,FB,L,24,PAR,5,false,false,false,pace,stamina
-Gustavo,MF,R,23,POR,6,false,false,false,stamina,passing
-Aderllan Santos,CB,R,37,BRA,3,false,false,false,heading,marking
-Tomané,FW,R,33,POR,5,false,false,false,heading,stamina
-Kobamelo Kodisang,FW,L,27,POR,5,false,false,false,pace,finishing
-Babatunde Akinsola,FW,L,23,NGA,6,false,false,false,pace,dribbling
-Rafael Barbosa,MF,R,30,POR,5,true,false,false,pace,dribbling
-Oscar Perea,FW,L,20,COL,6,true,false,false,pace,dribbling
-Neiva,FW,L,25,BRA,5,false,false,false,pace,dribbling
-António Machado,MF,R,19,POR,7,false,false,false,pace,dribbling
-Guillem Molina,FB,R,26,ESP,5,true,false,false,marking,stamina
-Paulo Vitor,CB,L,25,BRA,7,true,false,false,tackling,heading
-Pedro Trigueira,GK,R,38,POR,2,false,false,false,positioning,penalty-saving
-Simão Bertelli,GK,R,33,BRA,5,false,false,false,penalty-saving,reflexes
-João Gonçalves,GK,R,25,POR,6,true,false,false,positioning,reflexes
+Dani Rebollo,GK,R,27,ESP,7,true,false,false,positioning,penalty-saving
+Raul Steffens,GK,R,29,BRA,6,false,false,false,penalty-saving,reflexes
+Lazar Rosić,CB,R,33,SRB,6,true,false,false,tackling,heading
+Davi Schuindt,CB,R,22,BRA,9,true,false,false,marking,pace
+Diogo Brasido,FB,L,24,POR,4,true,false,false,tackling,stamina
+Daniel Rivas,FB,R,25,PAR,6,true,false,false,marking,pace
+Bernardo Conde,FB,R,24,FRA,4,false,false,false,tackling,stamina
+Mateus Pivô,FB,R,29,BRA,4,false,false,false,tackling,heading
+Carlos Ponck,MF,R,31,CPV,7,true,false,false,marking,pace
+Jorge Meireles,MF,R,22,POR,5,true,false,false,finishing,passing
+André Sousa,MF,R,28,POR,5,true,false,false,playmaking,finishing
+Pedro Pimentel,MF,R,24,POR,9,true,false,false,playmaking,finishing
+Roni,MF,R,27,BRA,8,false,false,false,marking,passing
+Hiago,MF,R,24,BRA,4,false,false,false,dribbling,passing
+Fernando Almeida,MF,R,24,POR,8,false,false,false,playmaking,finishing
+Guilherme Neiva,FW,R,24,BRA,7,true,false,false,finishing,stamina
+Rodrigo Pinho,FW,R,35,BRA,8,false,false,false,heading,pace
+Abdoulaye Keita,FW,R,24,ESP,5,true,false,false,pace,dribbling
+Régis N'do,FW,R,25,BFA,9,false,false,false,finishing,passing
+Rafael Lobato,FW,R,24,BRA,7,false,false,false,dribbling,passing
+Ruan Assis,FW,R,22,BRA,4,false,false,false,heading,pace
+Deandre Kerr,FW,R,24,CAN,7,false,false,false,pace,stamina
+Talles Wander,FW,R,23,BRA,5,false,false,false,pace,dribbling

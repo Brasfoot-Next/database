@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Sebastián Jurado,GK,R,29,MEX,7,true,false,false,positioning,reflexes
+Benny Díaz,GK,R,28,USA,5,false,false,false,reflexes,positioning
+Guillermo Ruiz,GK,R,25,ESP,8,false,false,false,rushing-out,penalty-saving
+Gilberto Sepúlveda,CB,R,27,MEX,4,true,false,false,tackling,stamina
+Jesús Murillo,CB,R,32,COL,6,true,false,false,marking,pace
+Éder López,CB,R,20,MEX,6,false,false,false,heading,stamina
+Javier Aquino,CB,R,36,MEX,8,false,false,false,heading,stamina
+Haret Ortega,CB,R,26,MEX,4,false,false,false,tackling,marking
+Daniel Piña,FB,L,25,CHI,8,true,false,false,tackling,stamina
+Alejandro Mayorga,FB,R,29,MEX,7,true,false,false,crossing,pace
+Francisco Nevárez,FB,R,26,MEX,3,false,false,false,tackling,heading
+Bryan Romero,FB,R,25,MEX,4,false,false,false,tackling,stamina
+Denzell García,MF,R,23,MEX,4,true,false,false,marking,pace
+Monchu,MF,R,27,ESP,7,true,false,false,tackling,pace
+Raymundo Fulgencio,MF,R,26,MEX,7,true,false,false,tackling,pace
+Guilherme Castilho,MF,R,27,BRA,3,true,false,false,finishing,playmaking
+Jairo Torres,MF,R,26,MEX,4,false,false,false,playmaking,finishing
+José Luis Rodríguez,MF,R,28,PAN,4,false,false,false,tackling,passing
+Rodrigo Dourado,MF,R,32,BRA,5,false,false,false,finishing,playmaking
+Juan Sigala,MF,R,19,MEX,9,false,false,false,marking,stamina
+Ricardinho,MF,R,28,POR,7,false,false,false,finishing,passing
+Said Godínez,MF,R,22,MEX,4,false,false,false,finishing,playmaking
+Madson,FW,R,27,BRA,3,true,false,false,heading,pace
+Luca Martínez,FW,R,25,MEX,7,true,false,false,heading,pace
+Óscar Estupiñán,FW,R,30,COL,5,false,false,false,pace,finishing
+Ettson Ayón,FW,R,25,MEX,8,false,false,false,finishing,passing

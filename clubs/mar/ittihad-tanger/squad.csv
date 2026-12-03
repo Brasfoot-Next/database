@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Malcolm Barcola,GK,R,27,TOG,6,false,false,false,reflexes,penalty-saving
-Aymane Douieb,GK,R,25,MAR,6,false,false,false,positioning,rushing-out
-Ahmed Azmi,GK,L,25,MAR,3,false,false,false,rushing-out,positioning
-Badreddine Abyir,GK,R,29,MAR,7,true,false,false,positioning,penalty-saving
-Mohamed Saoud,CB,R,32,MAR,6,true,false,false,marking,stamina
+Aymane Douieb,GK,R,26,MAR,6,false,false,false,positioning,rushing-out
+Ahmed Azmi,GK,L,26,MAR,3,false,false,false,rushing-out,positioning
+Badreddine Abyir,GK,R,30,MAR,7,true,false,false,positioning,penalty-saving
+Mohamed Saoud,CB,R,33,MAR,6,true,false,false,marking,stamina
 Bilal El Ouadghiri,CB,L,25,MAR,5,true,false,false,heading,marking
-Akram El Wahabi,CB,L,24,ESP,3,false,false,false,heading,marking
+Akram El Wahabi,CB,L,25,ESP,3,false,false,false,heading,marking
 Saad Ait Khorsa,CB,R,32,MAR,4,false,false,false,tackling,heading
-Saad Karouat,CB,R,25,MAR,5,false,false,false,tackling,marking
-Yassine Karmadi,CB,R,25,MAR,7,false,false,false,tackling,heading
-Reda El Meliani,FB,L,23,MAR,5,true,false,false,passing,pace
+Saad Karouat,CB,R,26,MAR,5,false,false,false,tackling,marking
+Yassine Karmadi,CB,R,26,MAR,7,false,false,false,tackling,heading
+Reda El Meliani,FB,L,24,MAR,5,true,false,false,passing,pace
 Achraf Laaziri,FB,L,23,MAR,6,false,false,false,pace,crossing
 Zakaria Kiani,FB,R,29,MAR,2,true,false,false,pace,tackling
-Anass Lamrabat,FB,R,35,MAR,6,false,false,false,tackling,pace
+Anass Lamrabat,FB,R,36,MAR,6,false,false,false,tackling,pace
 Gape Mohutsiwa,MF,R,29,BOT,8,true,false,false,passing,finishing
 Mohamed El Arouch,MF,R,22,FRA,7,true,false,false,playmaking,finishing
 Soufyan Ahannach,MF,R,31,NED,5,false,false,false,marking,pace
-Ennaama El Bellali,MF,R,30,MAR,7,true,false,false,tackling,passing
-Hamza El Moudene,MF,L,32,MAR,7,false,false,false,playmaking,dribbling
-Babacar Sarr,MF,R,30,SEN,6,true,false,false,passing,playmaking
-Mohamed El Guartit,MF,R,25,MAR,4,false,false,false,playmaking,dribbling
-Achraf El Quaraoui,MF,R,25,MAR,9,false,false,false,playmaking,dribbling
-Younes Najari,FW,R,25,MAR,9,false,false,false,finishing,heading
-Akram Tali,FW,R,25,MAR,5,false,false,false,dribbling,passing
-Abdelhamid Maali,FW,R,22,MAR,6,false,false,false,dribbling,playmaking
-Ibrahima Dieng,FW,R,27,SEN,7,false,false,false,reflexes,penalty-saving
-Haytham Bakhlakh,FW,R,25,ENG,5,false,false,false,dribbling,passing
+Ennaama El Bellali,MF,R,31,MAR,7,true,false,false,tackling,passing
+Hamza El Moudene,MF,L,33,MAR,7,false,false,false,playmaking,dribbling
+Babacar Sarr,MF,R,31,SEN,6,true,false,false,passing,playmaking
+Mohamed El Guartit,MF,R,26,MAR,4,false,false,false,playmaking,dribbling
+Achraf El Quaraoui,MF,R,26,MAR,9,false,false,false,playmaking,dribbling
+Younes Najari,FW,R,26,MAR,9,false,false,false,finishing,heading
+Akram Tali,FW,R,26,MAR,5,false,false,false,dribbling,passing
+Abdelhamid Maali,FW,R,23,MAR,6,false,false,false,dribbling,playmaking
+Ibrahima Dieng,FW,R,28,SEN,7,false,false,false,reflexes,penalty-saving
+Haytham Bakhlakh,FW,R,26,ENG,5,false,false,false,dribbling,passing
 Ousama Siddiki,FW,R,28,MAR,7,true,false,false,pace,finishing
 Senad Jarovic,FW,R,28,GER,5,true,false,false,pace,dribbling

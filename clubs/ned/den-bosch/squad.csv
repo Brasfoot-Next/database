@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Pepijn van de Merbel,GK,R,24,NED,8,true,false,false,penalty-saving,reflexes
+Finn Murre,GK,R,25,NED,3,false,false,false,reflexes,positioning
+Tjemme Bijlsma,GK,R,25,NED,4,false,false,false,penalty-saving,reflexes
+Sheddy Barglan,CB,R,24,SDN,7,true,false,false,tackling,marking
+Stan Maas,CB,R,25,NED,6,true,false,false,tackling,stamina
+Jasper van Heertum,CB,R,29,NED,3,false,false,false,tackling,pace
+Reda Akmum,CB,R,25,NED,6,false,false,false,tackling,stamina
+Silvan Bröker,FB,L,25,NED,7,true,false,false,tackling,marking
+Jeffry Fortes,FB,R,37,CPV,4,true,false,false,marking,pace
+Mees Laros,FB,R,25,NED,9,false,false,false,heading,stamina
+Kai de Rooij,FB,R,25,NED,7,false,false,false,marking,pace
+Devon De Corte,MF,R,20,USA,9,true,false,false,tackling,pace
+Bohao Wang,MF,R,21,CHN,9,true,false,false,tackling,passing
+Hessel Eikelboom,MF,R,25,NED,9,true,false,false,playmaking,finishing
+Boris van Schuppen,MF,R,25,NED,9,true,false,false,dribbling,passing
+Ilias Boumassaoudi,MF,R,21,MAR,4,false,false,false,marking,passing
+Genrich Sillé,FW,R,25,NED,4,true,false,false,finishing,passing
+Kévin Monzialo,FW,R,26,CGO,6,true,false,false,heading,pace
+Sebastian Karlsson Grach,FW,R,25,SWE,7,false,false,false,finishing,passing
+Jack de Vries,FW,R,24,USA,6,false,false,false,finishing,dribbling
+Emian-Johar Semedo,FW,R,25,CUW,4,false,false,false,dribbling,finishing
+Rafi Wolters,FW,R,25,NED,7,false,false,false,finishing,heading
+Lorenzo Hoffman,FW,R,25,NED,5,false,false,false,finishing,dribbling

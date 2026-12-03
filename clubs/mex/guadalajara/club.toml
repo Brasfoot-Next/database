@@ -1,0 +1,13 @@
+name = "Guadalajara"
+country = "MEX"
+level = 2
+reputation = 2
+colors = ["#FF0000", "#000040"]
+
+[stadium]
+name = "Akron"
+capacity = 46232
+
+[coach]
+name = "Gabriel Milito"
+country = "ARG"

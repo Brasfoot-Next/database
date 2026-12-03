@@ -1,0 +1,31 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Sayad Bin Abdul Kadir,GK,R,25,IND,5,true,false,false,penalty-saving,reflexes
+Anuj Kumar,GK,R,28,IND,4,false,false,false,penalty-saving,reflexes
+Niraj Kumar,GK,R,25,IND,7,false,false,false,penalty-saving,reflexes
+Provat Lakra,CB,R,33,IND,7,true,false,false,tackling,marking
+Alexandre Yeoule,CB,R,25,CIV,7,true,false,false,tackling,stamina
+Lalremruata,CB,R,25,IND,4,false,false,false,heading,stamina
+Maibam Deny Singh,CB,R,25,IND,7,false,false,false,tackling,marking
+Melroy Assisi,CB,R,25,IND,5,false,false,false,tackling,marking
+Gaurav Bora,FB,L,28,IND,6,true,false,false,tackling,heading
+Parag Shrivas,FB,R,29,IND,6,true,false,false,tackling,heading
+Lalbiakhlua,FB,R,25,IND,6,false,false,false,tackling,stamina
+Felixson Fernandes,FB,R,25,IND,6,false,false,false,tackling,heading
+Joseph Okoro,MF,R,25,NGA,6,true,false,false,playmaking,passing
+Dramane Salou,MF,R,28,BFA,3,true,false,false,finishing,playmaking
+Angousana Wahengbam,MF,R,30,IND,3,true,false,false,playmaking,pace
+Stendly Fernandes,MF,R,26,IND,4,true,false,false,playmaking,passing
+Kingslee Fernandes,MF,R,28,IND,8,false,false,false,marking,pace
+Sebastián Gutiérrez,MF,R,29,COL,4,false,false,false,playmaking,finishing
+Gaurav Kankonkar,MF,R,25,IND,4,false,false,false,passing,finishing
+Phijam Sanathoi Meetei,MF,R,25,IND,6,false,false,false,passing,finishing
+Richard Costa,MF,R,34,IND,7,false,false,false,passing,finishing
+Pasang Dorjee Tamang,MF,R,25,IND,5,false,false,false,playmaking,passing
+Dattaraj Gaonkar,MF,R,25,IND,8,false,false,false,playmaking,dribbling
+Wayde Lekay,FW,R,29,RSA,6,true,false,false,finishing,passing
+John Okoli,FW,R,29,NGA,6,true,false,false,finishing,stamina
+Trijoy Savio Dias,FW,R,25,IND,4,false,false,false,pace,dribbling
+Vincy Barretto,FW,R,27,IND,8,false,false,false,finishing,passing
+Anil Rama Gaonkar,FW,R,25,IND,5,false,false,false,finishing,pace
+Freddy Lalrinkima,FW,R,25,IND,5,false,false,false,finishing,heading
+Moses Lalrinzuala,FW,R,25,IND,3,false,false,false,finishing,dribbling

@@ -1,41 +1,41 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Mory Diaw,GK,R,33,SEN,4,true,false,false,reflexes,positioning
-Abdulaziz Al-Awairdhi,GK,R,25,KSA,8,false,false,false,reflexes,positioning
+Abdulaziz Al-Awairdhi,GK,R,26,KSA,8,false,false,false,reflexes,positioning
 Mohammed Al-Mahasneh,GK,R,29,KSA,5,false,false,false,penalty-saving,reflexes
-Mohammed Al-Otaibi,GK,R,25,KSA,4,false,false,false,penalty-saving,reflexes
-Mohammed Al-Shwirekh,CB,R,25,KSA,4,true,false,false,tackling,stamina
+Mohammed Al-Otaibi,GK,R,26,KSA,4,false,false,false,penalty-saving,reflexes
+Mohammed Al-Shwirekh,CB,R,26,KSA,4,true,false,false,tackling,stamina
 Mamadou Thierno Barry,CB,R,21,SEN,6,false,false,false,stamina,tackling
 Tin Jedvaj,CB,R,31,CRO,6,false,false,false,heading,tackling
-Ali Makki,CB,R,29,KSA,6,true,false,false,stamina,tackling
-Sultan Al-Anize,CB,R,25,KSA,4,false,false,false,tackling,stamina
-Lazar Stojanovic,CB,R,23,SRB,9,false,false,false,heading,tackling
+Ali Makki,CB,R,30,KSA,6,true,false,false,stamina,tackling
+Sultan Al-Anize,CB,R,26,KSA,4,false,false,false,tackling,stamina
+Lazar Stojanovic,CB,R,24,SRB,9,false,false,false,heading,tackling
 Mohammed Al-Thani,CB,R,29,KSA,7,false,false,false,tackling,pace
 Dhari Al-Anazi,CB,R,26,KSA,7,false,false,false,tackling,stamina
-Amjad Haraj,CB,R,21,KSA,7,false,false,false,pace,stamina
-Mohammed Harbush,CB,R,25,KSA,4,false,false,false,tackling,finishing
-Awaji Olwani,CB,R,25,KSA,6,false,false,false,tackling,stamina
-Yazeed Al-Mehallel,FB,L,25,KSA,8,true,false,false,tackling,stamina
+Amjad Haraj,CB,R,22,KSA,7,false,false,false,pace,stamina
+Mohammed Harbush,CB,R,26,KSA,4,false,false,false,tackling,finishing
+Awaji Olwani,CB,R,26,KSA,6,false,false,false,tackling,stamina
+Yazeed Al-Mehallel,FB,L,26,KSA,8,true,false,false,tackling,stamina
 Abdullah Hawsawi,FB,R,30,KSA,5,true,false,false,stamina,pace
 Ali Al-Bulaihi,FB,R,37,KSA,4,false,false,false,tackling,marking
-Nasser Al Bishi,FB,R,26,KSA,5,false,false,false,pace,dribbling
+Nasser Al Bishi,FB,R,27,KSA,5,false,false,false,pace,dribbling
 Awad Al-Nashri,MF,R,24,KSA,6,true,false,false,marking,passing
 Josh Brownhill,MF,R,31,ENG,7,true,false,false,stamina,passing
 Yannick Carrasco,MF,L,33,BEL,5,true,false,false,dribbling,pace
 Daniel Podence,MF,R,31,POR,8,false,false,false,dribbling,passing
-Talal Al Shubili,MF,R,23,KSA,3,false,false,false,passing,pace
+Talal Al Shubili,MF,R,24,KSA,3,false,false,false,passing,pace
 Thomas Partey,MF,R,33,GHA,6,false,false,false,passing,tackling
 Hammam Al Hammami,MF,R,22,KSA,6,false,false,false,pace,dribbling
 Abdulrahman Al-Aboud,MF,R,31,KSA,4,false,false,false,playmaking,pace
 Yacine Adli,MF,L,26,FRA,6,true,false,false,playmaking,passing
-Adel Abbas,MF,R,25,YEM,5,false,false,false,finishing,playmaking
+Adel Abbas,MF,R,26,YEM,5,false,false,false,finishing,playmaking
 Ali Al Asmari,MF,L,29,KSA,6,false,false,false,passing,stamina
-Emad Qaysi,MF,L,21,KSA,7,false,false,false,pace,dribbling
-Muqrin Abanumay,MF,R,25,KSA,4,false,false,false,tackling,marking
-Abdulelah Dagar,MF,R,25,KSA,5,false,false,false,marking,pace
-Abdulaziz Al-Hadhood,MF,R,25,KSA,5,false,false,false,passing,pace
+Emad Qaysi,MF,L,22,KSA,7,false,false,false,pace,dribbling
+Muqrin Abanumay,MF,R,26,KSA,4,false,false,false,tackling,marking
+Abdulelah Dagar,MF,R,26,KSA,5,false,false,false,marking,pace
+Abdulaziz Al-Hadhood,MF,R,26,KSA,5,false,false,false,passing,pace
 Roger Martinez,FW,R,32,COL,6,true,false,false,dribbling,stamina
 Abdullah Matuq,FW,R,23,KSA,5,true,false,false,pace,dribbling
-Abdulaziz Masnom,FW,R,25,YEM,8,false,false,false,heading,pace
+Abdulaziz Masnom,FW,R,26,YEM,8,false,false,false,heading,pace
 Ricardo Mathias,FW,R,20,BRA,4,false,false,false,pace,dribbling
-Murad Khadhari,FW,R,25,KSA,8,false,false,false,finishing,heading
-Hamad Al Khorayef,FW,R,22,KSA,5,false,false,false,finishing,pace
+Murad Khadhari,FW,R,26,KSA,8,false,false,false,finishing,heading
+Hamad Al Khorayef,FW,R,23,KSA,5,false,false,false,finishing,pace

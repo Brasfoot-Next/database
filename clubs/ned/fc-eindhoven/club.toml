@@ -1,0 +1,13 @@
+name = "FC Eindhoven"
+country = "NED"
+level = 1
+reputation = 2
+colors = ["#0000FF", "#000000"]
+
+[stadium]
+name = "Jan Louwers Stadion"
+capacity = 4600
+
+[coach]
+name = "Jan Poortvliet"
+country = "NED"

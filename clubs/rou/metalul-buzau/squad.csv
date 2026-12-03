@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Andrei Ureche,GK,R,28,ROU,8,true,false,false,reflexes,positioning
+Iulian Dinu,GK,R,25,ROU,4,false,false,false,penalty-saving,reflexes
+Claudiu Juncănaru,CB,R,30,ROU,8,true,false,false,tackling,pace
+Raul Alecsandroaie,CB,R,25,ROU,8,true,false,false,tackling,pace
+Dănilă Parfeon,FB,L,25,ROU,6,true,false,false,tackling,stamina
+Alberto Olaru,FB,R,28,ROU,6,true,false,false,tackling,stamina
+Koki Hayashi,FB,R,25,JPN,4,false,false,false,tackling,finishing
+Nikos Baxevanos,FB,R,27,GRE,5,false,false,false,tackling,finishing
+Yasuhiro Hanada,MF,R,27,ROU,7,true,false,false,playmaking,passing
+Dănuț Oprea,MF,R,25,ROU,6,true,false,false,tackling,passing
+Geani Crețu,MF,R,26,ROU,3,true,false,false,tackling,passing
+Răzvan Milea,MF,R,25,ROU,5,true,false,false,marking,stamina
+Ilyas El Khabchi,MF,R,25,FRA,9,false,false,false,marking,passing
+Darius Băncilă,MF,R,25,ROU,4,false,false,false,tackling,heading
+Andrei Cubleșan,MF,R,25,ROU,8,false,false,false,playmaking,pace
+Florin Opaiț,MF,R,25,ROU,3,false,false,false,passing,finishing
+Florentin Puiu,MF,R,25,ROU,7,false,false,false,finishing,passing
+Ricardo Căldăraru,MF,R,25,ROU,5,false,false,false,tackling,marking
+Alin Nica,MF,R,25,ROU,7,false,false,false,finishing,passing
+Saim Tudor,MF,R,25,ROU,4,false,false,false,tackling,pace
+Claudiu Borțoneanu,MF,R,27,ROU,7,false,false,false,tackling,pace
+Cristian Dumitru,FW,R,25,ROU,5,true,false,false,finishing,passing
+Sabin Moldovan,FW,R,27,ROU,6,true,false,false,finishing,heading
+Valentin Robu,FW,R,25,ROU,6,false,false,false,finishing,stamina
+Luca Nagy,FW,R,25,ROU,5,false,false,false,heading,pace
+Tudor Zoicaș,FW,R,25,ROU,4,false,false,false,finishing,heading

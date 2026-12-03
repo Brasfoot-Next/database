@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Lewis Budinauckas,GK,R,24,SCO,9,true,false,false,positioning,reflexes
+Liam McFarlane,GK,R,22,SCO,4,false,false,false,positioning,rushing-out
+Cammy Logan,CB,R,24,SCO,3,true,false,false,tackling,stamina
+Lee Ashcroft,CB,R,33,SCO,7,true,false,false,tackling,stamina
+Ethan Ingram,CB,R,23,ENG,8,false,false,false,tackling,marking
+Cale Loughrey,CB,R,25,CAN,5,false,false,false,tackling,heading
+Dan O'Reilly,FB,L,31,IRL,5,true,false,false,marking,finishing
+Patrick Reading,FB,R,27,SCO,8,true,false,false,marking,finishing
+Ben McPherson,FB,R,25,SCO,5,false,false,false,marking,pace
+Jamie Low,FB,R,25,SCO,4,false,false,false,tackling,stamina
+Ben Dempsey,MF,R,27,ENG,8,true,false,false,finishing,playmaking
+Seb Drozd,MF,R,23,ENG,3,true,false,false,passing,finishing
+Oisin Smyth,MF,R,26,NIR,8,true,false,false,playmaking,passing
+Gary Mackay-Steven,MF,R,36,SCO,6,true,false,false,tackling,finishing
+Robbie Crawford,MF,R,32,SCO,3,false,false,false,passing,pace
+Aidan Fitzpatrick,MF,R,25,SCO,4,false,false,false,playmaking,passing
+Ben Stanway,MF,R,22,SCO,5,false,false,false,tackling,heading
+Steven Docherty,MF,R,25,SCO,4,false,false,false,marking,stamina
+Josh Miller,MF,R,25,SCO,4,false,false,false,playmaking,passing
+Ts'oanelo Lets'osa,MF,R,22,SCO,6,false,false,false,playmaking,passing
+Alex Samuel,FW,R,31,WAL,4,true,false,false,dribbling,finishing
+Euan Henderson,FW,R,26,SCO,4,true,false,false,dribbling,passing
+Tony Watt,FW,R,33,SCO,7,false,false,false,pace,dribbling

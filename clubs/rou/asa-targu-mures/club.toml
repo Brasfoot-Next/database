@@ -1,0 +1,13 @@
+name = "ASA Târgu Mureș"
+country = "ROU"
+level = 6
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Trans-Sil"
+capacity = 8200
+
+[coach]
+name = "Eusebiu Tudor"
+country = "ROU"

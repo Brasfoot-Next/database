@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Rafael Flores,GK,R,25,POR,7,true,false,false,penalty-saving,reflexes
+Diogo Fernandes,GK,R,21,POR,5,false,false,false,positioning,rushing-out
+Didi,GK,R,25,POR,5,false,false,false,positioning,penalty-saving
+Gonçalo Cunha,CB,R,25,POR,9,true,false,false,tackling,stamina
+Feliciano,CB,R,25,GNB,8,true,false,false,tackling,marking
+João Filipe,CB,R,25,POR,4,false,false,false,tackling,pace
+João Ricardo,CB,R,25,POR,6,false,false,false,tackling,stamina
+Alemão,CB,R,34,BRA,6,false,false,false,tackling,marking
+Rodrigo Beirão,FB,L,25,POR,4,true,false,false,tackling,finishing
+Lawrence Adeniyi,FB,R,25,POR,5,true,false,false,tackling,heading
+Diogo Costa,FB,R,25,POR,5,false,false,false,marking,pace
+Ian Custódio,FB,R,23,BRA,9,false,false,false,tackling,marking
+Rodrigo Guedes,MF,R,25,POR,4,true,false,false,passing,finishing
+Tokinho Dória,MF,R,25,BRA,7,true,false,false,tackling,finishing
+Rodrigo Carvalho,MF,R,25,POR,6,true,false,false,playmaking,passing
+Rúben Silva,MF,R,25,POR,7,true,false,false,dribbling,passing
+Faissal Zangré,MF,R,25,BFA,7,false,false,false,playmaking,pace
+Simão Silva,MF,R,25,POR,4,false,false,false,tackling,pace
+Nito Gomes,MF,R,24,GNB,6,false,false,false,marking,pace
+Rúben Alves,MF,R,31,POR,9,false,false,false,tackling,finishing
+Leandro Ferreira,FW,R,25,POR,4,true,false,false,finishing,heading
+Cardoso,FW,R,25,POR,7,true,false,false,dribbling,finishing
+Melvin Costa,FW,R,25,POR,5,false,false,false,dribbling,passing
+Arome Idache,FW,R,25,POR,7,false,false,false,finishing,heading
+Luís Machado,FW,R,34,POR,8,false,false,false,finishing,heading
+Kenneth Ikugar,FW,R,26,POR,9,false,false,false,dribbling,finishing
+Rúdi Almeida,FW,R,21,POR,3,false,false,false,finishing,heading

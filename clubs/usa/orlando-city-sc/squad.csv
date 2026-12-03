@@ -1,12 +1,12 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Javier Otero,GK,R,24,VEN,5,true,false,false,penalty-saving,reflexes
-Tristan Himes,GK,R,25,USA,7,false,false,false,penalty-saving,reflexes
+Tristan Himes,GK,R,26,USA,7,false,false,false,penalty-saving,reflexes
 Maxime Crepeau,GK,R,32,CAN,7,false,false,false,reflexes,penalty-saving
 Robin Jansson,CB,L,35,SWE,6,true,false,false,tackling,heading
 Zakaria Taifi,CB,R,21,USA,5,false,false,false,dribbling,passing
-Nolan Miller,CB,R,25,USA,4,true,false,false,tackling,marking
-Clovis Archange,CB,R,25,CAN,7,false,false,false,heading,stamina
-Bernardo Rhein,CB,R,25,BRA,7,false,false,false,tackling,marking
+Nolan Miller,CB,R,26,USA,4,true,false,false,tackling,marking
+Clovis Archange,CB,R,26,CAN,7,false,false,false,heading,stamina
+Bernardo Rhein,CB,R,26,BRA,7,false,false,false,tackling,marking
 Iago Teodoro,CB,R,21,BRA,7,false,false,false,heading,stamina
 David Brekalo,FB,L,28,SVN,4,true,false,false,stamina,pace
 Vinícius Nogueira,FB,L,25,BRA,9,false,false,false,stamina,pace

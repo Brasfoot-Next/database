@@ -1,0 +1,13 @@
+name = "Jong FC Utrecht"
+country = "NED"
+level = 1
+reputation = 2
+colors = ["#ED1A2F", "#FFFFFF"]
+
+[stadium]
+name = "Sportcomplex Zoudenbalch"
+capacity = 1000
+
+[coach]
+name = "Hidde van Boven (a.i.)"
+country = "NED"

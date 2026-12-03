@@ -1,11 +1,11 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Mohamed Kadik,GK,R,25,QAT,5,false,false,false,positioning,reflexes
+Mohamed Kadik,GK,R,26,QAT,5,false,false,false,positioning,reflexes
 Mohamed Saeed Ibrahim,GK,R,28,QAT,9,false,false,false,reflexes,positioning
 Shehab Ellethy,GK,R,26,QAT,5,true,false,false,rushing-out,positioning
 Bahaa Ellethy,CB,L,27,QAT,5,false,false,false,heading,tackling
 Saleh Al-Yahri,CB,R,31,QAT,6,false,false,false,tackling,marking
-Ebrahim Abdo,CB,L,25,QAT,7,true,false,false,marking,passing
-Abdullah Al-Sulaiti,CB,R,25,QAT,5,false,false,false,tackling,stamina
+Ebrahim Abdo,CB,L,26,QAT,7,true,false,false,marking,passing
+Abdullah Al-Sulaiti,CB,R,26,QAT,5,false,false,false,tackling,stamina
 Sven van Beek,CB,L,32,NED,5,true,false,false,marking,heading
 Zvonimir Sarlija,CB,L,30,CRO,9,false,false,false,tackling,heading
 Yousef Hani Ballan,CB,R,30,QAT,9,false,false,false,finishing,heading
@@ -15,15 +15,15 @@ Khalid Muftah,FB,R,34,QAT,2,false,false,false,pace,crossing
 Mohammed Sayyar,MF,R,35,BHR,9,false,false,false,finishing,passing
 Álvaro Sanz,MF,R,25,ESP,7,true,false,false,passing,stamina
 Abdurahman Mesaad,MF,R,30,QAT,6,true,false,false,marking,pace
-Amenallah Meherzi,MF,R,22,TUN,5,false,false,false,dribbling,pace
+Amenallah Meherzi,MF,R,23,TUN,5,false,false,false,dribbling,pace
 Francesco Antonucci,MF,R,27,BEL,4,false,false,false,tackling,passing
 Jawad El Jemili,MF,L,24,ESP,7,true,false,false,tackling,passing
 Adel Al-Sulaimane,MF,R,31,QAT,4,false,false,false,finishing,playmaking
 Ali Qadry,MF,R,32,QAT,6,false,false,false,marking,pace
-Mohamed Surag,MF,R,25,QAT,5,true,false,false,dribbling,finishing
+Mohamed Surag,MF,R,26,QAT,5,true,false,false,dribbling,finishing
 Ibrahima Diallo,MF,R,27,FRA,5,false,false,false,playmaking,dribbling
-Moameen Mutasem,MF,R,25,QAT,6,false,false,false,tackling,marking
+Moameen Mutasem,MF,R,26,QAT,6,false,false,false,tackling,marking
 Abdoulaye Traoré,FW,R,23,CIV,2,true,false,false,pace,crossing
 Abdelrahman Moustafa,FW,L,29,QAT,7,true,false,false,pace,dribbling
 Lucão,FW,R,26,BRA,6,false,false,false,finishing,heading
-Mohammed Al-Raeesi,FW,R,25,QAT,6,false,false,false,finishing,passing
+Mohammed Al-Raeesi,FW,R,26,QAT,6,false,false,false,finishing,passing

@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Josue Vargas,GK,R,25,PER,6,true,false,false,positioning,rushing-out
+Máximo Rabines,GK,R,25,PER,7,false,false,false,positioning,rushing-out
+William Falcón,GK,R,25,PER,8,false,false,false,positioning,rushing-out
+Juan Quiñones,CB,R,25,PER,4,true,false,false,heading,stamina
+Fernando Da Rosa,CB,R,25,ARG,5,true,false,false,tackling,heading
+Pedro Requena,CB,R,35,PER,6,false,false,false,tackling,marking
+Joel Quispe,FB,L,25,PER,8,true,false,false,tackling,stamina
+Bryan Córdova,FB,R,25,PER,4,true,false,false,tackling,stamina
+Eduardo Caballero,FB,R,25,PER,7,false,false,false,tackling,stamina
+Jefferson Portales,FB,R,25,PER,9,false,false,false,heading,stamina
+Ángel Romero,MF,R,25,PER,4,true,false,false,playmaking,finishing
+Miguel Cornejo,MF,R,25,PER,8,true,false,false,marking,stamina
+Juan Morales,MF,R,37,PER,4,true,false,false,marking,pace
+Patricio Núñez,MF,R,25,ARG,8,true,false,false,dribbling,passing
+Valentino Sandoval,MF,R,25,PER,5,false,false,false,finishing,passing
+Diego Ulloa,MF,R,25,PER,6,false,false,false,playmaking,pace
+Danilo Carando,FW,R,38,ARG,3,true,false,false,finishing,heading
+Alejandro Ramírez,FW,R,25,PER,4,false,false,false,finishing,pace
+Alexis Rojas,FW,R,25,PER,4,false,false,false,finishing,heading
+Guillermo Grández,FW,R,25,PER,9,false,false,false,finishing,heading
+Diether Vásquez,FW,R,23,PER,8,false,false,false,finishing,pace
+Fernando Paiva,FW,R,25,PER,8,false,false,false,finishing,heading
+Stefano Olaya,FW,R,25,PER,4,false,false,false,finishing,dribbling
+Jardel Córtez,FW,R,25,ECU,4,false,false,false,pace,finishing
+Alexander Succar,FW,R,31,PER,8,false,false,false,finishing,passing

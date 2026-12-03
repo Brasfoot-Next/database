@@ -1,0 +1,13 @@
+name = "Vanspor"
+country = "TUR"
+level = 1
+reputation = 3
+colors = ["#FF0000", "#000000"]
+
+[stadium]
+name = "Van Atatürk Stadium"
+capacity = 5885
+
+[coach]
+name = "Mustafa Gürsel"
+country = "TUR"

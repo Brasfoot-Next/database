@@ -1,0 +1,13 @@
+name = "FC Stade Lausanne-Ouchy"
+country = "SUI"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Stade Olympique"
+capacity = 15850
+
+[coach]
+name = "Dalibor Stevanović"
+country = "SUI"

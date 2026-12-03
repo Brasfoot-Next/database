@@ -1,0 +1,31 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Simão Bertelli,GK,R,33,BRA,4,true,false,false,penalty-saving,reflexes
+Caio Secco,GK,R,36,BRA,4,false,false,false,positioning,rushing-out
+João Cardoso,GK,R,25,POR,6,false,false,false,rushing-out,penalty-saving
+Igor Stefanović,GK,R,39,SRB,7,false,false,false,penalty-saving,reflexes
+Fernando Fonseca,CB,R,29,POR,7,true,false,false,tackling,heading
+Lourenço,CB,R,25,POR,9,true,false,false,marking,pace
+Matheus Costa,CB,R,31,BRA,8,false,false,false,marking,pace
+Alysson,CB,R,29,BRA,4,false,false,false,tackling,finishing
+Simãozinho,CB,R,31,POR,4,false,false,false,tackling,marking
+Serif Nhaga,CB,R,21,POR,6,false,false,false,heading,stamina
+Daniel Nolasco,CB,R,25,BRA,9,false,false,false,heading,stamina
+Hugo Faria,FB,L,25,POR,6,true,false,false,tackling,stamina
+Semeu Commey,FB,R,25,GHA,8,true,false,false,heading,stamina
+Paulinho,FB,R,35,POR,9,false,false,false,tackling,stamina
+António Gonçalves,FB,R,25,POR,3,false,false,false,tackling,pace
+Amadu Baldé,MF,R,21,GNB,7,true,false,false,passing,finishing
+Miguel Sousa,MF,R,28,POR,4,true,false,false,dribbling,passing
+Rafael Barbosa,MF,R,30,POR,5,true,false,false,tackling,passing
+Arthur Baggio,MF,R,25,BRA,4,true,false,false,playmaking,passing
+Agustin De Armas,MF,R,25,ITA,8,false,false,false,tackling,passing
+Cláudio Araújo,MF,R,25,POR,9,false,false,false,marking,pace
+João Assunção,MF,R,25,POR,8,false,false,false,playmaking,dribbling
+Salvador Agra,FW,R,35,POR,5,true,false,false,finishing,pace
+José Bica,FW,R,23,POR,8,true,false,false,heading,pace
+Luccas Paraizo,FW,R,24,BRA,4,false,false,false,heading,pace
+Bryan Róchez,FW,R,31,HON,9,false,false,false,finishing,heading
+Kaique,FW,R,25,BRA,4,false,false,false,finishing,passing
+Roka,FW,R,25,POR,3,false,false,false,finishing,dribbling
+Rúben Pina,FW,R,26,CPV,8,false,false,false,finishing,heading
+Morufdeen Moshood,FW,R,25,POR,8,false,false,false,finishing,heading

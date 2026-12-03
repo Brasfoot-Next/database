@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Mike Havekotte,GK,R,31,NED,7,true,false,false,positioning,reflexes
+Devin Remie,GK,R,25,NED,3,false,false,false,positioning,penalty-saving
+Sven Jansen,GK,R,25,NED,6,false,false,false,positioning,reflexes
+Ilounga Pata,CB,R,26,SMA,9,true,false,false,tackling,stamina
+Leonel Miguel,CB,R,25,NED,4,true,false,false,tackling,marking
+Quint Jansen,CB,R,36,NED,3,false,false,false,tackling,heading
+Alvaro Henry,CB,R,21,NED,5,false,false,false,tackling,marking
+Maxim Mariani,CB,R,25,NED,5,false,false,false,tackling,finishing
+Thomas Cox,CB,R,25,NED,6,false,false,false,tackling,marking
+Jay Kuiper,FB,L,25,NED,8,true,false,false,heading,stamina
+Delano Vianello,FB,R,25,NED,8,true,false,false,tackling,finishing
+Julian Kuijpers,FB,R,25,NED,6,false,false,false,tackling,marking
+Lars Zonneveld,FB,R,25,NED,4,false,false,false,tackling,stamina
+Jafar Bynoe,MF,R,25,NED,4,true,false,false,tackling,pace
+Milo Horemans,MF,R,25,BEL,7,true,false,false,marking,stamina
+Marcelencio Esajas,MF,R,24,NED,3,true,false,false,marking,pace
+Richard van der Venne,MF,R,34,NED,7,true,false,false,passing,finishing
+Justin Mathieu,MF,R,30,NED,9,false,false,false,tackling,finishing
+Lars Mol,MF,R,22,NED,6,false,false,false,playmaking,dribbling
+Andy Visser,FW,R,22,NED,6,true,false,false,finishing,heading
+Mauresmo Hinoke,FW,R,21,IDN,4,true,false,false,finishing,stamina
+Kyanno Silva,FW,R,21,NED,4,false,false,false,finishing,passing
+Franslyn Nsingi,FW,R,25,NED,4,false,false,false,finishing,stamina
+Mert Erkan,FW,R,25,TUR,7,false,false,false,finishing,heading
+Jacey Pansa,FW,R,25,NED,7,false,false,false,finishing,heading
+Maurilio de Lannoy,FW,R,25,NED,5,false,false,false,finishing,pace
+Siriné Doucouré,FW,R,24,MLI,6,false,false,false,finishing,passing

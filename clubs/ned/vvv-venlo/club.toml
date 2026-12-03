@@ -1,0 +1,13 @@
+name = "VVV-Venlo"
+country = "NED"
+level = 1
+reputation = 2
+colors = ["#FFFF00", "#000000"]
+
+[stadium]
+name = "Covebo Stadion - De Koel"
+capacity = 8000
+
+[coach]
+name = "Marinus Dijkhuizen"
+country = "NED"

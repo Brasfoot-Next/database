@@ -2,7 +2,7 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Luis Malagón,GK,R,29,MEX,7,true,false,false,positioning,rushing-out
 Fernando Tapia,GK,R,25,MEX,7,false,false,false,positioning,rushing-out
 Rodolfo Cota,GK,L,39,MEX,9,false,false,false,reflexes,positioning
-César Lugo,GK,R,25,MEX,7,false,false,false,penalty-saving,reflexes
+César Lugo,GK,R,26,MEX,7,false,false,false,penalty-saving,reflexes
 Emilio Lara,CB,L,24,MEX,10,true,false,false,tackling,stamina
 Israel Reyes,CB,R,26,MEX,7,true,false,false,finishing,heading
 Kevin Álvarez,CB,R,27,MEX,3,false,false,false,tackling,stamina

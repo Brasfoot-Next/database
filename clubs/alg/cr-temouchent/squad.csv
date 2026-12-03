@@ -1,31 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Faris Boukerrit,GK,R,25,ALG,4,true,false,false,penalty-saving,reflexes
+Faris Boukerrit,GK,R,26,ALG,4,true,false,false,penalty-saving,reflexes
 Abdelkader Morcely,GK,R,31,ALG,3,false,false,false,rushing-out,reflexes
-Amine Saou,GK,R,25,ALG,8,false,false,false,positioning,penalty-saving
-Mohamed Ali Larbi,CB,R,32,ALG,3,true,false,false,heading,marking
-Wael Guerroudja,CB,R,25,ALG,7,true,false,false,tackling,heading
+Amine Saou,GK,R,26,ALG,8,false,false,false,positioning,penalty-saving
+Mohamed Ali Larbi,CB,R,33,ALG,3,true,false,false,heading,marking
+Wael Guerroudja,CB,R,26,ALG,7,true,false,false,tackling,heading
 Islam Chahrour,CB,R,36,ALG,7,false,false,false,passing,marking
-Safieddine Atmania,CB,R,25,ALG,5,false,false,false,tackling,heading
-Boubakar Baouche,CB,R,25,ALG,8,false,false,false,tackling,marking
-Abdelhak Belkacemi,FB,L,35,ALG,5,true,false,false,passing,crossing
-Abdellah Meddah,FB,R,25,ALG,5,false,false,false,tackling,stamina
-Hamad Boutamina,FB,R,31,ALG,10,true,false,false,pace,dribbling
-Lahcene Bouziane,FB,R,25,ALG,7,false,false,false,tackling,stamina
-Seddik Senhadji,MF,R,25,ALG,5,true,false,false,tackling,marking
-Abderrahmane Berkoun,MF,R,25,ALG,7,true,false,false,passing,pace
-Redouane Bounoua,MF,R,29,ALG,3,false,false,false,playmaking,passing
-Khathir Baaziz,MF,L,33,ALG,7,true,false,false,playmaking,finishing
-El Kacem Khodja,MF,R,23,ALG,5,false,false,false,playmaking,passing
-Mohamed Zane,MF,R,25,ALG,6,false,false,false,marking,stamina
-Sid Ahmed Aissaoui,MF,L,23,ALG,7,false,false,false,passing,finishing
-Seif Safaga,MF,L,23,EGY,6,false,false,false,playmaking,finishing
-Imed Saihi,MF,R,27,ALG,7,true,false,false,marking,passing
-Abdelkrim Hamri,MF,R,25,ALG,4,false,false,false,marking,stamina
+Safieddine Atmania,CB,R,26,ALG,5,false,false,false,tackling,heading
+Boubakar Baouche,CB,R,26,ALG,8,false,false,false,tackling,marking
+Abdelhak Belkacemi,FB,L,36,ALG,5,true,false,false,passing,crossing
+Abdellah Meddah,FB,R,26,ALG,5,false,false,false,tackling,stamina
+Hamad Boutamina,FB,R,32,ALG,10,true,false,false,pace,dribbling
+Lahcene Bouziane,FB,R,26,ALG,7,false,false,false,tackling,stamina
+Seddik Senhadji,MF,R,26,ALG,5,true,false,false,tackling,marking
+Abderrahmane Berkoun,MF,R,26,ALG,7,true,false,false,passing,pace
+Redouane Bounoua,MF,R,30,ALG,3,false,false,false,playmaking,passing
+Khathir Baaziz,MF,L,34,ALG,7,true,false,false,playmaking,finishing
+El Kacem Khodja,MF,R,24,ALG,5,false,false,false,playmaking,passing
+Mohamed Zane,MF,R,26,ALG,6,false,false,false,marking,stamina
+Sid Ahmed Aissaoui,MF,L,24,ALG,7,false,false,false,passing,finishing
+Seif Safaga,MF,L,24,EGY,6,false,false,false,playmaking,finishing
+Imed Saihi,MF,R,28,ALG,7,true,false,false,marking,passing
+Abdelkrim Hamri,MF,R,26,ALG,4,false,false,false,marking,stamina
 Billel Bensaha,FW,R,32,ALG,5,true,false,false,finishing,dribbling
 Mohamed Zaalouk,FW,R,21,EGY,6,false,false,false,finishing,heading
-Boumediene Freifer,FW,R,25,ALG,7,true,false,false,dribbling,finishing
-Mehdi Hedroug,FW,R,25,ALG,4,false,false,false,heading,pace
-Naoufel Merdja,FW,R,22,ALG,4,false,false,false,crossing,pace
-Abdelillah Barkat,FW,R,25,ALG,4,false,false,false,heading,pace
-Nazim Itim,FW,R,25,ALG,6,false,false,false,finishing,heading
-Mohamed Toumi Sief,FW,R,25,ALG,4,false,false,false,finishing,dribbling
+Boumediene Freifer,FW,R,26,ALG,7,true,false,false,dribbling,finishing
+Mehdi Hedroug,FW,R,26,ALG,4,false,false,false,heading,pace
+Naoufel Merdja,FW,R,23,ALG,4,false,false,false,crossing,pace
+Abdelillah Barkat,FW,R,26,ALG,4,false,false,false,heading,pace
+Nazim Itim,FW,R,26,ALG,6,false,false,false,finishing,heading
+Mohamed Toumi Sief,FW,R,26,ALG,4,false,false,false,finishing,dribbling

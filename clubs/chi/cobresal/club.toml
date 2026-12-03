@@ -1,0 +1,13 @@
+name = "Cobresal"
+country = "CHI"
+level = 15
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "El Cobre"
+capacity = 11240
+
+[coach]
+name = "Gustavo Huerta"
+country = "CHI"

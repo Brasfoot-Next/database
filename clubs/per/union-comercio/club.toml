@@ -1,0 +1,13 @@
+name = "Unión Comercio"
+country = "PER"
+level = 1
+reputation = 1
+colors = ["#FF0013", "#FFFFFF"]
+
+[stadium]
+name = "Carlos Vidaurre García"
+capacity = 7000
+
+[coach]
+name = "Alejandro Russo"
+country = "PER"

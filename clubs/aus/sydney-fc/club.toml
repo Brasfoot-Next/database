@@ -5,8 +5,8 @@ reputation = 2
 colors = ["#A0A0A0", "#FFFFFF"]
 
 [stadium]
-name = "Allianz Stadium Sydney"
-capacity = 45500
+name = "Allianz Stadium"
+capacity = 42500
 
 [coach]
 name = "Patrick Kisnorbo"

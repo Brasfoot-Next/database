@@ -1,35 +1,35 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Hamza Lizoul,GK,R,25,MAR,7,true,false,false,penalty-saving,reflexes
-Mehdi Bellarabi,GK,R,25,MAR,9,false,false,false,positioning,reflexes
-Ayoub Lakred,GK,L,33,MAR,5,false,false,false,rushing-out,positioning
-Faraji Karmoune,CB,R,25,MAR,6,true,false,false,tackling,stamina
-Yassine Amhih,CB,R,25,MAR,5,false,false,false,tackling,pace
+Hamza Lizoul,GK,R,26,MAR,7,true,false,false,penalty-saving,reflexes
+Mehdi Bellarabi,GK,R,26,MAR,9,false,false,false,positioning,reflexes
+Ayoub Lakred,GK,L,34,MAR,5,false,false,false,rushing-out,positioning
+Faraji Karmoune,CB,R,26,MAR,6,true,false,false,tackling,stamina
+Yassine Amhih,CB,R,26,MAR,5,false,false,false,tackling,pace
 Amine Farhane,CB,R,28,MAR,7,true,false,false,tackling,heading
-Anas El Makkaoui,CB,R,23,MAR,3,false,false,false,stamina,tackling
-Abdeslam Achhab,CB,R,25,MAR,5,false,false,false,heading,stamina
-Hamza Challali,CB,R,25,MAR,5,false,false,false,tackling,stamina
-Walid El Hani,CB,R,25,MAR,6,false,false,false,tackling,pace
-Chamboco,CB,R,25,MOZ,8,false,false,false,tackling,heading
-Abderrahman Arkid,CB,R,25,MAR,5,false,false,false,tackling,pace
-Achraf Zine,CB,R,25,MAR,7,false,false,false,heading,stamina
-Oussama Raoui,FB,L,25,MAR,6,true,false,false,tackling,pace
-Mustapha El Meskini,FB,R,25,MAR,8,false,false,false,tackling,heading
-Hamza Bouhaddi,FB,R,25,MAR,4,false,false,false,tackling,pace
-Oussama Soukhane,FB,R,29,MAR,4,true,false,false,tackling,pace
-Amine El Msane,MF,R,33,MAR,7,true,false,false,tackling,marking
+Anas El Makkaoui,CB,R,24,MAR,3,false,false,false,stamina,tackling
+Abdeslam Achhab,CB,R,26,MAR,5,false,false,false,heading,stamina
+Hamza Challali,CB,R,26,MAR,5,false,false,false,tackling,stamina
+Walid El Hani,CB,R,26,MAR,6,false,false,false,tackling,pace
+Chamboco,CB,R,26,MOZ,8,false,false,false,tackling,heading
+Abderrahman Arkid,CB,R,26,MAR,5,false,false,false,tackling,pace
+Achraf Zine,CB,R,26,MAR,7,false,false,false,heading,stamina
+Oussama Raoui,FB,L,26,MAR,6,true,false,false,tackling,pace
+Mustapha El Meskini,FB,R,26,MAR,8,false,false,false,tackling,heading
+Hamza Bouhaddi,FB,R,26,MAR,4,false,false,false,tackling,pace
+Oussama Soukhane,FB,R,30,MAR,4,true,false,false,tackling,pace
+Amine El Msane,MF,R,34,MAR,7,true,false,false,tackling,marking
 Anas Serrhat,MF,R,30,MAR,6,true,false,false,pace,dribbling
-Issam Naji,MF,R,25,MAR,7,false,false,false,finishing,playmaking
-Abdessamad Mahir,MF,R,31,MAR,5,true,false,false,passing,finishing
+Issam Naji,MF,R,26,MAR,7,false,false,false,finishing,playmaking
+Abdessamad Mahir,MF,R,32,MAR,5,true,false,false,passing,finishing
 Hilal Ferdaoussi,MF,R,27,MAR,8,false,false,false,tackling,marking
-Amine Souane,MF,R,26,MAR,7,true,false,false,dribbling,pace
+Amine Souane,MF,R,27,MAR,7,true,false,false,dribbling,pace
 Ismail Moutaraji,MF,R,26,MAR,10,false,false,false,tackling,marking
-Hamza Moujahid,MF,L,33,MAR,6,false,false,false,dribbling,passing
-Soufiane Tazi,MF,R,24,MAR,6,false,false,false,finishing,passing
-Chouaib Faidi,FW,R,28,MAR,5,true,false,false,dribbling,pace
+Hamza Moujahid,MF,L,34,MAR,6,false,false,false,dribbling,passing
+Soufiane Tazi,MF,R,25,MAR,6,false,false,false,finishing,passing
+Chouaib Faidi,FW,R,29,MAR,5,true,false,false,dribbling,pace
 Montasser Lahtimi,FW,R,25,MAR,9,true,false,false,pace,finishing
-Mohamed Bakhkhach,FW,L,26,MAR,4,false,false,false,crossing,pace
+Mohamed Bakhkhach,FW,L,27,MAR,4,false,false,false,crossing,pace
 Anderson Cruz,FW,L,30,ANG,8,false,false,false,finishing,pace
-Mohamed Farhane,FW,R,25,MAR,4,false,false,false,dribbling,passing
-Yassine Belghroudi,FW,R,25,MAR,6,false,false,false,heading,pace
-Déo Bassinga,FW,R,22,CGO,7,false,false,false,pace,dribbling
-Moctar Diallo,FW,R,23,SEN,6,false,false,false,finishing,pace
+Mohamed Farhane,FW,R,26,MAR,4,false,false,false,dribbling,passing
+Yassine Belghroudi,FW,R,26,MAR,6,false,false,false,heading,pace
+Déo Bassinga,FW,R,23,CGO,7,false,false,false,pace,dribbling
+Moctar Diallo,FW,R,24,SEN,6,false,false,false,finishing,pace

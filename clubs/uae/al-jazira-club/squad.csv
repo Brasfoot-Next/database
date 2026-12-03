@@ -1,8 +1,8 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Ersin Destanoğlu,GK,R,25,TUR,6,true,false,false,positioning,rushing-out
-Abdulla Al-Hammadi,GK,R,26,UAE,5,false,false,false,reflexes,rushing-out
+Abdulla Al-Hammadi,GK,R,27,UAE,5,false,false,false,reflexes,rushing-out
 Ali Khasif,GK,R,39,UAE,5,false,false,false,penalty-saving,reflexes
-Hussain Abdulla,GK,R,25,UAE,8,false,false,false,positioning,penalty-saving
+Hussain Abdulla,GK,R,26,UAE,8,false,false,false,positioning,penalty-saving
 Willyan Rocha,CB,R,31,BRA,6,true,false,false,heading,stamina
 Khalifa Al-Hammadi,CB,L,28,UAE,5,true,false,false,stamina,heading
 Mohammed Al-Attas,CB,R,29,UAE,7,false,false,false,tackling,heading
@@ -19,17 +19,17 @@ Nikola Vukic,MF,R,22,SRB,7,true,false,false,passing,tackling
 Kristjan Asllani,MF,R,24,ALB,7,false,false,false,passing,playmaking
 Jay-Dee Geusens,MF,R,24,BEL,4,true,false,false,pace,dribbling
 Anthony Dennis,MF,L,22,NGA,6,false,false,false,stamina,pace
-Koffi Koblan,MF,L,24,CIV,6,false,false,false,finishing,pace
-Momodou Jatta,MF,R,22,GAM,6,false,false,false,passing,tackling
+Koffi Koblan,MF,L,25,CIV,6,false,false,false,finishing,pace
+Momodou Jatta,MF,R,23,GAM,6,false,false,false,passing,tackling
 Salih Malkocoglu,MF,R,21,TUR,7,false,false,false,dribbling,pace
 Felício Milson,MF,R,27,ANG,4,false,false,false,marking,stamina
-Elias Sagna,MF,R,25,FRA,4,false,false,false,tackling,heading
+Elias Sagna,MF,R,26,FRA,4,false,false,false,tackling,heading
 Malcom,FW,R,29,BRA,4,true,false,false,finishing,heading
 Juan Cruz de los Santos,FW,R,23,URU,4,true,false,false,finishing,pace
-Appolinaire Bougma,FW,R,25,BFA,6,false,false,false,dribbling,passing
-Mamadou N'Diaye,FW,R,25,SEN,6,false,false,false,finishing,heading
+Appolinaire Bougma,FW,R,26,BFA,6,false,false,false,dribbling,passing
+Mamadou N'Diaye,FW,R,26,SEN,6,false,false,false,finishing,heading
 Bruno,FW,R,25,UAE,6,false,false,false,pace,crossing
-Ali Al-Memari,FW,R,23,UAE,7,false,false,false,finishing,heading
-Yasser Zahli,FW,R,24,MAR,10,false,false,false,crossing,pace
+Ali Al-Memari,FW,R,24,UAE,7,false,false,false,finishing,heading
+Yasser Zahli,FW,R,25,MAR,10,false,false,false,crossing,pace
 Talisca,FW,R,32,BRA,4,false,false,false,heading,pace
 Vinicius Mello,FW,L,24,BRA,5,false,false,false,pace,dribbling

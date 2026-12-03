@@ -1,6 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Zsombor Deáky,GK,R,24,ROU,8,false,false,false,positioning,rushing-out
-Mark Karacsony,GK,L,24,ROU,10,false,false,false,reflexes,positioning
+Zsombor Deáky,GK,R,25,ROU,8,false,false,false,positioning,rushing-out
+Mark Karacsony,GK,L,25,ROU,10,false,false,false,reflexes,positioning
 Eduard Pap,GK,R,32,ROU,6,true,false,false,penalty-saving,reflexes
 Raul Palmes,CB,R,30,ROU,5,true,false,false,stamina,pace
 Alex Szabó,CB,R,28,HUN,6,true,false,false,marking,pace
@@ -14,9 +14,9 @@ Artúr Horváth,MF,R,23,HUN,5,true,false,false,tackling,pace
 Attila Csuros,MF,R,31,ROU,7,true,false,false,passing,stamina
 Ervin Bakos,MF,R,21,ROU,6,false,false,false,pace,stamina
 Mátyás Tajti,MF,R,28,HUN,4,false,false,false,playmaking,finishing
-Victor Oniga,MF,R,24,ROU,8,false,false,false,dribbling,passing
+Victor Oniga,MF,R,25,ROU,8,false,false,false,dribbling,passing
 Lima,MF,R,21,BRA,3,false,false,false,playmaking,passing
-Apor Máthé,MF,R,24,ROU,5,false,false,false,tackling,pace
+Apor Máthé,MF,R,25,ROU,5,false,false,false,tackling,pace
 Zsolt Magyar,MF,R,25,HUN,4,false,false,false,dribbling,passing
 Botond Szondi,MF,R,24,ROU,7,false,false,false,tackling,pace
 Darius Bota,MF,R,17,ROU,8,false,false,false,playmaking,dribbling

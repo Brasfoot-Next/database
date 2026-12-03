@@ -1,0 +1,13 @@
+name = "Inverness Caledonian Thistle"
+country = "SCO"
+level = 1
+reputation = 2
+colors = ["#0044FF", "#FFFFFF"]
+
+[stadium]
+name = "Caledonian Stadium"
+capacity = 10000
+
+[coach]
+name = "Scott Kellacher"
+country = "SCO"

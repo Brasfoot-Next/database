@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Nora Fernandes,GK,R,28,IND,6,true,false,false,rushing-out,penalty-saving
+Tajamul Islam,GK,R,25,IND,5,false,false,false,positioning,reflexes
+Vishal Yadav,GK,R,33,IND,4,false,false,false,positioning,rushing-out
+Mohammed Kaif,CB,R,25,IND,6,true,false,false,tackling,stamina
+Lamgoulen Hangshing,CB,R,29,IND,3,true,false,false,tackling,marking
+Clarence Fernandes,CB,R,25,IND,6,false,false,false,tackling,heading
+Yanglem Sanatomba Singh,CB,R,25,IND,4,false,false,false,tackling,pace
+Duván Viáfara,FB,L,25,COL,7,true,false,false,tackling,pace
+Ashutosh Mehta,FB,R,35,IND,7,true,false,false,crossing,passing
+Manoj Mohammed,FB,R,27,IND,7,false,false,false,heading,stamina
+Akshat Mehra,FB,R,25,IND,9,false,false,false,tackling,marking
+Lalrinliana Hnamte,MF,R,23,IND,7,true,false,false,marking,pace
+David Richard Ndayishimiye,MF,R,25,BDI,5,true,false,false,marking,stamina
+Juan Peña,MF,R,25,COL,4,true,false,false,tackling,marking
+Kharon Subba,MF,R,25,IND,7,true,false,false,tackling,passing
+Mohammed Azhar,MF,R,23,IND,8,false,false,false,marking,stamina
+Thokchom Diamond Singh,MF,R,25,IND,7,false,false,false,playmaking,pace
+Rodriguinho,FW,R,25,BRA,3,true,false,false,dribbling,finishing
+Alan Saji,FW,R,25,IND,7,true,false,false,finishing,dribbling
+Joseph Sunny,FW,R,23,IND,4,false,false,false,pace,dribbling
+Augustine Lalrochana,FW,R,22,IND,5,false,false,false,finishing,pace
+Mohammed Aimen,FW,R,23,IND,9,false,false,false,pace,dribbling
+Sourav K,FW,R,25,IND,4,false,false,false,pace,dribbling
+KS Shikhar,FW,R,25,IND,6,false,false,false,finishing,pace
+Carlos Fortes,FW,R,32,CPV,3,false,false,false,finishing,heading

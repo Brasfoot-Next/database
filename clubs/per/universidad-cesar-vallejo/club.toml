@@ -1,0 +1,13 @@
+name = "Universidad César Vallejo"
+country = "PER"
+level = 1
+reputation = 1
+colors = ["#FF4D00", "#FFFFFF"]
+
+[stadium]
+name = "César Acuña Peralta"
+capacity = 2000
+
+[coach]
+name = "Pablo Bengoechea"
+country = "PER"

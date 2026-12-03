@@ -1,0 +1,13 @@
+name = "Atlas"
+country = "MEX"
+level = 2
+reputation = 2
+colors = ["#D4AF37", "#000000"]
+
+[stadium]
+name = "Jalisco"
+capacity = 55020
+
+[coach]
+name = "Hernán Crespo"
+country = "ARG"

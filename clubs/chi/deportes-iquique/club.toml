@@ -1,0 +1,13 @@
+name = "Deportes Iquique"
+country = "CHI"
+level = 1
+reputation = 2
+colors = ["#5EDBFF", "#FFFFFF"]
+
+[stadium]
+name = "Tierra de Campeones"
+capacity = 14430
+
+[coach]
+name = "Rodrigo Guerrero"
+country = "CHI"

@@ -1,0 +1,13 @@
+name = "Tlaxcala FC"
+country = "MEX"
+level = 1
+reputation = 1
+colors = ["#FF0000", "#000000"]
+
+[stadium]
+name = "Tlahuicole"
+capacity = 11135
+
+[coach]
+name = "Arturo Ortega"
+country = "MEX"

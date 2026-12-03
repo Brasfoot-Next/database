@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Lara Sharma,GK,R,27,IND,7,true,false,false,reflexes,positioning
-Lionel Rymmei,GK,R,25,IND,7,false,false,false,positioning,reflexes
-Bob Jackson Raj,GK,R,25,IND,4,false,false,false,reflexes,positioning
+Lionel Rymmei,GK,R,26,IND,7,false,false,false,positioning,reflexes
+Bob Jackson Raj,GK,R,26,IND,4,false,false,false,reflexes,positioning
 Sandesh Jhingan,CB,R,33,IND,6,true,false,false,stamina,tackling
 Álex Zalaya,CB,R,28,ESP,3,false,false,false,tackling,stamina
 Jerry Lalrinzuala,CB,R,28,IND,4,false,false,false,tackling,pace
 Nim Dorjee Tamang,CB,R,31,IND,7,true,false,false,stamina,tackling
-Ronney Willson Kharbudon,CB,R,25,IND,7,false,false,false,tackling,marking
-Sitroy Carvalho,CB,R,25,IND,5,false,false,false,tackling,marking
-Akash Singh Konsam,CB,R,25,IND,5,false,false,false,tackling,stamina
+Ronney Willson Kharbudon,CB,R,26,IND,7,false,false,false,tackling,marking
+Sitroy Carvalho,CB,R,26,IND,5,false,false,false,tackling,marking
+Akash Singh Konsam,CB,R,26,IND,5,false,false,false,tackling,stamina
 Aakash Sangwan,FB,L,31,IND,3,true,false,false,marking,stamina
 Udanta Singh,FB,R,30,IND,6,true,false,false,pace,stamina
-Saveme Tariang,FB,R,25,IND,7,false,false,false,marking,pace
-Rudra Ved Moola,FB,R,25,IND,8,false,false,false,tackling,marking
-Alex Vallejo,MF,R,25,ESP,4,true,false,false,marking,passing
+Saveme Tariang,FB,R,26,IND,7,false,false,false,marking,pace
+Rudra Ved Moola,FB,R,26,IND,8,false,false,false,tackling,marking
+Alex Vallejo,MF,R,26,ESP,4,true,false,false,marking,passing
 Tomba Singh Haobam,MF,R,23,IND,9,true,false,false,dribbling,passing
-Prachit Gaonkar,MF,R,22,IND,5,true,false,false,pace,passing
+Prachit Gaonkar,MF,R,23,IND,5,true,false,false,pace,passing
 Harsh Patre,MF,R,23,IND,5,true,false,false,stamina,tackling
 Franchu,MF,R,28,ARG,4,false,false,false,marking,stamina
 Vellington Fernandes,MF,R,23,IND,6,false,false,false,finishing,passing
-Malsawmtluanga Lalsangliana,MF,R,25,IND,4,false,false,false,tackling,pace
+Malsawmtluanga Lalsangliana,MF,R,26,IND,4,false,false,false,tackling,pace
 Chiki,FW,R,30,ESP,4,true,false,false,pace,dribbling
 Isak Vanlalruatfela,FW,L,25,IND,4,false,false,false,pace,passing
 Ishan Pandita,FW,R,28,IND,8,false,false,false,finishing,heading
 Muhammed Nemil,FW,R,24,IND,5,true,false,false,pace,stamina
-KC Malsawmsanga,FW,R,25,IND,8,false,false,false,finishing,passing
+KC Malsawmsanga,FW,R,26,IND,8,false,false,false,finishing,passing
 Jorge Ortiz,FW,R,34,ESP,4,false,false,false,pace,stamina

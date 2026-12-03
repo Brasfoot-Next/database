@@ -1,0 +1,23 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Josh Rae,GK,R,26,SCO,8,true,false,false,positioning,penalty-saving
+Luke Armstrong,GK,R,25,WAL,9,false,false,false,reflexes,positioning
+Jai Rowe,CB,R,25,ENG,7,true,false,false,tackling,stamina
+Zak Delaney,CB,R,24,IRL,6,true,false,false,tackling,marking
+Paul Hanlon,CB,R,36,SCO,4,false,false,false,tackling,marking
+Callum Fordyce,FB,L,34,SCO,4,true,false,false,tackling,marking
+Jack Baird,FB,R,30,SCO,9,true,false,false,tackling,marking
+Lewis Stevenson,FB,R,38,SCO,6,false,false,false,crossing,marking
+Ross Millen,FB,R,32,SCO,4,false,false,false,marking,pace
+Arron Lyall,MF,R,23,SCO,3,true,false,false,dribbling,passing
+Kyle Turner,MF,R,29,SCO,6,true,false,false,dribbling,passing
+Calum Adamson,MF,R,25,SCO,5,true,false,false,tackling,heading
+Scott Brown,MF,R,32,SCO,4,true,false,false,playmaking,passing
+Charlie Telfer,MF,R,31,SCO,5,false,false,false,passing,pace
+Dylan Easton,MF,R,32,SCO,9,false,false,false,finishing,playmaking
+Kai Montagu,MF,R,25,SCO,4,false,false,false,playmaking,finishing
+George Oakley,FW,R,31,ENG,4,true,false,false,finishing,passing
+Lewis Vaughan,FW,R,31,SCO,6,true,false,false,finishing,heading
+John Robertson,FW,R,25,SCO,7,false,false,false,heading,pace
+Scott Tiffoney,FW,R,28,SCO,4,false,false,false,finishing,dribbling
+Paul McMullan,FW,R,30,SCO,7,false,false,false,pace,finishing
+Anton Dowds,FW,R,30,SCO,7,false,false,false,finishing,dribbling

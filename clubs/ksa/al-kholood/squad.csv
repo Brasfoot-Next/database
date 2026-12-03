@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Hamed Al-Shanqiti,GK,R,21,KSA,7,true,false,false,rushing-out,penalty-saving
 Mohammed Mazyad,GK,R,35,KSA,5,false,false,false,penalty-saving,reflexes
-Muhannad Al Yahya,GK,R,23,KSA,5,false,false,false,reflexes,penalty-saving
+Muhannad Al Yahya,GK,R,24,KSA,5,false,false,false,reflexes,penalty-saving
 Edgaras Utkus,CB,L,26,LTU,6,true,false,false,heading,marking
-Yazan Madani,CB,R,25,KSA,6,true,false,false,tackling,marking
-Odai Abdulghani,CB,R,25,KSA,8,false,false,false,tackling,pace
-Mansour Camara,CB,R,25,GUI,6,false,false,false,marking,pace
-Abdulrahman Al Obaid,CB,R,24,KSA,9,false,false,false,pace,heading
-Sultan Al Shehri,FB,L,33,KSA,7,false,false,false,pace,stamina
+Yazan Madani,CB,R,26,KSA,6,true,false,false,tackling,marking
+Odai Abdulghani,CB,R,26,KSA,8,false,false,false,tackling,pace
+Mansour Camara,CB,R,26,GUI,6,false,false,false,marking,pace
+Abdulrahman Al Obaid,CB,R,25,KSA,9,false,false,false,pace,heading
+Sultan Al Shehri,FB,L,34,KSA,7,false,false,false,pace,stamina
 Shaquille Pinas,FB,L,28,SUR,7,true,false,false,pace,stamina
 Ramzi Solan,FB,R,28,KSA,5,true,false,false,pace,stamina
 John Buckley,MF,R,27,ENG,2,true,false,false,stamina,playmaking
 Seydouba Cisse,MF,R,25,GUI,3,true,false,false,passing,tackling
 Iker Kortajarena,MF,R,26,ESP,7,true,false,false,finishing,playmaking
-Adam Berry,MF,R,25,ENG,5,false,false,false,passing,pace
+Adam Berry,MF,R,26,ENG,5,false,false,false,passing,pace
 Yaseen Al Zubaidi,MF,L,23,KSA,6,false,false,false,pace,dribbling
 Abdulrahman Al Dawsari,MF,R,29,KSA,6,true,false,false,stamina,pace
-Samer Al-Marwani,MF,R,25,KSA,7,false,false,false,playmaking,passing
-Ibrahim Barabaa,MF,R,25,KSA,8,false,false,false,playmaking,pace
-Rakan Jamaan,MF,R,25,KSA,5,false,false,false,playmaking,pace
-Mohammed Al-Rashidi,MF,R,25,KSA,4,false,false,false,tackling,pace
-Muhammad Sawan,MF,R,25,KSA,7,false,false,false,tackling,heading
+Samer Al-Marwani,MF,R,26,KSA,7,false,false,false,playmaking,passing
+Ibrahim Barabaa,MF,R,26,KSA,8,false,false,false,playmaking,pace
+Rakan Jamaan,MF,R,26,KSA,5,false,false,false,playmaking,pace
+Mohammed Al-Rashidi,MF,R,26,KSA,4,false,false,false,tackling,pace
+Muhammad Sawan,MF,R,26,KSA,7,false,false,false,tackling,heading
 Coba da Costa,FW,L,24,ESP,6,false,false,false,pace,dribbling
 Ramiro Enrique,FW,R,25,ARG,6,true,false,false,stamina,pace
 Julien Domingues,FW,R,31,FRA,6,false,false,false,pace,finishing
-Abdullah Al Ajyan,FW,R,25,KSA,5,false,false,false,finishing,pace
+Abdullah Al Ajyan,FW,R,26,KSA,5,false,false,false,finishing,pace
 Antoin Essomba,FW,R,23,CMR,9,false,false,false,finishing,pace
-Guga,FW,R,21,BRA,7,true,false,false,pace,finishing
+Guga,FW,R,22,BRA,7,true,false,false,pace,finishing

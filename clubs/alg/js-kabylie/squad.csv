@@ -1,8 +1,8 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Alexis Guendouz,GK,R,30,ALG,8,true,false,false,positioning,reflexes
-Seif Benrabah,GK,R,25,ALG,5,false,false,false,positioning,reflexes
-Rami Bouaouiche,CB,R,25,ALG,5,true,false,false,heading,stamina
-Toufik Cherifi,CB,R,26,ALG,4,false,false,false,tackling,heading
+Seif Benrabah,GK,R,26,ALG,5,false,false,false,positioning,reflexes
+Rami Bouaouiche,CB,R,26,ALG,5,true,false,false,heading,stamina
+Toufik Cherifi,CB,R,27,ALG,4,false,false,false,tackling,heading
 Aly Abeid,CB,R,29,MTN,8,false,false,false,tackling,heading
 Mohamed Amine Madani,CB,R,33,ALG,8,false,false,false,heading,passing
 Nouh Mohamed El Abd,CB,R,26,MTN,4,false,false,false,tackling,marking
@@ -10,19 +10,19 @@ Reda Benchaa,CB,L,24,ALG,5,true,false,false,heading,stamina
 Chouaib Boulkaboul,FB,L,25,ALG,4,true,false,false,passing,crossing
 Ayoub Sadahine,FB,L,25,ALG,6,false,false,false,crossing,pace
 Mohamed Réda Hamidi,FB,R,25,ALG,2,true,false,false,crossing,pace
-Abdellah Bendouma,FB,R,26,ALG,6,false,false,false,crossing,pace
+Abdellah Bendouma,FB,R,27,ALG,6,false,false,false,crossing,pace
 Mostapha Bott,MF,R,22,ALG,5,true,false,false,playmaking,passing
 Messala Merbah,MF,R,32,ALG,5,true,false,false,tackling,passing
 Josaphat Arthur Bada,MF,R,24,CIV,9,true,false,false,marking,passing
-Badis Bouamama,MF,R,24,ALG,5,true,false,false,pace,dribbling
-Alphonce Msanga,MF,R,25,TAN,8,false,false,false,passing,finishing
+Badis Bouamama,MF,R,25,ALG,5,true,false,false,pace,dribbling
+Alphonce Msanga,MF,R,26,TAN,8,false,false,false,passing,finishing
 Youcef Izem,MF,R,19,ALG,4,false,false,false,dribbling,passing
 Samy Benchamma,MF,R,26,ALG,4,false,false,false,marking,stamina
-Mustapha Soukkou,FW,R,25,ALG,5,true,false,false,pace,dribbling
+Mustapha Soukkou,FW,R,26,ALG,5,true,false,false,pace,dribbling
 Billel Messaoudi,FW,R,29,ALG,5,true,false,false,finishing,heading
 Lahlou Akhrib,FW,R,21,ALG,2,false,false,false,pace,finishing
 Yannis Lagha,FW,R,22,ALG,8,false,false,false,pace,finishing
 Aymen Mahious,FW,R,29,ALG,6,false,false,false,finishing,pace
 Abdennour Belhocini,FW,R,30,ALG,4,false,false,false,finishing,heading
-Islam Tichtich,FW,R,25,ALG,4,false,false,false,finishing,heading
+Islam Tichtich,FW,R,26,ALG,4,false,false,false,finishing,heading
 Oualid Malki,FW,R,22,ALG,4,false,false,false,finishing,dribbling

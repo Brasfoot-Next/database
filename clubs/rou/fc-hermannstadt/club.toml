@@ -1,12 +1,12 @@
 name = "FC Hermannstadt"
 country = "ROU"
-level = 6
+level = 5
 reputation = 2
 colors = ["#000000", "#F0F0F0"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Municipal"
+capacity = 12363
 
 [coach]
 name = "Kevin Ciubotaru"

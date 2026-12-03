@@ -1,0 +1,13 @@
+name = "Atlético San Luis"
+country = "MEX"
+level = 2
+reputation = 2
+colors = ["#003366", "#2F3699"]
+
+[stadium]
+name = "Libertad Financiera"
+capacity = 27029
+
+[coach]
+name = "Diego Mejía"
+country = "MEX"

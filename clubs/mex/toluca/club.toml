@@ -1,0 +1,13 @@
+name = "Toluca"
+country = "MEX"
+level = 2
+reputation = 2
+colors = ["#F9E4A6", "#FF0000"]
+
+[stadium]
+name = "Nemesio Diez"
+capacity = 27273
+
+[coach]
+name = "Antonio Mohamed"
+country = "ARG"

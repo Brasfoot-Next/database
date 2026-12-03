@@ -1,25 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Jeff Reine Adelaide,MF,R,28,FRA,7,true,false,false,dribbling,playmaking
-Ajdin Hrustic,MF,L,30,AUS,4,true,false,false,crossing,dribbling
-Walid Ould Chikh,MF,R,26,NED,5,true,false,false,pace,dribbling
-Thomas Bruns,MF,R,34,NED,6,false,false,false,stamina,passing
-Yvandro Borges Sanches,FW,L,22,NED,5,false,false,false,pace,dribbling
-Sem Scheperman,MF,L,24,NED,6,true,false,false,stamina,passing
-Mimeirhel Benita,FB,R,22,NED,8,true,false,false,pace,dribbling
-Mario Engels,FW,L,32,GER,4,false,false,false,pace,finishing
-Djevencio Van Der Kust,FB,L,25,SUR,3,false,false,false,pace,stamina
-Mike Te Wierik,CB,R,34,NED,5,false,false,false,marking,stamina
-Bryan Limbombe,FW,R,25,BEL,6,false,false,false,stamina,dribbling
-Jannes Wieckhoff,FB,R,26,GER,7,true,false,false,pace,stamina
-Tristan Van Gilst,MF,R,23,NED,3,false,false,false,pace,dribbling
-Alec Van Hoorenbeeck,CB,L,27,BEL,5,true,false,false,pace,heading
-Luka Kulenovic,FW,R,26,BIH,5,true,false,false,heading,finishing
-Damon Mirani,CB,L,30,NED,6,false,false,false,heading,stamina
-Lorenzo Milani,FB,L,25,ITA,8,false,false,false,tackling,crossing
-Giandro Sambo,FW,L,20,CUW,5,false,false,false,dribbling,pace
-Sava Arangel Cestic,CB,R,25,SRB,6,false,false,false,tackling,heading
-Jop Tijink,CB,L,21,NED,7,false,false,false,tackling,heading
 Fabian De Keijzer,GK,R,26,NED,3,true,false,false,reflexes,penalty-saving
-Leco Zeevalkink,GK,R,20,NED,5,false,false,false,reflexes,penalty-saving
-Robin Mantel,GK,R,25,BEL,6,false,false,false,reflexes,rushing-out
 Timo Jansink,GK,R,23,NED,7,false,false,false,rushing-out,penalty-saving
+Leco Zeevalkink,GK,R,21,NED,5,false,false,false,reflexes,penalty-saving
+Mario Borac,CB,R,24,CRO,7,true,false,false,tackling,marking
+Damon Mirani,CB,L,30,NED,6,true,false,false,heading,stamina
+David Vicente,CB,R,27,ESP,8,false,false,false,tackling,pace
+Max Hauswirth,CB,R,24,GER,4,false,false,false,heading,stamina
+Mike Te Wierik,FB,L,34,NED,5,true,false,false,marking,stamina
+Mimeirhel Benita,FB,R,23,NED,8,true,false,false,pace,dribbling
+Manny Rodríguez,FB,R,28,DOM,6,false,false,false,tackling,marking
+Stijn Bultman,FB,R,21,NED,4,false,false,false,heading,stamina
+Djevencio Van Der Kust,MF,L,25,SUR,3,true,false,false,pace,stamina
+David Tomić,MF,R,28,GER,4,true,false,false,marking,passing
+Thomas Bruns,MF,R,34,NED,6,false,false,false,stamina,passing
+Jeff Reine Adelaide,MF,R,28,FRA,7,true,false,false,dribbling,playmaking
+Maurice Wrusch,MF,R,24,GER,4,false,false,false,playmaking,passing
+Tristan Van Gilst,MF,R,23,NED,3,false,false,false,pace,dribbling
+Yvandro Borges Sanches,MF,L,22,LUX,5,false,false,false,pace,dribbling
+Daniël van Kaam,MF,R,26,NED,5,false,false,false,tackling,passing
+Sem Scheperman,MF,L,24,NED,6,true,false,false,stamina,passing
+Chafik Abbas,FW,R,24,FRA,5,true,false,false,finishing,stamina
+Mario Engels,FW,L,33,GER,4,false,false,false,pace,finishing
+Vincent Poppler,FW,R,24,SWE,6,true,false,false,finishing,heading
+Tarık Hamamioğlu,FW,R,24,TUR,7,false,false,false,finishing,heading
+Jean-Paul N'Djoli,FW,R,26,FRA,4,false,false,false,finishing,pace
+Giandro Sambo,FW,L,20,CUW,5,false,false,false,dribbling,pace
+Diego van Oorschot,FW,R,21,NED,9,false,false,false,heading,pace
+Sil Blokhuis,FW,R,24,NED,5,false,false,false,finishing,heading
+Fodé Fofana,FW,R,24,NED,9,false,false,false,finishing,stamina

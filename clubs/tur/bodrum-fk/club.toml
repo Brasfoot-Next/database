@@ -1,0 +1,13 @@
+name = "Bodrum FK"
+country = "TUR"
+level = 1
+reputation = 3
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Bodrum District Stadium"
+capacity = 3925
+
+[coach]
+name = "Şinasi Konuk"
+country = "TUR"

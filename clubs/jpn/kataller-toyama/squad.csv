@@ -1,34 +1,34 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Toshiki Hirao,GK,R,24,JPN,3,false,false,false,positioning,reflexes
-Riku Terakado,GK,R,25,JPN,6,false,false,false,rushing-out,positioning
-Koh Bong-jo,GK,R,25,KOR,3,false,false,false,positioning,rushing-out
+Toshiki Hirao,GK,R,25,JPN,3,false,false,false,positioning,reflexes
+Riku Terakado,GK,R,26,JPN,6,false,false,false,rushing-out,positioning
+Koh Bong-jo,GK,R,26,KOR,3,false,false,false,positioning,rushing-out
 Gaku Harada,GK,R,28,JPN,5,true,false,false,penalty-saving,reflexes
 Junya Imase,CB,R,33,JPN,6,true,false,false,marking,heading
 Yuki Saneto,CB,R,37,JPN,7,false,false,false,tackling,heading
-Shumpei Nishiya,CB,R,25,JPN,6,false,false,false,tackling,stamina
+Shumpei Nishiya,CB,R,26,JPN,6,false,false,false,tackling,stamina
 Kang Min-woo,CB,R,20,KOR,4,false,false,false,tackling,pace
 Shosei Okamoto,CB,R,26,JPN,5,true,false,false,marking,tackling
 Yuki Kagawa,FB,L,34,JPN,5,false,false,false,tackling,pace
-Sota Fukazawa,FB,R,25,JPN,5,true,false,false,dribbling,pace
-Shunta Sera,MF,R,26,JPN,4,false,false,false,marking,passing
+Sota Fukazawa,FB,R,26,JPN,5,true,false,false,dribbling,pace
+Shunta Sera,MF,R,27,JPN,4,false,false,false,marking,passing
 Ayumu Kameda,MF,L,20,JPN,5,false,false,false,pace,crossing
 Daichi Matsuoka,MF,R,27,JPN,6,true,false,false,pace,crossing
-Shunsuke Tanimoto,MF,R,27,JPN,6,true,false,false,playmaking,finishing
-Mahiro Yunomae,MF,R,24,JPN,8,false,false,false,pace,crossing
+Shunsuke Tanimoto,MF,R,28,JPN,6,true,false,false,playmaking,finishing
+Mahiro Yunomae,MF,R,25,JPN,8,false,false,false,pace,crossing
 Jung Woo Young,MF,R,37,KOR,7,false,false,false,stamina,passing
 Nobuyuki Shiina,MF,L,35,JPN,7,false,false,false,dribbling,playmaking
-Sho Fuseya,MF,R,27,JPN,4,true,false,false,pace,crossing
-Shun Mizoguchi,MF,L,26,JPN,6,false,false,false,pace,crossing
-Yoshiki Takahashi,MF,R,27,JPN,5,true,false,false,pace,crossing
-Genta Takenaka,MF,L,25,JPN,7,false,false,false,passing,stamina
-Shunta Ikeda DSP,MF,R,25,JPN,8,false,false,false,tackling,passing
+Sho Fuseya,MF,R,28,JPN,4,true,false,false,pace,crossing
+Shun Mizoguchi,MF,L,27,JPN,6,false,false,false,pace,crossing
+Yoshiki Takahashi,MF,R,28,JPN,5,true,false,false,pace,crossing
+Genta Takenaka,MF,L,26,JPN,7,false,false,false,passing,stamina
+Shunta Ikeda DSP,MF,R,26,JPN,8,false,false,false,tackling,passing
 Keita Ueda,MF,R,24,JPN,5,false,false,false,dribbling,playmaking
-Yuto Kunitake,MF,R,22,JPN,5,false,false,false,finishing,playmaking
-Taro Kagawa DSP,MF,R,25,JPN,7,false,false,false,tackling,finishing
+Yuto Kunitake,MF,R,23,JPN,5,false,false,false,finishing,playmaking
+Taro Kagawa DSP,MF,R,26,JPN,7,false,false,false,tackling,finishing
 Tsubasa Yoshihira,FW,L,28,JPN,3,true,false,false,heading,stamina
 Riki Matsuda,FW,L,35,JPN,7,false,false,false,pace,finishing
-Kim Tae-won,FW,R,25,KOR,6,false,false,false,pace,finishing
+Kim Tae-won,FW,R,26,KOR,6,false,false,false,pace,finishing
 Keijiro Ogawa,FW,R,34,JPN,2,false,false,false,heading,stamina
 Kiyoshiro Tsuboi,FW,R,26,JPN,6,true,false,false,dribbling,pace
 Yuki Nakashima,FW,R,42,JPN,4,false,false,false,pace,finishing
-Manato Furukawa,FW,R,26,JPN,5,false,false,false,finishing,dribbling
+Manato Furukawa,FW,R,27,JPN,5,false,false,false,finishing,dribbling

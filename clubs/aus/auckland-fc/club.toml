@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Mount Smart Stadium"
-capacity = 25000
+name = "Go Media Stadium"
+capacity = 27700
 
 [coach]
 name = "Pedro Moreira"
-country = "AUS"
+country = "POR"

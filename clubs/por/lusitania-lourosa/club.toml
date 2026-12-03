@@ -1,0 +1,13 @@
+name = "Lusitânia Lourosa"
+country = "POR"
+level = 1
+reputation = 2
+colors = ["#FFDD00", "#000000"]
+
+[stadium]
+name = "Estádio do Lusitânia de Lourosa FC"
+capacity = 4900
+
+[coach]
+name = "Ricardo Silva"
+country = "POR"

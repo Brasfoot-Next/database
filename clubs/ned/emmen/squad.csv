@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Sam Karssies,GK,R,25,NED,8,true,false,false,penalty-saving,reflexes
+Dirk Baron,GK,R,25,NED,9,false,false,false,penalty-saving,reflexes
+Kevin Norder,GK,R,25,NED,5,false,false,false,reflexes,positioning
+Joshua Mukeh,CB,R,23,NED,5,true,false,false,tackling,marking
+Yanis Dede-Lhomme,CB,R,25,FRA,4,true,false,false,tackling,pace
+Christian Østergaard,CB,R,25,DEN,4,false,false,false,heading,stamina
+Bryan van Hove,FB,L,25,BEL,7,true,false,false,tackling,heading
+David Voûte,FB,R,25,NED,8,true,false,false,marking,pace
+Vincent Carus,FB,R,25,GER,7,false,false,false,tackling,heading
+Luca Everink,FB,R,25,NED,6,false,false,false,heading,stamina
+Casper Staring,MF,R,25,NED,7,true,false,false,dribbling,passing
+Torben Rhein,MF,R,23,GER,6,true,false,false,tackling,heading
+Luca Denk,MF,R,25,GER,9,true,false,false,tackling,passing
+Adam Claridge,MF,R,25,DEN,8,true,false,false,tackling,pace
+Peter Quispel,MF,R,25,NED,5,false,false,false,playmaking,pace
+Alessandro Hojabrpour,MF,R,26,CAN,4,false,false,false,finishing,playmaking
+Rodney Kongolo,MF,R,28,NED,8,false,false,false,playmaking,passing
+Sybrand Veldhuis,MF,R,25,NED,5,false,false,false,playmaking,passing
+Jack Cooper-Love,FW,R,25,SWE,5,true,false,false,pace,dribbling
+Mustafa Abdullatif,FW,R,23,SYR,3,true,false,false,dribbling,finishing
+Nelson Amadin,FW,R,26,NED,7,false,false,false,finishing,heading
+Freddy Quispel,FW,R,26,NED,8,false,false,false,finishing,heading
+Stan van Manen,FW,R,25,NED,4,false,false,false,finishing,heading
+Chiel Sunder,FW,R,25,NED,5,false,false,false,dribbling,finishing
+Michael Breij,FW,R,29,NED,5,false,false,false,finishing,dribbling
+Daan Lambers,FW,R,25,NED,5,false,false,false,finishing,stamina
+Jasper Huijzer,FW,R,25,NED,8,false,false,false,finishing,heading
+Safyan Touré,FW,R,25,FRA,7,false,false,false,finishing,heading

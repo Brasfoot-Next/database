@@ -1,0 +1,13 @@
+name = "Penafiel"
+country = "POR"
+level = 1
+reputation = 2
+colors = ["#FF0000", "#000000"]
+
+[stadium]
+name = "Estádio Municipal 25 de Abril"
+capacity = 5230
+
+[coach]
+name = "José Manuel Aira"
+country = "POR"

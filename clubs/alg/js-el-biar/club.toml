@@ -1,0 +1,13 @@
+name = "JS El Biar"
+country = "ALG"
+level = 1
+reputation = 2
+colors = ["#0A1E97", "#FFFFFF"]
+
+[stadium]
+name = "Omar Benrabah Stadium"
+capacity = 8000
+
+[coach]
+name = "Mohamed Turqui"
+country = "ALG"

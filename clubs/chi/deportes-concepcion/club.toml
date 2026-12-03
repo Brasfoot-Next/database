@@ -1,0 +1,13 @@
+name = "Deportes Concepción"
+country = "CHI"
+level = 15
+reputation = 2
+colors = ["#5C4AB0", "#FFFFFF"]
+
+[stadium]
+name = "Ester Roa Rebolledo"
+capacity = 30448
+
+[coach]
+name = "Fernando Díaz"
+country = "CHI"

@@ -1,9 +1,9 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Aranha,GK,R,24,BRA,5,false,false,false,reflexes,positioning
+Aranha,GK,R,25,BRA,5,false,false,false,reflexes,positioning
 André Ferreira,GK,R,30,POR,2,true,false,false,positioning,reflexes
-Kevyn Monteiro,CB,R,24,BRA,3,true,false,false,tackling,stamina
+Kevyn Monteiro,CB,R,25,BRA,3,true,false,false,tackling,stamina
 Maracás,CB,L,32,BRA,6,true,false,false,pace,heading
-Pedro Jesus,CB,R,24,BRA,7,false,false,false,tackling,stamina
+Pedro Jesus,CB,R,25,BRA,7,false,false,false,tackling,stamina
 Janderson,CB,R,21,BRA,5,false,false,false,marking,pace
 Gilberto Batista,CB,R,23,GNB,5,false,false,false,tackling,pace
 Leandro Santos,FB,L,21,POR,7,true,false,false,pace,stamina
@@ -19,12 +19,12 @@ Afonso Assis,MF,L,20,POR,7,false,false,false,passing,tackling
 Chipyoka Songa,MF,R,22,ZAM,6,false,false,false,marking,pace
 Jimi Gower,MF,R,22,ENG,7,false,false,false,playmaking,passing
 Michael Dacosta,MF,L,21,ESP,4,false,false,false,passing,finishing
-Guilherme Liberato,MF,R,24,BRA,9,false,false,false,tackling,passing
+Guilherme Liberato,MF,R,25,BRA,9,false,false,false,tackling,passing
 Alexandre Parsemain,FW,R,23,MTQ,5,true,false,false,finishing,stamina
 Kiko Bondoso,FW,L,31,POR,7,true,false,false,pace,dribbling
-Landerson,FW,R,20,BRA,6,false,false,false,dribbling,pace
-Tiago Andrade,FW,R,24,POR,6,false,false,false,pace,finishing
+Landerson,FW,R,21,BRA,6,false,false,false,dribbling,pace
+Tiago Andrade,FW,R,25,POR,6,false,false,false,pace,finishing
 Koby Mottoh,FW,R,19,ENG,9,false,false,false,finishing,heading
 Leonardo Vonić,FW,R,23,CRO,7,false,false,false,pace,finishing
-Afonso Vieira,FW,R,24,POR,7,false,false,false,finishing,pace
-Yan Maranhão,FW,R,24,BRA,4,false,false,false,pace,dribbling
+Afonso Vieira,FW,R,25,POR,7,false,false,false,finishing,pace
+Yan Maranhão,FW,R,25,BRA,4,false,false,false,pace,dribbling

@@ -1,0 +1,13 @@
+name = "Atlético La Paz"
+country = "MEX"
+level = 1
+reputation = 1
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Guaycura"
+capacity = 5209
+
+[coach]
+name = "Hugo Castillo"
+country = "ARG"

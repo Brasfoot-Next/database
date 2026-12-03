@@ -1,0 +1,13 @@
+name = "Rangers de Talca"
+country = "CHI"
+level = 1
+reputation = 2
+colors = ["#EE0000", "#FFFFFF"]
+
+[stadium]
+name = "Fiscal de Talca"
+capacity = 16070
+
+[coach]
+name = "Erwin Durán"
+country = "CHI"

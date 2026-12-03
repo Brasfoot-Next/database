@@ -1,35 +1,35 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Tsubasa Shibuya,GK,R,31,JPN,6,true,false,false,rushing-out,positioning
-Ko Hasegawa,GK,L,33,JPN,8,false,false,false,reflexes,rushing-out
-Taisei Kambayashi,GK,R,25,JPN,4,false,false,false,reflexes,positioning
-Ryusei Sato,GK,L,24,JPN,5,false,false,false,positioning,rushing-out
-Rikuto Sato Type 2,GK,R,25,JPN,6,false,false,false,penalty-saving,reflexes
-Dong-hee Lee,CB,R,28,KOR,4,false,false,false,tackling,stamina
+Ko Hasegawa,GK,L,34,JPN,8,false,false,false,reflexes,rushing-out
+Taisei Kambayashi,GK,R,26,JPN,4,false,false,false,reflexes,positioning
+Ryusei Sato,GK,L,25,JPN,5,false,false,false,positioning,rushing-out
+Rikuto Sato Type 2,GK,R,26,JPN,6,false,false,false,penalty-saving,reflexes
+Dong-hee Lee,CB,R,29,KOR,4,false,false,false,tackling,stamina
 Yuta Kumamoto,CB,R,31,JPN,6,false,false,false,marking,tackling
 Keisuke Nishimura,CB,R,28,JPN,6,false,false,false,heading,stamina
 Hiroya Nodake,CB,R,26,JPN,7,false,false,false,dribbling,passing
 Hayate Shirowa,CB,R,28,JPN,8,true,false,false,tackling,stamina
 Riku Morioka,CB,R,28,JPN,10,true,false,false,heading,stamina
-Kiriya Sakamoto,CB,R,25,JPN,5,false,false,false,heading,passing
-Kaito Homma Type 2,CB,R,25,JPN,8,false,false,false,heading,stamina
+Kiriya Sakamoto,CB,R,26,JPN,5,false,false,false,heading,passing
+Kaito Homma Type 2,CB,R,26,JPN,8,false,false,false,heading,stamina
 Hayate Sugii,FB,L,26,JPN,5,true,false,false,crossing,pace
 Takumi Yamada,FB,L,37,JPN,3,false,false,false,tackling,pace
 Ayumu Kawai,FB,R,27,JPN,7,true,false,false,stamina,crossing
 Ryotaro Nakamura,MF,R,29,JPN,5,true,false,false,finishing,passing
 Shoma Doi,MF,R,34,JPN,5,false,false,false,dribbling,passing
 Ryoma Kida,MF,R,29,JPN,6,true,false,false,finishing,pace
-Kaiyo Yanagimachi,MF,R,26,JPN,6,false,false,false,dribbling,playmaking
+Kaiyo Yanagimachi,MF,R,27,JPN,6,false,false,false,dribbling,playmaking
 Tsubasa Terayama,MF,R,26,JPN,6,true,false,false,passing,stamina
 Rui Yokoyama,MF,R,27,JPN,4,true,false,false,pace,crossing
 Kaina Yoshio,MF,L,28,JPN,7,false,false,false,heading,pace
-Shidou Tanaka,MF,R,25,JPN,5,false,false,false,dribbling,passing
+Shidou Tanaka,MF,R,26,JPN,5,false,false,false,dribbling,passing
 Shintaro Kokubu,MF,R,32,JPN,5,false,false,false,passing,finishing
-Keigo Enomoto,MF,L,28,JPN,5,false,false,false,pace,crossing
-Yugasubedi Takenoya,MF,R,25,JPN,6,false,false,false,playmaking,pace
-Shogo Yamamoto DSP,MF,R,25,JPN,5,false,false,false,tackling,passing
-Rennosuke Kawana,MF,L,26,JPN,1,false,false,false,pace,crossing
-Thalisson,MF,R,29,BRA,7,false,false,false,tackling,marking
+Keigo Enomoto,MF,L,29,JPN,5,false,false,false,pace,crossing
+Yugasubedi Takenoya,MF,R,26,JPN,6,false,false,false,playmaking,pace
+Shogo Yamamoto DSP,MF,R,26,JPN,5,false,false,false,tackling,passing
+Rennosuke Kawana,MF,L,27,JPN,1,false,false,false,pace,crossing
+Thalisson,MF,R,30,BRA,7,false,false,false,tackling,marking
 Junya Takahashi,FW,L,29,JPN,4,true,false,false,finishing,dribbling
 Akira Silvano Disaro,FW,R,30,JPN,5,true,false,false,crossing,pace
 Kaito Mori,FW,R,26,JPN,3,false,false,false,pace,crossing
-Shunmei Horikane,FW,R,25,JPN,7,false,false,false,finishing,stamina
+Shunmei Horikane,FW,R,26,JPN,7,false,false,false,finishing,stamina

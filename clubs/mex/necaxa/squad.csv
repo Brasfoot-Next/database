@@ -1,0 +1,17 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Agustín Oliveros,CB,R,28,URU,8,true,false,false,tackling,pace
+Alexis Peña,CB,R,30,MEX,6,true,false,false,tackling,marking
+Naves,CB,R,24,BRA,8,true,false,false,tackling,stamina
+Diego Ochoa,FB,L,21,MEX,4,true,false,false,tackling,finishing
+Mauro Zaleta,FB,R,24,MEX,7,true,false,false,tackling,heading
+Francisco Méndez,FB,R,25,MEX,9,false,false,false,marking,pace
+Raúl Martínez,FB,R,23,MEX,3,false,false,false,tackling,finishing
+Danny Leyva,MF,R,23,USA,5,true,false,false,tackling,marking
+Javier Ruiz,MF,R,22,ARG,4,true,false,false,tackling,pace
+Juan Pablo Torres,MF,R,22,COL,8,true,false,false,playmaking,passing
+Owen González,MF,R,23,MEX,6,true,false,false,passing,finishing
+Pedro Pedraza,MF,R,26,MEX,5,false,false,false,passing,pace
+Matías Espíndola,MF,R,23,ARG,7,false,false,false,playmaking,passing
+Emilio Rodríguez,MF,R,23,MEX,7,false,false,false,passing,finishing
+Julián Carranza,FW,R,26,ARG,9,true,false,false,finishing,stamina
+Juan Valencia,FW,R,22,COL,7,true,false,false,finishing,heading
