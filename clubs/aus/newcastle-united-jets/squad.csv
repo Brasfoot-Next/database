@@ -1,10 +1,1 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Alex Nassiep,GK,L,20,AUS,7,false,false,false,reflexes,rushing-out
-Max Cooper,CB,L,19,AUS,5,true,false,false,stamina,heading
-Joe Shaughnessy,CB,R,34,AUS,6,true,false,false,passing,marking
-Will Kennedy,FB,R,21,AUS,4,false,false,false,tackling,marking
-Joe Lolley,FW,L,34,ENG,6,true,false,false,finishing,stamina
-Zach Clough,FW,R,31,ENG,7,true,false,false,heading,finishing
-Patrick Wood,FW,R,23,AUS,6,false,false,false,pace,stamina
-Oli Cockle,FW,L,17,AUS,7,false,false,false,dribbling,finishing
-Oscar Gonzalez,FW,R,17,AUS,4,false,false,false,playmaking,finishing

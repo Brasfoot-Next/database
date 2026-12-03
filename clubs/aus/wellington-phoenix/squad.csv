@@ -1,23 +1,25 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Alex Rufer,MF,R,30,NZL,4,true,false,false,stamina,playmaking
-Hideki Ishige,FW,L,31,JPN,5,false,false,false,stamina,pace
-Tim Payne,FB,R,32,NZL,6,true,false,false,stamina,pace
-Kazuki Nagasawa,MF,L,34,JPN,1,true,false,false,stamina,pace
-Corban Piper,FW,R,23,NZL,5,true,false,false,stamina,pace
-Nikola Mileusnic,FW,R,33,AUS,5,false,false,false,pace,stamina
-Carlo Armiento,FW,L,27,AUS,7,false,false,false,pace,dribbling
-Fin Roa Conchie,MF,R,23,NZL,7,true,false,false,stamina,pace
-Paulo Retre,MF,R,33,AUS,5,true,false,false,stamina,passing
-Matt Sheridan,CB,L,22,NZL,1,false,false,false,pace,stamina
-Ifeanyi Eze,FW,L,27,NGA,5,true,false,false,pace,stamina
-Manjrekar James,CB,R,33,CAN,6,true,false,false,heading,stamina
-Dan Edwards,FB,L,28,NZL,7,true,false,false,stamina,pace
-Isaac Hughes,CB,R,22,NZL,1,true,false,false,stamina,pace
-Lukas Kelly Heald,FW,L,21,NZL,5,false,false,false,stamina,pace
-Nathan Walker,FW,R,20,NZL,6,false,false,false,pace,dribbling
-Xuan Loke,FB,L,21,NZL,7,false,false,false,pace,stamina
-Luke Supyk,FW,R,20,NZL,2,false,false,false,pace,stamina
-Gabriel Sloane Rodrigues,FW,L,19,NZL,5,false,false,false,pace,dribbling
-Jayden Smith,CB,R,19,NZL,8,false,false,false,stamina,pace
-Joshua Oluwayemi,GK,R,25,NGA,4,true,false,false,reflexes,positioning
+Henry Gray,GK,R,21,NZL,4,true,false,false,positioning,reflexes
 Alby Kelly Heald,GK,R,21,NZL,5,false,false,false,penalty-saving,rushing-out
+Eamonn McCarron,GK,R,19,NZL,8,false,false,false,positioning,reflexes
+Walter Scott,CB,L,27,AUS,9,true,false,false,stamina,pace
+Isaac Hughes,CB,R,22,NZL,1,true,false,false,stamina,pace
+Lukas Kelly Heald,CB,L,21,NZL,5,false,false,false,stamina,pace
+Matthew Sheridan,CB,R,22,NZL,8,false,false,false,tackling,finishing
+Bill Tuiloma,CB,R,31,NZL,7,false,false,false,tackling,stamina
+James Mcgarry,FB,L,28,NZL,6,true,false,false,stamina,pace
+Xuan Loke,FB,L,21,NZL,7,false,false,false,pace,stamina
+Dylan Gardiner,FB,R,24,NZL,6,true,false,false,tackling,pace
+Jayden Smith,FB,R,19,NZL,8,false,false,false,stamina,pace
+Fin Roa Conchie,MF,R,23,NZL,7,true,false,false,stamina,pace
+Bryce Duke,MF,R,25,USA,5,true,false,false,passing,dribbling
+Max Anderson,MF,R,25,SCO,5,false,false,false,dribbling,passing
+Alex Rufer,MF,R,30,NZL,4,true,false,false,stamina,playmaking
+Kazuki Nagasawa,MF,L,35,JPN,1,true,false,false,stamina,pace
+Ben Trenberth,MF,R,24,NZL,4,false,false,false,playmaking,dribbling
+Luke Mitchell,MF,R,24,NZL,3,false,false,false,dribbling,passing
+Anaru Cassidy,MF,R,20,NZL,4,false,false,false,playmaking,pace
+Rafael Duran,FW,R,29,MEX,4,true,false,false,pace,finishing
+Riley Bidois,FW,R,24,NZL,7,false,false,false,pace,finishing
+Nathan Walker,FW,R,20,NZL,6,false,false,false,pace,dribbling
+Corban Piper,FW,R,24,NZL,5,true,false,false,stamina,pace

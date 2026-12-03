@@ -1,23 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Anthony Caceres,MF,R,33,AUS,5,true,false,false,stamina,playmaking
-Luke Brattan,MF,L,36,AUS,6,true,false,false,stamina,passing
-Christopher Ikonomidis,FW,R,31,AUS,8,false,false,false,pace,dribbling
+Alexander Robinson,GK,R,21,AUS,9,true,false,false,penalty-saving,reflexes
+James Hilton,GK,R,24,AUS,3,false,false,false,positioning,reflexes
+Tatsuki Nara,CB,R,33,JPN,7,false,false,false,tackling,marking
+Jonathan Aspropotamitis,CB,R,30,AUS,9,true,false,false,heading,stamina
+Harry Politidis,CB,L,24,AUS,7,true,false,false,pace,stamina
+Nathan Paull,CB,L,23,AUS,5,false,false,false,stamina,pace
 Callum Talbot,FB,L,25,AUS,4,true,false,false,stamina,pace
+Sebastian Krslović,FB,R,24,AUS,5,true,false,false,tackling,stamina
+Will McKay,FB,R,24,AUS,4,false,false,false,tackling,marking
+Harry Menham,FB,R,24,AUS,4,false,false,false,tackling,heading
+Connor Pain,MF,R,33,AUS,6,true,false,false,tackling,passing
+Oliver Randazzo,MF,L,21,AUS,6,true,false,false,pace,playmaking
+Dylan Rose,MF,R,24,AUS,9,true,false,false,finishing,playmaking
 Liam Rose,MF,R,29,AUS,5,true,false,false,stamina,pace
-Ji Dong Won,FW,R,35,KOR,6,false,false,false,heading,finishing
-Walter Scott,FW,L,26,AUS,9,false,false,false,stamina,pace
+Kosta Grozos,MF,R,26,AUS,6,false,false,false,stamina,pace
+Kai Kennedy,FW,R,24,SCO,3,true,false,false,finishing,dribbling
+Luke Vickery,FW,R,21,AUS,3,false,false,false,dribbling,finishing
+Ben Gibson,FW,R,23,AUS,7,true,false,false,pace,finishing
+Ryan Fraser,FW,L,32,SCO,5,false,false,false,finishing,pace
 Bernardo Oliveira,FW,L,22,AUS,5,false,false,false,pace,dribbling
-Š. Gržan,FB,R,32,CRO,6,true,false,false,stamina,pace
-Harrison Sawyer,FW,R,29,AUS,6,false,false,false,stamina,pace
-Kristian Popovic,MF,R,25,AUS,6,false,false,false,pace,stamina
-Damien Da Silva,CB,R,38,FRA,7,true,false,false,heading,marking
-Harry Politidis,FW,L,24,AUS,7,true,false,false,pace,stamina
-Rafael Duran,FW,R,29,MEX,4,true,false,false,pace,finishing
-Frans Deli,MF,R,21,AUS,5,false,false,false,stamina,pace
-Oliver Randazzo,MF,L,20,AUS,6,true,false,false,pace,playmaking
-Tomislav Uskok,CB,R,35,AUS,7,true,false,false,stamina,heading
-Dean Bosnjak,FW,R,19,AUS,4,false,false,false,pace,stamina
-Joshua Damevski,CB,R,20,AUS,5,false,false,false,pace,stamina
-Matthew Jurman,CB,L,36,AUS,6,false,false,false,stamina,marking
-Filip Kurto,GK,R,35,POL,5,false,false,false,reflexes,penalty-saving
-Alex Robinson,GK,R,21,AUS,6,true,false,false,reflexes,penalty-saving
+Michael Pratezina,FW,R,24,AUS,8,false,false,false,finishing,heading
+Apostolos Stamatelopoulos,FW,R,27,AUS,6,false,false,false,dribbling,passing
+Henrique Oliveira,FW,R,24,AUS,7,false,false,false,heading,pace
+Dean Bosnjak,FW,R,20,AUS,4,false,false,false,pace,stamina
+Jing Reec,FW,L,23,AUS,6,false,false,false,pace,dribbling
+Zane Helweh,FW,R,24,AUS,4,false,false,false,pace,finishing
+Musa Touré,FW,R,24,AUS,4,false,false,false,dribbling,passing

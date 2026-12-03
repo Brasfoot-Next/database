@@ -1,22 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Marcel Tisserand,CB,R,33,COD,7,true,false,false,stamina,heading
-Rhyan Grant,CB,L,35,AUS,1,false,false,false,stamina,tackling
-Jordan Courtney Perkins,FB,L,23,AUS,5,true,false,false,pace,stamina
-Alex Grant,CB,L,32,AUS,6,false,false,false,stamina,marking
-Al Hassan Toure,FW,L,26,AUS,7,true,false,false,pace,dribbling
-Corey Hollman,MF,R,22,AUS,2,false,false,false,stamina,pace
-Joel King,FB,L,25,AUS,6,true,false,false,stamina,pace
-Alexandar Popovic,CB,R,24,AUS,7,true,false,false,stamina,pace
-Rhys Youlley,MF,R,21,AUS,2,true,false,false,dribbling,stamina
-Nickolas Alfaro,MF,R,18,AUS,5,false,false,false,pace,stamina
-Lachlan Middleton,MF,R,20,AUS,6,false,false,false,stamina,pace
-Tiago Quintal,MF,L,20,AUS,7,true,false,false,pace,stamina
-Zac De Jesus,FB,R,20,AUS,3,false,false,false,pace,stamina
-Wataru Kamijo,MF,L,20,AUS,6,true,false,false,pace,passing
-Joe Lacey,MF,R,19,AUS,7,false,false,false,pace,stamina
-Marin France,MF,R,19,AUS,5,false,false,false,stamina,dribbling
-Tyler Williams,CB,R,18,AUS,9,false,false,false,pace,stamina
-Aaron Gurd,CB,R,24,AUS,4,false,false,false,stamina,heading
-Mathias Macallister,FW,R,19,AUS,5,false,false,false,stamina,finishing
-Harrison Devenish Meares,GK,R,29,AUS,6,true,false,false,positioning,penalty-saving
 Gus Hoefsloot,GK,R,20,AUS,1,false,false,false,reflexes,penalty-saving
+Harrison Devenish Meares,GK,R,30,AUS,6,true,false,false,positioning,penalty-saving
+Alexander Zaverdinos,GK,R,24,AUS,4,false,false,false,penalty-saving,reflexes
+James Overy,CB,R,19,AUS,7,true,false,false,tackling,finishing
+Jacob Farrell,CB,R,24,AUS,7,true,false,false,tackling,heading
+Rhyan Grant,CB,L,35,AUS,1,false,false,false,stamina,tackling
+Ethan Dyer,CB,R,24,NZL,7,false,false,false,tackling,heading
+Jordan Courtney Perkins,FB,L,24,AUS,5,true,false,false,pace,stamina
+Marcel Tisserand,FB,R,33,COD,7,false,false,false,stamina,heading
+Tyler Williams,FB,R,19,AUS,9,false,false,false,pace,stamina
+Alexandar Popovic,FB,R,25,AUS,7,true,false,false,stamina,pace
+Wataru Kamijo,MF,L,21,AUS,6,true,false,false,pace,passing
+Jake Hollman,MF,R,25,AUS,9,true,false,false,tackling,passing
+Ben Garuccio,MF,R,31,AUS,4,true,false,false,marking,pace
+Nick Alfaro,MF,R,24,AUS,6,false,false,false,dribbling,passing
+Joe Lacey,MF,R,19,WAL,7,false,false,false,pace,stamina
+Marin France,MF,R,20,AUS,5,false,false,false,stamina,dribbling
+Rhys Youlley,MF,R,21,AUS,2,true,false,false,dribbling,stamina
+Akol Akon,FW,R,17,AUS,7,false,false,false,pace,dribbling
+Oriola Sunday,FW,R,23,AUS,5,false,false,false,finishing,heading
+Abel Walatee,FW,R,22,AUS,6,false,false,false,finishing,pace
+Takahiro Sekine,FW,R,31,JPN,5,false,false,false,finishing,passing
+Gabriel Popovic,FW,R,23,AUS,7,false,false,false,pace,stamina
+Zach Harrison,FW,R,24,AUS,4,false,false,false,dribbling,finishing
+Tiago Quintal,FW,L,20,AUS,7,true,false,false,pace,stamina
+Mathias Macallister,FW,R,19,AUS,5,false,false,false,stamina,finishing
+Al Hassan Toure,FW,L,26,AUS,7,true,false,false,pace,dribbling
+Víctor Campuzano,FW,R,29,ESP,4,false,false,false,dribbling,finishing

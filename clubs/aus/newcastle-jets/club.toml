@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#003070", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "McDonald Jones Stadium"
+capacity = 33000
 
 [coach]
-name = "Jordan Adams"
-country = "BRA"
+name = "Mark Milligan"
+country = "AUS"
