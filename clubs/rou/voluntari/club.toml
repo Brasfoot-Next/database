@@ -1,0 +1,13 @@
+name = "Voluntari"
+country = "ROU"
+level = 7
+reputation = 2
+colors = ["#77BBFF", "#FFFFFF"]
+
+[stadium]
+name = "Anghel Iordănescu"
+capacity = 4518
+
+[coach]
+name = "Florin Pîrvu"
+country = "ROU"

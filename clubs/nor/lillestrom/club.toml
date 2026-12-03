@@ -1,0 +1,13 @@
+name = "Lillestrøm"
+country = "NOR"
+level = 8
+reputation = 2
+colors = ["#FFFF00", "#000000"]
+
+[stadium]
+name = "Åråsen Stadion"
+capacity = 12250
+
+[coach]
+name = "Hans Erik Ødegaard"
+country = "NOR"

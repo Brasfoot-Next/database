@@ -1,0 +1,13 @@
+name = "Académico de Viseu"
+country = "POR"
+level = 12
+reputation = 3
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Estádio Municipal do Fontelo"
+capacity = 6912
+
+[coach]
+name = "Bruno Pinheiro"
+country = "POR"

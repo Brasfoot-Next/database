@@ -1,0 +1,13 @@
+name = "Sabadell"
+country = "ESP"
+level = 10
+reputation = 2
+colors = ["#0000FF", "#FFFFFF"]
+
+[stadium]
+name = "Nova Creu Alta"
+capacity = 11908
+
+[coach]
+name = "Ferran Costa"
+country = "ESP"

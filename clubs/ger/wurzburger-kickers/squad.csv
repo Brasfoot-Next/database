@@ -1,0 +1,30 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Johann Hipper,GK,R,24,GER,5,true,false,false,reflexes,positioning
+Marko Rajkovačić,GK,R,24,SUI,3,false,false,false,rushing-out,penalty-saving
+David Abrangao,CB,R,24,GER,9,true,false,false,tackling,stamina
+Nathan de Medina,CB,R,29,BEL,6,true,false,false,tackling,pace
+Leo Eberle,CB,R,24,GER,6,false,false,false,tackling,pace
+Louis Breunig,CB,R,23,GER,8,false,false,false,marking,pace
+Liam Omore,CB,R,23,BEN,5,false,false,false,tackling,heading
+Luke Hemmerich,FB,R,28,GER,7,true,false,false,crossing,marking
+Daniel Hägele,FB,R,37,GER,7,true,false,false,tackling,pace
+Ebrahim Farahnak,FB,R,24,GER,9,false,false,false,tackling,heading
+Burak Karakaya,FB,R,24,GER,4,false,false,false,tackling,pace
+Namrud Embaye,MF,R,24,ERI,7,true,false,false,tackling,finishing
+David Kinsombi,MF,R,31,GER,6,true,false,false,tackling,passing
+Eroll Zejnullahu,MF,R,32,KVX,6,true,false,false,tackling,passing
+Philipp Ochs,MF,R,29,GER,8,true,false,false,tackling,passing
+Noah Mikrut,MF,R,24,CRO,9,false,false,false,tackling,passing
+Dorian Deppner,MF,R,24,GER,8,false,false,false,tackling,finishing
+Dominik Meisel,MF,R,27,GER,9,false,false,false,tackling,heading
+Xaver Kiefersauer,MF,R,24,GER,5,false,false,false,playmaking,dribbling
+Tim Kraus,MF,R,24,GER,6,false,false,false,tackling,pace
+Batuhan Gögce,MF,R,24,GER,9,false,false,false,marking,stamina
+Ivan Franjić,MF,R,29,GER,8,false,false,false,passing,finishing
+Eliot Muteba,FW,R,23,ANG,8,true,false,false,heading,pace
+Jermain Nischalke,FW,R,23,GER,7,true,false,false,finishing,stamina
+Dion Berisha,FW,R,23,KVX,4,false,false,false,finishing,pace
+Tiago De Moura,FW,R,24,GER,4,false,false,false,dribbling,passing
+Franck Evina,FW,R,26,CMR,6,false,false,false,dribbling,finishing
+Thomas Kastanaras,FW,R,23,GER,8,false,false,false,finishing,stamina
+Tarsis Bonga,FW,R,29,GER,7,false,false,false,heading,pace

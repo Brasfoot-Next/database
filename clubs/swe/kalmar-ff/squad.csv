@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Casper Andersson,GK,R,24,SWE,6,true,false,false,penalty-saving,reflexes
+Sivert Engh Øverby,CB,R,27,NOR,8,true,false,false,marking,pace
+Jesper Löfgren,CB,R,29,SWE,6,false,false,false,tackling,finishing
+Zakarias Råvik,CB,R,24,SWE,4,false,false,false,tackling,pace
+Sodiq Lawal,CB,R,24,NGA,4,false,false,false,tackling,pace
+Alexander Almqvist,CB,R,24,SWE,8,false,false,false,tackling,heading
+Fabian Björklund,FB,R,24,SWE,7,true,false,false,tackling,pace
+Lars Sætra,FB,R,35,NOR,5,false,false,false,tackling,marking
+Aboubacar Keita,FB,R,26,GUI,5,false,false,false,tackling,finishing
+Melker Hallberg,MF,R,31,SWE,3,true,false,false,passing,pace
+Nassef Chourak,MF,R,22,NED,5,true,false,false,playmaking,passing
+Marius Söderbäck,MF,R,22,FIN,4,true,false,false,tackling,passing
+Kasper Paananen,MF,R,23,FIN,7,true,false,false,marking,stamina
+William Andersson,MF,R,24,SWE,7,false,false,false,playmaking,pace
+Carl Gustafsson,MF,R,26,SWE,8,false,false,false,tackling,passing
+Robert Gojani,MF,R,34,SWE,9,false,false,false,tackling,passing
+Wilmer Andersson,MF,R,24,SWE,5,false,false,false,finishing,playmaking
+Cevin Carlsson,MF,R,24,SWE,6,false,false,false,tackling,passing
+Awaka Djoro,MF,R,24,CIV,7,false,false,false,tackling,finishing
+Vilmer Tyrén,FW,R,21,SWE,5,true,false,false,pace,finishing
+Malcolm Stolt,FW,R,26,SWE,6,true,false,false,finishing,stamina
+Amara Camara,FW,R,24,GAM,8,false,false,false,dribbling,passing
+Elion Imeri,FW,R,24,SWE,9,false,false,false,finishing,dribbling
+Charles Sagoe Jr,FW,R,22,ENG,8,false,false,false,finishing,heading
+Noah Shamoun,FW,R,24,SYR,5,false,false,false,dribbling,finishing
+Emeka Nnamani,FW,R,25,DEN,5,false,false,false,finishing,heading

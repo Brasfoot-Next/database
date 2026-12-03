@@ -1,6 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Djordje Mihailovic,MF,R,27,USA,6,true,false,false,stamina,playmaking
-Maxime Dominguez,MF,L,30,SUI,4,false,false,false,stamina,passing
 Richie Laryea,FW,R,31,CAN,6,true,false,false,pace,stamina
 Jonathan Osorio,MF,R,34,CAN,7,true,false,false,passing,stamina
 Theo Corbeanu,FW,L,24,CAN,3,true,false,false,pace,dribbling

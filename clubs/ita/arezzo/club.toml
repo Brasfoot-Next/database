@@ -1,0 +1,13 @@
+name = "Arezzo"
+country = "ITA"
+level = 11
+reputation = 2
+colors = ["#8E3145", "#000000"]
+
+[stadium]
+name = "Stadio Città di Arezzo"
+capacity = 13128
+
+[coach]
+name = "Fabio Caserta"
+country = "ITA"

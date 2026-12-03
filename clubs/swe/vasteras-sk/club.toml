@@ -1,0 +1,13 @@
+name = "Västerås SK"
+country = "SWE"
+level = 8
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Hitachi Energy Arena"
+capacity = 8900
+
+[coach]
+name = "Alexander Rubin"
+country = "SWE"

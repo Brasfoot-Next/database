@@ -1,0 +1,13 @@
+name = "Horsens"
+country = "DEN"
+level = 9
+reputation = 2
+colors = ["#FFEF00", "#FFFFFF"]
+
+[stadium]
+name = "Hybel Arena Horsens"
+capacity = 10400
+
+[coach]
+name = "Niki Zimling"
+country = "DEN"

@@ -1,0 +1,30 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Georgios Karakasidis,GK,R,24,GRE,6,true,false,false,reflexes,positioning
+Panagiotis Tsintotas,GK,R,33,GRE,4,false,false,false,positioning,rushing-out
+Georgios Athanasiadis,GK,R,33,GRE,3,false,false,false,penalty-saving,reflexes
+Praxitelis Vouros,CB,R,31,GRE,4,true,false,false,tackling,stamina
+Vitor Meer,CB,R,22,BRA,7,true,false,false,heading,stamina
+Sofian Chakla,CB,R,33,MAR,7,false,false,false,tackling,heading
+Rob Nizet,CB,R,24,BEL,7,false,false,false,marking,pace
+Íñigo Piña,CB,R,32,ESP,7,false,false,false,tackling,marking
+Dani Muñoz,CB,R,20,ESP,7,false,false,false,tackling,pace
+Carles Soria,CB,R,30,ESP,8,false,false,false,tackling,stamina
+Nanu,FB,R,32,GNB,6,true,false,false,tackling,marking
+Rasmus Lauritsen,FB,R,30,DEN,9,true,false,false,marking,pace
+Yohan Roche,FB,R,29,BEN,4,false,false,false,marking,pace
+Georgios Giannoutsos,FB,R,28,GRE,6,false,false,false,marking,finishing
+Orestis Tsintonis,MF,R,24,GRE,4,true,false,false,finishing,playmaking
+Carlos Rodríguez,MF,R,24,ESP,5,true,false,false,tackling,pace
+Nemanja Radoja,MF,R,33,SRB,9,true,false,false,tackling,pace
+Yoel Bárcenas,MF,R,33,PAN,8,true,false,false,passing,finishing
+Xande Silva,MF,R,29,POR,6,false,false,false,tackling,heading
+Jakub Hromada,MF,R,30,SVK,4,false,false,false,playmaking,passing
+Nikos Anastasiadis,MF,R,24,GRE,3,false,false,false,tackling,marking
+Panagiotis Panagiotidis,MF,R,28,GRE,8,false,false,false,passing,finishing
+Marco Krainz,MF,R,29,AUT,7,false,false,false,marking,passing
+Vasilios Sourlis,MF,R,24,GRE,8,false,false,false,tackling,pace
+Elvir Koljić,FW,R,31,BIH,3,true,false,false,dribbling,passing
+Kristian Kushta,FW,R,29,ALB,3,true,false,false,finishing,pace
+Ivi López,FW,R,32,ESP,4,false,false,false,finishing,pace
+Pedro Marques,FW,R,28,POR,4,false,false,false,pace,dribbling
+Adam Žulevič,FW,R,19,SVK,4,false,false,false,finishing,pace

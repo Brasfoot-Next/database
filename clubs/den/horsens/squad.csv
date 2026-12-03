@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Matej Delač,GK,R,34,CRO,5,true,false,false,positioning,rushing-out
+Dennis Smarsch,GK,R,27,GER,8,false,false,false,rushing-out,penalty-saving
+Anders Hoff,GK,R,24,DEN,5,false,false,false,reflexes,positioning
+Christian Vestergaard,CB,R,25,DEN,3,true,false,false,tackling,finishing
+Andreas Bruus,CB,R,27,DEN,3,true,false,false,tackling,marking
+Ivan Miličević,CB,R,28,BIH,7,false,false,false,tackling,marking
+Valassina Diomande,CB,R,24,CIV,6,false,false,false,marking,pace
+Anestis Tricholidis,CB,R,24,GRE,6,false,false,false,tackling,finishing
+Ole Martin Kolskogen,FB,R,25,NOR,5,true,false,false,heading,stamina
+Victor Pálsson,FB,R,35,ISL,8,true,false,false,marking,pace
+Alagie Saine,FB,R,23,GAM,6,false,false,false,tackling,finishing
+Seniko Doua,FB,R,24,CIV,4,false,false,false,tackling,marking
+Jakob Bonde,MF,R,33,DEN,4,true,false,false,marking,pace
+Julius Madsen,MF,R,24,DEN,8,true,false,false,tackling,passing
+Abdul Moro,MF,R,24,GHA,8,true,false,false,tackling,finishing
+Adam Herdonsson,MF,R,22,SWE,9,true,false,false,tackling,passing
+Jimi Tauriainen,MF,R,22,FIN,5,false,false,false,playmaking,pace
+Karlo Lusavec,MF,R,23,CRO,8,false,false,false,playmaking,passing
+Frederik Brandhof,MF,R,30,DEN,5,false,false,false,finishing,passing
+Abdoulaye Gouba,MF,R,24,CIV,3,false,false,false,marking,pace
+Kelvin Ehibhatiomhan,FW,R,24,ENG,5,true,false,false,finishing,stamina
+Adrian Justinussen,FW,R,28,FRO,7,true,false,false,finishing,dribbling
+Julius Körkkö,FW,R,20,FIN,4,false,false,false,finishing,heading
+John Batigi,FW,R,24,GHA,4,false,false,false,finishing,passing
+Fallou Sene,FW,R,24,SEN,6,false,false,false,finishing,dribbling
+Yamirou Ouorou,FW,R,20,BEN,5,false,false,false,finishing,passing
+Omar Jarju,FW,R,24,GAM,8,false,false,false,finishing,heading

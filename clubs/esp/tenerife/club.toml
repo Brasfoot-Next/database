@@ -1,0 +1,13 @@
+name = "Tenerife"
+country = "ESP"
+level = 10
+reputation = 2
+colors = ["#FFFFFF", "#0000BC"]
+
+[stadium]
+name = "Estadio Heliodoro Rodríguez López"
+capacity = 22824
+
+[coach]
+name = "Álvaro Cervera"
+country = "ESP"

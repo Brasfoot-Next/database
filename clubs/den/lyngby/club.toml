@@ -1,0 +1,13 @@
+name = "Lyngby"
+country = "DEN"
+level = 9
+reputation = 2
+colors = ["#0000FF", "#FFFFFF"]
+
+[stadium]
+name = "Lyngby Stadium"
+capacity = 10100
+
+[coach]
+name = "Andreas Bjelland"
+country = "DEN"

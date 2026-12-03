@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Dani Martín,GK,R,28,ESP,9,true,false,false,positioning,reflexes
+Gabri De Vuyst,GK,R,22,ESP,7,false,false,false,positioning,rushing-out
+David Rodríguez,CB,R,26,ESP,8,true,false,false,tackling,stamina
+Roko Jureškin,CB,R,26,CRO,4,true,false,false,tackling,pace
+José León,CB,R,31,ESP,7,false,false,false,tackling,marking
+Jorge Moreno,CB,R,25,ESP,8,false,false,false,tackling,pace
+Anthony Landázuri,CB,R,29,ECU,4,false,false,false,tackling,finishing
+Gerard Valentín,FB,R,33,ESP,9,true,false,false,tackling,marking
+César Álvarez,FB,R,23,ESP,7,true,false,false,tackling,marking
+Marc Mateu,FB,R,36,ESP,8,false,false,false,tackling,pace
+Neal Viereck,FB,R,22,NED,8,false,false,false,tackling,marking
+Juanjo Sánchez,MF,R,24,ESP,5,true,false,false,marking,pace
+Martin Pečar,MF,R,24,SVN,8,true,false,false,playmaking,finishing
+Nacho Gil,MF,R,31,ESP,6,true,false,false,tackling,marking
+Fabricio,MF,R,24,BRA,4,true,false,false,passing,pace
+Jesús Álvarez,MF,R,24,ESP,5,false,false,false,playmaking,passing
+Anes Krdžalić,MF,R,22,BIH,9,false,false,false,tackling,finishing
+Dani Fernández,MF,R,18,ESP,5,false,false,false,playmaking,finishing
+Víctor Moreno,FW,R,21,ESP,5,true,false,false,heading,pace
+Noel López,FW,R,23,ESP,5,true,false,false,finishing,pace
+Christian Gomis,FW,R,26,SEN,6,false,false,false,pace,finishing
+Enric Gallego,FW,R,40,ESP,5,false,false,false,dribbling,finishing
+Grant-Leon Ranos,FW,R,23,ARM,8,false,false,false,finishing,heading
+Iván Chapela,FW,R,27,ESP,4,false,false,false,finishing,heading
+Baba Diocou,FW,R,21,ESP,6,false,false,false,finishing,heading

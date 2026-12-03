@@ -1,0 +1,13 @@
+name = "Kalmar FF"
+country = "SWE"
+level = 8
+reputation = 2
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Guldfågeln Arena"
+capacity = 12150
+
+[coach]
+name = "Toni Koskela"
+country = "FIN"

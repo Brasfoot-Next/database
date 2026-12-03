@@ -1,6 +1,6 @@
 name = "Amiens"
 country = "FRA"
-level = 10
+level = 6
 reputation = 2
 colors = ["#F0F0F0", "#707070"]
 

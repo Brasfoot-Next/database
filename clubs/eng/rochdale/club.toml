@@ -1,0 +1,13 @@
+name = "Rochdale"
+country = "ENG"
+level = 5
+reputation = 1
+colors = ["#0000FF", "#FFFFFF"]
+
+[stadium]
+name = "Spotland Stadium"
+capacity = 10249
+
+[coach]
+name = "Régis Vilar"
+country = "ENG"

@@ -1,0 +1,13 @@
+name = "Amed"
+country = "TUR"
+level = 13
+reputation = 3
+colors = ["#008000", "#FFFFFF"]
+
+[stadium]
+name = "Diyarbakır Stadium"
+capacity = 30480
+
+[coach]
+name = "Besnik Hasi"
+country = "KVX"

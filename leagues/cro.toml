@@ -3,7 +3,7 @@ country = "CRO"
 [[divisions]]
 division = 1
 name = "HNL"
-teams = 16
+teams = 10
 two_rounds = true
 round_count = 3
 groups = 0

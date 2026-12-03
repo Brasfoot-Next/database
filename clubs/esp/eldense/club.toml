@@ -1,0 +1,13 @@
+name = "Eldense"
+country = "ESP"
+level = 10
+reputation = 2
+colors = ["#173097", "#FFFFFF"]
+
+[stadium]
+name = "Estadio Pepico Amat"
+capacity = 5776
+
+[coach]
+name = "Javier Calleja"
+country = "ESP"

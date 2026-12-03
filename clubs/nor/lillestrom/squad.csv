@@ -1,0 +1,30 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Stefan Hagerup,GK,R,32,NOR,9,true,false,false,penalty-saving,reflexes
+Pontus Dahlberg,GK,R,27,SWE,8,false,false,false,penalty-saving,reflexes
+Lazar Babic,GK,R,24,NOR,8,false,false,false,positioning,reflexes
+Lars Ranger,CB,R,27,NOR,9,true,false,false,tackling,pace
+Sturla Ottesen,CB,R,25,NOR,9,true,false,false,heading,stamina
+Espen Garnås,CB,R,32,NOR,9,false,false,false,tackling,marking
+Sander Moen Foss,CB,R,28,NOR,4,false,false,false,tackling,marking
+Frederik Elkær,CB,R,25,DEN,7,false,false,false,tackling,heading
+Ruben Gabrielsen,FB,R,34,NOR,5,true,false,false,tackling,pace
+Filip Reshane,FB,R,24,NOR,8,true,false,false,tackling,finishing
+Isa Daniel Jallow,FB,R,24,NOR,6,false,false,false,tackling,pace
+Stian Kristiansen,FB,R,27,NOR,8,false,false,false,tackling,marking
+Harald Woxen,MF,R,18,NOR,7,true,false,false,passing,pace
+Linus Alperud,MF,R,21,SWE,6,true,false,false,finishing,playmaking
+Gustav Nyheim,MF,R,20,NOR,7,true,false,false,tackling,marking
+Gustav Nordh,MF,R,26,SWE,4,true,false,false,tackling,finishing
+Henrik Melland,MF,R,21,NOR,5,false,false,false,marking,pace
+Eric Kitolano,MF,R,29,NOR,5,false,false,false,finishing,passing
+Kevin Martin Krygård,MF,R,26,NOR,5,false,false,false,finishing,passing
+Filip Ottosson,MF,R,30,SWE,5,false,false,false,finishing,passing
+Daniel Bassi,MF,R,22,NOR,7,false,false,false,marking,passing
+Ylldren Ibrahimaj,MF,R,31,KVX,7,false,false,false,marking,passing
+Fredrik Gulbrandsen,FW,R,34,NOR,5,true,false,false,finishing,heading
+Thomas Lehne Olsen,FW,R,35,NOR,3,true,false,false,finishing,dribbling
+Camil Jebara,FW,R,23,SWE,3,false,false,false,finishing,dribbling
+Felix Vá,FW,R,28,ANG,5,false,false,false,finishing,dribbling
+Seun Akanji,FW,R,24,NGA,7,false,false,false,heading,pace
+Yaw Paintsil,FW,R,27,NOR,4,false,false,false,finishing,heading
+Ivar Winje,FW,R,24,NOR,8,false,false,false,pace,dribbling

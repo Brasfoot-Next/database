@@ -1,0 +1,13 @@
+name = "Śląsk Wrocław"
+country = "POL"
+level = 10
+reputation = 2
+colors = ["#005000", "#FFFFFF"]
+
+[stadium]
+name = "Tarczyński Arena Wrocław"
+capacity = 42771
+
+[coach]
+name = "Toni Golem"
+country = "CRO"

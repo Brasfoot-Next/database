@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Noah Oberbeck,GK,R,24,GER,7,true,false,false,penalty-saving,reflexes
+Timo Schmitz,GK,R,24,GER,3,false,false,false,reflexes,positioning
+Julius Pünt,GK,R,24,GER,4,false,false,false,rushing-out,penalty-saving
+Dominique Domröse,CB,R,24,GER,7,true,false,false,tackling,heading
+Tobias Mißner,CB,R,24,GER,5,true,false,false,tackling,heading
+Luis Sprekelmeyer,CB,R,24,GER,3,false,false,false,marking,pace
+Nikell Touglo,FB,R,24,TOG,9,true,false,false,tackling,pace
+Jonas Goldenstein,FB,R,24,GER,5,true,false,false,tackling,marking
+Stefan Rankić,FB,R,24,BIH,6,false,false,false,tackling,stamina
+Florian Bähr,FB,R,24,GER,4,false,false,false,tackling,marking
+Jona Borsum,MF,R,24,GER,5,true,false,false,tackling,passing
+Jonas Fedl,MF,R,27,GER,4,true,false,false,tackling,passing
+Ersin Zehir,MF,R,28,GER,5,true,false,false,playmaking,passing
+Erik Zenga,MF,R,33,GER,6,true,false,false,dribbling,passing
+Kasra Ghawilu,MF,R,24,GER,8,false,false,false,playmaking,finishing
+Thorben Deters,MF,R,31,GER,5,false,false,false,finishing,playmaking
+Mika Herrmann,MF,R,24,GER,8,false,false,false,passing,finishing
+Niclas Wessels,MF,R,24,GER,6,false,false,false,playmaking,passing
+Henrik Wittrock,MF,R,24,GER,4,false,false,false,dribbling,passing
+Luca Prasse,MF,R,24,GER,8,false,false,false,tackling,finishing
+Niclas Nadj,MF,R,24,GER,4,false,false,false,playmaking,passing
+Oliver Schmitt,FW,R,26,GER,5,true,false,false,finishing,heading
+Cyrill Akono,FW,R,26,GER,5,true,false,false,finishing,passing
+Simon Engelmann,FW,R,24,GER,9,false,false,false,pace,finishing
+Richard Meier,FW,R,22,GER,3,false,false,false,finishing,heading
+Jannic Ehlers,FW,R,24,GER,5,false,false,false,finishing,heading

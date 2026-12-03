@@ -1,7 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Christ Afalna,FW,R,28,CMR,5,true,false,false,stamina,pace
 Eduard Florescu,FW,L,29,ROU,7,true,false,false,pace,stamina
-Ronaldo Deaconu,MF,L,29,ROU,2,false,false,false,passing,pace
 Florin Purece,MF,L,34,ROU,5,true,false,false,stamina,passing
 Vlad Pop,MF,L,26,ROU,6,true,false,false,pace,stamina
 Constantin Toma,FB,L,39,ROU,3,false,false,false,stamina,passing
@@ -17,7 +16,6 @@ Florinel Ibrian,FB,L,32,ROU,3,false,false,false,pace,stamina
 Marius Antoche,CB,R,34,ROU,5,false,false,false,stamina,marking
 Ionut Dinu,CB,L,28,ROU,6,true,false,false,tackling,heading
 Raul Rotund,FW,R,20,ROU,7,false,false,false,pace,finishing
-Renato Espinosa,FW,R,28,PER,7,false,false,false,pace,finishing
 Rafael Garutti,CB,R,27,BRA,9,false,false,false,stamina,heading
 Oleksandr Safronov,CB,R,27,UKR,4,true,false,false,heading,pace
 Mihaita Lemnaru,MF,R,26,ROU,5,true,false,false,pace,stamina

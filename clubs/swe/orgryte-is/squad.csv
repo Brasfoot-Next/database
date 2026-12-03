@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Mathias Nilsson,GK,R,27,SWE,6,true,false,false,positioning,rushing-out
+Alex Rahm,GK,R,24,SWE,5,false,false,false,positioning,penalty-saving
+Hampus Gustafsson,GK,R,24,SWE,7,false,false,false,positioning,penalty-saving
+Michael Parker,CB,R,22,ENG,7,true,false,false,heading,stamina
+Jonathan Azulay,CB,R,33,SWE,6,true,false,false,tackling,stamina
+Christoffer Styffe,CB,R,24,SWE,8,false,false,false,tackling,heading
+Mikael Dyrestam,CB,R,35,GUI,6,false,false,false,tackling,finishing
+Hampus Dahlqvist,CB,R,24,SWE,8,false,false,false,tackling,stamina
+Adam Andersson,FB,R,30,SWE,4,true,false,false,heading,stamina
+William Svensson,FB,R,24,SWE,7,true,false,false,tackling,finishing
+Johan Hammar,FB,R,32,SWE,6,false,false,false,tackling,stamina
+Sebastian Lagerlund,FB,R,24,SWE,6,false,false,false,tackling,heading
+Charlie Vindehall,MF,R,24,SWE,5,true,false,false,tackling,pace
+Benjamin Laturnus,MF,R,24,CAN,8,true,false,false,passing,finishing
+Anton Andreasson,MF,R,33,SWE,9,true,false,false,passing,finishing
+William Kenndal,MF,R,24,SWE,3,true,false,false,marking,stamina
+Owen Parker-Price,MF,R,28,NZL,4,false,false,false,passing,finishing
+Aydarus Abukar,MF,R,24,SOM,3,false,false,false,playmaking,finishing
+Liam Filip Andersson,FW,R,24,SWE,8,true,false,false,dribbling,finishing
+Rasmus Alm,FW,R,31,SWE,4,true,false,false,finishing,heading
+David Obou,FW,R,24,ENG,7,false,false,false,finishing,heading
+Daniel Paulson,FW,R,24,SWE,3,false,false,false,pace,dribbling
+Jerome Tibbling Ugwo,FW,R,24,NGA,5,false,false,false,finishing,dribbling
+William Hofvander,FW,R,24,SWE,5,false,false,false,pace,finishing
+Tobias Sana,FW,R,37,SWE,4,false,false,false,finishing,heading
+Marlon Ebietomere,FW,R,24,SWE,6,false,false,false,dribbling,passing
+Viktor Ekblom,FW,R,24,SWE,5,false,false,false,finishing,stamina

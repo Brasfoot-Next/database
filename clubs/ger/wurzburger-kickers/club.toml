@@ -1,0 +1,13 @@
+name = "Würzburger Kickers"
+country = "GER"
+level = 6
+reputation = 2
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Akon Arena"
+capacity = 13090
+
+[coach]
+name = "Michael Schiele"
+country = "GER"

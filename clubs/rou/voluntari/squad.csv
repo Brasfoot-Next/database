@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Bogdan Ștefan,GK,R,24,ROU,6,true,false,false,positioning,reflexes
+Eduard Chioveanu,GK,R,24,ROU,9,false,false,false,positioning,rushing-out
+Metod Jurhar,GK,R,29,SVN,5,false,false,false,positioning,reflexes
+Daniel Dumbrăvanu,CB,R,25,MDA,8,true,false,false,heading,stamina
+Denis Haruț,CB,R,27,ROU,6,true,false,false,marking,pace
+Sava Čestić,CB,R,25,SRB,7,false,false,false,tackling,marking
+Andrei Pițian,CB,R,31,ROU,7,false,false,false,tackling,marking
+Alexandru Gîț,CB,R,29,ROU,5,false,false,false,tackling,heading
+Matej Mamić,CB,R,24,CRO,6,false,false,false,heading,stamina
+Radu Crișan,CB,R,30,ROU,7,false,false,false,tackling,stamina
+David Kiki,FB,R,33,BEN,7,true,false,false,marking,passing
+Mario Ștefan,FB,R,24,ROU,8,true,false,false,tackling,marking
+Alexandru Șuteu,FB,R,22,ROU,4,false,false,false,tackling,marking
+Mihael Onișa,FB,R,26,ROU,4,false,false,false,marking,pace
+Ion Gheorghe,MF,R,27,ROU,4,true,false,false,playmaking,passing
+George Merloi,MF,R,27,ROU,5,true,false,false,dribbling,passing
+Remus Guțea,MF,R,20,ROU,8,true,false,false,tackling,heading
+Robert Petculescu,MF,R,19,ROU,4,true,false,false,tackling,passing
+Nuno Rodrigues,MF,R,32,POR,5,false,false,false,marking,stamina
+Lovro Cvek,MF,R,31,CRO,9,false,false,false,tackling,passing
+Godfried Roemeratoe,MF,R,27,CUW,8,false,false,false,playmaking,passing
+Mihai Roman,FW,R,34,ROU,6,true,false,false,finishing,pace
+Matko Babić,FW,R,28,CRO,5,true,false,false,finishing,heading
+Marvin Schieb,FW,R,30,ROU,6,false,false,false,finishing,heading
+Adi Chică-Roșă,FW,R,28,ROU,7,false,false,false,finishing,heading
+Ianis Vencu,FW,R,20,ROU,4,false,false,false,dribbling,passing

@@ -1,0 +1,13 @@
+name = "Sochaux"
+country = "FRA"
+level = 7
+reputation = 2
+colors = ["#FFFFFF", "#0B1031"]
+
+[stadium]
+name = "Stade Auguste-Bonal"
+capacity = 20005
+
+[coach]
+name = "Vincent Hognon"
+country = "FRA"

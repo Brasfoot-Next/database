@@ -1,0 +1,41 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Benjamin Büchel,GK,R,37,LIE,7,true,false,false,positioning,reflexes
+Silvan Schädler,GK,R,24,LIE,8,false,false,false,rushing-out,penalty-saving
+Tim-Tiado Oehri,GK,R,24,LIE,4,false,false,false,reflexes,positioning
+Leon Schaffran,GK,R,28,GER,8,false,false,false,penalty-saving,reflexes
+Lorin Beck,GK,R,24,LIE,6,false,false,false,penalty-saving,reflexes
+Nico Föllmi,GK,R,24,SUI,8,false,false,false,positioning,rushing-out
+David Jäger,CB,R,24,LIE,6,true,false,false,tackling,heading
+Johannes Schädler,CB,R,24,LIE,8,true,false,false,tackling,heading
+Enrique van der Lubbe,CB,R,24,NED,4,false,false,false,tackling,heading
+Liridon Berisha,CB,R,24,SUI,3,false,false,false,tackling,heading
+Oliver Neumann,CB,R,24,GER,4,false,false,false,marking,pace
+Denis Simani,CB,R,35,ALB,5,false,false,false,tackling,stamina
+Severin Schlegel,CB,R,24,LIE,9,false,false,false,tackling,finishing
+Luca Beck,CB,R,24,LIE,7,false,false,false,tackling,heading
+Mischa Beeli,FB,R,24,SUI,7,true,false,false,tackling,pace
+Niklas Lang,FB,R,24,GER,5,true,false,false,tackling,marking
+Malik Sawadogo,FB,R,23,SUI,7,false,false,false,tackling,stamina
+Luca Celentano,FB,R,24,SUI,9,false,false,false,tackling,stamina
+Nicolas Hasler,MF,R,35,LIE,5,true,false,false,marking,stamina
+Luka Krbanjevic,MF,R,24,SUI,9,true,false,false,playmaking,passing
+Dominik Schwizer,MF,R,30,SUI,5,true,false,false,marking,stamina
+Kenny Kindle,MF,R,24,LIE,6,true,false,false,tackling,passing
+Stephan Seiler,MF,R,26,SUI,6,false,false,false,marking,passing
+Juan Ignacio Cabrera,MF,R,23,URU,8,false,false,false,tackling,finishing
+Alessio Hasler,MF,R,24,LIE,7,false,false,false,playmaking,passing
+Lutfi Dalipi,MF,R,20,KVX,7,false,false,false,playmaking,passing
+Lorent Zymeri,MF,R,24,KVX,6,false,false,false,playmaking,passing
+Julian Stark,MF,R,25,GER,5,false,false,false,playmaking,dribbling
+Fabian Inhelder,MF,R,24,SUI,3,false,false,false,marking,pace
+Thierry Magnin,MF,R,24,SUI,6,false,false,false,tackling,pace
+Francesco Sestito,MF,R,24,LIE,7,false,false,false,playmaking,passing
+Luca Mack,MF,R,26,GER,9,false,false,false,playmaking,passing
+Mischa Eberhard,MF,R,24,SUI,5,false,false,false,tackling,heading
+Wodan Munding,MF,R,24,GER,8,false,false,false,dribbling,passing
+Mats Hammerich,MF,R,24,SUI,8,false,false,false,playmaking,finishing
+Nico Broder,MF,R,24,SUI,6,false,false,false,marking,stamina
+Miloš Ćoćić,MF,R,23,SRB,5,false,false,false,playmaking,passing
+Mattia Walker,MF,R,24,SUI,4,false,false,false,marking,stamina
+Marcel Monsberger,FW,R,25,AUT,6,true,false,false,finishing,dribbling
+Nico Helbock,FW,R,24,AUT,6,true,false,false,finishing,stamina

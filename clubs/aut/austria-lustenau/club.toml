@@ -1,0 +1,13 @@
+name = "Austria Lustenau"
+country = "AUT"
+level = 9
+reputation = 2
+colors = ["#008000", "#FFFFFF"]
+
+[stadium]
+name = "Sun Minimeal Arena"
+capacity = 5138
+
+[coach]
+name = "Markus Mader"
+country = "AUT"

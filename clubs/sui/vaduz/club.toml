@@ -1,0 +1,13 @@
+name = "Vaduz"
+country = "SUI"
+level = 9
+reputation = 2
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Rheinpark Stadion"
+capacity = 7584
+
+[coach]
+name = "Marc Schneider"
+country = "SUI"

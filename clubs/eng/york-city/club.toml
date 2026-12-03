@@ -1,0 +1,13 @@
+name = "York City"
+country = "ENG"
+level = 5
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "York Community Stadium"
+capacity = 8500
+
+[coach]
+name = "Scott Lindsey"
+country = "ENG"

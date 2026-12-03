@@ -1,0 +1,13 @@
+name = "Örgryte IS"
+country = "SWE"
+level = 8
+reputation = 2
+colors = ["#DD0000", "#000055"]
+
+[stadium]
+name = "Gamla Ullevi"
+capacity = 18454
+
+[coach]
+name = "Andreas Holmberg"
+country = "SWE"

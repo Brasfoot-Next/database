@@ -1,0 +1,13 @@
+name = "Benevento"
+country = "ITA"
+level = 11
+reputation = 2
+colors = ["#FFFF00", "#000000"]
+
+[stadium]
+name = "Stadio Ciro Vigorito"
+capacity = 16867
+
+[coach]
+name = "Antonio Floro Flores"
+country = "ITA"

@@ -1,0 +1,13 @@
+name = "Wieczysta Kraków"
+country = "POL"
+level = 10
+reputation = 2
+colors = ["#FFEF00", "#FFFFFF"]
+
+[stadium]
+name = "Henryk Reyman Synerise Arena"
+capacity = 33326
+
+[coach]
+name = "Jacek Zieliński"
+country = "POL"

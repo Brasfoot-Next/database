@@ -1,0 +1,13 @@
+name = "Iraklis"
+country = "GRE"
+level = 11
+reputation = 2
+colors = ["#000066", "#FFFFFF"]
+
+[stadium]
+name = "Kaftanzoglio Stadium"
+capacity = 27560
+
+[coach]
+name = "Walter Mazzarri"
+country = "ITA"

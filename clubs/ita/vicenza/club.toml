@@ -1,0 +1,13 @@
+name = "Vicenza"
+country = "ITA"
+level = 11
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Stadio Romeo Menti"
+capacity = 12000
+
+[coach]
+name = "Davide Dionigi"
+country = "ITA"

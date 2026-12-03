@@ -1,0 +1,13 @@
+name = "ADO Den Haag"
+country = "NED"
+level = 9
+reputation = 2
+colors = ["#FFFF00", "#FFDD00"]
+
+[stadium]
+name = "Werktalent Stadion"
+capacity = 15000
+
+[coach]
+name = "Maurice Steijn"
+country = "NED"

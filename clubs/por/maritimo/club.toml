@@ -1,0 +1,13 @@
+name = "Marítimo"
+country = "POR"
+level = 12
+reputation = 3
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Estádio do Marítimo"
+capacity = 10600
+
+[coach]
+name = "Mitchell van der Gaag"
+country = "NED"

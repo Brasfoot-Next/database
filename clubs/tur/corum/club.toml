@@ -1,0 +1,13 @@
+name = "Çorum"
+country = "TUR"
+level = 13
+reputation = 3
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Çorum City Stadium"
+capacity = 13119
+
+[coach]
+name = "Burak Yılmaz"
+country = "TUR"

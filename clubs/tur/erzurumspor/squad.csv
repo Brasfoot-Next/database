@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Ertuğrul Taşkıran,GK,R,37,TUR,7,true,false,false,penalty-saving,reflexes
+Erkan Anapa,GK,R,24,TUR,4,false,false,false,positioning,reflexes
+Matija Orbanić,GK,R,24,CRO,8,false,false,false,positioning,rushing-out
+Şerefhan Sağlık,GK,R,24,TUR,4,false,false,false,positioning,rushing-out
+Festy Ebosele,CB,R,24,IRL,7,true,false,false,tackling,pace
+Yakup Kırtay,CB,R,23,TUR,9,true,false,false,heading,stamina
+Amar Gërxhaliu,CB,R,24,KVX,6,false,false,false,marking,pace
+Guram Giorbelidze,CB,R,30,GEO,7,false,false,false,heading,stamina
+Nihad Mujakić,CB,R,28,BIH,5,false,false,false,tackling,marking
+Mustafa Yumlu,CB,R,39,TUR,7,false,false,false,tackling,marking
+Cengizhan Bayrak,CB,R,24,TUR,5,false,false,false,tackling,marking
+Ömer Arda Kara,FB,R,24,TUR,8,true,false,false,tackling,marking
+Orhan Ovacıklı,FB,R,38,TUR,7,true,false,false,tackling,pace
+Emre Erdem,FB,R,24,TUR,9,false,false,false,tackling,marking
+Taha Rençber,FB,R,24,TUR,5,false,false,false,tackling,stamina
+Brandon Baiye,MF,R,26,BEL,5,true,false,false,playmaking,dribbling
+Sefa Akgün,MF,R,26,TUR,6,true,false,false,tackling,passing
+Emirhan Acar,MF,R,24,TUR,7,true,false,false,finishing,passing
+Elisha Owusu,MF,R,29,GHA,6,true,false,false,marking,pace
+Lawrence Agyekum,MF,R,23,GHA,7,false,false,false,finishing,playmaking
+Gyrano Kerk,FW,R,31,SUR,5,true,false,false,dribbling,passing
+Eren Tozlu,FW,R,36,TUR,5,true,false,false,heading,pace
+Ibrahim Diabate,FW,R,27,CIV,6,false,false,false,finishing,heading
+Miguel Cardoso,FW,R,32,POR,5,false,false,false,finishing,dribbling
+Martín Rodríguez,FW,R,32,CHI,4,false,false,false,finishing,heading
+Nariman Akhundzade,FW,R,22,AZE,8,false,false,false,pace,dribbling
+Mustafa Fettahoğlu,FW,R,24,TUR,4,false,false,false,finishing,heading

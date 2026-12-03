@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Diego Fuoli,GK,R,29,ESP,4,true,false,false,positioning,rushing-out
+José Ortega,GK,R,35,ESP,4,false,false,false,reflexes,positioning
+Marc Vidal,GK,R,26,ESP,7,false,false,false,positioning,reflexes
+Pipa,CB,R,28,ESP,4,true,false,false,marking,pace
+Genar Fornés,CB,R,26,ESP,8,true,false,false,heading,stamina
+Miki Codina,FB,R,24,ESP,5,true,false,false,tackling,pace
+Edgar González,FB,R,29,ESP,8,true,false,false,tackling,marking
+Kaiser,FB,R,30,ESP,7,false,false,false,tackling,marking
+José Luis Catalá,FB,R,22,ESP,5,false,false,false,heading,stamina
+Arthur Bonaldo,MF,R,30,BRA,7,true,false,false,passing,pace
+Pere Pons,MF,R,33,ESP,8,true,false,false,finishing,passing
+Óscar Sanz,MF,R,26,ESP,5,true,false,false,tackling,heading
+Yussif Owusu,MF,R,24,GHA,6,true,false,false,marking,stamina
+Urri,MF,R,29,ESP,9,false,false,false,finishing,playmaking
+Alain Ribeiro,MF,R,29,ESP,9,false,false,false,finishing,playmaking
+Quadri Liameed,MF,R,24,ESP,6,false,false,false,passing,pace
+Joel Priego,MF,R,27,ESP,3,false,false,false,tackling,passing
+Eneko Aguilar,MF,R,26,ESP,4,false,false,false,tackling,passing
+Patrick Nuamah,MF,R,21,ITA,3,false,false,false,tackling,finishing
+Xavi Moreno,MF,R,22,ESP,4,false,false,false,tackling,marking
+Ton Ripoll,FW,R,28,ESP,4,true,false,false,pace,dribbling
+Nikolay Obolskiy,FW,R,29,RUS,7,true,false,false,finishing,pace
+Ángel Baena,FW,R,26,ESP,8,false,false,false,finishing,pace
+Javi López-Pinto,FW,R,24,ESP,4,false,false,false,finishing,passing
+Gastón Valles,FW,R,25,URU,4,false,false,false,pace,dribbling
+Nicholas Gioacchini,FW,R,26,USA,5,false,false,false,heading,pace
+Yanis Rahmani,FW,R,31,FRA,5,false,false,false,finishing,stamina

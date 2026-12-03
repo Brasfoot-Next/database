@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Matthis Schübler-Lecart,GK,R,24,FRA,6,true,false,false,reflexes,positioning
+Alexandre Pierre,GK,R,25,HAI,3,false,false,false,penalty-saving,reflexes
+Mehdi Jeannin,GK,R,35,ALG,7,false,false,false,positioning,reflexes
+Mohamed Touré,CB,R,24,GUI,5,true,false,false,tackling,stamina
+Dalangunypole Gomis,CB,R,24,FRA,4,true,false,false,tackling,stamina
+Arthur Vitelli,CB,R,26,FRA,6,false,false,false,marking,pace
+Mathieu Peybernes,CB,R,36,FRA,7,false,false,false,tackling,pace
+Benjaloud Youssouf,FB,R,32,COM,9,true,false,false,tackling,finishing
+Élie N'Gatta,FB,R,24,FRA,5,true,false,false,tackling,marking
+Dylan Tavares,FB,R,30,CPV,3,false,false,false,tackling,pace
+Saad Agouzoul,FB,R,29,MAR,8,false,false,false,heading,stamina
+Honoré Bayanginisa,MF,R,24,COD,7,true,false,false,marking,pace
+Jonathan Mexique,MF,R,31,MTQ,8,true,false,false,playmaking,dribbling
+Bakary Diawara,MF,R,24,ESP,7,true,false,false,marking,pace
+Julien Masson,MF,R,28,FRA,3,false,false,false,passing,pace
+Yohan Demoncy,MF,R,30,FRA,5,false,false,false,tackling,passing
+Pape Yatma Diop,MF,R,24,SEN,8,false,false,false,tackling,heading
+Samy Baghdadi,FW,R,29,FRA,4,true,false,false,finishing,heading
+Benjamin Gomel,FW,R,28,FRA,5,true,false,false,finishing,heading
+Kapit Djoco,FW,R,31,FRA,8,false,false,false,finishing,dribbling
+Boubacar Fofana,FW,R,28,FRA,8,false,false,false,finishing,passing
+Louicius Deedson,FW,R,25,HAI,7,false,false,false,finishing,heading
+Ethan Cortes,FW,R,24,FRA,8,false,false,false,pace,dribbling
+Noa Kotto Kotto,FW,R,24,FRA,9,false,false,false,finishing,passing
+Julien Vetro,FW,R,22,FRA,4,false,false,false,finishing,heading
+Landry Nomel,FW,R,24,CIV,4,false,false,false,finishing,heading
+Mathis Clairicia,FW,R,24,FRA,7,false,false,false,finishing,heading
+Victor Monthieu,FW,R,24,FRA,3,false,false,false,pace,finishing

@@ -1,0 +1,13 @@
+name = "Erzurumspor"
+country = "TUR"
+level = 13
+reputation = 3
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Kazım Karabekir Stadium"
+capacity = 20347
+
+[coach]
+name = "Serkan Özbalta"
+country = "TUR"

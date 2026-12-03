@@ -1,0 +1,13 @@
+name = "Aalesund"
+country = "NOR"
+level = 8
+reputation = 2
+colors = ["#FF5F00", "#0000FF"]
+
+[stadium]
+name = "Color Line Stadion"
+capacity = 10778
+
+[coach]
+name = "Kjetil Rekdal"
+country = "NOR"

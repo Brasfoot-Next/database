@@ -1,0 +1,13 @@
+name = "Corvinul Hunedoara"
+country = "ROU"
+level = 7
+reputation = 2
+colors = ["#87CEEB", "#FFFFFF"]
+
+[stadium]
+name = "Petre Libardi"
+capacity = 15500
+
+[coach]
+name = "Florin Maxim"
+country = "ROU"

@@ -1,0 +1,31 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Luca Trombini,GK,R,24,ITA,7,true,false,false,positioning,rushing-out
+Alessandro Nunziante,GK,R,19,ITA,5,false,false,false,rushing-out,penalty-saving
+Francesco Șerban,GK,R,24,ROU,4,false,false,false,penalty-saving,reflexes
+Andrea Seculin,GK,R,36,ITA,4,false,false,false,penalty-saving,reflexes
+Marlon Mena,CB,R,20,DOM,4,true,false,false,tackling,finishing
+Mauro Coppolaro,CB,R,29,ITA,8,true,false,false,tackling,marking
+Julián Illanes,CB,R,29,ARG,8,false,false,false,tackling,pace
+Matteo Gilli,CB,R,24,ITA,6,false,false,false,tackling,stamina
+Filippo De Col,CB,R,33,ITA,3,false,false,false,tackling,marking
+Andrea Cagnano,CB,R,28,ITA,7,false,false,false,heading,stamina
+Marco Chiosa,FB,R,33,ITA,3,true,false,false,crossing,marking
+Davide Mancini,FB,R,24,ITA,6,true,false,false,tackling,marking
+Samuele Righetti,FB,R,25,ITA,7,false,false,false,marking,pace
+Gian Marco Ferrari,FB,R,34,ITA,8,false,false,false,tackling,finishing
+Alessandro Renzi,MF,R,24,ITA,5,true,false,false,finishing,passing
+Kevin Leone,MF,R,24,ITA,8,true,false,false,dribbling,passing
+Shaka Mawuli,MF,R,28,GHA,8,true,false,false,playmaking,passing
+Mattia Sala,MF,R,24,ITA,3,true,false,false,tackling,pace
+Artur Ioniță,MF,R,36,MDA,8,false,false,false,tackling,marking
+Camillo Tavernelli,MF,R,27,ITA,4,false,false,false,finishing,playmaking
+Mattia Viviani,MF,R,26,ITA,9,false,false,false,playmaking,dribbling
+Luca Chierico,MF,R,25,ITA,7,false,false,false,passing,finishing
+Aleandro Manes,MF,R,24,ITA,3,false,false,false,marking,stamina
+Gennaro Iaccarino,MF,R,24,ITA,5,false,false,false,marking,passing
+Alberto Cerri,FW,R,30,ITA,8,true,false,false,pace,dribbling
+Emiliano Pattarello,FW,R,27,ITA,7,true,false,false,finishing,passing
+Leonardo Mancuso,FW,R,34,ITA,7,false,false,false,finishing,dribbling
+Alessandro Arena,FW,R,24,ITA,5,false,false,false,finishing,heading
+Pietro Cianci,FW,R,30,ITA,8,false,false,false,pace,finishing
+Marco Olivieri,FW,R,27,ITA,7,false,false,false,pace,dribbling

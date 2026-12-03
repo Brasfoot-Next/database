@@ -1,0 +1,30 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Samuele Vitale,GK,R,24,ITA,7,true,false,false,positioning,reflexes
+Rocco Dente,GK,R,24,ITA,4,false,false,false,positioning,rushing-out
+Rok Bržan,GK,R,24,SVN,6,false,false,false,positioning,reflexes
+Gian Marco Crespi,GK,R,25,ITA,8,false,false,false,rushing-out,penalty-saving
+Davide Barosi,GK,R,24,ITA,4,false,false,false,penalty-saving,reflexes
+Matteo Raffaelli,GK,R,24,ITA,6,false,false,false,rushing-out,penalty-saving
+Manuel Nicoletti,CB,R,28,ITA,7,true,false,false,tackling,marking
+Lorenzo Venuti,CB,R,31,ITA,8,true,false,false,marking,pace
+Abdoul Guiebre,CB,R,29,BFA,5,false,false,false,tackling,pace
+Manuel Alagna,FB,R,24,ITA,3,true,false,false,tackling,heading
+Marcos Curado,FB,R,31,ARG,5,true,false,false,tackling,stamina
+Federico Gattoni,FB,R,27,ARG,3,false,false,false,tackling,pace
+Nicholas Rizzo,FB,R,26,ITA,9,false,false,false,tackling,heading
+Samuele Damiani,MF,R,28,ITA,7,true,false,false,playmaking,pace
+Giovanni Corradini,MF,R,24,ITA,6,true,false,false,passing,finishing
+Sergiu Perciun,MF,R,20,MDA,7,true,false,false,marking,pace
+Gennaro Acampora,MF,R,32,ITA,3,true,false,false,playmaking,passing
+Andrea Oliveri,MF,R,23,ITA,7,false,false,false,tackling,heading
+Antonio Russo,MF,R,33,ITA,5,false,false,false,tackling,finishing
+Luca Lo Scalzo,MF,R,24,ITA,8,false,false,false,marking,stamina
+Matteo Ricci,MF,R,32,ITA,6,false,false,false,marking,passing
+Tommaso Milanese,MF,R,24,ITA,4,false,false,false,finishing,passing
+Andrea Silipo,FW,R,25,ITA,5,true,false,false,finishing,heading
+Mohammed Chakir,FW,R,26,ITA,8,true,false,false,dribbling,passing
+Simone D'Uffizi,FW,R,22,ITA,9,false,false,false,pace,dribbling
+Giacomo De Pieri,FW,R,20,ITA,9,false,false,false,finishing,heading
+Gabriele Gori,FW,R,27,ITA,7,false,false,false,finishing,dribbling
+Don Bolsius,FW,R,28,NED,8,false,false,false,finishing,passing
+Matteo Brunori,FW,R,32,ITA,6,false,false,false,finishing,heading

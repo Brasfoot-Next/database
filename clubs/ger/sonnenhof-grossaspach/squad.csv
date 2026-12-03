@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Maximilian Reule,GK,R,32,GER,6,true,false,false,positioning,reflexes
+Robin Dittrich,GK,R,24,GER,4,false,false,false,penalty-saving,reflexes
+Tim Schulz,GK,R,24,GER,7,false,false,false,positioning,rushing-out
+Volkan Çeliktaş,CB,R,24,GER,8,true,false,false,tackling,pace
+Elias Rahn,CB,R,24,GER,4,true,false,false,tackling,heading
+Antonis Aidonis,CB,R,25,GER,7,false,false,false,tackling,stamina
+Marius Uhl,CB,R,24,GER,4,false,false,false,marking,pace
+Leon Maier,CB,R,24,GER,6,false,false,false,tackling,finishing
+Luca Molinari,CB,R,24,GER,8,false,false,false,marking,pace
+Benedikt Landwehr,FB,R,24,GER,8,true,false,false,tackling,heading
+Arbnor Nuraj,FB,R,24,GER,3,true,false,false,tackling,marking
+Brooklyn Schwarz,FB,R,21,GER,8,false,false,false,tackling,marking
+Mark Gashi,FB,R,24,KVX,7,false,false,false,tackling,heading
+Franz Xaver Bleicher,MF,R,24,GER,3,true,false,false,tackling,passing
+Christian Mistl,MF,R,24,GER,9,true,false,false,tackling,finishing
+Lukas Stoppel,MF,R,24,GER,6,true,false,false,tackling,marking
+Marius Kunde,MF,R,24,GER,6,true,false,false,marking,pace
+Niklas Pollex,MF,R,24,GER,5,false,false,false,passing,pace
+Loris Maier,MF,R,24,GER,6,false,false,false,tackling,heading
+Noah Santiago Lorch,MF,R,24,GER,7,false,false,false,tackling,passing
+Deli Hajdini,FW,R,24,GER,7,true,false,false,pace,dribbling
+Marlon Faß,FW,R,24,GER,4,true,false,false,heading,pace
+Tim Rossmann,FW,R,23,GER,8,false,false,false,finishing,dribbling
+Nikos Zografakis,FW,R,24,GER,5,false,false,false,dribbling,passing
+Lorenz Ender,FW,R,24,GER,3,false,false,false,pace,dribbling
+Fabian Eisele,FW,R,31,GER,5,false,false,false,finishing,heading
+Leon Schürer,FW,R,24,GER,7,false,false,false,pace,dribbling

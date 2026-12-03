@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Storm Strand-Kolbjørnsen,GK,R,24,NOR,5,true,false,false,positioning,penalty-saving
+Magnus Sjøeng,GK,R,24,NOR,3,false,false,false,penalty-saving,reflexes
+Filip Manojlović,GK,R,30,NOR,4,false,false,false,reflexes,positioning
+Fredrik Pålerud,CB,R,24,NOR,6,true,false,false,tackling,heading
+Altin Ujkani,CB,R,24,NOR,8,true,false,false,tackling,heading
+Johan Meyer,CB,R,22,DEN,5,false,false,false,tackling,marking
+Sander Aske Granheim,CB,R,24,NOR,8,false,false,false,marking,pace
+John Olav Norheim,CB,R,31,NOR,8,false,false,false,tackling,marking
+Deni Dashaev,CB,R,24,NOR,5,false,false,false,tackling,finishing
+Sebastian Griesbeck,CB,R,36,GER,4,false,false,false,tackling,heading
+Kristoffer Tønnessen,FB,R,29,NOR,8,true,false,false,tackling,heading
+Ousmane Diallo Toure,FB,R,24,NOR,7,true,false,false,tackling,marking
+Jens Husebø,FB,R,27,NOR,7,false,false,false,heading,stamina
+Erlend Dahl Reitan,FB,R,29,NOR,8,false,false,false,heading,stamina
+Stève Mvoué,MF,R,24,CMR,8,true,false,false,playmaking,pace
+Eirik Schulze,MF,R,33,NOR,3,true,false,false,dribbling,passing
+Marius Nordal,MF,R,24,NOR,6,true,false,false,playmaking,dribbling
+Mikael Ugland,MF,R,26,NOR,8,true,false,false,playmaking,dribbling
+Erlend Segberg,MF,R,29,NOR,8,false,false,false,tackling,passing
+Nikola Jojić,FW,R,23,NOR,4,true,false,false,finishing,dribbling
+Nikolas Koutsakos,FW,R,23,CYP,3,true,false,false,dribbling,finishing
+Jesper Cornelius,FW,R,25,DEN,5,false,false,false,finishing,passing
+Håkon Lorentzen,FW,R,29,NOR,7,false,false,false,finishing,heading
+Santino Samuyiwa,FW,R,24,SWE,4,false,false,false,finishing,heading

@@ -1,0 +1,13 @@
+name = "Willem II"
+country = "NED"
+level = 9
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Koning Willem II Stadion"
+capacity = 15220
+
+[coach]
+name = "Jurgen Streppel"
+country = "NED"

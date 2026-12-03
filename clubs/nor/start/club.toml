@@ -1,0 +1,13 @@
+name = "Start"
+country = "NOR"
+level = 8
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Sparebanken Norge Arena Kristiansand"
+capacity = 14563
+
+[coach]
+name = "Azar Karadas"
+country = "NOR"

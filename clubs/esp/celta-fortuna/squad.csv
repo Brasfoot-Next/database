@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Coke Carrillo,GK,R,24,ESP,7,true,false,false,positioning,rushing-out
+Caio Barone,GK,R,20,BRA,5,false,false,false,penalty-saving,reflexes
+Marcos González,GK,R,24,ESP,8,false,false,false,rushing-out,penalty-saving
+Pablo Gavián,CB,R,20,ESP,7,true,false,false,tackling,stamina
+Quique Ribes,CB,R,22,ESP,6,true,false,false,tackling,heading
+Seyni Mbaye Ndiaye,CB,R,21,SEN,5,false,false,false,tackling,pace
+Pablo Meixús,CB,R,23,ESP,5,false,false,false,tackling,stamina
+Jan Oliveras,CB,R,22,ESP,6,false,false,false,tackling,heading
+Joel López,CB,R,24,ESP,5,false,false,false,tackling,pace
+Anxo Rodríguez,FB,R,19,ESP,8,true,false,false,tackling,stamina
+Alexis Olmedo,FB,R,20,ESP,4,true,false,false,tackling,pace
+Germain Milla,FB,R,20,CMR,4,false,false,false,tackling,heading
+Anthony Khayat,FB,R,19,UAE,5,false,false,false,tackling,marking
+Hugo Burcio,MF,R,20,ESP,3,true,false,false,dribbling,passing
+Andrés Antañón,MF,R,19,ESP,7,true,false,false,playmaking,dribbling
+Adrià Capdevila,MF,R,22,ESP,6,true,false,false,passing,pace
+Hugo Cuenca,MF,R,21,PAR,9,true,false,false,tackling,pace
+Stefan Bajcetic,MF,R,22,ESP,5,false,false,false,finishing,passing
+Bernard Somuah,FW,R,20,GHA,4,true,false,false,dribbling,finishing
+Álvaro Marín,FW,R,23,ESP,9,true,false,false,finishing,pace
+Óscar Marcos,FW,R,20,ESP,8,false,false,false,finishing,pace
+Ángel Arcos,FW,R,20,ESP,5,false,false,false,finishing,heading
+Aldrine Kibet,FW,R,20,KEN,5,false,false,false,finishing,heading
+Ángel Davila,FW,R,19,ESP,8,false,false,false,pace,dribbling

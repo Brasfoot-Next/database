@@ -1,0 +1,13 @@
+name = "Ascoli"
+country = "ITA"
+level = 11
+reputation = 2
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Stadio Cino e Lillo Del Duca"
+capacity = 12461
+
+[coach]
+name = "Francesco Tomei"
+country = "ITA"

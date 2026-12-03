@@ -1,0 +1,13 @@
+name = "Sepsi OSK"
+country = "ROU"
+level = 7
+reputation = 2
+colors = ["#EF0000", "#FFFFFF"]
+
+[stadium]
+name = "Sepsi Arena Stadium"
+capacity = 8400
+
+[coach]
+name = "Ovidiu Burcă"
+country = "ROU"

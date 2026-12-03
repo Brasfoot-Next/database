@@ -1,0 +1,13 @@
+name = "Celta Fortuna"
+country = "ESP"
+level = 10
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Estadio ABANCA Balaídos"
+capacity = 24870
+
+[coach]
+name = "Fredi Álvarez"
+country = "ESP"

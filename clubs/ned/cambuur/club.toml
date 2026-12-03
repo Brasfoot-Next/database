@@ -1,0 +1,13 @@
+name = "Cambuur"
+country = "NED"
+level = 9
+reputation = 2
+colors = ["#FFEE00", "#0000FF"]
+
+[stadium]
+name = "Kooi Stadion"
+capacity = 15000
+
+[coach]
+name = "Johan Plat"
+country = "NED"

@@ -1,6 +1,6 @@
 name = "NAC Breda"
 country = "NED"
-level = 10
+level = 8
 reputation = 2
 colors = ["#000000", "#F0D000"]
 

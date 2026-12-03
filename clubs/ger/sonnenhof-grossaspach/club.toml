@@ -1,0 +1,13 @@
+name = "Sonnenhof Großaspach"
+country = "GER"
+level = 6
+reputation = 2
+colors = ["#FF0000", "#000000"]
+
+[stadium]
+name = "WIRmachenDRUCK Arena"
+capacity = 10001
+
+[coach]
+name = "Pascal Reinhardt"
+country = "GER"

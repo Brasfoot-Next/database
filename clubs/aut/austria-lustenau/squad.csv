@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Domenik Schierl,GK,R,32,AUT,9,true,false,false,positioning,rushing-out
+Phillip Böhm,GK,R,24,GER,4,false,false,false,reflexes,positioning
+Frederic Flatz,GK,R,24,AUT,7,false,false,false,penalty-saving,reflexes
+Fabian Gmeiner,CB,R,29,AUT,9,true,false,false,tackling,stamina
+Novak Rajic,CB,R,24,AUT,6,true,false,false,marking,pace
+Emmanuel Chukwu,CB,R,24,AUT,5,false,false,false,tackling,marking
+Robin Voisine,CB,R,24,FRA,4,false,false,false,tackling,pace
+Anílson,CB,R,25,BRA,5,false,false,false,tackling,pace
+Danilo Soares,FB,R,35,BRA,4,true,false,false,crossing,marking
+Lukas Ibertsberger,FB,R,23,AUT,3,true,false,false,heading,stamina
+Niklas Pertlwieser,FB,R,24,AUT,4,false,false,false,tackling,heading
+Matthias Maak,FB,R,34,AUT,4,false,false,false,tackling,stamina
+Dion Kacuri,MF,R,22,KVX,6,true,false,false,marking,stamina
+Sacha Delaye,MF,R,24,FRA,5,true,false,false,marking,pace
+Lord Afrifa,MF,R,24,GHA,5,true,false,false,tackling,passing
+Pius Grabher,MF,R,33,AUT,3,true,false,false,marking,stamina
+Haris Ismailcebioglu,MF,R,24,AUT,8,false,false,false,playmaking,passing
+Lenn Jastremski,FW,R,25,GER,3,true,false,false,finishing,pace
+Alieu Conateh,FW,R,24,GAM,7,true,false,false,finishing,passing
+Dominik Weixelbraun,FW,R,24,AUT,4,false,false,false,finishing,dribbling
+Precious Benjamin,FW,R,24,AUT,4,false,false,false,finishing,passing
+Albin Gashi,FW,R,29,AUT,5,false,false,false,dribbling,finishing
+Seydou Diarra,FW,R,24,MLI,9,false,false,false,finishing,passing
+Antonio Verinac,FW,R,24,CRO,7,false,false,false,dribbling,finishing
+Melih Akbulut,FW,R,24,AUT,6,false,false,false,finishing,heading

@@ -1,0 +1,13 @@
+name = "Fortuna Köln"
+country = "GER"
+level = 6
+reputation = 2
+colors = ["#FFFFFF", "#E3000F"]
+
+[stadium]
+name = "Südstadion"
+capacity = 11748
+
+[coach]
+name = "Matthias Mink"
+country = "GER"

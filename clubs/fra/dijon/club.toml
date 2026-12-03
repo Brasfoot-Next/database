@@ -1,0 +1,13 @@
+name = "Dijon"
+country = "FRA"
+level = 7
+reputation = 2
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Stade Gaston Gérard"
+capacity = 15995
+
+[coach]
+name = "Baptiste Ridira"
+country = "FRA"

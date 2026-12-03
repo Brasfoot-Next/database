@@ -1,0 +1,13 @@
+name = "St Johnstone"
+country = "SCO"
+level = 7
+reputation = 2
+colors = ["#0000FF", "#FFFFFF"]
+
+[stadium]
+name = "McDiarmid Park"
+capacity = 10696
+
+[coach]
+name = "Simo Valakari"
+country = "FIN"

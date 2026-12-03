@@ -1,0 +1,30 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Luca Podlech,GK,R,24,GER,4,true,false,false,positioning,rushing-out
+Tor Erik Larsen,GK,R,24,NOR,3,false,false,false,positioning,penalty-saving
+Magnus Rugland Ree,GK,R,24,NOR,8,false,false,false,reflexes,positioning
+Marius Andresen,CB,R,27,NOR,3,true,false,false,tackling,marking
+Ólafur Guðmundsson,CB,R,24,ISL,4,true,false,false,marking,pace
+Simen Vatne Haram,CB,R,21,NOR,6,false,false,false,tackling,marking
+Aleksander Hammer Kjelsen,CB,R,20,NOR,5,false,false,false,marking,pace
+Jakob Nyland Ørsahl,CB,R,24,NOR,3,false,false,false,tackling,heading
+Emil Engqvist,FB,R,24,SWE,6,true,false,false,tackling,pace
+Ulrik Syversen,FB,R,24,NOR,9,true,false,false,tackling,heading
+Cheikh Mbacké Diop,FB,R,24,SEN,6,false,false,false,heading,stamina
+Philip Aukland,FB,R,28,NOR,7,false,false,false,tackling,heading
+Håkon Hammer,MF,R,24,NOR,9,true,false,false,passing,finishing
+Kristoffer Nessø,MF,R,24,NOR,8,true,false,false,passing,pace
+Isak Gabriel Skotheim,MF,R,24,NOR,4,true,false,false,passing,finishing
+Mathias Kristensen,MF,R,29,DEN,7,true,false,false,marking,stamina
+Uba Charles,MF,R,24,NGA,5,false,false,false,tackling,marking
+Endre Osenbroch,MF,R,24,NOR,7,false,false,false,tackling,marking
+Elias Hagen,MF,R,26,NOR,5,false,false,false,marking,stamina
+Sander Kartum,MF,R,31,NOR,8,false,false,false,tackling,finishing
+Mathias Christensen,MF,R,25,NOR,6,false,false,false,dribbling,passing
+Tobias Leikanger,MF,R,24,NOR,4,false,false,false,tackling,pace
+Janus Seehusen,MF,R,23,DEN,5,false,false,false,playmaking,passing
+Paul Ngongo,FW,R,26,DEN,7,true,false,false,pace,dribbling
+Elias Myrlid,FW,R,24,NOR,3,true,false,false,finishing,stamina
+Ivan Djantou,FW,R,24,CMR,4,false,false,false,finishing,heading
+Stefano Vecchia,FW,R,31,SWE,7,false,false,false,heading,pace
+Marcus Reed,FW,R,24,NOR,7,false,false,false,finishing,heading
+Storm Karlsson Knutsen,FW,R,24,NOR,8,false,false,false,dribbling,finishing

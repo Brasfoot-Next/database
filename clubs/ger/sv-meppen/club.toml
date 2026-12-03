@@ -1,0 +1,13 @@
+name = "SV Meppen"
+country = "GER"
+level = 6
+reputation = 2
+colors = ["#0000FF", "#FFFFFF"]
+
+[stadium]
+name = "Hänsch-Arena"
+capacity = 13241
+
+[coach]
+name = "Lucas Beniermann"
+country = "GER"

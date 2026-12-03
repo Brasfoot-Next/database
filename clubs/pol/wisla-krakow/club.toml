@@ -1,0 +1,13 @@
+name = "Wisła Kraków"
+country = "POL"
+level = 10
+reputation = 2
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Henryk Reyman Synerise Arena"
+capacity = 33326
+
+[coach]
+name = "Mariusz Jop"
+country = "POL"
