@@ -2,15 +2,15 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Jonathan Ægidius,GK,R,24,DEN,5,true,false,false,penalty-saving,reflexes
 Oskar Snorre,GK,R,27,DEN,8,false,false,false,positioning,rushing-out
 Diego Kochen,GK,R,20,USA,6,false,false,false,positioning,penalty-saving
-Jón Sölvi Símonarson,GK,R,24,ISL,6,false,false,false,rushing-out,penalty-saving
+Jón Sölvi Símonarson,GK,R,25,ISL,6,false,false,false,rushing-out,penalty-saving
 Oskar Buur,CB,R,28,DEN,4,true,false,false,tackling,marking
-Cornelius Allen,CB,R,24,DEN,6,true,false,false,tackling,pace
-Daníel Kristjánsson,CB,R,24,ISL,8,false,false,false,heading,stamina
-Davíd Helgi Aronsson,CB,R,24,ISL,5,false,false,false,tackling,stamina
+Cornelius Allen,CB,R,25,DEN,6,true,false,false,tackling,pace
+Daníel Kristjánsson,CB,R,25,ISL,8,false,false,false,heading,stamina
+Davíd Helgi Aronsson,CB,R,25,ISL,5,false,false,false,tackling,stamina
+Renzo Tytens,FB,L,25,BEL,7,true,false,false,tackling,heading
 Munashe Garananga,FB,R,25,ZIM,7,true,false,false,tackling,finishing
-Renzo Tytens,FB,R,24,BEL,7,true,false,false,tackling,heading
 Arttu Hoskonen,FB,R,29,FIN,8,false,false,false,tackling,stamina
-Mikkel Fischer,FB,R,24,DEN,4,false,false,false,tackling,marking
+Mikkel Fischer,FB,R,25,DEN,4,false,false,false,tackling,marking
 Oliver Højer,MF,R,19,DEN,8,true,false,false,dribbling,passing
 Simon Colyn,MF,R,24,CAN,7,true,false,false,passing,finishing
 Mathias Hebo,MF,R,31,DEN,6,true,false,false,playmaking,passing

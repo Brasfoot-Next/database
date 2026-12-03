@@ -1,24 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Cerniauskas,GK,R,33,LTU,10,true,false,false,rushing-out,penalty-saving
-Jevgenijs Nerugals,GK,R,33,LVA,7,false,false,false,rushing-out,penalty-saving
-Pavels Steinbors,GK,L,36,LVA,3,false,false,false,positioning,penalty-saving
-Vladislavs Sorokins,FB,L,25,LVA,3,true,false,false,marking,finishing
-Petr Mares,FB,R,31,CZE,3,true,false,false,finishing,pace
-Fjodorovs,FB,R,25,LVA,7,false,false,false,crossing,pace
-Jovan Vlalukin,FB,L,23,SRB,2,false,false,false,marking,pace
-Jagodinskis,CB,R,30,LVA,8,true,false,false,tackling,marking
-Ziga Lipuscek,CB,L,25,SVN,3,true,false,false,heading,stamina
-Elvis Stuglis,CB,L,29,LVA,6,false,false,false,tackling,heading
-Kaspars Dubra,CB,R,31,LVA,2,false,false,false,marking,pace
-Tomislav Saric,MF,R,32,CRO,7,true,false,false,marking,finishing
-Arturs Zjuzins,MF,L,31,LVA,3,true,false,false,playmaking,finishing
-Alfusainey Jatta,MF,R,22,GAM,5,true,false,false,marking,passing
-Karolis Uzela,MF,L,22,LTU,9,false,false,false,tackling,pace
-Glebs Zaleiko,MF,R,18,LVA,4,false,false,false,marking,passing
-Renars Varslavans,MF,R,20,LVA,10,true,false,false,passing,finishing
-Deniss Rakels,MF,L,29,LVA,3,false,false,false,passing,finishing
-Ismael Diomande,MF,R,18,CIV,6,false,false,false,playmaking,pace
-Cedric Kouadio,FW,L,26,CIV,7,false,false,false,heading,stamina
-Deocleciano,FW,R,22,BRA,3,true,false,false,pace,finishing
-Friesenbichler,FW,L,28,AUT,7,false,false,false,pace,finishing
-Andrej Ilic,FW,L,22,SRB,7,true,false,false,heading,pace
+Rihards Matrevics,GK,R,27,LVA,6,true,false,false,positioning,rushing-out
+Jevgenijs Nerugals,GK,R,37,LVA,7,false,false,false,rushing-out,penalty-saving
+Marko Marić,GK,R,30,CRO,8,false,false,false,positioning,penalty-saving
+Roberts Veips,CB,R,23,LVA,1,true,false,false,marking,pace
+Niks Sliede,CB,R,24,LVA,7,true,false,false,tackling,heading
+Aleksandar Filipović,CB,R,32,SRB,7,false,false,false,tackling,marking
+Herdi Prenga,FB,L,32,ALB,7,false,false,false,tackling,heading
+Ziga Lipuscek,FB,L,29,SVN,3,true,false,false,heading,stamina
+Roberts Savalnieks,FB,R,33,LVA,7,true,false,false,marking,finishing
+Shina Kumater,FB,R,24,LVA,7,false,false,false,tackling,heading
+Lasha Odisharia,MF,R,24,GEO,4,true,false,false,finishing,passing
+Duje Korač,MF,R,24,CRO,6,true,false,false,tackling,passing
+Janis Ikaunieks,MF,R,31,LVA,3,true,false,false,tackling,marking
+Dmitrijs Zelenkovs,MF,R,26,LVA,3,true,false,false,tackling,heading
+Niks Dusalijevs,MF,R,24,LVA,7,false,false,false,tackling,pace
+Stefan Panić,MF,R,34,SRB,7,false,false,false,marking,stamina
+Rasid Njie,MF,R,24,GAM,7,false,false,false,marking,stamina
+Martins Kigurs,MF,R,29,LVA,1,false,false,false,passing,finishing
+Modou Saidy,MF,R,24,GAM,3,false,false,false,finishing,passing
+Strahinja Rakić,MF,R,24,SRB,3,false,false,false,passing,pace
+Victor Osuagwu,FW,R,24,NGA,7,true,false,false,finishing,heading
+Ismael Diomande,FW,R,23,CIV,6,true,false,false,playmaking,pace
+Mamadou Sylla,FW,R,24,CIV,5,false,false,false,finishing,heading
+Rostand Ndjiki,FW,R,24,CMR,3,false,false,false,finishing,dribbling
+Cedric Kouadio,FW,L,27,CIV,7,false,false,false,heading,stamina
+Alfa Baldé,FW,R,21,POR,8,false,false,false,finishing,heading
+Kingsley Emenike,FW,R,24,NGA,5,false,false,false,finishing,pace
+Darko Lemajić,FW,R,33,SRB,3,false,false,false,dribbling,finishing
+Gauthier Mankenda,FW,R,26,COD,8,false,false,false,finishing,passing

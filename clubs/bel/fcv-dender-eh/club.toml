@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#000000", "#FFFFFF"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Florent Beeckmanstadion,"
+capacity = 6429
 
 [coach]
-name = "Malcolm Verrips"
-country = "BRA"
+name = "Jonathan Alves"
+country = "BEL"

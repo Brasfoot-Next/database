@@ -1,8 +1,8 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Brian Maher,GK,R,26,IRL,6,true,false,false,positioning,reflexes
-Conal McDermott,GK,R,24,NIR,6,false,false,false,rushing-out,penalty-saving
+Conal McDermott,GK,R,25,NIR,6,false,false,false,rushing-out,penalty-saving
 Patrick McClean,CB,L,30,NIR,6,true,false,false,tackling,heading
-Conor Barr,CB,R,24,NIR,6,true,false,false,tackling,stamina
+Conor Barr,CB,R,25,NIR,6,true,false,false,tackling,stamina
 Brooklyn Lyons-Foster,CB,R,26,ENG,5,false,false,false,marking,pace
 Christy Grogan,CB,R,21,IRL,7,false,false,false,tackling,heading
 Brandon Fleming,FB,L,27,ENG,3,true,false,false,pace,crossing
@@ -16,8 +16,8 @@ Ellis Chapman,MF,L,25,ENG,7,false,false,false,stamina,passing
 James Clarke,MF,R,25,IRL,5,false,false,false,tackling,pace
 Nick Twisk,MF,R,23,NED,4,false,false,false,marking,stamina
 Carl Winchester,MF,L,33,NIR,6,true,false,false,stamina,pace
-Kévin dos Santos,MF,R,24,POR,4,false,false,false,marking,passing
+Kévin dos Santos,MF,R,25,POR,4,false,false,false,marking,passing
 James Olayinka,MF,R,26,ENG,5,false,false,false,pace,dribbling
-Aaron Heaney,MF,R,23,IRL,5,false,false,false,pace,stamina
+Aaron Heaney,MF,R,24,IRL,5,false,false,false,pace,stamina
 Tyler Smith,FW,R,28,ENG,9,true,false,false,heading,pace
-Terence Doherty,FW,R,24,IRL,4,true,false,false,pace,dribbling
+Terence Doherty,FW,R,25,IRL,4,true,false,false,pace,dribbling

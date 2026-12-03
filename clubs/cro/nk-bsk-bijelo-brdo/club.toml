@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
+name = "Igralište BSK"
 capacity = 20000
 
 [coach]
-name = "Dino Pavlović"
-country = "BRA"
+name = "Denis Krstanović"
+country = "CRO"

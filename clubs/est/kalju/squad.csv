@@ -1,21 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Marko Meerits,GK,R,30,EST,1,true,false,false,positioning,penalty-saving
-Sergei Lepmets,GK,L,35,EST,6,false,false,false,positioning,rushing-out
-Henri Perk,GK,R,22,EST,2,false,false,false,penalty-saving,reflexes
-Trevor Elhi,FB,L,29,EST,4,true,false,false,crossing,marking
-Henri Järvelaid,FB,R,23,EST,3,true,false,false,marking,finishing
-Vladimir Avilov,CB,L,27,EST,2,false,false,false,tackling,heading
-Yohan Mannone,CB,L,27,FRA,2,true,false,false,tackling,stamina
-Tsivelekidis,CB,R,23,GRE,1,true,false,false,marking,pace
-Artur Sarnin,CB,R,22,EST,2,false,false,false,heading,stamina
-Kristjan Rattasepp,MF,R,20,EST,3,false,false,false,stamina,tackling
-Tsombaljuk,MF,L,19,EST,10,false,false,false,playmaking,passing
-Igor Subbotin,MF,R,32,EST,9,true,false,false,marking,pace
-Dre Fortune,MF,R,26,TRI,5,false,false,false,finishing,passing
-Mikhail Babichev,MF,L,27,BLR,6,true,false,false,marking,pace
-German Slein,MF,L,26,EST,10,true,false,false,tackling,heading
-Nikita Komissarov,MF,R,22,EST,7,true,false,false,tackling,marking
-Kaspar Paur,FW,R,27,EST,2,true,false,false,pace,finishing
-Alex Tamm,FW,L,21,EST,10,true,false,false,dribbling,finishing
-Pavel Marin,FW,L,27,EST,5,false,false,false,finishing,pace
-Aleksandr Volkov,FW,R,27,EST,6,false,false,false,finishing,pace
+Henri Perk,GK,R,23,EST,2,true,false,false,penalty-saving,reflexes
+Maksim Pavlov,GK,R,24,RUS,6,false,false,false,positioning,reflexes
+Joonas Kindel,GK,R,24,EST,6,false,false,false,positioning,penalty-saving
+Johannes Lillemets,CB,R,24,EST,3,true,false,false,tackling,finishing
+Alex Boronilštšikov,CB,R,24,EST,8,true,false,false,marking,pace
+Uku Kõrre,CB,R,24,EST,8,false,false,false,tackling,pace
+Daniil Tarassenkov,CB,R,24,EST,3,false,false,false,tackling,pace
+Modou Tambedou,CB,R,24,SEN,5,false,false,false,tackling,marking
+Aleksandr Nikolajev,CB,R,24,EST,7,false,false,false,tackling,heading
+Roko Vukušić,CB,R,24,CRO,6,false,false,false,tackling,marking
+Danyl Mashchenko,FB,L,24,UKR,6,true,false,false,tackling,stamina
+Maksim Podholjuzin,FB,R,34,EST,1,false,false,false,tackling,stamina
+Fjodor Jekimov,FB,R,24,EST,8,true,false,false,tackling,finishing
+Daniil Sõtšugov,FB,R,24,EST,8,false,false,false,heading,stamina
+Kristjan Kask,MF,R,24,EST,5,true,false,false,tackling,passing
+Oleksandr Musolitin,MF,R,24,UKR,6,true,false,false,playmaking,pace
+Nikita Ivanov,MF,R,24,EST,5,true,false,false,marking,passing
+Enrique Esono,MF,R,24,EQG,9,true,false,false,playmaking,dribbling
+Tiago Baptista,MF,R,24,POR,8,false,false,false,playmaking,passing
+Rommi Siht,MF,R,20,EST,4,false,false,false,playmaking,dribbling
+Idalécio Dias,MF,R,24,POR,4,false,false,false,finishing,passing
+Bogdan Vaštšuk,MF,R,31,EST,5,false,false,false,tackling,marking
+Mihhail Orlov,FW,R,24,EST,7,true,false,false,dribbling,finishing
+Mattias Männilaan,FW,R,25,EST,8,true,false,false,pace,finishing
+Ibrahim Jabir,FW,R,24,GHA,4,false,false,false,dribbling,finishing

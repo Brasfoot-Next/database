@@ -1,20 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Aydin Bayramov,GK,R,26,AZE,9,true,false,false,positioning,penalty-saving
-Viktor Pozdnyakov,GK,L,25,AZE,10,false,false,false,penalty-saving,reflexes
-Rüfat Abdullazada,FB,L,21,AZE,7,true,false,false,crossing,pace
-Yusif Nabiyev,FB,R,24,AZE,5,true,false,false,finishing,pace
-Damjan Danicic,FB,L,22,SRB,9,false,false,false,crossing,marking
-Elvin Badalov,CB,R,27,AZE,4,true,false,false,marking,pace
-Khodzhaniyazov,CB,L,26,RUS,3,true,false,false,marking,pace
-Vurgun Hüseynov,CB,L,34,AZE,6,false,false,false,tackling,heading
-Hojjat Haghverdi,CB,R,29,IRN,4,false,false,false,tackling,marking
-Vüqar Mustafayev,MF,R,27,AZE,4,true,false,false,tackling,heading
-Murad Khachayev,MF,L,24,AZE,9,true,false,false,tackling,marking
-Süleyman Ahmadov,MF,R,22,AZE,4,true,false,false,passing,finishing
-Elshan Abdullayev,MF,L,28,AZE,4,true,false,false,passing,finishing
-Sabuhi Abdullazada,MF,R,20,AZE,3,false,false,false,passing,tackling
-Vüqar Baybalayev,MF,R,28,AZE,5,false,false,false,tackling,heading
-Elvin Mammadov,FW,L,34,AZE,8,true,false,false,finishing,pace
-Araz Abdullayev,FW,L,30,AZE,7,true,false,false,heading,finishing
-Khazar Mahmudov,FW,R,21,AZE,3,false,false,false,crossing,pace
-Vüsal Isgandarli,FW,L,26,AZE,9,false,false,false,finishing,dribbling
+Jeimes,GK,R,25,BRA,8,true,false,false,positioning,rushing-out
+Aftandil Arikhov,GK,R,24,AZE,5,false,false,false,rushing-out,penalty-saving
+Marko Johansson,GK,R,28,SWE,6,false,false,false,positioning,reflexes
+Khayal Feyzullayev,GK,R,24,AZE,7,false,false,false,positioning,reflexes
+Hojjat Haghverdi,CB,R,33,AZE,4,false,false,false,tackling,marking
+Easah Suliman,CB,R,28,PAK,6,true,false,false,tackling,marking
+Renan Santana,CB,R,24,BRA,7,true,false,false,tackling,heading
+Nihad Ahmedzade,CB,R,24,AZE,3,false,false,false,heading,stamina
+Aykhan Süleymanly,CB,R,24,AZE,5,false,false,false,tackling,pace
+Imani Barker,FB,L,24,FRA,6,true,false,false,tackling,heading
+Thiago Almeida,FB,R,25,POR,8,true,false,false,tackling,heading
+Kanan Feyziyev,FB,R,24,AZE,5,false,false,false,tackling,finishing
+Nadir Orujov,FB,R,24,AZE,7,false,false,false,tackling,marking
+Sabuhi Abdullazade,MF,R,25,AZE,4,true,false,false,playmaking,passing
+Ronaldo Vásquez,MF,R,27,DOM,8,true,false,false,tackling,finishing
+Roi Kahat,MF,R,34,ISR,7,true,false,false,finishing,passing
+Emil Mustafayev,MF,R,25,AZE,7,true,false,false,marking,passing
+Cedric Badolo,MF,R,28,BFA,7,false,false,false,playmaking,pace
+Lucas Black,MF,R,44,BRA,4,false,false,false,dribbling,passing
+Trésor Mossi,MF,R,25,BDI,6,false,false,false,marking,passing
+Ruslan Aliyev,MF,R,24,AZE,4,false,false,false,tackling,marking
+Masaki Murata,MF,L,27,JPN,2,false,false,false,finishing,passing
+Keffel,MF,R,27,BRA,8,false,false,false,finishing,passing
+Rustam Akhmedzade,FW,R,26,AZE,4,true,false,false,finishing,pace
+Jeam,FW,R,24,BRA,8,true,false,false,heading,pace
+Vüsal Pashayev,FW,R,24,AZE,8,false,false,false,dribbling,finishing

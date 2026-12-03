@@ -1,19 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Teitur Gestsson,GK,L,29,FRO,6,true,false,false,reflexes,positioning
-Bjarti Mörk,GK,L,21,FRO,2,false,false,false,reflexes,positioning
-Daniel Johansen,FB,L,24,FRO,3,true,false,false,finishing,passing
-Heri Mohr,FB,R,25,FRO,4,true,false,false,marking,passing
-Mohr Jónsson,FB,L,28,FRO,2,false,false,false,finishing,pace
-Bartal Wardum,CB,R,25,FRO,5,true,false,false,marking,pace
-Hördur Askham,CB,L,27,FRO,10,true,false,false,marking,pace
-Gustav Kjeldsen,CB,L,23,DEN,3,false,false,false,tackling,marking
-Samuel Chukwudi,CB,R,19,FRO,8,false,false,false,heading,stamina
-Dan Soylu,MF,L,26,FRO,8,true,false,false,finishing,passing
-Radosavljevic,MF,R,21,FRO,10,true,false,false,finishing,passing
-Ási Dam,MF,L,19,FRO,9,true,false,false,dribbling,playmaking
-Hedin Hansen,MF,L,28,FRO,5,true,false,false,tackling,heading
-Tróndur Jensen,MF,R,29,FRO,7,false,false,false,tackling,marking
-Jakobsen,FW,R,24,FRO,9,false,false,false,finishing,pace
-Adrian Justinussen,FW,R,24,FRO,6,true,false,false,pace,finishing
-Paetur Petersen,FW,R,24,FRO,10,true,false,false,heading,pace
-Jákup Thomsen,FW,L,24,FRO,3,false,false,false,finishing,pace
+Bjarti Mørk,GK,R,24,FRO,9,true,false,false,penalty-saving,reflexes
+Tróndur Sjúrdarson,GK,R,24,FRO,6,false,false,false,positioning,rushing-out
+Rúni Kjærbo,CB,R,24,FRO,6,true,false,false,tackling,finishing
+Per-Magnus Steiring,CB,R,29,NOR,7,false,false,false,tackling,heading
+Áki Johannesen,CB,R,24,FRO,4,false,false,false,tackling,pace
+Mathias Voss,CB,R,24,DEN,8,false,false,false,tackling,stamina
+Bartal Wardum,CB,R,29,FRO,5,true,false,false,marking,pace
+Ejvind Restorff Mouritsen,CB,R,24,FRO,6,false,false,false,tackling,heading
+Ári Jónsson,CB,R,32,FRO,6,false,false,false,tackling,marking
+Silas B. Joensen,FB,L,24,FRO,5,true,false,false,tackling,stamina
+Heri Mohr,FB,R,29,FRO,4,true,false,false,marking,passing
+Jónas Gaard,FB,R,24,FRO,3,false,false,false,tackling,marking
+Jógvan í Lon,FB,R,24,FRO,6,false,false,false,heading,stamina
+Heðin Hansen,MF,R,33,FRO,6,false,false,false,dribbling,passing
+Noah Mneney,MF,R,24,FRO,3,true,false,false,playmaking,dribbling
+Dan í Soylu,MF,R,30,FRO,6,true,false,false,finishing,passing
+Heini Sørensen,MF,R,22,FRO,9,true,false,false,playmaking,pace
+Ási Pálsson Dam,MF,R,24,FRO,4,true,false,false,tackling,pace
+Stefan Radosavljevic,MF,R,26,FRO,6,false,false,false,tackling,heading
+Jógvan í Skála,MF,R,24,FRO,7,false,false,false,marking,stamina
+Amidou Diop,MF,R,34,SEN,6,false,false,false,playmaking,finishing
+Moses Ebiye,FW,R,29,NGA,4,true,false,false,dribbling,finishing
+Jákup Thomsen,FW,L,29,FRO,3,true,false,false,finishing,pace
+Storm Bugge Pettersen,FW,R,21,NOR,7,false,false,false,pace,dribbling
+Dánial Mørkøre,FW,R,24,FRO,9,false,false,false,pace,dribbling

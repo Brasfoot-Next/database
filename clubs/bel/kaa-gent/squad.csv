@@ -1,19 +1,19 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Tom Vandenberghe,GK,R,34,BEL,2,false,false,false,positioning,reflexes
 Kjell Peersman,GK,R,22,BEL,5,false,false,false,rushing-out,reflexes
-Bas Evers,GK,R,24,BEL,5,false,false,false,positioning,reflexes
+Bas Evers,GK,R,25,BEL,5,false,false,false,positioning,reflexes
 Davy Roef,GK,R,32,BEL,8,true,false,false,positioning,reflexes
-Victor De Coninck,GK,R,24,BEL,4,false,false,false,penalty-saving,reflexes
+Victor De Coninck,GK,R,25,BEL,4,false,false,false,penalty-saving,reflexes
 Maksim Paskotsi,CB,R,23,EST,6,true,false,false,tackling,marking
 El Bachir Ngom,CB,R,26,SEN,8,false,false,false,tackling,finishing
 Christian Burgess,CB,R,35,ENG,5,false,false,false,heading,marking
-Lars Cooman,CB,R,24,BEL,4,false,false,false,tackling,finishing
+Lars Cooman,CB,R,25,BEL,4,false,false,false,tackling,finishing
 Abdoul Ayinde,CB,R,21,BFA,9,false,false,false,tackling,marking
 Siebe Van Der Heyden,CB,L,28,BEL,7,true,false,false,tackling,stamina
 Tiago Araújo,FB,L,25,POR,6,true,false,false,pace,crossing
-Gilles De Meyer,FB,R,20,BEL,5,false,false,false,pace,crossing
-Mamadou Diallo,FB,R,24,SEN,4,true,false,false,tackling,stamina
-Matties Volckaert,FB,R,24,BEL,8,false,false,false,tackling,marking
+Gilles De Meyer,FB,R,21,BEL,5,false,false,false,pace,crossing
+Mamadou Diallo,FB,R,25,SEN,4,true,false,false,tackling,stamina
+Matties Volckaert,FB,R,25,BEL,8,false,false,false,tackling,marking
 Laszlo Benes,MF,L,29,SVK,1,true,false,false,crossing,passing
 Aime Omgba,MF,R,24,NED,7,false,false,false,pace,dribbling
 Mathias Delorge,MF,L,22,BEL,8,true,false,false,stamina,playmaking
@@ -27,7 +27,7 @@ Michel-Ange Balikwisha,FW,R,25,COD,4,true,false,false,finishing,heading
 Momodou Sonko,FW,R,21,SWE,4,false,false,false,dribbling,finishing
 Kyrell Wilson,FW,R,22,ENG,7,false,false,false,pace,dribbling
 Max Dean,FW,R,22,ENG,6,false,false,false,finishing,pace
-Hyllarion Goore,FW,R,22,CIV,7,true,false,false,pace,dribbling
+Hyllarion Goore,FW,R,23,CIV,7,true,false,false,pace,dribbling
 Josué Vergara,FW,R,19,PAN,7,false,false,false,heading,pace
 El Hadji Seck,FW,R,19,SEN,5,false,false,false,finishing,pace
 Abubakar Abdullahi,FW,R,20,NGA,6,false,false,false,finishing,heading

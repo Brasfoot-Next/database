@@ -1,12 +1,12 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Ortwin De Wolf,GK,L,29,BEL,7,false,false,false,reflexes,penalty-saving
 Nacho Miras,GK,R,29,ESP,4,true,false,false,reflexes,positioning
-Tijn Van Ingelgom,GK,R,20,BEL,5,false,false,false,rushing-out,positioning
-Axel Willockx,GK,R,20,BEL,6,false,false,false,penalty-saving,positioning
+Tijn Van Ingelgom,GK,R,21,BEL,5,false,false,false,rushing-out,positioning
+Axel Willockx,GK,R,21,BEL,6,false,false,false,penalty-saving,positioning
 Luc Marijnissen,CB,R,23,NED,2,false,false,false,tackling,heading
 José Marsà,CB,L,24,ESP,6,true,false,false,stamina,pace
 Gora Diouf,CB,L,23,SEN,10,false,false,false,stamina,pace
-Ian Struyf,CB,L,20,BEL,6,false,false,false,pace,marking
+Ian Struyf,CB,L,21,BEL,6,false,false,false,pace,marking
 Tommy St Jago,CB,R,26,CUW,8,true,false,false,pace,stamina
 Mike Eerdhuijzen,CB,L,26,NED,6,false,false,false,marking,tackling
 Leo Hjelde,FB,L,23,NOR,7,true,false,false,pace,tackling
@@ -18,18 +18,18 @@ Maksim Kireev,MF,R,22,BLR,6,true,false,false,tackling,heading
 Bilal Bafdili,MF,R,22,BEL,3,true,false,false,dribbling,passing
 Simion Michez,MF,R,24,CMR,7,false,false,false,tackling,marking
 Dennis Praet,MF,R,32,BEL,6,false,false,false,passing,dribbling
-Marco Decherf,MF,R,24,FRA,8,false,false,false,finishing,passing
-Massimo Decoene,MF,R,24,BEL,4,false,false,false,marking,pace
-Amine Ouahabi,MF,R,19,MAR,5,false,false,false,pace,passing
+Marco Decherf,MF,R,25,FRA,8,false,false,false,finishing,passing
+Massimo Decoene,MF,R,25,BEL,4,false,false,false,marking,pace
+Amine Ouahabi,MF,R,20,MAR,5,false,false,false,pace,passing
 Ryan Teague,MF,L,24,AUS,7,false,false,false,stamina,passing
-Mats Van Helden,MF,R,24,BEL,6,false,false,false,passing,pace
-Yanis Asghir,MF,R,24,MAR,4,false,false,false,passing,pace
+Mats Van Helden,MF,R,25,BEL,6,false,false,false,passing,pace
+Yanis Asghir,MF,R,25,MAR,4,false,false,false,passing,pace
 Myron Van Brederode,FW,L,23,NED,7,true,false,false,dribbling,stamina
 Benito Raman,FW,R,32,BEL,2,true,false,false,pace,stamina
-Adeshina Adoyele,FW,R,24,NGA,5,false,false,false,pace,finishing
-Cedric Van Meirvenne,FW,R,24,BEL,9,false,false,false,finishing,stamina
-Malcolm Lohunanu-Mbasi,FW,R,24,BEL,7,false,false,false,finishing,dribbling
+Adeshina Adoyele,FW,R,25,NGA,5,false,false,false,pace,finishing
+Cedric Van Meirvenne,FW,R,25,BEL,9,false,false,false,finishing,stamina
+Malcolm Lohunanu-Mbasi,FW,R,25,BEL,7,false,false,false,finishing,dribbling
 Halil Ozdemir,FW,R,21,TUR,4,false,false,false,finishing,dribbling
 Keano Vanrafelghem,FW,L,23,BEL,6,false,false,false,dribbling,passing
-Bouke Boersma,FW,R,24,NED,8,false,false,false,finishing,heading
+Bouke Boersma,FW,R,25,NED,8,false,false,false,finishing,heading
 Bill Antonio,FW,R,24,ZIM,4,false,false,false,pace,dribbling

@@ -1,24 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Fabiano,GK,L,34,BRA,8,true,false,false,penalty-saving,reflexes
-Panagi,GK,R,27,CYP,4,false,false,false,reflexes,positioning
-Kyriakidis,GK,L,23,CYP,6,false,false,false,positioning,penalty-saving
-Jan Lecjaks,FB,L,31,CZE,9,true,false,false,crossing,pace
-Paris Psaltis,FB,R,25,CYP,6,true,false,false,crossing,marking
-Ádám Lang,CB,R,29,HUN,10,true,false,false,marking,pace
-Panagiotou,CB,L,22,CYP,1,true,false,false,marking,pace
-Héctor Yuste,CB,L,34,ESP,3,false,false,false,tackling,marking
-Venizelou,CB,R,18,CYP,1,false,false,false,tackling,marking
-Fotis Papoulis,MF,R,37,CYP,8,true,false,false,playmaking,finishing
-Charalampous,MF,R,20,CYP,3,true,false,false,playmaking,finishing
-Andreas Savva,MF,L,18,CYP,7,true,false,false,playmaking,finishing
-Giannis Kousoulos,MF,R,26,CYP,7,true,false,false,marking,finishing
-Christou,MF,L,19,CYP,10,false,false,false,passing,finishing
-Mix Diskerud,MF,R,31,USA,7,false,false,false,tackling,pace
-Loizos Loizou,FW,R,19,CYP,2,true,false,false,finishing,dribbling
-Kakoullis,FW,R,21,CYP,3,true,false,false,playmaking,finishing
-Iakovos Laos,FB,L,18,CYP,2,false,false,false,finishing,passing
-Adam Matthews,FB,R,30,WAL,4,false,false,false,crossing,marking
-Bruno,FW,R,28,BRA,10,false,false,false,dribbling,finishing
-Zachariou,FW,R,26,CYP,10,false,false,false,dribbling,finishing
-Fouad Bachirou,MF,L,32,COM,3,false,false,false,marking,finishing
-Andreas Asimenos,MF,L,18,CYP,4,false,false,false,marking,finishing
+Thomas Kaminski,GK,R,34,BEL,6,false,false,false,penalty-saving,reflexes
+Fabiano,GK,L,38,CYP,8,true,false,false,penalty-saving,reflexes
+Pantelis Michael,GK,R,24,CYP,6,false,false,false,penalty-saving,reflexes
+Fotis Kitsos,CB,R,23,GRE,4,true,false,false,marking,pace
+Senou Coulibaly,CB,R,32,MLI,7,true,false,false,tackling,marking
+Stefan Simić,CB,R,31,CZE,3,false,false,false,tackling,pace
+Moses Odubajo,CB,R,33,ENG,6,false,false,false,marking,pace
+Jure Balkovec,CB,L,32,SVN,4,false,false,false,crossing,marking
+Ľubomír Šatka,CB,R,31,SVK,7,false,false,false,tackling,pace
+Loïc Nego,FB,L,35,HUN,5,false,false,false,crossing,marking
+Christos Constantinides,FB,L,24,CYP,6,true,false,false,tackling,heading
+Giorgos Victoros,FB,R,24,CYP,8,true,false,false,tackling,heading
+Jean-Kévin Duverne,FB,R,29,HAI,6,false,false,false,tackling,heading
+Carel Eiting,MF,R,28,NED,3,true,false,false,tackling,heading
+Ewandro,MF,R,30,BRA,9,true,false,false,passing,finishing
+Mateo Marić,MF,R,28,BIH,4,true,false,false,finishing,playmaking
+Luuk Brouwers,MF,R,28,NED,7,true,false,false,playmaking,finishing
+Muamer Tanković,MF,R,31,SWE,8,false,false,false,tackling,passing
+Panagiotis Andreou,MF,R,20,CYP,8,false,false,false,playmaking,passing
+Andreas Christou,MF,R,24,CYP,9,false,false,false,finishing,playmaking
+Jaden Montnor,FW,R,24,SUR,4,true,false,false,finishing,dribbling
+David Akintola,FW,R,30,NGA,7,true,false,false,pace,finishing
+Andronikos Kakoullis,FW,R,25,CYP,8,false,false,false,pace,finishing
+Florin Tănase,FW,R,32,CYP,5,false,false,false,pace,finishing
+Mihlali Mayambela,FW,L,30,RSA,9,false,false,false,finishing,dribbling
+Angelos Neophytou,FW,R,24,CYP,7,false,false,false,pace,dribbling
+Loïs Diony,FW,R,34,FRA,6,false,false,false,finishing,stamina

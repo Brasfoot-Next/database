@@ -1,23 +1,22 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Armantas Vitkauskas,GK,L,33,LTU,7,true,false,false,positioning,penalty-saving
-Sergiy Melashenko,GK,L,25,UKR,10,false,false,false,penalty-saving,reflexes
-Deividas Malzinskas,FB,L,23,LTU,8,false,false,false,marking,finishing
-Valdemar Borovskij,FB,R,38,LTU,9,true,false,false,marking,passing
-Levsinas,FB,L,22,LTU,6,true,false,false,marking,passing
-Choco,FB,R,32,BRA,10,false,false,false,finishing,passing
-Olaide Badmus,CB,L,23,NGA,4,false,false,false,marking,pace
-Akseli Kalermo,CB,L,25,FIN,10,true,false,false,tackling,stamina
-Plamen Dimov,CB,R,31,BUL,8,true,false,false,tackling,heading
-Grigaravicius,MF,L,30,LTU,3,false,false,false,playmaking,finishing
-Rokas Filipavicius,MF,R,22,LTU,5,true,false,false,playmaking,passing
-Tomas Dombrauskis,MF,L,25,LTU,4,true,false,false,tackling,heading
-Matas Ramanauskas,MF,R,22,LTU,4,true,false,false,tackling,finishing
-Felipe Brisola,MF,L,32,BRA,10,true,false,false,playmaking,pace
-Emil Andriuskevic,MF,R,17,LTU,10,false,false,false,passing,tackling
-Gytis Paulauskas,FW,R,22,LTU,1,true,false,false,playmaking,finishing
-Artur Dolznikov,FW,L,22,LTU,2,true,false,false,heading,pace
-Lucas Dias,FW,L,25,BRA,5,false,false,false,heading,finishing
-Geraldas Sirvinskas,GK,R,19,LTU,6,false,false,false,rushing-out,penalty-saving
-Dejan Milicevic,MF,R,30,SRB,6,false,false,false,finishing,passing
-Dmytro Bilonog,FW,L,27,UKR,5,false,false,false,finishing,pace
-Deimantas Rimpa,MF,L,20,LTU,2,false,false,false,marking,passing
+Simone Moschin,GK,R,31,ITA,6,true,false,false,penalty-saving,reflexes
+Artiom Šankin,GK,R,24,LTU,4,false,false,false,positioning,penalty-saving
+Kajus Andraikėnas,GK,R,24,LTU,6,false,false,false,positioning,reflexes
+Dmytro Bondar,CB,R,24,UKR,9,true,false,false,tackling,pace
+Vukašin Bulatović,CB,R,24,USA,4,true,false,false,tackling,heading
+Milanas Rutkovskis,CB,R,24,LTU,5,false,false,false,tackling,heading
+Vasilije Radenović,FB,L,32,MNE,5,true,false,false,tackling,pace
+Daumantas Lipinskas,FB,R,24,LTU,9,true,false,false,tackling,marking
+Petro Harapko,FB,R,24,LTU,5,false,false,false,tackling,heading
+Matas Latvys,FB,R,24,LTU,4,false,false,false,heading,stamina
+Armandas Šveistrys,MF,R,24,LTU,3,true,false,false,finishing,passing
+Simas Civilka,MF,R,24,LTU,6,true,false,false,passing,pace
+Arvydas Novikovas,MF,R,36,LTU,6,true,false,false,playmaking,passing
+Jonas Usavičius,MF,R,24,LTU,7,true,false,false,playmaking,passing
+Leif Estevez,MF,R,24,GER,5,false,false,false,marking,stamina
+Deimantas Rimpa,MF,L,21,LTU,2,false,false,false,marking,passing
+Dominykas Gelombickas,MF,R,24,LTU,4,false,false,false,tackling,pace
+Vakaris Gurkšnys,MF,R,24,LTU,4,false,false,false,finishing,passing
+Tautvydas Alekna,FW,R,24,LTU,4,true,false,false,dribbling,finishing
+Ernestas Zdanovič,FW,R,24,LTU,8,true,false,false,finishing,heading
+Michael Kedman,FW,R,30,TRI,3,false,false,false,finishing,passing

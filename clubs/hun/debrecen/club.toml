@@ -9,5 +9,5 @@ name = "Nagyerdei"
 capacity = 20340
 
 [coach]
-name = "João Janeiro"
-country = "POR"
+name = "Gert Remmel"
+country = "EST"

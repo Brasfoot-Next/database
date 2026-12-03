@@ -1,21 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Mikhail Kozakevich,GK,R,20,BLR,6,true,false,false,reflexes,positioning
-Gleb Tretyak,GK,R,19,BLR,4,false,false,false,rushing-out,penalty-saving
-Vladimir Shcherbo,FB,R,36,BLR,5,false,false,false,finishing,pace
-Sergey Lynko,FB,L,32,BLR,9,false,false,false,crossing,marking
-Evgeniy Yudchits,FB,L,25,BLR,8,true,false,false,marking,pace
-Ilya Kolpachuk,FB,R,31,BLR,1,true,false,false,crossing,marking
-Yasyukevich,CB,R,28,BLR,9,true,false,false,heading,stamina
-Munashe Garananga,CB,L,21,ZIM,4,true,false,false,marking,pace
-Vadim Milyutin,CB,L,20,RUS,4,false,false,false,heading,stamina
-Krivitskiy,CB,R,27,BLR,6,false,false,false,tackling,heading
-Edgar Olekhnovich,MF,L,35,BLR,5,true,false,false,tackling,pace
-David Ivan,MF,R,27,SVK,1,true,false,false,marking,passing
-Maksim Kovalchuk,MF,R,22,BLR,1,false,false,false,tackling,marking
-Aleksandr Bulychev,MF,R,22,BLR,1,true,false,false,finishing,passing
-Vladislav Sugak,MF,L,19,BLR,6,true,false,false,finishing,passing
-Vladyslav Khamelyuk,MF,L,24,UKR,2,false,false,false,tackling,marking
-Pavel Satsuk,FW,R,19,BLR,8,false,false,false,dribbling,finishing
-Daniil Pavlov,FW,L,20,RUS,9,true,false,false,pace,finishing
-Kirill Tsepenkov,FW,L,18,BLR,7,true,false,false,crossing,pace
-Aleksandr Shestyuk,FW,L,20,BLR,7,false,false,false,finishing,dribbling
+Maksim Belov,GK,R,27,BLR,8,true,false,false,penalty-saving,reflexes
+Alyaksandr Nyachayew,GK,R,32,BLR,5,false,false,false,positioning,rushing-out
+Igor Malashchitskiy,GK,R,24,BLR,3,false,false,false,positioning,reflexes
+Kirill Glushchenkov,CB,R,26,RUS,6,true,false,false,tackling,pace
+Maksim Kovel,CB,R,27,BLR,8,true,false,false,tackling,heading
+Yegor Khralenkov,CB,R,24,BLR,4,false,false,false,tackling,marking
+Denis Levitsky,CB,R,29,BLR,7,false,false,false,marking,pace
+Aleksandr Pavlovets,CB,R,30,BLR,7,false,false,false,tackling,marking
+Guilherme Guedes,FB,L,27,BRA,3,true,false,false,tackling,heading
+Vladislav Lyakh,FB,R,27,BLR,3,true,false,false,tackling,stamina
+Aleksey Lavrik,FB,R,26,BLR,4,false,false,false,marking,pace
+Roman Yuzepchuk,FB,R,29,BLR,9,false,false,false,marking,passing
+Andrey Rylach,MF,R,24,BLR,7,true,false,false,tackling,passing
+Zarko Popovic,MF,R,23,MNE,6,true,false,false,playmaking,pace
+Nikita Stepanov,MF,R,30,BLR,3,true,false,false,playmaking,passing
+Denis Grechikho,MF,L,27,BLR,10,true,false,false,tackling,finishing
+Yegor Kortsov,MF,R,24,RUS,7,false,false,false,passing,finishing
+Nikita Burak,MF,R,24,BLR,7,false,false,false,tackling,heading
+Aleksey Butarevich,MF,R,29,BLR,5,false,false,false,passing,pace
+Ivan Zenkov,MF,R,24,BLR,4,false,false,false,tackling,finishing
+Dusan Bakic,FW,L,27,MNE,6,true,false,false,finishing,pace
+Roman Gritskevich,FW,R,24,BLR,9,true,false,false,finishing,heading
+Vladislav Lozhkin,FW,R,24,BLR,1,false,false,false,pace,crossing
+Ilya Yurkevich,FW,R,24,BLR,6,false,false,false,finishing,pace
+Denis Kovalevich,FW,R,23,BLR,6,false,false,false,dribbling,passing

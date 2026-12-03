@@ -1,24 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Pascenco,GK,L,39,MDA,3,false,false,false,reflexes,positioning
-Dumitru Celeadnic,GK,R,30,MDA,5,false,false,false,positioning,rushing-out
-Razak Abalora,GK,L,25,GHA,9,true,false,false,positioning,rushing-out
-Keston Julien,FB,L,23,TRI,10,false,false,false,crossing,pace
-Renan Guedes,FB,R,24,BRA,8,true,false,false,crossing,marking
-Patrick Kpozo,FB,L,25,GHA,3,true,false,false,finishing,passing
-Heron,FB,R,21,BRA,8,false,false,false,finishing,pace
-Stjepan Radeljic,CB,R,24,BIH,2,true,false,false,tackling,heading
-Gaby Kiki,CB,L,27,CMR,4,true,false,false,tackling,heading
-Stefanos Evangelou,CB,L,24,GRE,7,false,false,false,heading,stamina
-Evgheni Plesco,CB,R,21,MDA,6,false,false,false,tackling,heading
-Eugeniu Gliga,MF,R,21,MDA,10,true,false,false,passing,finishing
-Charles Petro,MF,L,21,MWI,5,false,false,false,marking,finishing
-Cedric Badolo,MF,R,23,BFA,7,true,false,false,playmaking,pace
-Regi Lushkja,MF,R,26,ALB,2,true,false,false,finishing,passing
-Edmund Addo,MF,R,22,GHA,1,false,false,false,tackling,heading
-Moussa Kyabou,MF,L,24,MLI,5,true,false,false,marking,finishing
-Mouhamed Diop,MF,L,21,SEN,9,false,false,false,playmaking,pace
-Adrian Hatman,MF,R,19,MDA,5,false,false,false,tackling,marking
-Momo Yansane,FW,R,24,GUI,3,true,false,false,dribbling,finishing
-Rasheed Akanbi,FW,L,23,NGA,10,true,false,false,pace,finishing
-Abou Ouattara,FW,R,22,BFA,6,false,false,false,heading,pace
-Pernambuco,FW,R,24,BRA,8,false,false,false,dribbling,playmaking
+Emil Tîmbur,GK,R,29,MDA,3,true,false,false,reflexes,positioning
+Renat Josan,GK,R,24,MDA,3,false,false,false,positioning,penalty-saving
+Ivan Dyulgerov,GK,R,27,BUL,3,false,false,false,positioning,rushing-out
+Nicolae Cebotari,GK,L,29,MDA,1,false,false,false,positioning,rushing-out
+Mamoutou Ouedraogo,CB,R,24,BFA,8,true,false,false,tackling,stamina
+Natus Swen,CB,R,24,LBR,4,true,false,false,tackling,marking
+Baye Assane Ciss,CB,R,24,SEN,4,false,false,false,tackling,marking
+Miguel Mota,CB,R,24,POR,4,false,false,false,tackling,marking
+Soumaïla Magossouba,FB,L,24,MLI,4,true,false,false,marking,pace
+Danila Forov,FB,R,24,MDA,8,true,false,false,tackling,heading
+Bourama Fomba,FB,R,27,MLI,6,false,false,false,marking,pace
+Jair Modelo,FB,R,24,PAN,3,false,false,false,marking,pace
+Ștefan Bîtca,MF,R,21,MDA,7,true,false,false,tackling,heading
+Vladimir Fratea,MF,R,23,MDA,5,true,false,false,playmaking,finishing
+Moussa Kyabou,MF,L,28,MLI,5,true,false,false,marking,finishing
+Dhoraso Klas,MF,R,25,SUR,5,true,false,false,tackling,passing
+Emmanuel Afetse,MF,R,24,GHA,5,false,false,false,marking,stamina
+Mihail Corotcov,MF,R,24,MDA,6,false,false,false,playmaking,dribbling
+Arli Pergjoni,MF,R,24,ALB,8,false,false,false,marking,pace
+Juanca Pineda,MF,R,26,DOM,9,false,false,false,marking,pace
+Vladislav Costin,MF,R,24,MDA,5,false,false,false,playmaking,passing
+Samba Koné,MF,R,24,MLI,7,false,false,false,passing,pace
+Dan Boțan,FW,R,24,MDA,3,true,false,false,finishing,heading
+Kabamba Kalabatama,FW,R,24,NOR,5,true,false,false,finishing,dribbling
+Sapata,FW,R,24,BRA,8,false,false,false,pace,finishing
+Jayder Asprilla,FW,R,24,COL,7,false,false,false,pace,finishing
+Veaceslav Cozma,FW,R,24,MDA,3,false,false,false,dribbling,passing
+Konan Loukou,FW,R,24,CIV,8,false,false,false,finishing,heading

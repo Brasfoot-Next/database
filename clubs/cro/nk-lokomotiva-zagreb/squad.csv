@@ -1,31 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Krunoslav Hendija,GK,R,38,CRO,3,false,false,false,penalty-saving,reflexes
+Krunoslav Hendija,GK,R,39,CRO,3,false,false,false,penalty-saving,reflexes
 Josip Posavec,GK,R,30,CRO,6,true,false,false,rushing-out,positioning
-Luka Savatovic,GK,R,23,CRO,7,false,false,false,reflexes,penalty-saving
-Jakov Gurlica,CB,R,24,CRO,8,true,false,false,heading,stamina
+Luka Savatovic,GK,R,24,CRO,7,false,false,false,reflexes,penalty-saving
+Jakov Gurlica,CB,R,25,CRO,8,true,false,false,heading,stamina
 Matej Mitrović,CB,R,33,CRO,4,false,false,false,tackling,marking
-Athanasios Triantafyllou,CB,R,23,GRE,6,true,false,false,tackling,pace
-Teodor Kralevski,CB,L,20,CRO,7,false,false,false,tackling,heading
+Athanasios Triantafyllou,CB,R,24,GRE,6,true,false,false,tackling,pace
+Teodor Kralevski,CB,L,21,CRO,7,false,false,false,tackling,heading
 Marijan Cabraja,FB,L,29,CRO,6,true,false,false,tackling,pace
 Marko Vesovic,FB,L,35,MNE,6,false,false,false,tackling,stamina
 Fran Karacic,FB,R,30,AUS,7,false,false,false,stamina,pace
 Marko Pajac,FB,R,33,CRO,5,false,false,false,tackling,stamina
-Kristijan Cabrajic,FB,R,23,CRO,5,true,false,false,stamina,crossing
+Kristijan Cabrajic,FB,R,24,CRO,5,true,false,false,stamina,crossing
 Feta Fetai,MF,L,21,ALB,5,true,false,false,stamina,tackling
-Ivan Katic,MF,R,21,CRO,6,true,false,false,passing,finishing
+Ivan Katic,MF,R,22,CRO,6,true,false,false,passing,finishing
 Leon Belcar,MF,R,24,CRO,1,true,false,false,finishing,passing
-Matija Subotic,MF,L,19,CRO,7,true,false,false,stamina,passing
+Matija Subotic,MF,L,20,CRO,7,true,false,false,stamina,passing
 Marcel Lorber,MF,R,22,SVN,3,false,false,false,passing,playmaking
-Kayke,MF,R,24,BRA,8,false,false,false,tackling,passing
+Kayke,MF,R,25,BRA,8,false,false,false,tackling,passing
 Erbol Atabayev,MF,R,25,KGZ,3,false,false,false,tackling,passing
 Wajdi Sahli,MF,R,29,TUN,5,false,false,false,stamina,passing
-Pavle Smiljanic,MF,R,19,CRO,6,false,false,false,tackling,passing
-Dardan Morina,MF,R,24,KVX,4,false,false,false,finishing,playmaking
+Pavle Smiljanic,MF,R,20,CRO,6,false,false,false,tackling,passing
+Dardan Morina,MF,R,25,KVX,4,false,false,false,finishing,playmaking
 Lawson Sunderland,MF,R,25,USA,8,false,false,false,playmaking,pace
-Duje Reic,MF,R,21,CRO,6,false,false,false,passing,playmaking
+Duje Reic,MF,R,22,CRO,6,false,false,false,passing,playmaking
 Dusan Vukovic,FW,L,24,MNE,4,true,false,false,crossing,pace
-Lovre Kulusic,FW,R,20,CRO,6,true,false,false,finishing,playmaking
-Dominik Thaqi,FW,R,20,CRO,5,false,false,false,playmaking,finishing
-Mate Antunovic,FW,L,23,CRO,5,false,false,false,heading,finishing
+Lovre Kulusic,FW,R,21,CRO,6,true,false,false,finishing,playmaking
+Dominik Thaqi,FW,R,21,CRO,5,false,false,false,playmaking,finishing
+Mate Antunovic,FW,L,24,CRO,5,false,false,false,heading,finishing
 Mirko Maric,FW,L,31,CRO,5,false,false,false,finishing,dribbling
-Noel Đurković,FW,R,24,CRO,8,false,false,false,finishing,dribbling
+Noel Đurković,FW,R,25,CRO,8,false,false,false,finishing,dribbling

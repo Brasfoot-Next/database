@@ -10,8 +10,8 @@ Josue Homawoo,CB,L,29,TOG,4,false,false,false,stamina,pace
 Ibe Hautekiet,FB,L,24,BEL,6,true,false,false,marking,stamina
 Marlon Fossey,FB,R,28,USA,3,true,false,false,pace,stamina
 Daan Dierckx,FB,R,23,BEL,3,false,false,false,tackling,marking
-Noah Sy,FB,R,24,BEL,6,false,false,false,tackling,heading
-Laurens Goemaere,MF,R,24,BEL,6,true,false,false,marking,stamina
+Noah Sy,FB,R,25,BEL,6,false,false,false,tackling,heading
+Laurens Goemaere,MF,R,25,BEL,6,true,false,false,marking,stamina
 Tobias Mohr,MF,L,31,GER,5,true,false,false,pace,stamina
 Alexis Trouillet,MF,L,26,FRA,7,true,false,false,stamina,playmaking
 Marco Ilaimaharitra,MF,L,31,MAD,6,false,false,false,stamina,marking
@@ -21,7 +21,7 @@ Rayan Touzghar,MF,L,23,MAR,7,false,false,false,pace,passing
 Casper Nielsen,MF,R,32,DEN,7,true,false,false,stamina,passing
 Andi Zeqiri,FW,L,27,SUI,7,true,false,false,stamina,finishing
 Dennis Eckert,FW,R,29,IRN,9,false,false,false,finishing,dribbling
-Adnane Abid,FW,R,24,BEL,7,true,false,false,dribbling,pace
+Adnane Abid,FW,R,25,BEL,7,true,false,false,dribbling,pace
 Salieu Drammeh,FW,R,23,GAM,5,false,false,false,finishing,pace
 Bernard Nguene,FW,R,20,CMR,6,false,false,false,pace,dribbling
 Sylvester Jasper,FW,R,25,BUL,7,false,false,false,heading,pace

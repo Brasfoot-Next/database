@@ -1,14 +1,14 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Colin Coosemans,GK,R,34,BEL,6,true,false,false,reflexes,penalty-saving
 Justin Heekeren,GK,R,26,GER,2,false,false,false,reflexes,positioning
-Mattis Seghers,GK,R,24,BEL,8,false,false,false,penalty-saving,reflexes
-Michiel Haentjens,GK,R,24,BEL,8,false,false,false,positioning,reflexes
+Mattis Seghers,GK,R,25,BEL,8,false,false,false,penalty-saving,reflexes
+Michiel Haentjens,GK,R,25,BEL,8,false,false,false,positioning,reflexes
 Zoumana Keita,CB,R,21,GER,5,false,false,false,tackling,heading
 Lucas Hey,CB,R,23,DEN,6,true,false,false,passing,stamina
-SKOUPIDI,CB,R,24,FRA,4,true,false,false,tackling,heading
+SKOUPIDI,CB,R,25,FRA,4,true,false,false,tackling,heading
 Oleg Reabciuk,CB,R,28,MDA,9,false,false,false,tackling,stamina
 Andrew Omobamidele,CB,R,24,IRL,7,false,false,false,tackling,heading
-Kaïs Barry,CB,R,24,BEL,4,false,false,false,tackling,stamina
+Kaïs Barry,CB,R,25,BEL,4,false,false,false,tackling,stamina
 Ilay Camara,FB,L,23,SEN,6,true,false,false,stamina,dribbling
 Leo Petrot,FB,L,29,FRA,5,false,false,false,stamina,tackling
 Ludwig Augustinsson,FB,R,32,SWE,5,true,false,false,stamina,crossing

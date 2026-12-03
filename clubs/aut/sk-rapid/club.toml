@@ -5,7 +5,7 @@ reputation = 3
 colors = ["#F0F0F0", "#F03000"]
 
 [stadium]
-name = "Allianz Stadion (Vienna)"
+name = "Allianz Stadion"
 capacity = 28600
 
 [coach]

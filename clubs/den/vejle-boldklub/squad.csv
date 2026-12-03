@@ -1,29 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Nicolai Larsen,GK,R,35,DEN,5,true,false,false,positioning,penalty-saving
+Thorbjørn Pløger,GK,R,24,DEN,8,false,false,false,rushing-out,penalty-saving
+Kasper Kristensen,GK,R,24,DEN,8,false,false,false,positioning,rushing-out
+Lasse Nielsen,CB,R,38,DEN,4,true,false,false,tackling,stamina
+Valdemar Lund,FB,L,23,DEN,3,true,false,false,marking,passing
+Hjalte Gitz,FB,R,24,DEN,4,true,false,false,tackling,heading
+Gunnar Vatnhamar,FB,R,31,DEN,4,false,false,false,tackling,marking
+Johan Karlsson,FB,R,25,SWE,6,false,false,false,tackling,stamina
+Thomas Gundelund,MF,R,25,DEN,7,true,false,false,pace,crossing
+Christian Sørensen,MF,R,34,DEN,8,false,false,false,playmaking,dribbling
+Mike Vestergard,MF,R,29,DEN,2,true,false,false,passing,pace
+Mathias Jensen,MF,R,21,DEN,7,false,false,false,playmaking,crossing
+Lucas From,MF,R,24,DEN,7,false,false,false,playmaking,finishing
+Tobias Bach,MF,L,23,DEN,3,false,false,false,pace,stamina
 Andrew Hjulsager,MF,R,31,DEN,7,true,false,false,playmaking,crossing
-Christian Sorensen,FB,L,34,DEN,3,false,false,false,stamina,pace
-Mikkel Duelund,FW,L,29,DEN,5,false,false,false,playmaking,dribbling
-Tobias Lauritsen,MF,L,22,DEN,6,true,false,false,pace,dribbling
-Lasse Ladegaard Nielsen,CB,L,38,DEN,7,false,false,false,passing,pace
-Tobias Bach,FW,L,23,DEN,3,false,false,false,pace,stamina
-Lundrim Hetemi,MF,R,26,ALB,6,true,false,false,stamina,pace
-Thomas Gundelund,FB,R,24,DEN,7,true,false,false,pace,crossing
-Valdemar Lund,CB,L,23,DEN,3,true,false,false,marking,passing
-Amin Chiakha,FW,R,20,ALG,1,true,false,false,pace,finishing
-Bismark Edjeodji,FW,R,19,GHA,5,false,false,false,pace,dribbling
-Damian Van Bruggen,CB,R,30,NED,6,false,false,false,stamina,tackling
-Mike Vestergard,MF,R,28,DEN,2,false,false,false,passing,pace
-Jonathan Amon,FW,L,27,USA,5,false,false,false,pace,dribbling
-Jelle Duin,FW,L,27,NED,6,false,false,false,pace,stamina
-Stefan Velkov,CB,R,29,BUL,6,true,false,false,stamina,marking
-Anders Jacobsen,FW,R,36,DEN,7,false,false,false,pace,stamina
-Abdoulaye Camara,FW,L,19,GUI,8,false,false,false,pace,playmaking
-Wahid Faghir,FW,R,23,DEN,4,false,false,false,pace,finishing
-Luka Hujber,FB,R,27,CRO,5,false,false,false,crossing,tackling
-Clemens Astrup,MF,L,20,DEN,6,false,false,false,pace,stamina
-Giorgi Tabatadze,FB,L,20,GEO,8,true,false,false,pace,crossing
-Tobias Lykkebak,MF,R,20,DEN,4,false,false,false,pace,passing
-Lasse Flo,FB,R,20,DEN,5,false,false,false,pace,tackling
+Gustav Marcussen,MF,L,28,DEN,6,false,false,false,pace,stamina
+Abdoulaye Camara,MF,L,20,GUI,8,false,false,false,pace,playmaking
+Giorgi Tabatadze,MF,L,21,GEO,8,true,false,false,pace,crossing
+Max Jensen,MF,R,24,DEN,8,false,false,false,playmaking,passing
 Sander Ravn,MF,R,19,DEN,6,false,false,false,pace,stamina
-Anders Sonderskov,CB,R,20,DEN,7,false,false,false,tackling,pace
-Tobias Haahr Jakobsen,GK,R,23,DEN,7,false,false,false,reflexes,penalty-saving
-Gustav Knudsen,GK,R,20,DEN,3,false,false,false,positioning,reflexes
+Nicolas Gammelgaard,MF,R,24,DEN,5,false,false,false,tackling,marking
+Lundrim Hetemi,MF,R,26,ALB,6,true,false,false,stamina,pace
+Jelle Duin,FW,L,27,NED,6,true,false,false,pace,stamina
+Mikkel Duelund,FW,L,29,DEN,5,true,false,false,playmaking,dribbling
+Wahid Faghir,FW,R,23,DEN,4,false,false,false,pace,finishing
+Bismark Edjeodji,FW,R,20,GHA,5,false,false,false,pace,dribbling

@@ -1,22 +1,22 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Salko Hamzić,GK,R,20,BIH,5,true,false,false,penalty-saving,reflexes
-Alexander Eckmayr,GK,R,28,AUT,6,false,false,false,rushing-out,reflexes
-Felix Libiseller,GK,R,24,AUT,4,false,false,false,positioning,reflexes
-Julian Margreiter,GK,R,24,AUT,9,false,false,false,reflexes,positioning
+Alexander Eckmayr,GK,R,29,AUT,6,false,false,false,rushing-out,reflexes
+Felix Libiseller,GK,R,25,AUT,4,false,false,false,positioning,reflexes
+Julian Margreiter,GK,R,25,AUT,9,false,false,false,reflexes,positioning
 David Gugganig,CB,L,29,AUT,2,true,false,false,heading,tackling
 Drew Murray,CB,R,21,USA,4,true,false,false,tackling,marking
-David Kubatta,FB,L,23,GER,6,true,false,false,heading,tackling
+David Kubatta,FB,L,24,GER,6,true,false,false,heading,tackling
 Marco Boras,FB,R,25,CRO,5,true,false,false,heading,pace
-David Jaunegg,FB,R,24,AUT,5,false,false,false,pace,tackling
-Michael Neuner,FB,R,20,AUT,7,false,false,false,heading,pace
-Marc Striednig,MF,R,24,AUT,8,true,false,false,marking,stamina
-Murat Satin,MF,R,31,AUT,6,true,false,false,pace,stamina
-Mazou Bambara,MF,R,22,BFA,4,true,false,false,pace,dribbling
+David Jaunegg,FB,R,25,AUT,5,false,false,false,pace,tackling
+Michael Neuner,FB,R,21,AUT,7,false,false,false,heading,pace
+Marc Striednig,MF,R,25,AUT,8,true,false,false,marking,stamina
+Murat Satin,MF,R,32,AUT,6,true,false,false,pace,stamina
+Mazou Bambara,MF,R,23,BFA,4,true,false,false,pace,dribbling
 Husein Balić,MF,R,30,AUT,5,false,false,false,tackling,finishing
-David Falkner,MF,R,20,AUT,7,false,false,false,pace,passing
+David Falkner,MF,R,21,AUT,7,false,false,false,pace,passing
 Moritz Oswald,MF,R,24,AUT,5,false,false,false,stamina,passing
 Matthaus Taferner,MF,L,25,AUT,9,true,false,false,stamina,pace
-Raphael Gschosser,MF,R,21,AUT,2,false,false,false,passing,pace
+Raphael Gschosser,MF,R,22,AUT,2,false,false,false,passing,pace
 Nemanja Čelić,MF,R,27,AUT,8,false,false,false,playmaking,passing
 Quincy Butler,FW,R,25,USA,6,true,false,false,pace,dribbling
 Nikolai Baden Frederiksen,FW,R,26,DEN,5,false,false,false,dribbling,passing

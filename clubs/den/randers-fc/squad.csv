@@ -1,18 +1,18 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Paul Izzo,GK,R,31,AUS,6,true,false,false,reflexes,penalty-saving
-Mert Demirci,GK,L,23,NED,7,false,false,false,reflexes,penalty-saving
+Mert Demirci,GK,L,24,NED,7,false,false,false,reflexes,penalty-saving
 Jannich Storch,GK,R,33,DEN,7,false,false,false,reflexes,penalty-saving
 Lucas Lissens,CB,R,25,BEL,5,true,false,false,tackling,pace
 Daniel Høegh,CB,R,35,DEN,5,false,false,false,tackling,stamina
 Wessel Dammers,CB,L,31,NED,7,true,false,false,stamina,heading
 Oliver Jones,CB,L,23,AUS,7,false,false,false,pace,stamina
 Martin Sjølstad,CB,R,26,NOR,4,false,false,false,tackling,marking
-Benjamin Örn,CB,R,24,SWE,6,false,false,false,marking,pace
+Benjamin Örn,CB,R,25,SWE,6,false,false,false,marking,pace
 Nikolai Hopland,CB,L,22,NOR,5,false,false,false,tackling,marking
-Felix Sommer,CB,R,24,DEN,8,false,false,false,heading,stamina
+Felix Sommer,CB,R,25,DEN,8,false,false,false,heading,stamina
 Nikolas Dyhr,FB,L,25,DEN,5,true,false,false,pace,stamina
 Sabil Hansen,FB,R,21,DEN,7,true,false,false,tackling,marking
-Simon Stuker,FB,R,20,DEN,8,false,false,false,pace,tackling
+Simon Stuker,FB,R,21,DEN,8,false,false,false,pace,tackling
 John Bjorkengren,MF,L,28,SWE,5,true,false,false,stamina,pace
 Mike Themsen,MF,L,20,DEN,7,true,false,false,dribbling,pace
 Laurits Pedersen,MF,R,20,DEN,4,false,false,false,tackling,finishing
@@ -20,10 +20,10 @@ Elies Mahmoud,MF,L,25,FRA,5,false,false,false,pace,stamina
 Frederik Lauenborg,MF,L,29,DEN,8,true,false,false,passing,playmaking
 Mathias Greve,MF,L,31,DEN,6,true,false,false,stamina,playmaking
 Axel Henriksson,MF,R,24,SWE,6,false,false,false,stamina,pace
-Ousseynou Fall Seck,MF,L,20,SEN,5,false,false,false,pace,passing
-Hector Lux,MF,R,24,DEN,5,false,false,false,finishing,passing
+Ousseynou Fall Seck,MF,L,21,SEN,5,false,false,false,pace,passing
+Hector Lux,MF,R,25,DEN,5,false,false,false,finishing,passing
 Warren Caddy,FW,R,29,MAD,5,true,false,false,finishing,heading
 Mohamed Sankoh,FW,R,23,NED,6,true,false,false,pace,dribbling
-Cyril Edudzi,FW,R,24,GHA,4,false,false,false,finishing,passing
+Cyril Edudzi,FW,R,25,GHA,4,false,false,false,finishing,passing
 Amady Camara,FW,L,21,MLI,8,false,false,false,pace,stamina
 Kasper Junker,FW,R,32,DEN,6,false,false,false,finishing,passing

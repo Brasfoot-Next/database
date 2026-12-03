@@ -1,18 +1,33 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Adam Stevens,GK,L,30,ENG,5,true,false,false,positioning,penalty-saving
-Álex Caro,GK,R,32,ESP,4,false,false,false,reflexes,positioning
-Christian Fraiz,GK,L,34,ARG,6,false,false,false,reflexes,positioning
-Dos Santos,FB,R,30,BRA,8,true,false,false,finishing,pace
-Mauricio Reygadas,FB,L,16,MEX,2,true,false,false,marking,passing
-Ayman Boulaich,FB,R,28,GIB,8,false,false,false,crossing,marking
-Ethan Santos,CB,R,23,GIB,10,true,false,false,tackling,heading
-James Parkinson,CB,L,22,GIB,8,true,false,false,tackling,stamina
-Álex Trujillo,CB,R,24,ESP,3,false,false,false,marking,pace
-Emanuel Ojeda,CB,L,31,ARG,2,false,false,false,tackling,stamina
-Ashley Rodriguez,MF,L,32,GIB,1,true,false,false,tackling,pace
-Julio Bado,MF,R,39,GIB,2,true,false,false,tackling,finishing
-Nando Cózar,MF,L,31,ESP,4,true,false,false,tackling,marking
-Bilal Douah,MF,R,19,GIB,6,false,false,false,marking,passing
-Nathan Santos,FW,R,33,GIB,6,true,false,false,pace,finishing
-John-Paul Duarte,FW,R,35,GIB,10,true,false,false,dribbling,playmaking
-Robert Montovio,FW,R,37,GIB,4,false,false,false,heading,pace
+Mohamed El Yousfi,GK,R,35,MAR,4,false,false,false,reflexes,positioning
+Oli Oleksiewicz,GK,R,24,POL,7,true,false,false,reflexes,positioning
+Tom Chakraverty,GK,R,24,GIB,4,false,false,false,positioning,reflexes
+Christian Fraiz,GK,L,35,ARG,6,false,false,false,reflexes,positioning
+Nacho Holgado,CB,R,24,ESP,8,true,false,false,tackling,stamina
+Pablo Cortijo,CB,R,24,ESP,4,true,false,false,tackling,stamina
+Ethan Llambias,CB,R,24,GIB,6,false,false,false,tackling,marking
+Jayvan Garro,CB,R,18,GIB,9,false,false,false,heading,stamina
+Ayoub Jarfi,FB,L,24,MAR,8,true,false,false,tackling,stamina
+Cheito,FB,R,24,ESP,6,true,false,false,tackling,marking
+Gianni Peliza,FB,R,24,GIB,3,false,false,false,tackling,heading
+Kivan Ramos,FB,R,24,GIB,8,false,false,false,tackling,finishing
+Abdoul Bandaogo,MF,R,28,BFA,8,true,false,false,passing,finishing
+Jayce Consigliero,MF,R,24,GIB,5,true,false,false,playmaking,finishing
+Diego Díaz,MF,R,22,ESP,6,true,false,false,pace,dribbling
+Mauricio Reygadas,MF,L,17,MEX,2,true,false,false,marking,passing
+Antonio Sánchez,MF,R,30,ESP,7,false,false,false,stamina,passing
+Angelo Parody,MF,R,24,GIB,7,false,false,false,tackling,passing
+Miguel Ortiz,MF,R,24,ESP,5,false,false,false,playmaking,passing
+Karim Bousselham,MF,R,24,GIB,6,false,false,false,playmaking,passing
+Fernando Cosano,MF,R,24,ESP,4,false,false,false,marking,passing
+Kobie Allen,MF,R,24,GIB,6,false,false,false,tackling,pace
+Cristian Somma,MF,R,24,ITA,6,false,false,false,finishing,passing
+Jesús Ayala,FW,R,33,ESP,6,false,false,false,finishing,stamina
+Diego Doblado,FW,R,24,ESP,3,true,false,false,dribbling,passing
+Ranchero,FW,R,24,ESP,7,true,false,false,finishing,dribbling
+Adam Gracia,FW,R,24,GIB,4,false,false,false,finishing,pace
+Alan Picazzo,FW,R,27,ARG,7,false,false,false,finishing,heading
+Dylan Borge,FW,R,23,GIB,4,false,false,false,dribbling,finishing
+Juanje,FW,R,31,ESP,8,false,false,false,pace,dribbling
+Lewis Navarro,FW,R,24,GIB,6,false,false,false,dribbling,finishing
+Edvinas Valatka,FW,R,24,LTU,7,false,false,false,dribbling,passing

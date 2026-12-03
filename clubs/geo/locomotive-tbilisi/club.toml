@@ -9,5 +9,5 @@ name = "Lokomotivi"
 capacity = 27223
 
 [coach]
-name = "Van Loen"
-country = "NED"
+name = "Giorgi Khidesheli"
+country = "GEO"

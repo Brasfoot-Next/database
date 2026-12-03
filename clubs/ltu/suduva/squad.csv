@@ -1,23 +1,25 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Tomas Svedkauskas,GK,L,28,LTU,5,true,false,false,rushing-out,penalty-saving
-Vilius Stebrys,GK,L,22,LTU,8,false,false,false,reflexes,positioning
-Rokas Pacesa,GK,R,16,LTU,5,false,false,false,rushing-out,penalty-saving
-Vaidas Slavickas,FB,L,36,LTU,10,true,false,false,marking,finishing
-Markas Beneta,FB,R,29,LTU,5,true,false,false,finishing,pace
-Baltrunas,FB,L,20,LTU,5,false,false,false,crossing,pace
-Diogo Coelho,FB,R,30,POR,7,false,false,false,finishing,passing
-Zivanovic,CB,L,35,SRB,10,true,false,false,tackling,heading
-Janusevskis,CB,R,28,LTU,10,true,false,false,heading,stamina
-Nicolas Taravel,CB,R,27,FRA,3,false,false,false,tackling,heading
-Xabi Auzmendi,MF,L,25,ESP,9,true,false,false,playmaking,finishing
-Matulevicius,MF,R,25,LTU,6,true,false,false,tackling,marking
-Povilas Leimonas,MF,R,34,LTU,4,false,false,false,marking,passing
-Yevgen Protasov,MF,R,25,UKR,3,true,false,false,playmaking,pace
-Levan Macharashvili,MF,R,25,GEO,6,false,false,false,finishing,passing
-Matas Miskinis,MF,R,16,LTU,9,false,false,false,passing,finishing
-Olivier Rommens,MF,L,27,BEL,3,true,false,false,tackling,heading
-Tomislav Gomelt,MF,L,27,CRO,5,false,false,false,marking,finishing
-Kule Mbombo,FW,R,26,COD,10,true,false,false,pace,dribbling
-Simonas Urbys,FW,R,26,LTU,3,true,false,false,finishing,pace
-Linas Zingertas,FW,L,20,LTU,7,false,false,false,pace,finishing
-Danylo Kondrakov,FW,L,24,UKR,1,false,false,false,heading,pace
+Giedrius Zenkevičius,GK,R,24,LTU,8,true,false,false,penalty-saving,reflexes
+Ignas Plūkas,GK,R,33,LTU,4,false,false,false,reflexes,positioning
+Rokas Pacesa,GK,R,17,LTU,5,false,false,false,rushing-out,penalty-saving
+Žygimantas Baltrūnas,CB,R,24,LTU,3,true,false,false,tackling,finishing
+Aleksandar Živanović,CB,R,39,SRB,3,false,false,false,heading,stamina
+Yegor Tsykalo,CB,R,24,UKR,9,true,false,false,marking,pace
+Rati Grigalava,CB,R,24,GEO,7,false,false,false,tackling,pace
+Ernestas Stočkūnas,CB,R,24,LTU,7,false,false,false,tackling,heading
+Henry Uzochukwu,FB,L,27,NGA,4,true,false,false,crossing,pace
+Markas Beneta,FB,R,33,LTU,5,true,false,false,finishing,pace
+Yevhen Yefremov,FB,R,32,UKR,4,false,false,false,tackling,heading
+Dominykas Pudžemys,FB,R,24,LTU,8,false,false,false,tackling,pace
+Amadou Sabo,MF,R,26,LTU,3,true,false,false,playmaking,dribbling
+Steve Lawson,MF,R,32,TOG,4,true,false,false,playmaking,passing
+Moutir Chajia,MF,R,28,BEL,7,true,false,false,dribbling,passing
+Titas Milašius,MF,R,26,LTU,8,true,false,false,passing,pace
+Yusuke Omori,MF,R,24,JPN,8,false,false,false,playmaking,finishing
+Domantas Antanavičius,MF,R,28,LTU,7,false,false,false,tackling,marking
+Ignas Skamarakas,MF,R,24,LTU,6,false,false,false,playmaking,passing
+Pijus Bičkauskas,MF,R,24,LTU,3,false,false,false,tackling,finishing
+Sidy Sanokho,MF,R,29,FRA,8,false,false,false,tackling,marking
+Lucky Tom,FW,R,24,LTU,8,true,false,false,finishing,passing
+Omran Haydary,FW,R,28,AFG,8,true,false,false,dribbling,passing
+Faustas Steponavičius,FW,R,22,LTU,3,false,false,false,finishing,heading

@@ -1,21 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Dmitri Abakumov,GK,R,33,RUS,2,false,false,false,positioning,penalty-saving
-Hayk Khachatryan,GK,L,17,ARM,10,false,false,false,positioning,penalty-saving
-Vsevolod Ermakov,GK,L,26,RUS,1,true,false,false,positioning,rushing-out
-David Terteryan,FB,L,24,ARM,10,false,false,false,marking,finishing
-Arman Hovhannisyan,FB,L,29,ARM,6,true,false,false,marking,finishing
-Hakob Hakobyan,FB,R,25,ARM,9,false,false,false,marking,passing
-Junior Julio,CB,R,25,COL,9,true,false,false,heading,stamina
-Romércio,CB,L,25,BRA,4,true,false,false,tackling,marking
-Milos Stamenkovic,CB,R,32,SRB,7,false,false,false,tackling,heading
-Styopa Mkrtchyan,CB,L,19,ARM,8,false,false,false,tackling,stamina
-Armen Ambartsumyan,MF,L,28,ARM,1,false,false,false,marking,passing
-Wbeymar Angulo,MF,L,30,ARM,9,false,false,false,tackling,marking
-Mailson Lima,MF,L,28,CPV,9,true,false,false,tackling,marking
-Artem Avanesyan,MF,R,23,ARM,8,true,false,false,passing,finishing
-Alwyn Tera,MF,R,25,KEN,8,true,false,false,marking,finishing
-Karen Muradyan,MF,L,29,ARM,7,true,false,false,tackling,marking
-Wilfried Eza,FW,L,25,CIV,7,false,false,false,pace,finishing
-Hugo Firmino,FW,R,33,POR,9,true,false,false,finishing,pace
-Agdon,FW,L,29,BRA,1,true,false,false,heading,pace
-Jonathan Duarte,FW,R,25,COL,2,false,false,false,finishing,dribbling
+Arman Nersesyan,GK,R,24,ARM,4,true,false,false,rushing-out,penalty-saving
+Shirak Badalyan,GK,R,24,ARM,4,false,false,false,reflexes,positioning
+Suren Grigoryan,GK,R,24,ARM,3,false,false,false,positioning,rushing-out
+Andranik Martirosyan,GK,R,24,ARM,5,false,false,false,rushing-out,penalty-saving
+João Bravim,GK,R,28,BRA,9,false,false,false,reflexes,positioning
+Hugo Oliveira,CB,R,24,POR,7,true,false,false,tackling,pace
+Junior Bueno,CB,R,30,ARM,4,true,false,false,tackling,pace
+Luis Felipe,CB,R,25,BRA,4,false,false,false,tackling,pace
+Kamo Hovhannisyan,CB,R,34,ARM,6,false,false,false,tackling,marking
+Edgar Grigoryan,FB,L,28,ARM,6,true,false,false,tackling,heading
+Bruno Pereira,FB,R,24,POR,9,true,false,false,tackling,finishing
+Bruno Wilson,FB,R,30,MOZ,5,false,false,false,tackling,marking
+Alexandros Malis,FB,R,29,GRE,3,false,false,false,tackling,stamina
+Michel Ayvazyan,MF,R,24,ARM,7,true,false,false,tackling,heading
+Juan Balanta,MF,R,29,COL,4,true,false,false,tackling,passing
+Armen Ambartsumyan,MF,L,32,ARM,1,false,false,false,marking,passing
+Zidane Banjaqui,MF,R,28,GNB,7,false,false,false,tackling,heading
+Maxence Carlier,MF,R,29,FRA,6,false,false,false,passing,finishing
+Karen Muradyan,MF,L,34,ARM,7,true,false,false,tackling,marking
+Alwyn Tera,MF,R,29,KEN,8,true,false,false,marking,finishing
+Martun Hovhannisyan,MF,R,24,ARM,8,false,false,false,finishing,playmaking
+Vahram Makhsudyan,MF,R,24,ARM,3,false,false,false,playmaking,pace
+França,MF,R,31,BRA,4,false,false,false,dribbling,passing
+Zhirayr Shaghoyan,FW,R,25,ARM,3,true,false,false,finishing,passing
+Arayik Eloyan,FW,R,22,ARM,6,true,false,false,heading,pace
+Alioune Ndour,FW,R,29,SEN,5,false,false,false,pace,stamina
+Artur Serobyan,FW,R,23,ARM,8,false,false,false,dribbling,finishing
+Paul Ayongo,FW,R,30,GHA,7,false,false,false,heading,pace
+Sandro Lima,FW,R,36,BRA,7,false,false,false,finishing,stamina

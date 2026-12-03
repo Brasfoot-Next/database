@@ -1,22 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Vardan Shahatuni,GK,L,24,ARM,8,true,false,false,reflexes,positioning
-Harutyun Melkonyan,GK,R,21,ARM,7,false,false,false,rushing-out,penalty-saving
-Saná,FB,L,22,GNB,10,true,false,false,finishing,pace
-Ebenezer,FB,R,21,NGA,2,true,false,false,marking,finishing
-Erik Avetisyan,FB,L,22,ARM,6,false,false,false,crossing,pace
-Ruben Hovsepyan,FB,R,22,ARM,7,false,false,false,marking,passing
-Grigoriy Trufanov,CB,R,25,RUS,10,true,false,false,tackling,stamina
-Aleksandr Nesterov,CB,L,22,RUS,5,true,false,false,tackling,heading
-Norayr Nikoghosyan,CB,L,20,ARM,6,false,false,false,tackling,marking
-Karen Muradyan,CB,R,21,ARM,9,false,false,false,heading,stamina
-Yaroslav Matvienko,MF,R,24,RUS,1,true,false,false,playmaking,pace
-Ashot Adamyan,MF,L,25,ARM,6,true,false,false,playmaking,passing
-Dramane Salou,MF,R,24,BFA,1,true,false,false,tackling,marking
-Haik Moussakhanian,MF,L,24,FRA,3,true,false,false,tackling,marking
-Armen Nahapetyan,MF,R,23,ARM,9,false,false,false,passing,finishing
-Yesayan,MF,L,20,ARM,2,false,false,false,finishing,passing
-Vahagn Hayrapetyan,MF,L,25,ARM,8,false,false,false,playmaking,dribbling
-Petros Afajanyan,MF,R,23,ARM,2,false,false,false,playmaking,dribbling
-Hayk Ghevondyan,FW,L,21,ARM,5,true,false,false,heading,pace
-Levon Vardanyan,FW,R,18,ARM,2,true,false,false,finishing,dribbling
-Ikechukwu,FW,R,25,NGA,2,false,false,false,finishing,pace
+Arthur Coneglian,GK,R,24,ARM,6,true,false,false,positioning,reflexes
+Dani Figueira,GK,R,28,POR,4,false,false,false,penalty-saving,reflexes
+Sergey Muradyan,CB,R,22,ARM,8,true,false,false,tackling,marking
+Mark Avetisyan,CB,R,24,ARM,8,true,false,false,tackling,heading
+Eric Boakye,CB,R,27,GHA,8,false,false,false,tackling,marking
+Michael Pavlovic,FB,L,25,SVN,6,true,false,false,pace,stamina
+Clinton Dombila,FB,R,24,GHA,5,true,false,false,tackling,pace
+David Sualehe,FB,R,29,POR,7,false,false,false,marking,passing
+Nathanaël Saintini,FB,R,26,GLP,8,false,false,false,tackling,finishing
+Stone Mambo,MF,R,27,FRA,4,true,false,false,marking,passing
+Gor Manvelyan,MF,R,24,ARM,4,true,false,false,finishing,passing
+Takuto Oshima,MF,R,28,JPN,4,true,false,false,tackling,marking
+Saša Zdjelar,MF,R,31,SRB,4,true,false,false,playmaking,passing
+Gustavo Sangaré,MF,R,30,BFA,6,false,false,false,marking,stamina
+Hovhannes Hambardzumyan,MF,R,36,ARM,7,false,false,false,playmaking,passing
+Valentin Costache,MF,R,28,ROU,7,false,false,false,tackling,heading
+Aram Khamoyan,MF,R,26,ARM,5,false,false,false,tackling,pace
+Bilal Fofana,MF,R,24,FRA,4,false,false,false,dribbling,passing
+Yan Eteki,MF,R,29,CMR,5,false,false,false,finishing,passing
+Hélder Ferreira,FW,R,29,POR,3,true,false,false,pace,finishing
+Marko Lazetić,FW,R,22,SRB,3,true,false,false,heading,pace
+Mario González,FW,R,30,ESP,4,false,false,false,finishing,dribbling
+Zaven Khudaverdyan,FW,R,24,ARM,5,false,false,false,finishing,heading
+Marin Jakoliš,FW,R,30,CRO,3,false,false,false,finishing,stamina
+Marios Sofianos,FW,R,23,GRE,5,false,false,false,finishing,heading
+Albert Gareginyan,FW,R,24,ARM,3,false,false,false,finishing,stamina
+Brian Oddei,FW,R,24,GHA,8,false,false,false,heading,pace

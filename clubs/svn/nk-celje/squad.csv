@@ -1,22 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Matjaz Rozman,GK,L,35,SVN,4,true,false,false,positioning,rushing-out
-Metod Jurhar,GK,R,24,SVN,10,false,false,false,rushing-out,penalty-saving
-Florijan Raduha,GK,R,25,SVN,1,false,false,false,reflexes,positioning
-Amadej Brecl,FB,R,25,SVN,5,true,false,false,finishing,passing
-Zan Flis,FB,L,24,SVN,4,true,false,false,marking,passing
-Grigori Morozov,FB,R,28,RUS,7,false,false,false,marking,passing
-Dusan Stojinovic,CB,R,21,SVN,4,false,false,false,tackling,stamina
-David Zec,CB,R,22,SVN,8,true,false,false,heading,stamina
-Damjan Vuklisevic,CB,L,27,SVN,9,true,false,false,marking,pace
-Matic Vrbanec,MF,R,25,SVN,9,true,false,false,tackling,marking
-Jon Sporn,MF,L,25,SVN,2,true,false,false,playmaking,pace
-Tamar Svetlin,MF,R,20,SVN,5,true,false,false,playmaking,passing
-Ivan Maevskiy,MF,L,34,BLR,4,false,false,false,tackling,marking
-Tomislav Tomic,MF,R,31,BIH,2,false,false,false,tackling,heading
-Matea Panic,MF,L,18,SVN,2,false,false,false,playmaking,pace
-Dejan Kantuzer,MF,R,19,SVN,9,false,false,false,passing,finishing
-Nino Kouter,MF,L,28,SVN,7,true,false,false,marking,passing
-Ivan Bozic,FW,L,25,CRO,1,true,false,false,pace,crossing
-Nejc Ajhmajer,FW,L,19,SVN,4,true,false,false,finishing,dribbling
-Ikwuemesi,FW,R,20,NGA,9,false,false,false,crossing,pace
-Tin Matic,FW,R,24,CRO,8,false,false,false,pace,finishing
+Žan-Luk Leban,GK,R,24,SVN,4,true,false,false,positioning,rushing-out
+Luka Kolar,GK,R,24,SVN,7,false,false,false,positioning,penalty-saving
+Žiga Frelih,GK,R,28,SVN,9,false,false,false,penalty-saving,reflexes
+Pijus Širvys,CB,R,28,LTU,8,true,false,false,tackling,pace
+Damjan Vuklisevic,CB,L,31,SVN,9,true,false,false,marking,pace
+Gašper Vodeb,CB,R,24,SVN,8,false,false,false,tackling,heading
+Artemijus Tutyškinas,CB,R,23,LTU,5,false,false,false,tackling,marking
+Žan Žužek,CB,R,29,SVN,7,false,false,false,heading,stamina
+Leonardo Koutris,FB,L,31,GRE,8,true,false,false,marking,pace
+Alpha Diounkou,FB,R,25,SEN,9,true,false,false,crossing,passing
+Łukasz Bejger,FB,R,24,POL,4,false,false,false,marking,pace
+Matic Ivanšek,FB,R,24,SVN,4,false,false,false,tackling,stamina
+Darko Hrka,MF,R,24,SVN,8,true,false,false,playmaking,passing
+Mario Kvesic,MF,L,34,BIH,6,true,false,false,playmaking,passing
+Svit Seslar,MF,R,24,SVN,5,true,false,false,finishing,passing
+Milot Avdyli,MF,R,24,KVX,5,true,false,false,playmaking,finishing
+Papa Daniel,MF,R,24,NGA,4,false,false,false,passing,finishing
+Luka Vešner Tičić,MF,R,26,SVN,5,false,false,false,playmaking,pace
+Andrej Kotnik,MF,R,31,SVN,7,false,false,false,finishing,playmaking
+Mark Zabukovnik,MF,R,26,SVN,7,false,false,false,marking,pace
+Ivan Ćalušić,MF,R,24,CRO,7,false,false,false,tackling,finishing
+Benjamin Verbič,FW,R,33,SVN,6,true,false,false,finishing,heading
+Veton Tusha,FW,R,24,KVX,7,false,false,false,dribbling,finishing
+Armandas Kučys,FW,R,23,LTU,3,false,false,false,finishing,heading
+Rudi Požeg Vancaš,FW,R,32,SVN,6,false,false,false,heading,pace

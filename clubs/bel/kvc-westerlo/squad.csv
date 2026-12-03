@@ -1,12 +1,12 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Bill Lathouwers,GK,R,27,BEL,4,false,false,false,rushing-out,penalty-saving
-Jahnilo Wiegel-Triebel,GK,R,24,SUR,6,false,false,false,positioning,rushing-out
+Jahnilo Wiegel-Triebel,GK,R,25,SUR,6,false,false,false,positioning,rushing-out
 Andreas Jungdal,GK,R,24,DEN,7,true,false,false,reflexes,penalty-saving
 Lasse Flø,CB,R,21,DEN,5,false,false,false,tackling,stamina
 Amando Lapage,CB,R,22,BEL,8,true,false,false,heading,stamina
 Seiji Kimura,CB,R,25,JPN,7,true,false,false,pace,heading
-Lucas Mbamba,CB,R,24,BEL,6,false,false,false,tackling,stamina
-Michée Ndembi,CB,R,24,BEL,8,false,false,false,tackling,marking
+Lucas Mbamba,CB,R,25,BEL,6,false,false,false,tackling,stamina
+Michée Ndembi,CB,R,25,BEL,8,false,false,false,tackling,marking
 Reno Munz,FB,L,21,GER,3,true,false,false,pace,passing
 Fabio Ferraro,FB,L,24,BEL,7,false,false,false,crossing,passing
 Dylan Ourega,FB,R,22,FRA,6,true,false,false,stamina,passing
@@ -18,14 +18,14 @@ Cisse Sandra,MF,L,23,BEL,5,false,false,false,stamina,pace
 Pape Diong,MF,R,20,SEN,6,false,false,false,passing,stamina
 Dogucan Haspolat,MF,R,26,TUR,4,true,false,false,stamina,passing
 Thomas Van Den Keybus,MF,R,25,BEL,6,false,false,false,stamina,passing
-Ibrahim Fofana,MF,R,23,CIV,1,false,false,false,passing,stamina
-Philippe Bibout,MF,R,24,CMR,7,false,false,false,marking,passing
+Ibrahim Fofana,MF,R,24,CIV,1,false,false,false,passing,stamina
+Philippe Bibout,MF,R,25,CMR,7,false,false,false,marking,passing
 Shunsuke Saito,FW,R,21,JPN,7,false,false,false,pace,finishing
 Norman Bassette,FW,L,22,BEL,2,true,false,false,pace,stamina
 Nikola Storm,FW,L,32,BEL,6,true,false,false,dribbling,crossing
-Naoufal Bohamdi-Kamoni,FW,R,24,MAR,5,false,false,false,pace,finishing
+Naoufal Bohamdi-Kamoni,FW,R,25,MAR,5,false,false,false,pace,finishing
 David Amegnaglo,FW,R,21,FRA,8,false,false,false,pace,finishing
 Cameron Congreve,FW,L,22,WAL,4,false,false,false,pace,crossing
-Emmanuel Tsimba,FW,R,24,SUI,3,false,false,false,finishing,stamina
+Emmanuel Tsimba,FW,R,25,SUI,3,false,false,false,finishing,stamina
 Abdoulaye Koné,FW,R,20,CIV,5,false,false,false,finishing,heading
 Yang Min Hyeok,FW,R,20,KOR,5,false,false,false,pace,stamina

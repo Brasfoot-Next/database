@@ -1,18 +1,18 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Edward McGinty,GK,R,27,IRL,6,true,false,false,rushing-out,penalty-saving
-Lee Steacy,GK,R,34,IRL,6,false,false,false,positioning,rushing-out
-Todd Bazunu,GK,R,24,IRL,9,false,false,false,positioning,rushing-out
+Lee Steacy,GK,R,35,IRL,6,false,false,false,positioning,rushing-out
+Todd Bazunu,GK,R,25,IRL,9,false,false,false,positioning,rushing-out
 Kacper Chorazka,GK,R,27,POL,7,false,false,false,penalty-saving,reflexes
+Pico Lopes,CB,R,34,CPV,5,false,false,false,dribbling,passing
 Lee Grace,CB,L,34,IRL,6,true,false,false,heading,marking
 Daniel Cleary,CB,R,30,IRL,5,true,false,false,stamina,heading
 Luke O'Regan,CB,R,21,IRL,9,false,false,false,heading,stamina
 Cory O'Sullivan,CB,R,20,IRL,5,false,false,false,heading,stamina
-Sean Murphy,CB,R,24,IRL,6,false,false,false,marking,pace
+Sean Murphy,CB,R,25,IRL,6,false,false,false,marking,pace
 Enda Stevens,FB,L,36,IRL,9,true,false,false,marking,finishing
 Egor Vassenin,FB,L,19,IRL,3,false,false,false,pace,stamina
 Adam Matthews,FB,R,34,WAL,5,true,false,false,crossing,playmaking
 Tunmise Sobowale,FB,R,27,IRL,4,false,false,false,pace,stamina
-Pico Lopes,MF,R,34,CPV,5,false,false,false,dribbling,passing
 Dylan Watts,MF,R,29,IRL,5,true,false,false,stamina,passing
 Matt Healy,MF,L,24,IRL,6,false,false,false,stamina,passing
 Danny Mandroiu,MF,R,28,IRL,7,true,false,false,playmaking,crossing
@@ -29,5 +29,5 @@ Aaron Greene,FW,L,36,IRL,6,false,false,false,finishing,heading
 Graham Burke,FW,L,33,IRL,4,false,false,false,stamina,dribbling
 Jake Mulraney,FW,L,30,IRL,3,true,false,false,pace,stamina
 Jonathan Afolabi,FW,R,26,IRL,4,false,false,false,finishing,heading
-Matthew Britton,FW,R,24,IRL,6,false,false,false,finishing,pace
+Matthew Britton,FW,R,25,IRL,6,false,false,false,finishing,pace
 John Mcgovern,FW,R,24,NIR,4,true,false,false,pace,finishing

@@ -1,31 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Jakub Surovcik,GK,L,24,SVK,6,false,false,false,penalty-saving,reflexes
-Krisztián Hegyi,GK,R,23,HUN,7,false,false,false,positioning,rushing-out
-Daniel Kerl,GK,R,25,CZE,2,false,false,false,positioning,reflexes
-Emmanuel Uchenna,CB,R,22,NGA,6,true,false,false,heading,tackling
-Adam Sevinsky,CB,R,22,CZE,6,true,false,false,tackling,marking
-Asger Sörensen,CB,L,30,DEN,8,false,false,false,marking,tackling
+Jakub Surovcik,GK,L,25,SVK,6,true,false,false,penalty-saving,reflexes
+Krisztián Hegyi,GK,R,24,HUN,7,false,false,false,positioning,rushing-out
+Martin Suchomel,CB,R,24,CZE,6,false,false,false,pace,heading
+Pavel Kaderabek,CB,R,34,CZE,1,false,false,false,crossing,stamina
 Jakub Martinec,CB,R,28,CZE,4,false,false,false,marking,heading
-Jaroslav Zelený,CB,L,34,CZE,6,false,false,false,heading,pace
-Elias Cobbaut,CB,L,28,BEL,7,false,false,false,pace,passing
-Viktor Vitályos,FB,R,18,HUN,5,true,false,false,marking,pace
-Patrik Vydra,MF,R,23,CZE,6,true,false,false,passing,stamina
-Sivert Mannsverk,MF,R,24,NOR,7,false,false,false,stamina,passing
-Andrew Irving,MF,L,26,SCO,9,true,false,false,playmaking,passing
-Hugo Sochurek,MF,R,18,CZE,5,false,false,false,dribbling,pace
+Tobias Guddal,CB,R,24,NOR,5,false,false,false,heading,tackling
+Matej Rynes,CB,L,25,CZE,6,true,false,false,pace,crossing
+Emmanuel Uchenna,CB,R,23,NGA,6,true,false,false,heading,tackling
+Adam Sevinsky,CB,R,22,CZE,6,false,false,false,tackling,marking
+Loïc Mbe Soh,FB,L,25,FRA,9,true,false,false,tackling,finishing
+Jaroslav Zelený,FB,L,34,CZE,6,false,false,false,heading,pace
+Viktor Vitályos,FB,R,19,HUN,5,true,false,false,marking,pace
+Ki-Jana Hoever,FB,R,24,NED,4,false,false,false,tackling,pace
+Santiago Eneme,MF,R,26,EQG,10,true,false,false,playmaking,dribbling
 Magnus Kofod Andersen,MF,R,27,DEN,6,false,false,false,stamina,playmaking
-Dominik Hollý,MF,R,22,SVK,7,false,false,false,passing,tackling
-Pavel Kaderabek,MF,R,34,CZE,1,false,false,false,crossing,stamina
-Matej Rynes,MF,L,25,CZE,6,true,false,false,pace,crossing
-Martin Suchomel,MF,R,23,CZE,6,false,false,false,pace,heading
 Adam Karabec,MF,L,23,CZE,7,true,false,false,stamina,dribbling
-Santiago Eneme,MF,R,25,CZE,10,false,false,false,playmaking,dribbling
-John Mercado,FW,L,24,ECU,6,true,false,false,pace,dribbling
-Veljko Birmancevic,FW,R,28,SRB,7,true,false,false,dribbling,pace
-Josimar Alcócer,FW,L,22,CZE,1,false,false,false,dribbling,pace
-Garang Kuol,FW,L,21,AUS,6,false,false,false,pace,dribbling
-Joao Grimaldo,FW,L,23,PER,6,false,false,false,dribbling,pace
-Ondrej Penxa,FW,R,19,CZE,7,false,false,false,heading,stamina
+John Mercado,MF,L,24,ECU,6,true,false,false,pace,dribbling
+Andy Irving,MF,R,26,SCO,8,false,false,false,tackling,finishing
+Sivert Mannsverk,MF,R,24,NOR,7,false,false,false,stamina,passing
+Joao Grimaldo,MF,L,23,PER,6,false,false,false,dribbling,pace
+Patrik Vydra,MF,R,23,CZE,6,true,false,false,passing,stamina
+Ebrima Singhateh,MF,L,23,GAM,9,false,false,false,dribbling,pace
+Roman Macek,MF,R,29,CZE,4,false,false,false,tackling,passing
+Hugo Sochurek,MF,R,18,CZE,5,false,false,false,dribbling,pace
+Ondrej Penxa,MF,R,20,CZE,7,false,false,false,heading,stamina
+Josimar Alcócer,FW,L,22,CRC,1,true,false,false,dribbling,pace
+Jonatan Braut Brunes,FW,R,26,NOR,6,true,false,false,pace,dribbling
 Matyas Vojta,FW,L,22,CZE,2,false,false,false,crossing,pace
-Ebrima Singhateh,FW,L,22,CZE,9,false,false,false,dribbling,pace
-Indrit Tuci,FW,R,25,ALB,5,false,false,false,heading,pace
+Matěj Jurásek,FW,R,23,CZE,5,false,false,false,heading,pace

@@ -1,22 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Mattias Lamhauge,GK,R,22,FRO,3,true,false,false,positioning,rushing-out
-Hans Jörgensen,GK,L,31,FRO,10,false,false,false,rushing-out,penalty-saving
-Sonni Höjgaard,GK,R,25,FRO,1,false,false,false,positioning,rushing-out
-Benjamin Heinesen,FB,R,26,FRO,8,true,false,false,marking,finishing
-Erlendur Magnusson,FB,R,24,FRO,5,false,false,false,marking,pace
-Magnus Egilsson,FB,L,28,FRO,9,true,false,false,marking,passing
-Andrias Eriksen,CB,R,28,FRO,8,false,false,false,heading,stamina
-Lukas Enevoldsen,CB,L,29,DEN,3,true,false,false,tackling,heading
-Sonni Nattestad,CB,R,27,FRO,9,true,false,false,heading,stamina
-Markus Hellisdal,CB,L,19,FRO,6,false,false,false,tackling,marking
-Andrass Johansen,MF,L,20,FRO,7,false,false,false,playmaking,finishing
-Magnus Jacobsen,MF,L,22,FRO,8,true,false,false,tackling,heading
-Eli Nielsen,MF,R,29,FRO,4,true,false,false,marking,finishing
-Ragnar Samuelsen,MF,L,22,FRO,8,false,false,false,marking,finishing
-Michal Przybylski,MF,R,24,FRO,3,true,false,false,finishing,passing
-Símun Sólheim,MF,L,21,FRO,7,true,false,false,passing,finishing
-Jógvan Gullfoss,MF,R,18,FRO,7,false,false,false,tackling,pace
-Bjarki Nielsen,FW,R,23,FRO,7,true,false,false,dribbling,finishing
-Brian Jakobsen,FW,L,30,FRO,1,true,false,false,finishing,dribbling
-Martin Agnarsson,FW,L,18,FRO,8,false,false,false,finishing,dribbling
-Rani í Soylu,FW,R,19,FRO,2,false,false,false,heading,pace
+Silas Eyðsteinsson,GK,R,24,FRO,8,true,false,false,positioning,penalty-saving
+Hans Jørgensen,GK,R,24,FRO,4,false,false,false,positioning,rushing-out
+Bergur Poulsen,CB,R,24,FRO,4,true,false,false,tackling,pace
+Børge Petersen,CB,R,24,FRO,6,false,false,false,tackling,pace
+Símun Sólheim,CB,L,22,FRO,7,true,false,false,passing,finishing
+Heini Vatnsdal,FB,L,35,FRO,2,true,false,false,heading,stamina
+Bogi Reinert Petersen,FB,R,24,FRO,3,true,false,false,heading,stamina
+Rói Hansen,FB,R,24,FRO,9,false,false,false,tackling,finishing
+Mattias Weihe Joensen,FB,R,24,FRO,5,false,false,false,tackling,stamina
+Ragnar Samuelsen,MF,L,23,FRO,8,true,false,false,marking,finishing
+Heini Guttesen,MF,R,24,FRO,4,true,false,false,passing,pace
+Dávid H. Viderø,MF,R,24,FRO,6,true,false,false,tackling,finishing
+Jógvan Gullfoss,MF,R,19,FRO,7,false,false,false,tackling,pace
+Gilli Samuelsen,MF,R,24,FRO,8,true,false,false,playmaking,finishing
+Carl Mikkelsen,MF,R,24,FRO,9,false,false,false,finishing,passing
+Jóhann H. Joensen,MF,R,24,FRO,5,false,false,false,playmaking,pace
+Dávid B. Andreasen,MF,R,24,FRO,7,false,false,false,marking,stamina
+Rani í Soylu,MF,R,20,FRO,2,false,false,false,heading,pace
+Djóni Sivertsen,MF,R,24,FRO,7,false,false,false,finishing,passing
+Tórur Eið Eliasen,MF,R,24,FRO,5,false,false,false,playmaking,finishing
+Leivur F. Guttesen,MF,R,24,FRO,6,false,false,false,tackling,passing
+Hannes Agnarsson,FW,R,27,FRO,3,true,false,false,pace,finishing
+Boubacar Dabo,FW,R,24,SEN,6,true,false,false,dribbling,passing
+Pætur Petersen,FW,R,24,FRO,3,false,false,false,finishing,heading
+William Rygaard,FW,R,24,DEN,7,false,false,false,pace,dribbling
+Bartal Páll Klein,FW,R,24,FRO,8,false,false,false,dribbling,passing

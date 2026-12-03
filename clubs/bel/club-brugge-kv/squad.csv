@@ -1,12 +1,12 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Yann Sommer,GK,R,38,SUI,8,false,true,false,reflexes,positioning
 Nordin Jackers,GK,R,29,BEL,7,true,false,false,reflexes,positioning
-Argus Vanden Driessche,GK,R,24,BEL,4,false,false,false,penalty-saving,reflexes
+Argus Vanden Driessche,GK,R,25,BEL,4,false,false,false,penalty-saving,reflexes
 Lee Han Beom,CB,R,24,KOR,6,false,false,false,heading,marking
 Joel Ordonez,CB,R,22,ECU,7,true,false,false,pace,tackling
 Hugo Siquet,CB,R,24,BEL,5,false,false,false,crossing,pace
 Brandon Mechele,CB,L,33,BEL,6,true,false,false,tackling,marking
-Samba Coulibaly,CB,R,24,FRA,8,false,false,false,tackling,finishing
+Samba Coulibaly,CB,R,25,FRA,8,false,false,false,tackling,finishing
 Matteo Dams,FB,L,22,BEL,2,false,false,false,pace,stamina
 Joaquin Seys,FB,L,21,BEL,6,true,false,false,pace,passing
 Jorne Spileers,FB,R,21,BEL,7,false,false,false,pace,stamina

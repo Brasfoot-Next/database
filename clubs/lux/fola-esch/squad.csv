@@ -1,24 +1,32 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Emanuel Cabral,GK,R,25,LUX,2,true,false,false,positioning,rushing-out
-Evan da Costa,GK,R,19,LUX,5,false,false,false,positioning,penalty-saving
-Dylan Pereira,GK,L,20,LUX,7,false,false,false,rushing-out,penalty-saving
-Hugo Domingos,FB,R,20,LUX,6,false,false,false,crossing,marking
-Correia,FB,R,19,LUX,5,true,false,false,marking,passing
-Wesley Orville,FB,L,20,BEL,6,true,false,false,crossing,pace
-Steve Schmidhäusler,FB,L,21,SUI,4,false,false,false,marking,finishing
-Julien Klein,CB,R,34,FRA,6,true,false,false,tackling,heading
-Denis Ahmetxhekaj,CB,L,20,LUX,2,true,false,false,tackling,stamina
-Fabio Cerqueira,CB,R,19,LUX,1,false,false,false,tackling,stamina
-Brice Bernard,CB,L,22,LUX,6,false,false,false,tackling,marking
-Bob Simon,MF,L,26,LUX,8,true,false,false,tackling,finishing
-Noé Basone,MF,R,21,BEL,5,true,false,false,playmaking,passing
-Lizardo,MF,L,18,POR,10,false,false,false,playmaking,pace
-Dino Sabotic,MF,R,16,LUX,6,false,false,false,playmaking,passing
-Dipak Khatri,MF,L,17,LUX,9,false,false,false,finishing,passing
-Diogo Pimentel,MF,R,25,LUX,4,true,false,false,marking,finishing
-Mohamed Camara,MF,R,22,COD,3,true,false,false,tackling,marking
-Tiago Semedo,MF,L,20,LUX,2,false,false,false,marking,passing
-Gilson Delgado,FW,R,29,LUX,5,true,false,false,finishing,heading
-Jules Diallo,FW,L,29,FRA,9,false,false,false,finishing,dribbling
-Stefano Bensi,FW,R,33,LUX,1,false,false,false,finishing,heading
-Mendes,FW,R,27,POR,4,true,false,false,finishing,pace
+Emanuel Cabral,GK,R,30,LUX,2,true,false,false,positioning,rushing-out
+Alex Enders,GK,R,24,LUX,3,false,false,false,penalty-saving,reflexes
+Emil Adrovic,GK,R,24,LUX,4,false,false,false,reflexes,positioning
+Luis Fernando Gomes Fermal,CB,R,24,POR,5,true,false,false,tackling,heading
+Franck Momo,CB,R,24,FRA,5,true,false,false,tackling,finishing
+Jonathan Hennetier,CB,R,24,FRA,5,false,false,false,tackling,marking
+Beldi Kusama,CB,R,24,FRA,6,false,false,false,tackling,pace
+Dustin Bourgeois,CB,R,24,GLP,6,false,false,false,tackling,stamina
+Mickael Garos,CB,R,24,FRA,4,false,false,false,tackling,heading
+Lionel Amou,CB,R,24,LUX,6,false,false,false,marking,pace
+Dylan De Jesus Cardoso,FB,L,24,LUX,9,true,false,false,tackling,heading
+Hippolyte Schaack,FB,R,24,LUX,5,true,false,false,tackling,stamina
+Juri Amidon,FB,R,24,GER,7,false,false,false,tackling,marking
+Loan Ribeiro,FB,R,24,LUX,8,false,false,false,heading,stamina
+Denis Stumpf,MF,L,25,LUX,9,true,false,false,passing,finishing
+Yann Wishaupt,MF,R,24,FRA,8,true,false,false,finishing,playmaking
+Keylan Couchy,MF,R,24,FRA,3,true,false,false,finishing,playmaking
+Bruno Giesteira,MF,R,24,LUX,9,true,false,false,tackling,pace
+Yann Balance,MF,R,24,LUX,8,false,false,false,playmaking,passing
+Redzep Kurpejovic,MF,R,24,LUX,8,false,false,false,passing,pace
+Diart Smajlaj,MF,R,24,KVX,8,false,false,false,passing,pace
+Gonçalo Martins,MF,R,24,POR,3,false,false,false,playmaking,dribbling
+Gibril Boussouar,MF,R,24,FRA,6,false,false,false,marking,stamina
+Adulai Pereira Mendes,FW,R,24,ESP,5,true,false,false,heading,pace
+Achraf Drif,FW,R,24,FRA,4,true,false,false,pace,finishing
+Gauthier Caron,FW,R,24,FRA,8,false,false,false,finishing,heading
+Emmanuel Francoise,FW,R,24,FRA,9,false,false,false,finishing,heading
+Thomas Souchard,FW,R,24,LUX,4,false,false,false,finishing,heading
+Djibril Coulibaly,FW,R,19,FRA,9,false,false,false,finishing,passing
+Ismet Erdogan,FW,R,24,FRA,7,false,false,false,dribbling,finishing
+André Ferreira,FW,R,24,LUX,4,false,false,false,pace,finishing

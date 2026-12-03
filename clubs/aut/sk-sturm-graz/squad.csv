@@ -1,13 +1,13 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Adam Stejskal,GK,R,24,CZE,5,false,false,false,penalty-saving,reflexes
 Ammar Helac,GK,R,28,AUT,1,false,false,false,reflexes,penalty-saving
-Elias Lorenz,GK,R,21,AUT,4,false,false,false,penalty-saving,positioning
+Elias Lorenz,GK,R,22,AUT,4,false,false,false,penalty-saving,positioning
 Daniil Khudyakov,GK,R,22,RUS,8,true,false,false,reflexes,positioning
 Joshua Quarshie,CB,R,22,GER,6,true,false,false,pace,tackling
 Albert Vallci,CB,L,31,AUT,8,true,false,false,heading,stamina
 Petar Petrović,CB,R,21,SRB,6,false,false,false,tackling,marking
 Luis Balbo,CB,R,20,VEN,7,false,false,false,marking,pace
-Paul Koller,CB,L,25,AUT,5,false,false,false,stamina,marking
+Paul Koller,CB,L,26,AUT,5,false,false,false,stamina,marking
 Niklas Geyrhofer,CB,R,26,AUT,7,false,false,false,stamina,tackling
 Emran Soglo,FB,L,21,ENG,2,true,false,false,pace,dribbling
 Arjan Malic,FB,R,21,BIH,7,true,false,false,stamina,pace

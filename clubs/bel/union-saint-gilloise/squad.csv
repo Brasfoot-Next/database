@@ -1,9 +1,9 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Vic Chambaere,GK,R,23,BEL,6,true,false,false,penalty-saving,reflexes
 Herve Koffi,GK,R,30,BFA,5,false,false,false,reflexes,penalty-saving
-Giorgi Kavlashvili,GK,L,20,GEO,7,false,false,false,reflexes,penalty-saving
-Keo Boets,GK,R,24,BEL,7,false,false,false,penalty-saving,reflexes
-Nohim Chibani,CB,R,24,FRA,6,false,false,false,tackling,marking
+Giorgi Kavlashvili,GK,L,21,GEO,7,false,false,false,reflexes,penalty-saving
+Keo Boets,GK,R,25,BEL,7,false,false,false,penalty-saving,reflexes
+Nohim Chibani,CB,R,25,FRA,6,false,false,false,tackling,marking
 Kevin Mac Allister,CB,R,29,ARG,4,true,false,false,stamina,tackling
 Ross Sykes,CB,R,27,ENG,5,true,false,false,stamina,marking
 Louis Patris,FB,L,25,BEL,6,true,false,false,pace,dribbling
@@ -18,10 +18,10 @@ Rob Schoofs,MF,L,32,BEL,4,false,false,false,stamina,passing
 Besfort Zeneli,MF,L,24,SWE,1,false,false,false,playmaking,passing
 Darius Olaru,MF,R,28,ROU,6,false,false,false,stamina,pace
 Ondřej Kričfaluši,MF,R,22,CZE,6,false,false,false,playmaking,dribbling
-Mateo Biondić,FW,R,24,GER,6,true,false,false,pace,dribbling
+Mateo Biondić,FW,R,25,GER,6,true,false,false,pace,dribbling
 Guilherme Smith,FW,R,23,BRA,6,false,false,false,pace,dribbling
 Kevin Rodriguez,FW,R,26,ECU,2,true,false,false,pace,dribbling
 Dylan Aquino,FW,L,21,ARG,4,false,false,false,pace,dribbling
-Ilan Hurtevent,FW,R,24,BEL,5,false,false,false,finishing,stamina
+Ilan Hurtevent,FW,R,25,BEL,5,false,false,false,finishing,stamina
 Raul Florucz,FW,L,25,AUT,1,false,false,false,dribbling,playmaking
 Relebohile Mofokeng,FW,R,22,RSA,3,false,false,false,pace,dribbling

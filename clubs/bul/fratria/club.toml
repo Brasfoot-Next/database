@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Spartak Stadium, Varna"
+capacity = 7000
 
 [coach]
-name = "Kamen Bratanov"
-country = "BRA"
+name = "Renārs Rode"
+country = "BUL"

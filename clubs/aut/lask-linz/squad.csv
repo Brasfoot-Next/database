@@ -1,7 +1,7 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Lukas Jungwirth,GK,R,22,AUT,6,true,false,false,reflexes,penalty-saving
 Tobias Schutzenauer,GK,R,29,AUT,7,false,false,false,positioning,penalty-saving
-Fabian Schillinger,GK,R,24,AUT,5,false,false,false,penalty-saving,reflexes
+Fabian Schillinger,GK,R,25,AUT,5,false,false,false,penalty-saving,reflexes
 Miguel Freckleton,CB,R,23,JAM,3,true,false,false,tackling,stamina
 Xavier Mbuyamba,CB,L,25,NED,4,true,false,false,tackling,pace
 Andres Andrade,CB,L,28,PAN,6,false,false,false,stamina,pace
@@ -11,19 +11,19 @@ Florian Flecker,CB,R,31,AUT,5,false,false,false,stamina,pace
 George Bello,FB,L,24,USA,2,true,false,false,pace,stamina
 Yvan Dibango,FB,R,24,CMR,3,false,false,false,marking,pace
 Alemão,FB,R,24,BRA,9,true,false,false,tackling,stamina
-Cheikne Kébé,FB,R,24,MLI,8,false,false,false,tackling,heading
+Cheikne Kébé,FB,R,25,MLI,8,false,false,false,tackling,heading
 Art Smakaj,MF,R,23,KVX,1,true,false,false,stamina,pace
 Melayro Bogarde,MF,R,24,SUR,5,true,false,false,stamina,tackling
 Krystof Danek,MF,L,23,CZE,7,true,false,false,dribbling,playmaking
 Robert Ljubicic,MF,L,27,CRO,6,false,false,false,stamina,pace
-Mohamed Sanogo,MF,R,23,MLI,5,false,false,false,stamina,pace
+Mohamed Sanogo,MF,R,24,MLI,5,false,false,false,stamina,pace
 Alessandro Schopf,MF,R,32,AUT,5,false,false,false,stamina,passing
 Daniel Elfadli,MF,R,29,LBY,6,false,false,false,passing,pace
 Sascha Horvath,MF,R,30,AUT,7,true,false,false,stamina,dribbling
-Nael Kane,MF,R,24,CAN,7,false,false,false,dribbling,passing
+Nael Kane,MF,R,25,CAN,7,false,false,false,dribbling,passing
 Samuel Adeniran,FW,L,28,USA,6,false,false,false,heading,finishing
 Moses Usor,FW,L,24,NGA,3,true,false,false,pace,stamina
 Sasa Kalajdzic,FW,R,29,AUT,5,true,false,false,heading,finishing
 Ramiz Harakate,FW,L,24,FRA,7,false,false,false,dribbling,pace
 Christoph Lang,FW,R,24,AUT,6,false,false,false,pace,dribbling
-Filip Perović,FW,R,24,MNE,9,false,false,false,finishing,stamina
+Filip Perović,FW,R,25,MNE,9,false,false,false,finishing,stamina

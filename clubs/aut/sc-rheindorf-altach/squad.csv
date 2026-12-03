@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Dejan Stojanovic,GK,L,33,AUT,6,true,false,false,reflexes,penalty-saving
-Elias Scherf,GK,R,24,AUT,6,false,false,false,positioning,rushing-out
+Elias Scherf,GK,R,25,AUT,6,false,false,false,positioning,rushing-out
 Daniel Antosch,GK,R,26,AUT,7,false,false,false,reflexes,rushing-out
-Paul Piffer,GK,R,21,AUT,3,false,false,false,reflexes,penalty-saving
-Henrique Bell,CB,R,24,BRA,7,true,false,false,tackling,stamina
+Paul Piffer,GK,R,22,AUT,3,false,false,false,reflexes,penalty-saving
+Henrique Bell,CB,R,25,BRA,7,true,false,false,tackling,stamina
 Rassa Rahmani,CB,R,27,SWE,9,true,false,false,marking,pace
-Jakob Brandtner,CB,R,24,AUT,3,false,false,false,tackling,pace
+Jakob Brandtner,CB,R,25,AUT,3,false,false,false,tackling,pace
 Benedikt Zech,FB,L,36,AUT,6,true,false,false,marking,stamina
 Benjamin Bockle,FB,L,24,AUT,1,false,false,false,stamina,pace
-Filip Milojevic,FB,R,22,AUT,3,true,false,false,stamina,tackling
+Filip Milojevic,FB,R,23,AUT,3,true,false,false,stamina,tackling
 Niklas Niehoff,FB,R,22,GER,6,false,false,false,pace,dribbling
 Vesel Demaku,MF,R,26,KVX,3,true,false,false,stamina,playmaking
-Denizcan Cosgun,MF,R,24,AUT,6,false,false,false,passing,pace
+Denizcan Cosgun,MF,R,25,AUT,6,false,false,false,passing,pace
 Mike Steven Bahre,MF,L,31,GER,5,true,false,false,stamina,pace
 Lukas Jager,MF,R,32,AUT,7,false,false,false,stamina,marking
 Patrick Greil,MF,R,30,AUT,6,true,false,false,stamina,pace
-Erkin Yalcin,MF,R,23,TUR,7,false,false,false,pace,stamina
-Yanis Eisschill,MF,R,24,AUT,7,false,false,false,dribbling,passing
-Yann Massombo,MF,L,27,FRA,7,true,false,false,stamina,passing
-Adrian Vonbrül,MF,R,24,AUT,6,false,false,false,playmaking,passing
+Erkin Yalcin,MF,R,24,TUR,7,false,false,false,pace,stamina
+Yanis Eisschill,MF,R,25,AUT,7,false,false,false,dribbling,passing
+Yann Massombo,MF,L,28,FRA,7,true,false,false,stamina,passing
+Adrian Vonbrül,MF,R,25,AUT,6,false,false,false,playmaking,passing
 Marko Raguz,FW,R,28,AUT,5,true,false,false,dribbling,heading
 Ousmane Diawara,FW,R,28,SWE,7,true,false,false,pace,stamina
 Shingo Nakano,FW,R,22,JPN,7,false,false,false,finishing,heading
 Srđan Hrstić,FW,R,23,SRB,4,false,false,false,finishing,pace
-Salif Tietietta,FW,R,22,BFA,8,false,false,false,pace,playmaking
-Rodney Elongo Yombo,FW,L,26,GER,3,false,false,false,pace,stamina
+Salif Tietietta,FW,R,23,BFA,8,false,false,false,pace,playmaking
+Rodney Elongo Yombo,FW,L,27,GER,3,false,false,false,pace,stamina

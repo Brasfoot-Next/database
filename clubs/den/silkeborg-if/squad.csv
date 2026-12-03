@@ -1,26 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Aske Andresen,GK,R,21,DEN,5,true,false,false,reflexes,penalty-saving
-Bastian Holm,GK,R,22,DEN,6,false,false,false,reflexes,penalty-saving
+Bastian Holm,GK,R,23,DEN,6,false,false,false,reflexes,penalty-saving
 Thomas Mikkelsen,GK,R,43,DEN,2,false,false,false,positioning,rushing-out
 Robin Østrøm,CB,R,24,NOR,7,true,false,false,tackling,heading
 Pedro Ganchas,CB,L,26,POR,6,true,false,false,heading,tackling
 Mael De Gevigney,CB,R,27,FRA,6,false,false,false,stamina,tackling
 Melker Jonsson,CB,R,24,SWE,3,false,false,false,tackling,stamina
-Alexander Priesborg Madsen,CB,R,24,DEN,5,false,false,false,tackling,stamina
+Alexander Priesborg Madsen,CB,R,25,DEN,5,false,false,false,tackling,stamina
 Pontus Rodin,CB,R,26,SWE,5,false,false,false,heading,tackling
 Andreas Poulsen,FB,L,27,DEN,6,true,false,false,dribbling,passing
 Jens Martin Gammelby,FB,R,31,DEN,5,true,false,false,stamina,pace
-William Møller,FB,R,24,DEN,8,false,false,false,tackling,heading
+William Møller,FB,R,25,DEN,8,false,false,false,tackling,heading
 Alexander Busch,FB,R,23,DEN,6,false,false,false,tackling,heading
-Villads Westh,MF,L,23,DEN,5,true,false,false,pace,passing
-Kristian Kirkegaard,MF,R,24,DEN,9,false,false,false,tackling,marking
+Villads Westh,MF,L,24,DEN,5,true,false,false,pace,passing
+Kristian Kirkegaard,MF,R,25,DEN,9,false,false,false,tackling,marking
 Sofus Berger,MF,R,23,DEN,7,false,false,false,pace,passing
 Mads Larsen,MF,R,25,DEN,6,true,false,false,stamina,pace
 Rami Al Hajj,MF,R,25,SWE,4,true,false,false,dribbling,stamina
-Mikkel Øxenberg,MF,R,24,DEN,7,false,false,false,finishing,playmaking
-William Kirk,MF,R,24,DEN,7,false,false,false,marking,passing
+Mikkel Øxenberg,MF,R,25,DEN,7,false,false,false,finishing,playmaking
+William Kirk,MF,R,25,DEN,7,false,false,false,marking,passing
 Mads Freundlich,MF,L,23,DEN,10,true,false,false,stamina,passing
 Julius Lorents,MF,R,20,DEN,4,false,false,false,marking,passing
 Oliver Ross,FW,R,22,DEN,8,true,false,false,finishing,heading
 Lucas Riisgaard,FW,R,22,DEN,4,true,false,false,finishing,stamina
-Malthe Hansen,FW,R,24,DEN,9,false,false,false,finishing,pace
+Malthe Hansen,FW,R,25,DEN,9,false,false,false,finishing,pace

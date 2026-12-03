@@ -1,26 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Maj Pavli,GK,R,25,SVN,6,true,false,false,reflexes,penalty-saving
+Maj Pavli,GK,R,26,SVN,6,true,false,false,reflexes,penalty-saving
 Ivan Covic,GK,R,36,CRO,5,false,false,false,reflexes,positioning
 Vinko Međimorec,CB,R,30,CRO,8,true,false,false,tackling,pace
 Dominik Kovacic,CB,R,32,CRO,5,true,false,false,tackling,heading
-Ivan Cvetko,CB,R,21,CRO,6,false,false,false,heading,passing
+Ivan Cvetko,CB,R,22,CRO,6,false,false,false,heading,passing
 Tomislav Bozic,CB,R,39,CRO,7,false,false,false,heading,marking
 Jon Mersinaj,CB,R,27,ALB,2,false,false,false,marking,stamina
 Itsuki Urata,CB,R,29,JPN,8,false,false,false,tackling,marking
-Filip Kutleša,CB,R,24,CRO,4,false,false,false,tackling,heading
-Antonio Jakir,FB,L,24,CRO,6,true,false,false,stamina,pace
-Karlo Isasegi,FB,L,26,CRO,5,false,false,false,pace,crossing
-Filip Kruselj,FB,R,22,CRO,1,true,false,false,tackling,pace
+Filip Kutleša,CB,R,25,CRO,4,false,false,false,tackling,heading
+Antonio Jakir,FB,L,25,CRO,6,true,false,false,stamina,pace
+Karlo Isasegi,FB,L,27,CRO,5,false,false,false,pace,crossing
+Filip Kruselj,FB,R,23,CRO,1,true,false,false,tackling,pace
 Leonard Zuta,FB,R,34,MKD,7,false,false,false,tackling,stamina
 Mihail Caimacov,MF,R,28,MDA,5,true,false,false,passing,finishing
-Leon Geci,MF,R,24,CRO,8,false,false,false,playmaking,passing
-Filip Mazar,MF,L,22,CRO,6,true,false,false,dribbling,playmaking
+Leon Geci,MF,R,25,CRO,8,false,false,false,playmaking,passing
+Filip Mazar,MF,L,23,CRO,6,true,false,false,dribbling,playmaking
 Ljuban Crepulja,MF,R,33,CRO,6,true,false,false,tackling,marking
 Adetunji Rasaq Adeshina,MF,R,22,NGA,6,true,false,false,stamina,tackling
-Arnór Gauti Jónsson,MF,R,24,ISL,3,false,false,false,marking,passing
-David Bosak,MF,R,21,CRO,7,false,false,false,passing,tackling
+Arnór Gauti Jónsson,MF,R,25,ISL,3,false,false,false,marking,passing
+David Bosak,MF,R,22,CRO,7,false,false,false,passing,tackling
 Marko Dabro,FW,R,29,CRO,6,false,false,false,crossing,pace
-Lovro Banovec,FW,R,25,CRO,7,true,false,false,finishing,stamina
+Lovro Banovec,FW,R,26,CRO,7,true,false,false,finishing,stamina
 Josip Mitrovic,FW,R,26,CRO,6,true,false,false,finishing,dribbling
 Alen Grgic,FW,R,32,CRO,4,false,false,false,pace,crossing
 Ilija Nestorovski,FW,R,36,MKD,7,false,false,false,heading,finishing

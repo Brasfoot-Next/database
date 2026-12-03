@@ -1,12 +1,12 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Finn McDonnell,GK,R,19,NIR,4,false,false,false,positioning,rushing-out
+Finn McDonnell,GK,R,20,NIR,4,false,false,false,positioning,rushing-out
 Sam Sargeant,GK,L,29,ENG,7,true,false,false,penalty-saving,reflexes
 Leigh Kavanagh,CB,R,23,IRL,5,true,false,false,tackling,pace
 Sam Todd,CB,L,28,IRL,1,true,false,false,passing,heading
 Cian Byrne,CB,R,23,IRL,6,false,false,false,tackling,marking
-Declan Osagie,CB,R,24,IRL,8,false,false,false,tackling,marking
+Declan Osagie,CB,R,25,IRL,8,false,false,false,tackling,marking
 Tyreke Wilson,FB,L,27,IRL,6,true,false,false,pace,stamina
-Darragh Power,FB,R,26,IRL,5,true,false,false,stamina,pace
+Darragh Power,FB,R,27,IRL,5,true,false,false,stamina,pace
 Jordan Flores,MF,L,31,ENG,7,false,false,false,stamina,playmaking
 Connor Parsons,MF,L,26,ENG,3,false,false,false,pace,dribbling
 Harry Vaughan,MF,L,22,IRL,7,false,false,false,pace,stamina
@@ -16,10 +16,10 @@ Patrick Hickey,MF,R,28,USA,6,true,false,false,heading,stamina
 James Mcmanus,MF,L,21,IRL,5,false,false,false,pace,stamina
 Adam McDonnell,MF,L,29,IRL,5,true,false,false,stamina,passing
 Ross Tierney,MF,R,25,IRL,7,true,false,false,stamina,pace
-Curtis Egan,MF,R,24,IRL,3,false,false,false,playmaking,finishing
+Curtis Egan,MF,R,25,IRL,3,false,false,false,playmaking,finishing
 Markuss Strods,MF,R,20,LVA,4,false,false,false,tackling,marking
 Clarke Oduor,MF,L,27,KEN,6,false,false,false,pace,dribbling
 Jad Hakiki,MF,R,22,IRL,3,false,false,false,stamina,dribbling
 Colm Whelan,FW,R,26,IRL,5,true,false,false,pace,dribbling
 Douglas James-Taylor,FW,R,25,ENG,6,true,false,false,pace,finishing
-Hugh Martin,FW,R,31,IRL,7,false,false,false,dribbling,finishing
+Hugh Martin,FW,R,32,IRL,7,false,false,false,dribbling,finishing

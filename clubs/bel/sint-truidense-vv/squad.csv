@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Leo Kokubo,GK,R,25,JPN,5,true,false,false,reflexes,penalty-saving
-Matt Lendfers,GK,R,21,BEL,7,false,false,false,penalty-saving,reflexes
-Ahmad Abu Rasen,GK,R,24,KSA,4,false,false,false,positioning,reflexes
+Matt Lendfers,GK,R,22,BEL,7,false,false,false,penalty-saving,reflexes
+Ahmad Abu Rasen,GK,R,25,KSA,4,false,false,false,positioning,reflexes
 Kota Takai,CB,R,22,JPN,9,false,false,false,heading,tackling
 Shogo Taniguchi,CB,R,35,JPN,9,true,false,false,stamina,tackling
 Wolke Janssens,CB,R,31,BEL,8,false,false,false,marking,heading
 Joedrick Pupe,CB,R,29,BEL,5,false,false,false,tackling,pace
 Visar Musliu,CB,L,32,MKD,3,true,false,false,marking,tackling
 Taiga Hata,FB,L,24,JPN,5,true,false,false,pace,crossing
-Jeremy Mbambi,FB,L,19,BEL,8,false,false,false,stamina,pace
-Rune Verheyden,FB,R,24,BEL,5,true,false,false,tackling,pace
+Jeremy Mbambi,FB,L,20,BEL,8,false,false,false,stamina,pace
+Rune Verheyden,FB,R,25,BEL,5,true,false,false,tackling,pace
 Robert Jan Vanwesemael,FB,R,24,BEL,5,false,false,false,dribbling,pace
 Abdoulaye Sissako,MF,R,28,UGA,6,true,false,false,dribbling,stamina
 Ryan Merlen,MF,R,24,FRA,9,true,false,false,marking,passing
 Nelson Ishiwatari,MF,R,21,JPN,2,true,false,false,dribbling,passing
-Illyès Benachour,MF,R,24,MAR,4,true,false,false,tackling,finishing
-Alouis Diriken,MF,R,24,BEL,6,false,false,false,tackling,passing
+Illyès Benachour,MF,R,25,MAR,4,true,false,false,tackling,finishing
+Alouis Diriken,MF,R,25,BEL,6,false,false,false,tackling,passing
 Ryotaro Araki,MF,R,24,JPN,6,false,false,false,finishing,playmaking
 Arbnor Muja,FW,L,28,ALB,5,false,false,false,pace,stamina
 Samed Bazdar,FW,R,22,BIH,6,false,false,false,playmaking,dribbling
 Ilias Sebaoui,FW,L,25,MAR,5,true,false,false,pace,stamina
 Nathanael Mbuku,FW,L,24,COD,4,false,false,false,dribbling,passing
-Frédéric Soèllé Soèllé,FW,R,24,BEL,9,false,false,false,dribbling,passing
+Frédéric Soèllé Soèllé,FW,R,25,BEL,9,false,false,false,dribbling,passing
 Kaito Matsuzawa,FW,R,25,JPN,5,true,false,false,stamina,pace
 Oumar Diouf,FW,R,23,SEN,5,false,false,false,finishing,stamina
 Shion Shinkawa,FW,R,19,JPN,4,false,false,false,pace,dribbling

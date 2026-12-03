@@ -1,12 +1,12 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Christian Fruchtl,GK,L,26,GER,6,true,false,false,penalty-saving,reflexes
-Nikola Šarčević,GK,R,24,AUT,7,false,false,false,positioning,penalty-saving
+Nikola Šarčević,GK,R,25,AUT,7,false,false,false,positioning,penalty-saving
 Christian Zawieschitzky,GK,R,19,AUT,5,false,false,false,reflexes,positioning
 John Mellberg,CB,L,20,SWE,7,true,false,false,stamina,pace
 Tim Drexler,CB,R,21,GER,6,true,false,false,tackling,pace
 Leandro Morgalla,CB,R,22,GER,6,false,false,false,stamina,pace
 Kévin Boma,CB,R,24,TOG,6,false,false,false,marking,pace
-Valentin Zabransky,CB,R,24,AUT,4,false,false,false,tackling,pace
+Valentin Zabransky,CB,R,25,AUT,4,false,false,false,tackling,pace
 Anrie Chase,CB,R,22,JPN,1,false,false,false,heading,tackling
 Frans Kratzig,FB,L,23,GER,5,true,false,false,crossing,tackling
 Dominik Schmid,FB,L,28,SUI,7,false,false,false,stamina,crossing
@@ -26,6 +26,6 @@ Karim Konate,FW,R,22,CIV,7,true,false,false,pace,dribbling
 Edmund Baidoo,FW,R,20,GHA,6,false,false,false,pace,dribbling
 Damir Redzic,FW,R,23,HUN,8,false,false,false,pace,dribbling
 Gaoussou Diakite,FW,R,21,MLI,7,false,false,false,dribbling,pace
-Aboubacar Camara,FW,R,24,BFA,7,false,false,false,heading,pace
+Aboubacar Camara,FW,R,25,BFA,7,false,false,false,heading,pace
 Jesper Lindstrøm,FW,R,26,DEN,6,false,false,false,dribbling,finishing
 Enrique Aguilar,FW,R,19,SUI,5,false,false,false,pace,dribbling

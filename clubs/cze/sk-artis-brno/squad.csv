@@ -1,36 +1,36 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Richard Kasik,GK,R,19,CZE,5,false,false,false,rushing-out,reflexes
-Jiri Borek,GK,L,24,CZE,4,true,false,false,positioning,reflexes
-Tadeas Stoppen,GK,L,23,CZE,6,false,false,false,positioning,rushing-out
+Richard Kasik,GK,R,20,CZE,5,false,false,false,rushing-out,reflexes
+Jiri Borek,GK,L,25,CZE,4,true,false,false,positioning,reflexes
+Tadeas Stoppen,GK,L,24,CZE,6,false,false,false,positioning,rushing-out
 Dominik Plechaty,CB,R,27,CZE,3,false,false,false,tackling,heading
 Michal Jerabek,CB,L,31,CZE,7,false,false,false,tackling,marking
-Emmanuel Fully,CB,R,24,LBR,8,false,false,false,tackling,stamina
-Danijel Kolaric,CB,R,22,SRB,6,true,false,false,marking,stamina
+Emmanuel Fully,CB,R,25,LBR,8,false,false,false,tackling,stamina
+Danijel Kolaric,CB,R,23,SRB,6,true,false,false,marking,stamina
 Adam Carlen,CB,R,26,SWE,5,false,false,false,stamina,dribbling
 Jakub Fulnek,CB,L,32,CZE,5,false,false,false,dribbling,finishing
-Ondrej Coudek,CB,L,22,CZE,5,false,false,false,marking,tackling
+Ondrej Coudek,CB,L,23,CZE,5,false,false,false,marking,tackling
 David Simek,CB,R,28,CZE,6,true,false,false,heading,tackling
-Karel Pojezny,CB,R,25,CZE,5,false,false,false,heading,stamina
+Karel Pojezny,CB,R,26,CZE,5,false,false,false,heading,stamina
 Dominik Preisler,FB,L,31,CZE,3,true,false,false,tackling,stamina
-Stepan Harazim,FB,R,27,CZE,6,true,false,false,crossing,passing
-Albert Labik,FB,R,23,CZE,6,false,false,false,tackling,marking
-Milan Lutonsky,FB,R,33,CZE,5,false,false,false,tackling,marking
-Neil Glossoa,FB,R,22,FRA,6,false,false,false,stamina,pace
+Stepan Harazim,FB,R,28,CZE,6,true,false,false,crossing,passing
+Albert Labik,FB,R,24,CZE,6,false,false,false,tackling,marking
+Milan Lutonsky,FB,R,34,CZE,5,false,false,false,tackling,marking
+Neil Glossoa,FB,R,23,FRA,6,false,false,false,stamina,pace
 Sacha Komljenovic,MF,R,23,NED,5,true,false,false,dribbling,passing
 Issa Fomba,MF,R,25,MLI,6,true,false,false,pace,dribbling
-Pavel Sokol,MF,L,31,CZE,7,false,false,false,pace,crossing
-Adam Petrak,MF,L,27,CZE,6,true,false,false,dribbling,passing
+Pavel Sokol,MF,L,32,CZE,7,false,false,false,pace,crossing
+Adam Petrak,MF,L,28,CZE,6,true,false,false,dribbling,passing
 Papalelé,MF,R,28,CPV,7,true,false,false,heading,pace
-Ismael Sylla,MF,R,24,CIV,6,false,false,false,marking,stamina
+Ismael Sylla,MF,R,25,CIV,6,false,false,false,marking,stamina
 Dominik Sarapata,MF,R,19,POL,6,false,false,false,stamina,passing
 Martin Pospisil,MF,R,35,CZE,7,false,false,false,pace,dribbling
 Jan Navratil,MF,R,36,CZE,5,false,false,false,pace,crossing
-Sebastian Bohac,MF,R,24,CZE,10,false,false,false,stamina,tackling
+Sebastian Bohac,MF,R,25,CZE,10,false,false,false,stamina,tackling
 Vukadin Vukadinovic,MF,R,36,SRB,7,false,false,false,playmaking,finishing
 Vladimir Perišić,MF,R,22,MNE,8,false,false,false,finishing,playmaking
 Youssoupha Sanyang,MF,R,21,GAM,7,false,false,false,playmaking,dribbling
-Quadri Adediran,FW,L,26,NGA,2,true,false,false,finishing,pace
+Quadri Adediran,FW,L,27,NGA,2,true,false,false,finishing,pace
 Alexis Alégué,FW,R,30,CMR,7,true,false,false,pace,crossing
-El Hadji Ndiaye,FW,R,27,SEN,5,false,false,false,finishing,dribbling
-Daniel Toula,FW,L,22,CZE,2,false,false,false,crossing,pace
-Martin Taus,FW,R,21,CZE,7,false,false,false,dribbling,finishing
+El Hadji Ndiaye,FW,R,28,SEN,5,false,false,false,finishing,dribbling
+Daniel Toula,FW,L,23,CZE,2,false,false,false,crossing,pace
+Martin Taus,FW,R,22,CZE,7,false,false,false,dribbling,finishing

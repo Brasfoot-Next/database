@@ -1,17 +1,17 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Marko Milosevic,GK,L,35,SRB,7,true,false,false,positioning,penalty-saving
 Milos Krunic,GK,L,30,SRB,4,false,false,false,positioning,penalty-saving
-Tarik Banjic,GK,L,19,BIH,6,false,false,false,reflexes,penalty-saving
+Tarik Banjic,GK,L,20,BIH,6,false,false,false,reflexes,penalty-saving
 Mateja Milovanovic,CB,L,22,SRB,6,false,false,false,passing,marking
-Samson Nwulu,CB,R,20,NGA,5,false,false,false,passing,playmaking
+Samson Nwulu,CB,R,21,NGA,5,false,false,false,passing,playmaking
 Sidney Lima,CB,R,29,BRA,7,false,false,false,tackling,heading
 Stefan Mitrovic,CB,R,36,SRB,7,false,false,false,marking,heading
 Vukašin Đurđević,CB,R,22,SRB,6,false,false,false,heading,stamina
 Nikola Simic,CB,R,19,SRB,7,true,false,false,heading,tackling
 Stefan Milic,CB,R,26,MNE,6,true,false,false,tackling,stamina
-Vojin Marinkovic,CB,R,18,SRB,4,false,false,false,heading,stamina
-Vanja Đorđević,CB,R,24,SRB,6,false,false,false,tackling,heading
-Stefan Petrovic,FB,L,19,SRB,6,false,false,false,tackling,marking
+Vojin Marinkovic,CB,R,19,SRB,4,false,false,false,heading,stamina
+Vanja Đorđević,CB,R,25,SRB,6,false,false,false,tackling,heading
+Stefan Petrovic,FB,L,20,SRB,6,false,false,false,tackling,marking
 Milan Lazarevic,FB,L,29,SRB,6,true,false,false,stamina,pace
 Mario Jurcevic,FB,R,31,SVN,6,true,false,false,crossing,passing
 Chaka Traorè,MF,R,22,CIV,7,true,false,false,finishing,heading
@@ -24,12 +24,12 @@ Demba Seck,MF,R,25,SEN,6,false,false,false,pace,dribbling
 Nikola Cumic,MF,R,28,SRB,10,false,false,false,finishing,dribbling
 Nemanja Trifunovic,MF,R,22,SRB,8,true,false,false,dribbling,finishing
 Ibrahim Zubairu,MF,R,22,GHA,6,false,false,false,playmaking,finishing
-Matija Ninic,MF,L,21,SRB,7,false,false,false,finishing,dribbling
-Dusan Jovanovic,MF,R,19,SRB,5,false,false,false,finishing,heading
-Dusan Makevic,MF,L,20,SRB,6,false,false,false,passing,stamina
-Zoran Alilovic,MF,R,21,SRB,7,false,false,false,dribbling,passing
+Matija Ninic,MF,L,22,SRB,7,false,false,false,finishing,dribbling
+Dusan Jovanovic,MF,R,20,SRB,5,false,false,false,finishing,heading
+Dusan Makevic,MF,L,21,SRB,6,false,false,false,passing,stamina
+Zoran Alilovic,MF,R,22,SRB,7,false,false,false,dribbling,passing
 Bogdan Kostic,MF,R,19,SRB,5,true,false,false,dribbling,pace
-Mihajlo Petkovic,MF,R,23,SRB,6,false,false,false,marking,passing
+Mihajlo Petkovic,MF,R,24,SRB,6,false,false,false,marking,passing
 Erik Kojzek,FW,R,20,AUT,7,true,false,false,finishing,pace
-Marko Lekic,FW,L,23,SRB,6,true,false,false,pace,crossing
+Marko Lekic,FW,L,24,SRB,6,true,false,false,pace,crossing
 Jeh,FW,R,27,BRA,5,false,false,false,heading,stamina

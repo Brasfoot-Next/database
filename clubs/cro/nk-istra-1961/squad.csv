@@ -1,15 +1,15 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Franko Kolic,GK,R,24,CRO,3,true,false,false,reflexes,rushing-out
-Jan Paus-Kunst,GK,R,25,CRO,5,false,false,false,positioning,rushing-out
+Franko Kolic,GK,R,25,CRO,3,true,false,false,reflexes,rushing-out
+Jan Paus-Kunst,GK,R,26,CRO,5,false,false,false,positioning,rushing-out
 Mohamed Nasraoui,CB,R,24,TUN,7,true,false,false,tackling,pace
-Raul Kumar,CB,R,19,CRO,6,true,false,false,heading,tackling
+Raul Kumar,CB,R,20,CRO,6,true,false,false,heading,tackling
 Samuli Miettinen,CB,R,22,FIN,3,false,false,false,tackling,marking
-Rene Hrvatin,FB,L,20,SVN,7,false,false,false,tackling,pace
+Rene Hrvatin,FB,L,21,SVN,7,false,false,false,tackling,pace
 Advan Kadusic,FB,L,29,BIH,3,true,false,false,marking,crossing
-Niko Sepic,FB,R,21,CRO,6,true,false,false,crossing,pace
+Niko Sepic,FB,R,22,CRO,6,true,false,false,crossing,pace
 Demirel Hodžić,MF,R,21,SWE,8,true,false,false,finishing,passing
 Antonio Mauric,MF,L,23,CRO,8,true,false,false,dribbling,playmaking
-Silvio Gorican,MF,R,27,CRO,6,true,false,false,finishing,pace
+Silvio Gorican,MF,R,28,CRO,6,true,false,false,finishing,pace
 Dukan Ahmeti,MF,R,19,CRO,9,false,false,false,playmaking,dribbling
 Emil Frederiksen,MF,R,26,DEN,7,true,false,false,heading,pace
 Gustavo Albarracín,MF,R,20,ARG,6,false,false,false,passing,playmaking
@@ -17,5 +17,5 @@ Nik Škafar Žužić,MF,R,17,CRO,3,false,false,false,tackling,finishing
 Daouda Doumbia,MF,R,24,MLI,6,false,false,false,playmaking,pace
 Vinko Rozic,FW,R,23,BIH,5,true,false,false,finishing,dribbling
 Isaac,FW,R,22,BRA,3,true,false,false,finishing,dribbling
-Stipe Ukich,FW,R,24,NZL,6,false,false,false,dribbling,passing
+Stipe Ukich,FW,R,25,NZL,6,false,false,false,dribbling,passing
 Hamza Jaganjac,FW,R,22,BIH,5,false,false,false,heading,stamina

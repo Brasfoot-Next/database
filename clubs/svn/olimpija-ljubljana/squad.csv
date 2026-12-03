@@ -1,22 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Matevz Vidovsek,GK,L,22,SVN,6,true,false,false,reflexes,positioning
-Nejc Vidmar,GK,R,33,SVN,8,false,false,false,positioning,penalty-saving
-Denis Pintol,GK,L,22,SVN,10,false,false,false,penalty-saving,reflexes
-Erik Gliha,FB,L,25,SVN,10,false,false,false,marking,finishing
-Justas Lasickas,FB,R,24,LTU,2,true,false,false,crossing,marking
-Aljaz Krefl,FB,L,28,SVN,6,true,false,false,marking,finishing
-David Sualehe,FB,R,25,POR,7,false,false,false,marking,passing
-Mlinar,CB,L,31,SVN,5,false,false,false,heading,stamina
-Crnomarkovic,CB,R,28,SRB,5,true,false,false,tackling,marking
-Marcel Ratnik,CB,L,18,SVN,2,true,false,false,tackling,stamina
-Mateo Karamatic,CB,R,20,AUT,6,false,false,false,tackling,stamina
-Timi Elsnik,MF,L,24,SVN,2,false,false,false,marking,pace
-Svit Seslar,MF,R,20,SVN,5,true,false,false,finishing,passing
-Mario Kvesic,MF,L,30,BIH,6,true,false,false,playmaking,passing
-Marin Pilj,MF,L,25,CRO,5,true,false,false,marking,finishing
-Agustín Doffo,MF,L,27,ARG,1,true,false,false,passing,finishing
-Nemanja Gavric,MF,R,18,SVN,7,false,false,false,tackling,marking
-Aldair,FW,R,30,GNB,7,false,false,false,pace,dribbling
-Mustafa Nukic,FW,R,31,SVN,1,true,false,false,heading,pace
-Almedin Ziljkic,FW,R,26,BIH,5,false,false,false,heading,finishing
-Ivan Prtajin,FW,L,26,CRO,5,true,false,false,finishing,dribbling
+Denis Pintol,GK,L,23,SVN,10,false,false,false,penalty-saving,reflexes
+Matevz Vidovsek,GK,L,27,SVN,6,true,false,false,reflexes,positioning
+Jošt Urbančič,CB,R,25,SVN,7,true,false,false,tackling,stamina
+Veljko Jelenković,CB,R,23,BUL,6,true,false,false,tackling,finishing
+Kristjan Bendra,CB,R,24,SVN,5,false,false,false,tackling,heading
+Marko Ristić,CB,R,24,SVN,4,false,false,false,heading,stamina
+Davit Kobouri,CB,R,28,GEO,7,false,false,false,heading,stamina
+Jan Gorenc,FB,L,27,SVN,8,true,false,false,tackling,finishing
+Diogo Almeida,FB,R,28,POR,5,true,false,false,tackling,stamina
+Jordi Govea,FB,R,27,ECU,9,false,false,false,tackling,marking
+Matej Henjak,FB,R,24,SVN,9,false,false,false,tackling,pace
+Agustín Doffo,MF,L,31,ARG,1,true,false,false,passing,finishing
+Jan Jurgec,MF,R,24,SVN,4,true,false,false,tackling,pace
+Tien Goga,MF,R,24,SVN,9,false,false,false,marking,stamina
+Robert Mišković,MF,R,24,CRO,7,false,false,false,finishing,playmaking
+Dino Kojić,FW,R,24,SVN,8,true,false,false,finishing,passing
+Dimitar Mitrovski,FW,R,27,MKD,8,true,false,false,finishing,pace
+Federico Rose,FW,R,22,CAN,7,false,false,false,pace,finishing
+Marvin Çuni,FW,R,25,ALB,7,false,false,false,pace,dribbling
+Marko Brest,FW,R,24,SVN,8,false,false,false,pace,finishing
+Indrit Tuci,FW,R,26,ALB,5,false,false,false,heading,pace
+Nemanja Motika,FW,R,23,SRB,8,false,false,false,dribbling,finishing
+Alex Tamm,FW,L,25,EST,10,false,false,false,dribbling,finishing
+Xande,FW,R,25,BRA,9,false,false,false,finishing,pace
+Yayah Kallon,FW,R,25,SLE,7,false,false,false,finishing,heading
+Antonio Marin,FW,R,25,CRO,3,false,false,false,finishing,passing

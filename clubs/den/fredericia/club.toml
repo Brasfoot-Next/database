@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#F0F0F0", "#E00020"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Monjasa Park"
+capacity = 6000
 
 [coach]
-name = "Oscar Egelund"
-country = "BRA"
+name = "Michael Hansen"
+country = "DEN"

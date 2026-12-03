@@ -1,20 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Mikheil Alavidze,GK,L,34,GEO,7,true,false,false,reflexes,positioning
-Grigol Chabradze,FB,R,26,GEO,6,true,false,false,finishing,pace
-Irakli Azarovi,FB,L,20,GEO,9,true,false,false,marking,passing
-Giorgi Navalovski,FB,R,36,GEO,3,false,false,false,marking,finishing
-Mamuka Kobakhidze,CB,R,29,GEO,7,true,false,false,tackling,stamina
-Oleksandr Azatskyi,CB,L,28,UKR,2,true,false,false,tackling,stamina
-Luka Kapianidze,CB,R,23,GEO,10,false,false,false,tackling,marking
-Benjamin Teidi,MF,L,28,NGA,9,true,false,false,marking,pace
-Mamuchashvili,MF,R,24,GEO,6,true,false,false,marking,finishing
-Sandro Altunashvili,MF,R,25,GEO,1,true,false,false,tackling,finishing
-Bidzinashvili,MF,L,25,GEO,2,false,false,false,passing,finishing
-Zuriko Davitashvili,MF,R,21,GEO,10,true,false,false,finishing,passing
-Giorgi Zaria,MF,L,25,GEO,9,false,false,false,tackling,marking
-Jaba Jigauri,FW,R,30,GEO,5,true,false,false,heading,pace
-Giorgi Pantsulaia,FW,L,28,GEO,7,false,false,false,playmaking,finishing
-Flamarion,FW,L,25,BRA,5,true,false,false,pace,finishing
-Giorgi Begashvili,GK,L,31,GEO,10,false,false,false,rushing-out,penalty-saving
-Rekhviashvili,CB,L,34,GEO,2,false,false,false,tackling,stamina
-Mate Vatsadze,FW,L,33,GEO,7,false,false,false,finishing,dribbling
+Lazare Kupatadze,GK,R,30,GEO,4,true,false,false,reflexes,positioning
+Nodari Kalichava,GK,R,26,GEO,4,false,false,false,reflexes,positioning
+Mate Turmanidze,GK,R,24,GEO,7,false,false,false,penalty-saving,reflexes
+Saba Ismailov,GK,R,24,GEO,6,false,false,false,positioning,rushing-out
+Alika Getiashvili,CB,R,24,GEO,4,true,false,false,tackling,stamina
+Luka Kapianidze,CB,R,27,GEO,10,false,false,false,tackling,marking
+Yahya Kalley,CB,R,25,GAM,8,false,false,false,tackling,pace
+Luka Lakvekheliani,CB,R,28,GEO,6,false,false,false,tackling,stamina
+Enes Mahmutović,CB,R,29,LUX,7,false,false,false,tackling,marking
+Nika Kalandarishvili,CB,R,28,GEO,4,false,false,false,tackling,stamina
+Mamuka Kobakhidze,CB,R,34,GEO,7,true,false,false,tackling,stamina
+Zura Tedoradze,FB,L,24,GEO,6,true,false,false,tackling,heading
+Dirk Carlson,FB,R,28,LUX,4,true,false,false,tackling,pace
+Ivan Turitsov,FB,R,27,BUL,7,false,false,false,tackling,finishing
+Revaz Chiteishvili,FB,R,32,GEO,3,false,false,false,tackling,marking
+Artem Mylchenko,MF,R,26,UKR,9,true,false,false,tackling,pace
+Sandro Altunashvili,MF,R,29,GEO,1,true,false,false,tackling,finishing
+Uerdi Mara,MF,R,27,ALB,7,true,false,false,tackling,marking
+Giorgi Kokhreidze,MF,R,24,GEO,4,true,false,false,playmaking,pace
+Awaka Eshata,MF,R,24,ISR,4,false,false,false,dribbling,passing
+Imran Oulad Omar,MF,L,29,NED,7,false,false,false,finishing,passing
+Nika Baladze,MF,R,24,GEO,6,false,false,false,marking,pace
+Giorgi Putkaradze,MF,R,24,GEO,4,false,false,false,marking,passing
+Guram Japaridze,MF,R,24,GEO,5,false,false,false,passing,pace
+Dmitri Mandrîcenco,FW,R,29,GEO,8,true,false,false,pace,dribbling
+Maurides,FW,R,32,BRA,7,true,false,false,finishing,heading
+Paulo Vitor,FW,L,27,BRA,7,false,false,false,tackling,heading
+Luka Tsulukidze,FW,R,24,GEO,6,false,false,false,finishing,dribbling
+Tornike Kirkitadze,FW,L,27,GEO,3,false,false,false,passing,finishing
+Levan Shengelia,FW,R,31,GEO,5,false,false,false,finishing,stamina

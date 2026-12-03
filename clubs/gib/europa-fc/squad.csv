@@ -1,23 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Christian Lopez,GK,L,21,GIB,5,false,false,false,reflexes,positioning
-Bradley Banda,GK,L,24,GIB,7,true,false,false,positioning,penalty-saving
-Owen Bosano,GK,L,16,GIB,3,false,false,false,positioning,penalty-saving
-Jayce Olivero,FB,L,24,GIB,10,true,false,false,marking,finishing
-Daniel Moreno,FB,R,20,ESP,1,false,false,false,finishing,pace
-Luis McCoy,FB,L,27,GIB,5,false,false,false,crossing,marking
-Ethan Jolley,CB,R,25,GIB,2,true,false,false,tackling,stamina
-Sergio Sánchez,CB,L,34,ESP,8,true,false,false,heading,stamina
-Emmanuel Edet,CB,R,32,NGA,3,false,false,false,tackling,marking
-Javi Paul,CB,L,23,ESP,2,false,false,false,heading,stamina
-Mohamed Badr,MF,R,32,GIB,5,true,false,false,finishing,passing
-Anthony Hernandez,MF,L,27,GIB,6,true,false,false,finishing,passing
-Jaron Vinet,MF,R,24,GIB,6,false,false,false,tackling,marking
-El Hmidi,MF,L,21,GIB,2,false,false,false,passing,finishing
-Luke Bautista,MF,L,20,GIB,2,false,false,false,passing,finishing
-Manuel Sánchez,MF,L,33,ESP,5,true,false,false,tackling,pace
-Jocelyn Kola,MF,R,28,CTA,4,true,false,false,marking,passing
-Cristian Orihuela,MF,L,25,ESP,6,false,false,false,tackling,heading
-Willy,FW,R,32,ESP,10,false,false,false,heading,pace
-Manu Heredia,FW,R,27,ESP,2,true,false,false,playmaking,finishing
-Manuel Román,FW,R,26,ESP,1,true,false,false,finishing,pace
-Ibrahima Ndiaye,FW,L,29,SEN,5,false,false,false,dribbling,finishing
+Christian Lopez,GK,L,22,GIB,5,true,false,false,reflexes,positioning
+Camillo De Luca,GK,R,24,ITA,5,false,false,false,positioning,reflexes
+Julian Pecino,CB,R,24,GIB,7,true,false,false,tackling,heading
+Admonio,CB,R,33,GNB,6,false,false,false,tackling,marking
+Oluwasegun Olalere,CB,R,24,GHA,3,true,false,false,tackling,stamina
+Luke Bautista,CB,L,21,GIB,2,false,false,false,passing,finishing
+Lukas Rickenbach,CB,R,24,USA,5,false,false,false,tackling,marking
+Aymen Mouelhi,FB,L,40,GIB,3,false,false,false,heading,stamina
+Sam Yeo,FB,L,24,GIB,7,true,false,false,tackling,heading
+Pablo de Castro,FB,R,24,ESP,4,true,false,false,tackling,marking
+Mustafa Drammeh,FB,R,24,GAM,6,false,false,false,tackling,stamina
+Marc Vales,MF,R,36,AND,5,false,false,false,playmaking,finishing
+Victor Corral,MF,R,24,ESP,5,true,false,false,marking,passing
+Jaron Vinet,MF,R,29,GIB,6,true,false,false,tackling,marking
+Sergi García,MF,R,27,ESP,7,true,false,false,tackling,passing
+Alberto Quintana,MF,R,30,ESP,9,true,false,false,playmaking,dribbling
+Bauti,MF,R,24,ESP,6,false,false,false,tackling,marking
+Shay Jones,MF,R,24,GIB,8,false,false,false,dribbling,passing
+Cristian Boateng,MF,R,24,EQG,5,false,false,false,playmaking,passing
+Borja Fernández,MF,R,31,ESP,7,false,false,false,tackling,passing
+Vittorio Vigolo,FW,R,24,ITA,4,true,false,false,pace,finishing
+Chardi Landu,FW,R,26,NED,5,true,false,false,finishing,heading
+Leon Ramirez,FW,R,24,GIB,8,false,false,false,pace,finishing
+Patrick Cabezutto,FW,R,24,GIB,9,false,false,false,dribbling,passing
+Pepe Carmona,FW,R,24,ESP,4,false,false,false,finishing,pace
+Álvaro Rey,FW,R,37,ESP,6,false,false,false,dribbling,finishing
+Aldair Ruiz,FW,R,29,CUB,8,false,false,false,finishing,heading
+Rodri,FW,R,36,ESP,4,false,false,false,finishing,stamina
+Francesco Di Piedi,FW,R,24,ITA,5,false,false,false,dribbling,finishing

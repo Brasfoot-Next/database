@@ -1,21 +1,34 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Dizdarevic,GK,R,20,BIH,5,true,false,false,penalty-saving,reflexes
-Muhamed Sahinovic,GK,R,18,BIH,5,false,false,false,rushing-out,penalty-saving
-Nemanja Tomasevic,FB,L,22,SRB,9,true,false,false,marking,passing
-Musa Muhammed,FB,R,25,NGA,2,true,false,false,marking,pace
-Ivan Ikic,FB,R,22,CRO,8,false,false,false,marking,passing
-Nihad Mujakic,CB,R,24,BIH,7,true,false,false,heading,stamina
-Vlatko Drobarov,CB,L,29,MKD,2,true,false,false,tackling,marking
-Muharem Trako,CB,L,18,BIH,1,false,false,false,marking,pace
-Marin Anicic,CB,R,32,BIH,5,false,false,false,tackling,stamina
-Djokanovic,MF,L,21,BIH,3,true,false,false,tackling,finishing
-Dani Salcin,MF,R,22,BIH,3,false,false,false,finishing,passing
-Dal Varesanovic,MF,R,21,BIH,6,true,false,false,playmaking,finishing
-Tarik Ramic,MF,L,19,BIH,6,true,false,false,passing,finishing
-Rijad Kobiljar,MF,L,26,BIH,9,false,false,false,playmaking,passing
-Frane Cirjak,MF,R,27,CRO,7,true,false,false,tackling,heading
-Rifet Kapic,MF,R,27,BIH,9,false,false,false,stamina,passing
-Mersudin Ahmetovic,FW,R,37,BIH,6,false,false,false,finishing,dribbling
-Adnan Dzafic,FW,R,32,BIH,6,true,false,false,finishing,stamina
-Mulahusejnovic,FW,R,24,BIH,5,true,false,false,finishing,dribbling
-Hamza Catakovic,FW,L,25,BIH,9,false,false,false,finishing,pace
+Sanin Mušija,GK,R,21,BIH,9,true,false,false,positioning,reflexes
+Haris Mujanić,GK,R,24,BIH,8,false,false,false,positioning,reflexes
+Ivan Banić,GK,R,32,CRO,7,false,false,false,positioning,rushing-out
+Faris Mehić,GK,R,24,BIH,9,false,false,false,reflexes,positioning
+Shane Maroodza,CB,R,22,ZIM,7,true,false,false,marking,pace
+Renato Gojković,CB,R,31,BIH,7,true,false,false,marking,pace
+Jovan Ivanišević,CB,R,21,CAN,6,false,false,false,tackling,stamina
+Filip Kosi,CB,R,24,SVN,5,false,false,false,tackling,stamina
+Matija Glogovac,CB,R,24,BIH,8,false,false,false,tackling,stamina
+Souleymane Méité,CB,R,24,CIV,7,false,false,false,tackling,marking
+Petar Mišković,CB,R,24,CRO,8,false,false,false,tackling,pace
+Mihael Kuprešak,CB,R,25,CRO,6,false,false,false,tackling,marking
+Luka Hujber,FB,L,27,CRO,5,true,false,false,crossing,tackling
+Amar Beganovic,FB,R,27,BIH,3,true,false,false,marking,pace
+Luka Dajčer,FB,R,25,CRO,3,false,false,false,crossing,pace
+Selmir Pidro,FB,R,28,BIH,3,false,false,false,marking,pace
+Rijad Telalović,MF,R,18,BIH,7,true,false,false,playmaking,dribbling
+Antonio Galešić,MF,R,24,CRO,7,true,false,false,tackling,pace
+Agon Elezi,MF,R,25,MKD,5,true,false,false,tackling,passing
+Amar Ceric,MF,L,21,BIH,8,false,false,false,finishing,passing
+Serhiy Ihnatkov,MF,R,19,UKR,4,false,false,false,playmaking,passing
+Gojko Cimirot,MF,R,34,BIH,3,false,false,false,playmaking,dribbling
+Rafail Mamas,MF,R,25,CYP,3,true,false,false,tackling,pace
+Ivan Šarić,FW,R,25,CRO,3,true,false,false,dribbling,finishing
+Leo Mikić,FW,R,29,CRO,5,true,false,false,pace,dribbling
+Francis Kyeremeh,FW,R,29,GHA,3,false,false,false,finishing,dribbling
+Ricardo Caraballo,FW,R,22,COL,4,false,false,false,heading,pace
+Andreja Ristić,FW,R,22,SRB,5,false,false,false,finishing,pace
+Jonathan Agyekum,FW,R,24,DEN,3,false,false,false,pace,dribbling
+Filip Živković,FW,R,20,CRO,7,false,false,false,finishing,heading
+Junior Awusi,FW,R,24,ESP,5,false,false,false,dribbling,finishing
+Bartol Barišić,FW,R,23,CRO,5,false,false,false,dribbling,finishing
+Albert Mendy,FW,R,24,SEN,8,false,false,false,finishing,heading
