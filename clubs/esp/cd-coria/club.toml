@@ -1,0 +1,13 @@
+name = "CD Coria"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#87CEFF", "#FFFFFF"]
+
+[stadium]
+name = "La Isla"
+capacity = 3000
+
+[coach]
+name = "Rai Rosa"
+country = "ESP"

@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Diego Piñeiro,GK,R,22,ESP,8,true,false,false,positioning,penalty-saving
+Dani Jiménez,GK,R,36,ESP,9,false,false,false,positioning,reflexes
+Jorge Mier,CB,R,27,ESP,3,true,false,false,heading,stamina
+Cristo Romero,CB,R,26,ESP,4,true,false,false,heading,stamina
+Héctor Pérez,CB,R,24,ESP,6,false,false,false,marking,pace
+Joan Rojas,CB,R,24,ESP,4,false,false,false,marking,pace
+Alberto González,CB,R,24,ESP,8,false,false,false,tackling,pace
+Óscar Gil,FB,R,31,ESP,6,true,false,false,tackling,heading
+Mounir Errahaly,FB,R,24,MAR,7,true,false,false,tackling,heading
+Víctor Olmedo,FB,R,24,ESP,5,false,false,false,tackling,marking
+Jorge Sánchez,FB,R,24,ESP,7,false,false,false,tackling,stamina
+Sergio Moyita,MF,R,34,ESP,9,true,false,false,marking,passing
+Javi Mier,MF,R,27,ESP,9,true,false,false,marking,stamina
+Chema,MF,R,29,ESP,6,true,false,false,finishing,playmaking
+João Pedro Palmberg,MF,R,23,BRA,6,true,false,false,playmaking,finishing
+Alonso Yoldi,MF,R,24,ESP,8,false,false,false,marking,passing
+Juanto Ortuño,FW,R,34,ESP,6,true,false,false,finishing,heading
+Álvaro Bustos,FW,R,31,ESP,8,true,false,false,pace,dribbling
+Javi Moreno,FW,R,29,ESP,7,false,false,false,pace,finishing
+Usseyn Diao,FW,R,24,SEN,7,false,false,false,finishing,heading
+Joel Jorquera,FW,R,26,ESP,8,false,false,false,finishing,heading
+Álvaro Giménez,FW,R,35,ESP,3,false,false,false,heading,pace
+David Flakus Bosilj,FW,R,24,SVN,6,false,false,false,finishing,heading
+Pablo Reyes,FW,R,24,ESP,6,false,false,false,finishing,heading
+Álex Meca,FW,R,24,ESP,7,false,false,false,finishing,heading

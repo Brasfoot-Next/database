@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Juan Manuel Lungarzo,GK,R,24,ARG,8,true,false,false,penalty-saving,reflexes
+Mateo Reynoso,GK,R,24,ARG,5,false,false,false,penalty-saving,reflexes
+Matías Escobar,GK,R,24,COL,5,false,false,false,reflexes,positioning
+Andrés Sosa,GK,R,24,ARG,7,false,false,false,penalty-saving,reflexes
+Dixon Rentería,CB,R,31,COL,9,true,false,false,tackling,stamina
+Alexis Cruz,CB,R,24,ARG,9,true,false,false,tackling,finishing
+Lucio Pérez,CB,R,24,ARG,9,false,false,false,tackling,heading
+Franco Aguirre,FB,R,24,ARG,7,true,false,false,tackling,marking
+Felipe Coronel,FB,R,25,ARG,5,true,false,false,tackling,pace
+Facundo Cardozo,FB,R,31,ARG,5,false,false,false,tackling,stamina
+Kevin Ceceri,FB,R,30,ARG,5,false,false,false,tackling,heading
+Fabrizio Almeida,MF,R,24,ARG,6,true,false,false,finishing,passing
+Thomas Carosio,MF,R,24,ARG,3,true,false,false,finishing,passing
+Elian De La Cruz,MF,R,24,ARG,8,true,false,false,passing,pace
+Iván Ramírez,MF,R,36,ARG,5,false,false,false,playmaking,passing
+David Müller,MF,R,24,ARG,6,false,false,false,tackling,passing
+Matías Benítez,MF,R,24,ARG,9,false,false,false,passing,pace
+Mateo Serra,MF,R,24,ARG,8,false,false,false,passing,pace
+Jorge Ferrero,MF,R,24,ARG,6,false,false,false,playmaking,pace
+Tomás Díaz,FW,R,24,ARG,3,true,false,false,dribbling,finishing
+Lucas Brochero,FW,R,27,ARG,8,true,false,false,finishing,dribbling
+Daniel Juárez,FW,R,25,ARG,6,false,false,false,heading,pace
+Máximo Osés,FW,R,24,ARG,7,false,false,false,dribbling,passing
+Bruno Nasta,FW,R,24,ARG,9,false,false,false,pace,dribbling
+Tomás Jérez,FW,R,24,ARG,6,false,false,false,dribbling,passing
+Lucas Delgado,FW,R,24,ARG,5,false,false,false,dribbling,finishing

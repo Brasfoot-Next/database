@@ -1,0 +1,13 @@
+name = "Colegiales"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#0000FF", "#FFFFFF"]
+
+[stadium]
+name = "Libertarios Unidos"
+capacity = 6500
+
+[coach]
+name = "Leonardo Fernández"
+country = "ARG"

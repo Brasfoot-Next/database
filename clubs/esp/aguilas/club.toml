@@ -1,0 +1,13 @@
+name = "Águilas"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#0000FF", "#FFFFFF"]
+
+[stadium]
+name = "El Rubial"
+capacity = 4000
+
+[coach]
+name = "Adrián Hernández"
+country = "ESP"

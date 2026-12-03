@@ -1,0 +1,13 @@
+name = "Quilmes"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Centenario"
+capacity = 35200
+
+[coach]
+name = "Alfredo Grelak"
+country = "ARG"

@@ -1,0 +1,13 @@
+name = "Atlético Madrileño"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FF0000", "#0000FF"]
+
+[stadium]
+name = "Centro Deportivo Alcalá de Henares"
+capacity = 2685
+
+[coach]
+name = "Fernando Torres"
+country = "ESP"

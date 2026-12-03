@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Lucas Álvarez,GK,R,32,ARG,5,true,false,false,positioning,reflexes
+Augusto Vantomme,GK,R,36,ARG,8,false,false,false,positioning,reflexes
+Andrés Zanini,CB,R,29,ARG,5,true,false,false,tackling,heading
+Marcelo Tinari,CB,R,33,ARG,6,true,false,false,tackling,stamina
+Federico Real,FB,R,24,ARG,7,true,false,false,tackling,heading
+Lucas Medina,FB,R,24,ARG,7,true,false,false,tackling,marking
+Alejandro Gutiérrez,FB,R,31,COL,6,false,false,false,marking,pace
+Zhong Yi Qiu,FB,R,24,CHN,6,false,false,false,tackling,marking
+Nicolás Magno,MF,R,30,ARG,6,true,false,false,tackling,marking
+Julián Bartolo,MF,R,30,ARG,8,true,false,false,tackling,finishing
+Agustín Benítez,MF,R,27,ARG,8,true,false,false,tackling,marking
+Enzo Ritacco,MF,R,27,ARG,4,true,false,false,finishing,playmaking
+Franco Torres,MF,R,24,ARG,9,false,false,false,marking,stamina
+Lauro Gamba,MF,R,24,ARG,8,false,false,false,finishing,playmaking
+Lorenzo Monti,MF,R,28,ARG,9,false,false,false,tackling,marking
+Rodrigo Godoy,MF,R,37,ARG,6,false,false,false,tackling,finishing
+Matías Rojas,MF,R,35,ARG,9,false,false,false,marking,pace
+Emanuel Pentimalli,MF,R,30,ARG,7,false,false,false,marking,stamina
+Diego Amarilla,MF,R,24,ARG,7,false,false,false,tackling,passing
+Christian Moreno,MF,R,30,ARG,4,false,false,false,playmaking,passing
+Franco Caballero,FW,R,24,ARG,7,true,false,false,finishing,pace
+Rafael Monti,FW,R,27,ARG,4,true,false,false,finishing,heading
+Rodrigo Castillo,FW,R,24,ARG,6,false,false,false,finishing,dribbling
+Federico Sellecchia,FW,R,24,ARG,9,false,false,false,finishing,heading
+Agustín Auzmendi,FW,R,29,ARG,8,false,false,false,finishing,dribbling
+Emanuel Grespán,FW,R,28,ARG,5,false,false,false,pace,dribbling
+Damián Salvatierra,FW,R,42,ARG,9,false,false,false,finishing,stamina

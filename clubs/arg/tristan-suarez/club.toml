@@ -1,0 +1,13 @@
+name = "Tristán Suárez"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000040"]
+
+[stadium]
+name = "20 de Octubre"
+capacity = 15000
+
+[coach]
+name = "José María Martínez"
+country = "ARG"

@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Iván Martínez,GK,R,24,ESP,4,true,false,false,positioning,rushing-out
+José Salcedo,GK,R,36,ESP,4,false,false,false,positioning,reflexes
+Johan Terranova,CB,R,24,COL,5,true,false,false,tackling,pace
+José Mas,CB,R,24,ESP,9,true,false,false,marking,pace
+Antonio Sánchez,CB,R,24,ESP,8,false,false,false,tackling,pace
+Fromsa Mateo,FB,R,24,ESP,4,true,false,false,tackling,stamina
+Dani Merchán,FB,R,24,ESP,9,true,false,false,tackling,stamina
+Álex Revuelta,FB,R,26,ESP,6,false,false,false,marking,pace
+Héctor Martínez,FB,R,24,ESP,8,false,false,false,tackling,marking
+Adrián Pérez,MF,R,24,ESP,4,true,false,false,marking,stamina
+Yasser El Arbaoui,MF,R,24,ESP,6,true,false,false,passing,finishing
+Mario Abenza,MF,R,30,ESP,7,true,false,false,finishing,passing
+Alonso Nyada,MF,R,24,ESP,8,true,false,false,playmaking,finishing
+Alberto Collado,MF,R,24,ESP,4,false,false,false,tackling,passing
+Jesús Carrillo,MF,R,27,ESP,3,false,false,false,tackling,passing
+Adrián Heredia,MF,R,24,ESP,6,false,false,false,playmaking,passing
+Serpeta,FW,R,26,ESP,7,true,false,false,pace,finishing
+Chris Martínez,FW,R,26,ESP,7,true,false,false,finishing,pace
+Javi Castedo,FW,R,24,ESP,4,false,false,false,finishing,heading
+Josema Raigal,FW,R,24,ESP,9,false,false,false,finishing,passing
+Seyran Viglo,FW,R,24,GHA,6,false,false,false,finishing,heading
+Gonzalo Serrano,FW,R,24,ESP,6,false,false,false,heading,pace
+Usher Lobede,FW,R,24,ESP,4,false,false,false,finishing,heading

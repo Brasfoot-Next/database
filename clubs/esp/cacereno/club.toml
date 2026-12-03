@@ -1,0 +1,13 @@
+name = "Cacereño"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#006633", "#FFFFFF"]
+
+[stadium]
+name = "Príncipe Felipe"
+capacity = 7000
+
+[coach]
+name = "Julio Cobos"
+country = "ESP"

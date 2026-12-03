@@ -10,10 +10,7 @@ Ignacio Gariglio,CB,R,28,ARG,4,true,false,false,heading,stamina
 Rodrigo Gallo,CB,L,27,ARG,7,false,false,false,pace,stamina
 Juan Randazzo,CB,R,25,ARG,5,false,false,false,heading,stamina
 Nicolas Sansotre,FB,L,33,ARG,5,true,false,false,stamina,tackling
-Mariano Bracamonte,FB,L,27,ARG,7,false,false,false,stamina,pace
-Cristian Paz,FB,R,31,ARG,2,true,false,false,marking,stamina
 Facundo Mino,FB,R,28,ARG,4,false,false,false,heading,stamina
-Milton Celiz,MF,R,34,ARG,7,true,false,false,stamina,pace
 Braian Sánchez,MF,R,25,ARG,5,true,false,false,passing,finishing
 Pablo Monje,MF,R,31,ARG,1,true,false,false,passing,stamina
 Nicolas Watson,MF,L,28,ARG,6,true,false,false,marking,passing
@@ -21,7 +18,6 @@ Thiago Lauro,MF,R,25,ARG,7,false,false,false,playmaking,pace
 Jonatan Goitía,MF,R,32,ARG,4,false,false,false,tackling,marking
 Mauro Smarra,MF,R,25,ARG,7,false,false,false,playmaking,pace
 Antony Alonso,FW,R,30,URU,5,true,false,false,finishing,heading
-Nicolas Benegas,FW,R,30,ARG,6,true,false,false,finishing,heading
 Alexander Diaz,FW,R,26,ARG,5,false,false,false,pace,heading
 Ángel Almada,FW,R,25,ARG,8,false,false,false,finishing,passing
 Agustín Graneros,FW,R,25,ARG,4,false,false,false,finishing,stamina

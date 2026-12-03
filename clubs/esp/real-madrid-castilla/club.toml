@@ -1,0 +1,13 @@
+name = "Real Madrid Castilla"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Alfredo di Stéfano"
+capacity = 6000
+
+[coach]
+name = "Julián López de Lerma"
+country = "ESP"

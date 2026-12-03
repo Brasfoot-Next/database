@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Yakiv Kinareykin,GK,R,23,UKR,8,true,false,false,reflexes,positioning
+Alex Quevedo,GK,R,24,ESP,4,false,false,false,reflexes,positioning
+Jan Encuentra,CB,R,20,ESP,6,true,false,false,tackling,marking
+Enric Pujol,CB,R,20,ESP,4,true,false,false,tackling,finishing
+Álvaro García,CB,R,24,ESP,8,false,false,false,tackling,heading
+Nico Sánchez,CB,R,24,ESP,3,false,false,false,heading,stamina
+Chukwuma Eze,CB,R,23,NGA,7,false,false,false,tackling,marking
+Nico Barattucci,CB,R,24,ARG,4,false,false,false,tackling,finishing
+Manfa Keita,CB,R,24,MLI,3,false,false,false,tackling,marking
+Eneko Ortiz,FB,R,23,ESP,3,true,false,false,marking,pace
+Moussa Diallo,FB,R,24,SEN,4,true,false,false,heading,stamina
+Alejandro Palomares,FB,R,24,ESP,7,false,false,false,tackling,pace
+Pedro Luque,FB,R,24,ESP,6,false,false,false,tackling,marking
+Pablo Pascual,MF,R,24,ESP,7,true,false,false,finishing,playmaking
+Cheikh Thiam,MF,R,24,SEN,6,true,false,false,tackling,heading
+Facundo Viveros,MF,R,24,ARG,3,true,false,false,passing,pace
+César Bonafé,MF,R,24,ESP,8,true,false,false,marking,passing
+Arnau Forés,MF,R,24,ESP,4,false,false,false,tackling,finishing
+Álvaro Alcalde,MF,R,24,ESP,6,false,false,false,playmaking,pace
+Joselillo Gaitán,FW,R,24,ESP,9,true,false,false,pace,finishing
+Albert García,FW,R,24,ESP,4,true,false,false,finishing,heading
+Nizar El Jmili,FW,R,24,ESP,8,false,false,false,finishing,pace
+Valen Gómez,FW,R,22,ESP,4,false,false,false,finishing,heading
+Mahamoud Barry,FW,R,24,MLI,6,false,false,false,finishing,dribbling
+Douga Fofana,FW,R,24,MLI,5,false,false,false,finishing,heading
+Ayman Arguigue,FW,R,21,MAR,8,false,false,false,finishing,stamina

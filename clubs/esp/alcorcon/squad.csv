@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Oriol Martí,GK,R,24,ESP,6,true,false,false,penalty-saving,reflexes
+Miguel Bañuz,GK,R,33,ESP,9,false,false,false,penalty-saving,reflexes
+Pol Domingo,CB,R,27,ESP,3,true,false,false,tackling,finishing
+Arnau Gaixas,CB,R,24,ESP,4,true,false,false,tackling,pace
+Álvaro Mayorga,CB,R,24,ESP,9,false,false,false,tackling,marking
+Javi Lancho,CB,R,24,ESP,8,false,false,false,tackling,pace
+Miguel Cuesta,FB,R,24,ESP,9,true,false,false,marking,pace
+Xabi Irurita,FB,R,24,ESP,5,true,false,false,tackling,pace
+Lucas Pérez,FB,R,24,ESP,4,false,false,false,tackling,stamina
+Diego Arcos,FB,R,24,ESP,7,false,false,false,tackling,heading
+Pablo Rivera,MF,R,24,ESP,4,true,false,false,tackling,marking
+Toni Caravaca,MF,R,24,ESP,5,true,false,false,tackling,heading
+Luis Vacas,MF,R,24,ESP,6,true,false,false,tackling,pace
+Fran Manzanara,MF,R,30,ESP,4,true,false,false,tackling,heading
+Gonzalo Melero,MF,R,32,ESP,8,false,false,false,tackling,heading
+Dax Palmer,MF,R,19,CRC,6,false,false,false,tackling,heading
+Esteban Aparicio,FW,R,24,ESP,6,true,false,false,pace,finishing
+Davo,FW,R,32,ESP,7,true,false,false,heading,pace
+Omar Ouhdadi,FW,R,24,MAR,7,false,false,false,finishing,pace
+Miguel Berlanga,FW,R,24,ESP,8,false,false,false,dribbling,finishing
+Fran Sabina,FW,R,23,ESP,4,false,false,false,finishing,pace
+Rober Ibáñez,FW,R,33,ESP,3,false,false,false,finishing,heading
+Nicola Di Domenico,FW,R,24,ESP,4,false,false,false,finishing,stamina

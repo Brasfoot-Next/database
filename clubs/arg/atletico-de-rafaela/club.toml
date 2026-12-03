@@ -1,0 +1,13 @@
+name = "Atlético de Rafaela"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Nuevo Monumental"
+capacity = 16000
+
+[coach]
+name = "Iván Juárez"
+country = "ARG"

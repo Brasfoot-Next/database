@@ -1,0 +1,13 @@
+name = "Sant Andreu"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FFEE00", "#000000"]
+
+[stadium]
+name = "Narcís Sala"
+capacity = 6653
+
+[coach]
+name = "Javi Rey"
+country = "ESP"

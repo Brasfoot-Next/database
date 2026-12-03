@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Mariano Monllor,GK,R,33,ARG,6,true,false,false,penalty-saving,reflexes
+Fernando Otárola,GK,R,24,ARG,8,false,false,false,rushing-out,penalty-saving
+Agustín Scilingo,GK,R,24,ARG,6,false,false,false,positioning,penalty-saving
+Rodrigo Mazur,CB,R,34,ARG,5,true,false,false,tackling,heading
+Nicolás Álvarez,CB,R,36,ARG,4,true,false,false,tackling,heading
+Mauro Luque,CB,R,27,ARG,3,false,false,false,tackling,stamina
+Francisco Martínez,CB,R,36,ARG,5,false,false,false,tackling,marking
+Maximiliano Centurión,FB,R,27,ARG,6,true,false,false,tackling,pace
+Emir Faccioli,FB,R,37,ARG,5,true,false,false,marking,pace
+Gonzalo Mottes,FB,R,24,ARG,7,false,false,false,tackling,marking
+Luciano Goux,FB,R,33,ARG,6,false,false,false,tackling,marking
+Marcos Rivadero,MF,R,34,ARG,6,true,false,false,playmaking,passing
+Francisco Solé,MF,R,29,ARG,6,true,false,false,tackling,heading
+Martín Rio,MF,R,24,ARG,8,true,false,false,marking,pace
+Juan Manuel Olivares,MF,R,38,ARG,3,false,false,false,dribbling,passing
+Fernando Chávez,MF,R,24,ARG,7,false,false,false,playmaking,dribbling
+Cristián Sánchez,MF,R,35,ARG,7,false,false,false,tackling,marking
+Ramiro Rumbolo,MF,R,24,ARG,4,false,false,false,tackling,passing
+Ramiro Cáseres,FW,R,32,ARG,9,true,false,false,dribbling,passing
+Ezequiel Aguirre,FW,R,34,ARG,7,false,false,false,pace,dribbling
+Nahuel Piethe,FW,R,24,ARG,5,false,false,false,dribbling,finishing
+Nicolás Benegas,FW,R,30,ARG,7,false,false,false,finishing,dribbling
+Iván Sandoval,FW,R,31,ARG,7,false,false,false,finishing,heading
+Juan Ignacio Baiardino,FW,R,27,ARG,9,false,false,false,dribbling,passing

@@ -1,0 +1,22 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Alejandro Palop,GK,R,24,ESP,8,true,false,false,positioning,reflexes
+Amador Zarco,GK,R,24,ESP,9,false,false,false,positioning,reflexes
+Andrés Borge,CB,R,25,ESP,9,true,false,false,tackling,pace
+Joserra,CB,R,24,ESP,7,true,false,false,tackling,marking
+Pablo Felipe,CB,R,24,ESP,3,false,false,false,marking,pace
+Goyo Medina,CB,R,24,ESP,3,false,false,false,tackling,finishing
+Nathaniel Nicholas,FB,R,24,NGA,5,true,false,false,tackling,pace
+Álvaro López,FB,R,24,ESP,7,true,false,false,tackling,marking
+Luis Llácer,FB,R,24,ESP,4,false,false,false,tackling,pace
+Santi Borikó,FB,R,23,EQG,4,false,false,false,tackling,stamina
+Miguel Romera,MF,R,24,ESP,9,true,false,false,tackling,passing
+Hugo Redón,MF,R,23,ESP,7,true,false,false,playmaking,pace
+Relu,MF,R,28,ESP,3,true,false,false,playmaking,finishing
+Haritz Albisua,MF,R,34,ESP,5,true,false,false,dribbling,passing
+Christos Belevonis,MF,R,24,GRE,7,false,false,false,finishing,passing
+Sander Ballero,MF,R,24,ESP,3,false,false,false,tackling,marking
+Carlos Igual,MF,R,24,ESP,7,false,false,false,tackling,finishing
+Sergio Moreno,FW,R,27,ESP,5,true,false,false,finishing,dribbling
+Panagiotis Moraitis,FW,R,29,GRE,5,true,false,false,dribbling,finishing
+Eduardo Gallardo,FW,R,24,ESP,7,false,false,false,dribbling,passing
+Mario Sesé,FW,R,24,ESP,3,false,false,false,finishing,heading

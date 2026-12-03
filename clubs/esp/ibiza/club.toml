@@ -1,0 +1,13 @@
+name = "Ibiza"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#48CAF2", "#FFFFFF"]
+
+[stadium]
+name = "Can Misses"
+capacity = 6000
+
+[coach]
+name = "Raúl Llona"
+country = "ESP"

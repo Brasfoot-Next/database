@@ -1,7 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 José Cruz,GK,R,25,CUB,5,true,false,false,rushing-out,penalty-saving
 Octavio Ramos,GK,R,25,PER,4,false,false,false,positioning,rushing-out
-Marcos Díaz,GK,R,42,ARG,7,false,false,false,penalty-saving,reflexes
 Quembol Guadalupe,CB,R,25,PER,4,true,false,false,tackling,finishing
 Jonathan Segura,CB,R,25,COL,5,true,false,false,tackling,stamina
 Pirlo Oba,CB,R,25,PER,3,false,false,false,tackling,pace

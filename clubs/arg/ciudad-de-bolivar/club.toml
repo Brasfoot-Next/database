@@ -1,0 +1,13 @@
+name = "Ciudad de Bolívar"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#4ABBFF", "#FFFFFF"]
+
+[stadium]
+name = "Municipal Eva Perón"
+capacity = 4000
+
+[coach]
+name = "Maximiliano Cavallotti"
+country = "ARG"

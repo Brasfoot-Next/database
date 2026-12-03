@@ -1,0 +1,13 @@
+name = "Almagro"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Tres de Febrero"
+capacity = 12500
+
+[coach]
+name = "Carlos Mayor"
+country = "ARG"

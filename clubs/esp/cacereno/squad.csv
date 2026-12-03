@@ -1,0 +1,23 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Diego Nieves,GK,R,24,ESP,9,true,false,false,penalty-saving,reflexes
+Germán García,GK,R,24,ESP,5,false,false,false,positioning,rushing-out
+Manolo Molina,CB,R,24,ESP,7,true,false,false,tackling,pace
+Pablo Barea,CB,R,24,ESP,5,false,false,false,tackling,marking
+José Manuel Alonso,CB,R,24,ESP,7,false,false,false,tackling,heading
+Víctor Rodríguez,FB,R,24,ESP,8,true,false,false,tackling,pace
+Sergi López,FB,R,24,ESP,7,true,false,false,tackling,marking
+Marcos Sevila,FB,R,24,ESP,8,false,false,false,tackling,heading
+Adrián Expósito,FB,R,24,ESP,4,false,false,false,tackling,marking
+Toño Calvo,MF,R,24,ESP,4,true,false,false,finishing,playmaking
+Nico Conesa,MF,R,24,ESP,6,true,false,false,playmaking,dribbling
+Álvaro Gete,MF,R,24,ESP,4,true,false,false,finishing,passing
+Luis Sánchez,MF,R,24,ESP,4,true,false,false,playmaking,dribbling
+Unai Rodríguez,MF,R,24,ESP,7,false,false,false,tackling,passing
+Iván Fernández,FW,R,24,ESP,4,true,false,false,finishing,stamina
+Oussama Chit,FW,R,24,MAR,5,true,false,false,finishing,stamina
+Runy,FW,R,24,ESP,8,false,false,false,dribbling,finishing
+Álex Monerris,FW,R,24,ESP,5,false,false,false,finishing,heading
+Sergio Navarro,FW,R,25,ESP,7,false,false,false,finishing,pace
+Juan Artola,FW,R,26,ESP,6,false,false,false,finishing,stamina
+Ignacio Tellechea,FW,R,24,ESP,5,false,false,false,pace,finishing
+José González,FW,R,24,ESP,6,false,false,false,finishing,dribbling

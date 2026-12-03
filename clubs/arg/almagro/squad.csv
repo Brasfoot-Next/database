@@ -1,0 +1,23 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Leonel Barrionuevo,GK,R,24,ARG,7,true,false,false,rushing-out,penalty-saving
+Emilio Emiliano González,GK,R,24,ARG,6,false,false,false,positioning,rushing-out
+Christian Limousin,GK,R,35,ARG,9,false,false,false,rushing-out,penalty-saving
+Gianfranco Joannaz,CB,R,24,ARG,5,true,false,false,tackling,marking
+Nahuel Kramer,CB,R,24,ARG,7,true,false,false,tackling,heading
+Marcos Pinto,CB,R,32,ARG,8,false,false,false,marking,pace
+Laureano Puñet,CB,R,24,ARG,7,false,false,false,tackling,pace
+Aldo Rimbelitti,CB,R,24,ARG,8,false,false,false,tackling,heading
+Ramiro Ríos,CB,R,31,ARG,8,false,false,false,tackling,stamina
+Ulises Yegros,CB,R,24,ARG,7,false,false,false,tackling,marking
+Lautaro Busto,FB,R,24,ARG,3,true,false,false,tackling,finishing
+Leandro Figueredo,FB,R,24,ARG,5,true,false,false,tackling,marking
+Mariano Gancedo,FB,R,24,ARG,8,false,false,false,tackling,stamina
+Martín García,FB,R,28,ARG,4,false,false,false,tackling,stamina
+Tomás Castro Ponce,MF,R,25,ARG,7,true,false,false,tackling,passing
+Ariel Cháves,MF,R,24,ARG,8,true,false,false,tackling,passing
+Ángel González,MF,R,32,ARG,5,true,false,false,playmaking,passing
+Luis Jerez Silva,MF,R,37,ARG,8,false,false,false,marking,passing
+Carlo Lattanzio,MF,R,29,ARG,3,false,false,false,tackling,marking
+Nicolás Servetto,FW,R,30,ARG,7,true,false,false,dribbling,passing
+Martín Giménez,FW,R,24,ARG,3,true,false,false,finishing,heading
+Agustín Bianchi,FW,R,24,ARG,8,false,false,false,pace,dribbling

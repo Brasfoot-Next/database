@@ -1,0 +1,13 @@
+name = "Racing Ferrol"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#008800", "#FFFFFF"]
+
+[stadium]
+name = "A Malata"
+capacity = 12043
+
+[coach]
+name = "Javi Vázquez"
+country = "ESP"

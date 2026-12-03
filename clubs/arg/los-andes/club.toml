@@ -1,0 +1,13 @@
+name = "Los Andes"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Eduardo Gallardón"
+capacity = 38000
+
+[coach]
+name = "Leonardo Lemos"
+country = "ARG"

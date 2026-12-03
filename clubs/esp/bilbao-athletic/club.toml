@@ -1,0 +1,13 @@
+name = "Bilbao Athletic"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Lezama"
+capacity = 3250
+
+[coach]
+name = "Bittor Llopis"
+country = "ESP"

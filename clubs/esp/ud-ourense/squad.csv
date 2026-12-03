@@ -1,0 +1,23 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Manu Vizoso,GK,R,24,ESP,6,true,false,false,rushing-out,penalty-saving
+Bruno Rielo,GK,R,24,ESP,3,false,false,false,rushing-out,penalty-saving
+Varo Fernández,CB,R,24,ESP,8,true,false,false,tackling,stamina
+Julio Cabrera,CB,R,24,ESP,8,true,false,false,tackling,finishing
+Javi Labrada,CB,R,24,ESP,7,false,false,false,tackling,stamina
+Lucas Puime,FB,R,24,ESP,8,true,false,false,tackling,marking
+Noel González,FB,R,24,ESP,9,true,false,false,heading,stamina
+Samu Pardo,FB,R,24,ESP,4,false,false,false,tackling,marking
+Igor Irazu,FB,R,24,ESP,6,false,false,false,tackling,pace
+Curro Rivelott,MF,R,24,ESP,7,true,false,false,tackling,passing
+Champi,MF,R,24,ESP,5,true,false,false,playmaking,dribbling
+Álvaro Bastida,MF,R,22,ESP,6,true,false,false,playmaking,passing
+Viti Nieves,MF,R,24,VEN,9,true,false,false,playmaking,dribbling
+Diego Tejón,MF,R,24,ESP,8,false,false,false,tackling,passing
+Roi Currás,MF,R,24,ESP,9,false,false,false,tackling,heading
+Mateo Gandarillas,FW,R,24,ESP,7,true,false,false,finishing,heading
+Rufo Sánchez,FW,R,40,ESP,4,true,false,false,finishing,heading
+David Ferreiro,FW,R,38,ESP,3,false,false,false,finishing,stamina
+Sergi Baldrich,FW,R,24,ESP,4,false,false,false,finishing,heading
+Xabi Domínguez,FW,R,24,ESP,7,false,false,false,pace,dribbling
+Cristian Carro,FW,R,24,ESP,9,false,false,false,finishing,heading
+Romualdas Jansonas,FW,R,21,LTU,5,false,false,false,finishing,heading

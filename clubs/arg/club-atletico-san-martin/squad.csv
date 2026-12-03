@@ -1,6 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Diego Gonzalez,MF,R,38,ARG,5,true,false,false,passing,tackling
-Jonathan Menendez,FW,R,32,ARG,6,false,false,false,pace,passing
 Juan Ignacio Cavallaro,MF,R,32,ARG,10,false,false,false,pace,dribbling
 Tomas Escalante,MF,R,27,ARG,4,true,false,false,pace,passing
 Marco Iacobellis,FW,L,26,ARG,5,false,false,false,pace,passing
@@ -12,8 +11,6 @@ Lucas Diarte,FB,L,33,ARG,10,false,false,false,stamina,marking
 Pablo Garcia,FW,R,27,URU,6,true,false,false,dribbling,pace
 Esteban Burgos,CB,R,34,ARG,7,true,false,false,stamina,marking
 Sebastian Gonzalez,FW,R,34,ARG,3,false,false,false,passing,crossing
-Franco Toloza,FW,R,32,ARG,5,false,false,false,heading,pace
-Tomas Lecanda,CB,R,24,ARG,6,false,false,false,pace,tackling
 Nicolas Pelaitay,MF,R,33,ARG,7,false,false,false,stamina,tackling
 Alejandro Molina,FB,R,29,ARG,3,true,false,false,stamina,pace
 Julian Marchio,CB,R,25,ARG,5,true,false,false,marking,tackling

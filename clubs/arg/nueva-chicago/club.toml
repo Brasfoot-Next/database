@@ -1,0 +1,13 @@
+name = "Nueva Chicago"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#008000", "#000000"]
+
+[stadium]
+name = "Nueva Chicago"
+capacity = 28500
+
+[coach]
+name = "Germán Lanaro"
+country = "ARG"

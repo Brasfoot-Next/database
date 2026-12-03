@@ -1,6 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Mateo Clemente,GK,L,26,ARG,3,true,false,false,reflexes,rushing-out
-Facundo Altamirano,GK,R,30,ARG,7,false,false,false,reflexes,penalty-saving
 Jose Devecchi,GK,R,31,ARG,6,false,false,false,reflexes,positioning
 Danilo Arboleda,CB,R,31,COL,4,true,false,false,pace,stamina
 Mathías De Ritis,CB,R,23,URU,9,false,false,false,tackling,marking

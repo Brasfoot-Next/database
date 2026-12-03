@@ -1,0 +1,13 @@
+name = "Rayo Majadahonda"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#0000FF"]
+
+[stadium]
+name = "Cerro del Espino"
+capacity = 3865
+
+[coach]
+name = "Carlos Martínez"
+country = "ESP"

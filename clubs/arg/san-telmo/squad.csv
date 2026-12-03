@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Tomás Sultani,GK,R,24,ARG,5,true,false,false,rushing-out,penalty-saving
+Luis Ardente,GK,R,33,ARG,5,false,false,false,reflexes,positioning
+Jonathan Paiz,CB,R,24,ARG,5,true,false,false,tackling,stamina
+Aaron Barquett,CB,R,24,ARG,8,true,false,false,marking,pace
+Leandro Hertel,FB,R,24,ARG,8,true,false,false,tackling,pace
+Juan Pablo Tomicich,FB,R,24,ARG,6,true,false,false,marking,pace
+Robertino Canavesio,FB,R,33,ARG,7,false,false,false,marking,pace
+Ángel Villagra,FB,R,24,ARG,3,false,false,false,tackling,heading
+Juan Manuel Requena,MF,R,24,ARG,3,true,false,false,playmaking,passing
+Damián Toledo,MF,R,24,ARG,4,true,false,false,marking,passing
+Alexander Zurita,MF,R,24,ARG,8,true,false,false,marking,stamina
+Ramiro López,MF,R,42,ARG,6,true,false,false,tackling,passing
+Ramiro Luna,MF,R,31,ARG,6,false,false,false,tackling,passing
+Santiago Nagüel,MF,R,33,ARG,5,false,false,false,playmaking,finishing
+Cristian Medina,MF,R,24,ARG,4,false,false,false,playmaking,passing
+Agustín Graneros,MF,R,24,ARG,4,false,false,false,tackling,heading
+Lionel Laborda,MF,R,27,ARG,7,false,false,false,tackling,passing
+Esteban Rueda,FW,R,30,ARG,6,true,false,false,finishing,heading
+Lucas Melgarejo,FW,R,24,ARG,5,true,false,false,finishing,stamina
+Jonathan Cañete,FW,R,24,ARG,6,false,false,false,finishing,pace
+Leandro Rodríguez,FW,R,24,ARG,4,false,false,false,finishing,stamina
+Juan Cruz Zurbriggen,FW,R,26,ARG,5,false,false,false,finishing,heading
+Horacio Martínez,FW,R,39,ARG,5,false,false,false,dribbling,finishing
+Marcos Landáburu,FW,R,26,ARG,6,false,false,false,finishing,heading

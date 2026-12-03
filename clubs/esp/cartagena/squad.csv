@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Jhafets Reyes,GK,R,20,ECU,7,true,false,false,positioning,penalty-saving
+Lucho García,GK,R,28,COL,5,false,false,false,penalty-saving,reflexes
+Marc Jurado,CB,R,22,ESP,6,true,false,false,tackling,marking
+Grégory Kelo,CB,R,24,FRA,7,true,false,false,tackling,stamina
+Rubén Serrano,CB,R,24,ESP,9,false,false,false,tackling,stamina
+Imanol Baz,CB,R,24,ESP,5,false,false,false,marking,pace
+Dani Perejón,FB,R,24,ESP,7,true,false,false,tackling,pace
+Adri Corral,FB,R,24,ESP,8,true,false,false,tackling,marking
+Nacho Martínez,FB,R,37,ESP,7,false,false,false,heading,stamina
+Luca Lohr,FB,R,24,ESP,3,false,false,false,marking,pace
+Pablo Clavería,MF,R,30,ESP,9,true,false,false,playmaking,passing
+Abdel Lah Mohamed,MF,R,24,ESP,9,true,false,false,tackling,passing
+Pablo de Blasis,MF,R,38,ARG,9,true,false,false,playmaking,finishing
+Benito Ramírez,MF,R,31,ESP,8,true,false,false,tackling,passing
+Álex Guti,MF,R,24,ESP,5,false,false,false,playmaking,passing
+Toni Villa,MF,R,31,ESP,5,false,false,false,dribbling,passing
+Jean Jules,MF,R,28,CMR,3,false,false,false,tackling,passing
+Raúl Dacosta,MF,R,24,ESP,9,false,false,false,tackling,passing
+Javi Ajenjo,MF,R,24,ESP,7,false,false,false,playmaking,finishing
+Iker Abellán,MF,R,24,ESP,6,false,false,false,playmaking,pace
+Marcelo Ribeiro,FW,R,29,BRA,9,true,false,false,finishing,passing
+Ibán Ribeiro,FW,R,24,ESP,7,true,false,false,dribbling,passing
+Marcos Moreno,FW,R,22,ESP,3,false,false,false,dribbling,passing
+Rubén Richarte,FW,R,24,ESP,6,false,false,false,pace,finishing
+Boston Billups,FW,R,21,MLT,5,false,false,false,finishing,pace

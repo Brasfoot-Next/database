@@ -1,0 +1,13 @@
+name = "Deportivo Fabril"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#0000FF"]
+
+[stadium]
+name = "Cidade Deportiva de Abegondo"
+capacity = 1000
+
+[coach]
+name = "Manuel Pablo"
+country = "ESP"

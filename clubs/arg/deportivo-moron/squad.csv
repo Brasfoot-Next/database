@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Bruno Galván,GK,R,32,ARG,7,true,false,false,positioning,penalty-saving
+Dante Monzón,GK,R,24,ARG,6,false,false,false,positioning,reflexes
+Juan Martín Rojas,GK,R,24,ARG,4,false,false,false,reflexes,positioning
+Cristian Paz,CB,R,31,ARG,4,true,false,false,tackling,heading
+Lucas Angelini,CB,R,24,ARG,6,true,false,false,tackling,pace
+Cristian Broggi,CB,R,33,ARG,9,false,false,false,tackling,marking
+Lucas Abascia,FB,R,24,ARG,4,true,false,false,tackling,pace
+Damián Adín,FB,R,24,ARG,5,true,false,false,tackling,marking
+Leonel Bontempo,FB,R,34,ARG,5,false,false,false,tackling,heading
+Mariano Bracamonte,FB,R,27,ARG,5,false,false,false,tackling,stamina
+Santiago Úbeda,MF,R,30,ARG,5,true,false,false,tackling,pace
+Gastón González,MF,R,38,ARG,4,true,false,false,playmaking,pace
+Leandro Cabrera,MF,R,24,ARG,6,true,false,false,dribbling,passing
+Gonzalo Salega,MF,R,24,ARG,9,true,false,false,finishing,passing
+Matías Ledesma,MF,R,24,ARG,8,false,false,false,playmaking,dribbling
+Javier Bayk,MF,R,32,ARG,7,false,false,false,tackling,passing
+Santiago Coronel,MF,R,24,ARG,8,false,false,false,marking,passing
+Santiago Sala,FW,R,24,ARG,4,true,false,false,heading,pace
+Ramiro Fergonzi,FW,R,37,ARG,4,true,false,false,finishing,heading
+Alan Schönfeld,FW,R,24,ARG,6,false,false,false,pace,dribbling
+Tobías Zárate,FW,R,26,ARG,9,false,false,false,dribbling,finishing
+Matías Córdoba,FW,R,32,ARG,5,false,false,false,finishing,heading
+Leonardo Ramos,FW,R,37,ARG,4,false,false,false,finishing,stamina
+Matías Gómez,FW,R,28,ARG,5,false,false,false,finishing,pace
+Mateo Levato,FW,R,30,ARG,5,false,false,false,dribbling,finishing

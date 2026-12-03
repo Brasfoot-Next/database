@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Aarón Alonso,GK,R,24,ESP,6,true,false,false,positioning,rushing-out
+Javi Garrido,GK,R,24,ESP,8,false,false,false,positioning,reflexes
+Nico López,GK,R,24,ESP,4,false,false,false,positioning,reflexes
+José Currás,CB,R,24,ESP,3,true,false,false,tackling,pace
+Jacobo Guzmán,CB,R,24,ESP,9,true,false,false,tackling,stamina
+Jaime Calleja,CB,R,24,ESP,4,false,false,false,tackling,marking
+Alberto Trapero,CB,R,24,ESP,5,false,false,false,marking,pace
+Álex Blanco,CB,R,25,ESP,5,false,false,false,tackling,pace
+Iñaki León,FB,R,26,ESP,7,true,false,false,tackling,marking
+Marco Leiton,FB,R,24,ESP,8,true,false,false,tackling,heading
+Benji Núñez,FB,R,31,DOM,6,false,false,false,marking,passing
+Álvaro Domínguez,FB,R,24,ESP,8,false,false,false,marking,pace
+Javi Tapia,MF,R,24,ESP,3,true,false,false,playmaking,passing
+Eduardo Llorente,MF,R,24,ESP,8,true,false,false,passing,finishing
+Sergio Gómez,MF,R,24,ESP,6,true,false,false,passing,finishing
+Alberto Moreno,MF,R,24,ESP,7,true,false,false,finishing,passing
+Antonio Arcos,MF,R,24,ESP,7,false,false,false,playmaking,passing
+Iván Ramos,FW,R,24,ESP,5,true,false,false,finishing,passing
+Pablo Palacín,FW,R,24,ESP,7,true,false,false,finishing,heading
+Álex Toper,FW,R,24,ESP,5,false,false,false,finishing,pace
+Rafa Núñez,FW,R,24,DOM,7,false,false,false,pace,finishing
+Aimar Santiago,FW,R,24,ESP,3,false,false,false,pace,finishing
+Josu Gallastegi,FW,R,24,ESP,6,false,false,false,heading,pace
+Diego Morcillo,FW,R,23,ESP,6,false,false,false,finishing,dribbling

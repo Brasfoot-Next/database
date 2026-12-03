@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Toni Fuidias,GK,R,25,ESP,4,true,false,false,penalty-saving,reflexes
+Miguel Prieto,GK,R,24,ESP,4,false,false,false,positioning,reflexes
+Choco,CB,R,24,ESP,8,true,false,false,tackling,stamina
+Dani Ramos,CB,R,24,ESP,4,true,false,false,tackling,stamina
+Dani Gallardo,CB,R,24,ESP,5,false,false,false,tackling,heading
+Óscar Meza,CB,R,24,ESP,9,false,false,false,tackling,heading
+Ale Díez,FB,R,30,ESP,3,true,false,false,marking,crossing
+Alejandro Sotillos,FB,R,28,ESP,6,true,false,false,tackling,pace
+Juan Durán,FB,R,25,ESP,6,false,false,false,tackling,stamina
+Bema Sina,FB,R,24,GHA,4,false,false,false,tackling,heading
+David del Pozo,MF,R,29,ESP,7,true,false,false,playmaking,passing
+Antonio Amaro,MF,R,24,ESP,3,true,false,false,tackling,passing
+Jeremy Jorge,MF,R,23,ESP,4,true,false,false,passing,finishing
+Yuya Yoshimura,MF,R,24,JPN,6,true,false,false,finishing,passing
+Neco Celorio,MF,R,24,ESP,5,false,false,false,marking,passing
+Ismael Álvarez,MF,R,19,ESP,5,false,false,false,tackling,finishing
+Tarsi Aguado,MF,R,32,ESP,8,false,false,false,tackling,marking
+Rubén Quintanilla,MF,R,24,ESP,8,false,false,false,marking,stamina
+Iñigo Ramos,MF,R,24,ESP,5,false,false,false,passing,pace
+Gonzalo Calçada,FW,R,24,ESP,7,true,false,false,pace,dribbling
+Josh Farrell,FW,R,24,WAL,8,true,false,false,pace,dribbling
+Raúl Hernández,FW,R,24,ESP,5,false,false,false,finishing,heading
+Manín,FW,R,24,ESP,5,false,false,false,pace,dribbling
+José Cambra,FW,R,24,ESP,8,false,false,false,finishing,pace

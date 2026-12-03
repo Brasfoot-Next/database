@@ -1,0 +1,13 @@
+name = "Ferro Carril Oeste"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#004000", "#FFFFFF"]
+
+[stadium]
+name = "Ricardo Etcheverri"
+capacity = 24442
+
+[coach]
+name = "Juan Manuel Sara"
+country = "ARG"

@@ -1,0 +1,13 @@
+name = "Gimnasia y Esgrima de Jujuy"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "23 de Agosto"
+capacity = 23200
+
+[coach]
+name = "Hernán Pellerano"
+country = "ARG"

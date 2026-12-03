@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Andrés Prieto,GK,R,33,ESP,7,true,false,false,positioning,penalty-saving
+Dimitrios Stamatakis,GK,R,24,GRE,4,false,false,false,penalty-saving,reflexes
+Rareș Vlad,GK,R,24,ESP,9,false,false,false,positioning,rushing-out
+Pablo Busto,CB,R,21,ESP,3,true,false,false,tackling,heading
+Víctor García,CB,R,32,ESP,6,true,false,false,tackling,marking
+Jérémy Blasco,CB,R,27,FRA,4,false,false,false,tackling,stamina
+Ismael Fadel,CB,R,24,MAR,6,false,false,false,tackling,marking
+Eric Curbelo,CB,R,32,ESP,7,false,false,false,tackling,pace
+David Astals,FB,R,25,ESP,3,true,false,false,tackling,finishing
+Hugo San,FB,R,21,ESP,7,true,false,false,tackling,heading
+Gonzalo Almenara,FB,R,29,ESP,3,false,false,false,tackling,marking
+Erik Ruiz,FB,R,24,ESP,8,false,false,false,tackling,pace
+Josep Calavera,MF,R,27,ESP,7,true,false,false,finishing,playmaking
+Iván del Olmo,MF,R,24,ESP,6,true,false,false,tackling,passing
+Genaro Rodríguez,MF,R,28,ESP,9,true,false,false,marking,pace
+Théo Valls,MF,R,31,FRA,4,true,false,false,playmaking,pace
+Pedro Ortiz,MF,R,26,ESP,5,false,false,false,passing,finishing
+Javi Eslava,FW,R,30,ESP,7,true,false,false,pace,finishing
+Manu Justo,FW,R,30,ESP,9,true,false,false,dribbling,finishing
+Ander Yoldi,FW,R,26,ESP,6,false,false,false,heading,pace
+Georges Nsukula,FW,R,23,ESP,6,false,false,false,pace,finishing
+Iker Varela,FW,R,23,ESP,5,false,false,false,finishing,heading
+José Carlos Lazo,FW,R,30,ESP,5,false,false,false,finishing,heading

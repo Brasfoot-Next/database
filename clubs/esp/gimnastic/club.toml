@@ -1,0 +1,13 @@
+name = "Gimnàstic"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Nou Estadi"
+capacity = 14591
+
+[coach]
+name = "Xisco Campos"
+country = "ESP"

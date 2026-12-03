@@ -1,0 +1,13 @@
+name = "Extremadura"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FF0000", "#1F285F"]
+
+[stadium]
+name = "Francisco de la Hera"
+capacity = 11580
+
+[coach]
+name = "David Rocha"
+country = "ESP"

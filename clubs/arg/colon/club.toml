@@ -1,0 +1,13 @@
+name = "Colón"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Brigadier Estanislao López"
+capacity = 40000
+
+[coach]
+name = "Belisario Berra"
+country = "ARG"

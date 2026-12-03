@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Laureano Martínez,GK,R,24,ARG,5,true,false,false,reflexes,positioning
+Leandro Finochietto,GK,R,24,ARG,5,false,false,false,penalty-saving,reflexes
+Tomás Palleres,GK,R,24,ARG,4,false,false,false,positioning,penalty-saving
+Tomás Oneto,CB,R,28,ARG,6,true,false,false,tackling,marking
+Facundo Rizzi,CB,R,24,ARG,4,true,false,false,tackling,pace
+Marcelo Benítez,CB,R,35,ARG,8,false,false,false,tackling,marking
+Axel Bordón,CB,R,24,ARG,8,false,false,false,tackling,pace
+Rodrigo Arnay,CB,R,24,ARG,6,false,false,false,heading,stamina
+Walter Juárez,FB,R,24,ARG,7,true,false,false,marking,pace
+Óscar Vanegas,FB,R,24,COL,6,true,false,false,tackling,pace
+Facundo Melillán,FB,R,24,ARG,4,false,false,false,tackling,heading
+Emilio Lazza,FB,R,24,ARG,7,false,false,false,heading,stamina
+Franco Bergés,MF,R,24,ARG,6,true,false,false,tackling,finishing
+Nicolás Juárez,MF,R,24,ARG,4,true,false,false,finishing,playmaking
+Fernando Godoy,MF,R,36,ARG,7,true,false,false,marking,stamina
+Gianfranco Baier,MF,R,24,ARG,6,true,false,false,playmaking,passing
+Milton Gerez,MF,R,24,ARG,7,false,false,false,marking,stamina
+Maico Quiroz,MF,R,24,ARG,7,false,false,false,playmaking,pace
+Santiago Farrera,MF,R,24,ARG,7,false,false,false,tackling,finishing
+David Véliz,FW,R,24,ARG,9,true,false,false,finishing,heading
+Gianluca Pugliese,FW,R,32,ARG,4,true,false,false,heading,pace
+Thomas Amilivia,FW,R,28,ARG,3,false,false,false,pace,dribbling
+Juan Sánchez Sotelo,FW,R,39,ARG,7,false,false,false,dribbling,passing
+Juan Mendoza,FW,R,24,ARG,6,false,false,false,finishing,dribbling
+Gastón Esposito,FW,R,24,ARG,3,false,false,false,pace,finishing

@@ -1,0 +1,13 @@
+name = "Defensores de Belgrano"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#FF0000", "#000000"]
+
+[stadium]
+name = "Juan Pasquale"
+capacity = 9000
+
+[coach]
+name = "Fabián Nardozza"
+country = "ARG"

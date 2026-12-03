@@ -1,0 +1,30 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Mayco Bergia,GK,R,24,ARG,7,true,false,false,positioning,penalty-saving
+Ramiro Martínez (footballer),GK,R,35,ARG,3,false,false,false,penalty-saving,reflexes
+Leonardo Flores,CB,R,24,ARG,6,true,false,false,tackling,stamina
+Nicolás Ramos,CB,R,24,ARG,6,true,false,false,heading,stamina
+Agustín Solveyra,CB,R,24,ARG,6,false,false,false,tackling,finishing
+Enzo Wuliger,CB,R,24,ARG,4,false,false,false,tackling,stamina
+Gabriel Fernández,CB,R,34,ARG,5,false,false,false,tackling,marking
+Juan Galetto,CB,R,24,ARG,9,false,false,false,tackling,marking
+Roque Ramírez,CB,R,24,ARG,7,false,false,false,tackling,heading
+Luciano Echeverría,FB,R,24,ARG,9,true,false,false,tackling,pace
+Ariel González,FB,R,24,ARG,6,false,false,false,heading,stamina
+Lorenzo Moscoloni,FB,R,24,ARG,6,false,false,false,heading,stamina
+Facundo Soloa,MF,R,30,ARG,7,true,false,false,playmaking,passing
+Matías Morello,MF,R,24,ARG,6,true,false,false,playmaking,passing
+Juan Cavallaro,MF,R,32,ARG,8,true,false,false,playmaking,passing
+Valentino Arro,MF,R,24,ARG,4,true,false,false,tackling,finishing
+Thomas Rojas,MF,R,24,ARG,7,false,false,false,playmaking,passing
+Juan Capurro,MF,R,24,ARG,4,false,false,false,passing,pace
+Marcos Fernández,MF,R,33,ARG,3,false,false,false,marking,stamina
+Damiano Jaime,MF,R,24,ARG,4,false,false,false,tackling,marking
+Nahuel Cainelli,FW,R,24,ARG,7,true,false,false,finishing,stamina
+Lucas Albertengo,FW,R,35,ARG,4,true,false,false,finishing,pace
+Gabriel Esparza,FW,R,33,ARG,6,false,false,false,pace,finishing
+Ijiel Protti,FW,R,31,ARG,7,false,false,false,heading,pace
+Agustín Obando,FW,R,26,ARG,4,false,false,false,heading,pace
+Federico Jourdan,FW,R,24,ARG,4,false,false,false,dribbling,finishing
+Mauro Quiroga,FW,R,37,ARG,7,false,false,false,dribbling,finishing
+Martiniano Moreno,FW,R,23,ARG,4,false,false,false,finishing,heading
+Alexis Rodríguez,FW,R,30,ARG,8,false,false,false,finishing,stamina

@@ -1,0 +1,13 @@
+name = "Juventud Torremolinos"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#009000", "#FFFFFF"]
+
+[stadium]
+name = "El Pozuelo"
+capacity = 3000
+
+[coach]
+name = "Junes Barny"
+country = "SWE"

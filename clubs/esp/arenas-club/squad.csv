@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Manuel Obón,GK,R,23,ESP,5,true,false,false,rushing-out,penalty-saving
+Hodei Oleaga,GK,R,24,ESP,5,false,false,false,positioning,rushing-out
+Eric Benítez,GK,R,24,ESP,5,false,false,false,positioning,penalty-saving
+Jon Larrauri,CB,R,24,ESP,7,true,false,false,tackling,heading
+Adrián Lekuna,CB,R,24,ESP,8,true,false,false,tackling,finishing
+Eneko Ebro,CB,R,24,ESP,8,false,false,false,tackling,pace
+Julen Zubelzu,CB,R,24,ESP,3,false,false,false,tackling,marking
+Erlantz Palacín,FB,R,24,ESP,5,true,false,false,tackling,marking
+Beñat Arratibel,FB,R,24,ESP,5,true,false,false,tackling,heading
+Eneko Zabaleta,FB,R,24,ESP,7,false,false,false,tackling,pace
+Ander Dufur,FB,R,24,ESP,9,false,false,false,tackling,heading
+Iker García,MF,R,24,ESP,8,true,false,false,playmaking,passing
+Julen Lartitegi,MF,R,24,ESP,6,true,false,false,finishing,playmaking
+Ibon Badiola,MF,R,24,ESP,9,true,false,false,passing,finishing
+Martín Pedroarena,MF,R,24,ESP,3,true,false,false,dribbling,passing
+Suso Sánchez,MF,R,24,ESP,4,false,false,false,tackling,marking
+Gael Joel Akogo,MF,R,23,EQG,6,false,false,false,playmaking,passing
+Rubén Torres,MF,R,24,ESP,3,false,false,false,passing,pace
+Álvaro Arnedo,MF,R,30,ESP,8,false,false,false,marking,pace
+José Luis Cortés,FW,R,24,ESP,4,true,false,false,pace,dribbling
+Ekaitz Redondo,FW,R,24,ESP,5,true,false,false,dribbling,passing
+Unai Buján,FW,R,25,ESP,4,false,false,false,finishing,dribbling
+Iñaki Telletxea,FW,R,24,ESP,8,false,false,false,finishing,dribbling
+Álex Oyón,FW,R,23,ESP,5,false,false,false,finishing,passing

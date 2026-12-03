@@ -1,0 +1,34 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Nicolas Forastiero,GK,R,24,ARG,3,true,false,false,positioning,rushing-out
+Manuel Peralta,GK,R,38,PAR,4,false,false,false,rushing-out,penalty-saving
+Ramiro Martínez,GK,R,35,ARG,9,false,false,false,reflexes,positioning
+Joel Ghiraldello,CB,R,24,ARG,3,true,false,false,heading,stamina
+Brian Medina,CB,R,33,ARG,7,true,false,false,tackling,stamina
+Facundo Miño,CB,R,24,ARG,3,false,false,false,tackling,pace
+Gastón Montero,CB,R,40,ARG,6,false,false,false,tackling,heading
+Ian Rasso,CB,R,26,ARG,9,false,false,false,tackling,pace
+Cristian Varela,CB,R,24,ARG,9,false,false,false,tackling,marking
+Diego García,CB,R,40,ARG,4,false,false,false,tackling,finishing
+José Luis García,CB,R,41,ARG,4,false,false,false,tackling,pace
+Rodrigo Alonso,FB,R,44,ARG,8,true,false,false,tackling,pace
+Agustín Dattola,FB,R,27,ARG,8,true,false,false,tackling,marking
+Ramiro Fernández,FB,R,31,ARG,5,false,false,false,tackling,marking
+Leonardo Flores,FB,R,29,ARG,6,false,false,false,tackling,stamina
+Marcos Brítez,MF,R,40,ARG,6,true,false,false,playmaking,passing
+Leandro Guzmán,MF,R,37,ARG,7,true,false,false,playmaking,finishing
+Ariel Lucero,MF,R,27,ARG,5,true,false,false,marking,pace
+Patricio Núñez,MF,R,24,ARG,8,true,false,false,dribbling,passing
+Gastón Scisci,MF,R,24,ARG,6,false,false,false,tackling,passing
+Marcelo Vega,MF,R,40,ARG,9,false,false,false,marking,pace
+Rodrigo Vélez,MF,R,24,ARG,5,false,false,false,tackling,passing
+Milton Céliz,FW,R,34,ARG,9,true,false,false,pace,dribbling
+Cristian Chávez,FW,R,24,ARG,3,true,false,false,pace,dribbling
+Ignacio Colombini,FW,R,34,ARG,8,false,false,false,finishing,heading
+Norman Díaz,FW,R,24,ARG,5,false,false,false,finishing,heading
+Víctor Gómez,FW,R,24,ARG,7,false,false,false,finishing,pace
+Nicolás Luján,FW,R,24,ARG,8,false,false,false,dribbling,finishing
+Juan Manuel Martínez,FW,R,41,ARG,7,false,false,false,finishing,passing
+Florián Monzón,FW,R,25,ARG,7,false,false,false,heading,pace
+Mateo Piteo,FW,R,24,ARG,6,false,false,false,finishing,heading
+Ángel Stringa,FW,R,24,ARG,4,false,false,false,finishing,passing
+Joaquín Taborda,FW,R,24,ARG,8,false,false,false,pace,finishing

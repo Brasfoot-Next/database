@@ -1,0 +1,13 @@
+name = "Antequera"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#008000", "#000000"]
+
+[stadium]
+name = "El Maulí"
+capacity = 6000
+
+[coach]
+name = "Abraham Paz"
+country = "ESP"

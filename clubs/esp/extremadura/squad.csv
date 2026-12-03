@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+David Pinto,GK,R,24,ESP,4,true,false,false,positioning,penalty-saving
+Alfonso Liceras,GK,R,24,ESP,4,false,false,false,rushing-out,penalty-saving
+Ismael Bekhoucha,CB,R,22,MAR,7,true,false,false,tackling,stamina
+Carlos Cordero,CB,R,30,ESP,7,true,false,false,tackling,pace
+Rober Correa,CB,R,34,ESP,5,false,false,false,tackling,pace
+Sergi Molina,FB,R,24,ESP,5,true,false,false,tackling,marking
+Diego Espejo,FB,R,24,ESP,4,true,false,false,tackling,stamina
+Edu Sánchez,FB,R,24,ESP,9,false,false,false,marking,pace
+Álex Macías,FB,R,24,ESP,6,false,false,false,marking,pace
+Yael Ballesteros,MF,R,24,ESP,3,true,false,false,playmaking,finishing
+Imanol Barace,MF,R,24,ESP,9,true,false,false,tackling,passing
+Gio Zarfino,MF,R,35,URU,8,true,false,false,dribbling,passing
+Kike Márquez,MF,R,37,ESP,9,true,false,false,tackling,pace
+Marco Manchón,MF,R,24,ESP,6,false,false,false,tackling,pace
+Nordin Al-Lal,MF,R,24,MAR,9,false,false,false,marking,passing
+Luka Lečić,MF,R,24,MNE,7,false,false,false,tackling,marking
+Héctor Areosa,MF,R,24,ESP,5,false,false,false,marking,passing
+Diego Manuel,MF,R,24,ESP,4,false,false,false,finishing,playmaking
+Luis Nicolás,MF,R,24,ESP,6,false,false,false,playmaking,finishing
+Rodrigo Escudero,FW,R,32,ESP,5,true,false,false,dribbling,passing
+Chus Villar,FW,R,24,ESP,5,true,false,false,pace,dribbling
+Alfred Gøthler,FW,R,19,DEN,3,false,false,false,finishing,passing
+Iker Burgos,FW,R,24,ESP,5,false,false,false,finishing,stamina

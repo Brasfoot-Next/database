@@ -1,0 +1,13 @@
+name = "Acassuso"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#000040", "#FFFFFF"]
+
+[stadium]
+name = "La Quema"
+capacity = 1500
+
+[coach]
+name = "Darío Lema"
+country = "ARG"

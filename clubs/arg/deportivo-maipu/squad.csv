@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+,GK,R,24,ARG,8,true,false,false,positioning,rushing-out
+Nahuel Galardi,GK,R,24,ARG,8,false,false,false,reflexes,positioning
+Agustín Leiva,CB,R,24,ARG,7,true,false,false,tackling,marking
+Álvaro Páez,CB,R,24,ARG,7,false,false,false,tackling,stamina
+Luciano Paredes,CB,R,24,ARG,5,false,false,false,tackling,pace
+Arón Agüero,FB,R,24,ARG,4,true,false,false,tackling,finishing
+Luciano Arnijas,FB,R,23,ARG,8,true,false,false,tackling,marking
+Marco Campagnaro,FB,R,23,ARG,7,false,false,false,tackling,stamina
+Juan Pablo De La Reta,FB,R,24,ARG,5,false,false,false,tackling,heading
+Juan Cruz Arno,MF,R,24,ARG,5,true,false,false,marking,pace
+Mirk Bonfigli,MF,R,24,ARG,5,true,false,false,tackling,heading
+Marcelo Eggel,MF,R,27,ARG,8,true,false,false,tackling,passing
+Alan Galeano,MF,R,24,ARG,7,false,false,false,playmaking,passing
+Emiliano Ozuna,MF,R,30,ARG,6,false,false,false,finishing,playmaking
+Santiago Paulini,MF,R,24,ARG,6,false,false,false,marking,pace
+Rubens Sambueza,MF,R,42,ARG,9,false,false,false,playmaking,finishing
+Tomás Silva,MF,R,24,ARG,5,false,false,false,tackling,pace
+Lucas Vallejo,MF,R,24,ARG,7,false,false,false,tackling,passing
+,MF,R,24,ARG,8,false,false,false,playmaking,passing
+Mauro Chacón,FW,R,24,ARG,8,true,false,false,dribbling,finishing
+Agustín Gaitán,FW,R,24,ARG,7,false,false,false,pace,finishing
+Agustín Páez,FW,R,24,ARG,7,false,false,false,dribbling,passing
+Lucas Palma,FW,R,24,ARG,4,false,false,false,dribbling,finishing
+Franco Saccone,FW,R,24,ARG,7,false,false,false,heading,pace
+Juan Manuel Sánchez,FW,R,24,ARG,6,false,false,false,finishing,heading

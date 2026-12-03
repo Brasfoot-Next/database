@@ -1,0 +1,13 @@
+name = "San Martín de Tucumán"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "La Ciudadela"
+capacity = 30250
+
+[coach]
+name = "Emiliano Conte"
+country = "ARG"

@@ -1,0 +1,23 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Lucas Díaz,GK,R,30,ESP,6,true,false,false,penalty-saving,reflexes
+César Fernández,GK,R,24,ESP,8,false,false,false,rushing-out,penalty-saving
+Migue Leal,CB,R,29,ESP,9,true,false,false,tackling,pace
+Edgar Climent,CB,R,22,DOM,4,true,false,false,heading,stamina
+Germán Nóvoa,CB,R,24,ESP,3,false,false,false,tackling,marking
+Eric Monjonell,FB,R,25,ESP,8,true,false,false,tackling,heading
+David Castro,FB,R,31,ESP,8,true,false,false,marking,pace
+Álvaro Ramón,FB,R,24,ESP,6,false,false,false,tackling,finishing
+Saúl García,FB,R,32,ESP,6,false,false,false,marking,pace
+Fabio González,MF,R,29,ESP,9,true,false,false,tackling,marking
+Vicente Esquerdo,MF,R,27,ESP,7,true,false,false,marking,pace
+Jesús Bernal,MF,R,30,ESP,4,true,false,false,passing,finishing
+Azael García,MF,R,24,ESP,4,true,false,false,tackling,marking
+Sekou Djanbou,MF,R,24,MLI,5,false,false,false,passing,pace
+Álvaro Juan,FW,R,27,ESP,4,true,false,false,dribbling,finishing
+Unai Ropero,FW,R,25,ESP,5,true,false,false,finishing,heading
+Dani Ojeda,FW,R,32,ESP,8,false,false,false,pace,finishing
+Endika Buján,FW,R,23,ESP,4,false,false,false,finishing,stamina
+Raúl Blanco,FW,R,25,ESP,6,false,false,false,finishing,heading
+Etienne Eto'o,FW,R,24,CMR,7,false,false,false,finishing,heading
+Roberto Arroyo,FW,R,23,ESP,8,false,false,false,pace,finishing
+Raúl Alcaina,FW,R,26,ESP,8,false,false,false,finishing,heading

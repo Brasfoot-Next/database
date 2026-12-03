@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Luciano Acosta,GK,R,24,ARG,6,true,false,false,positioning,penalty-saving
+Germán Salort,GK,R,38,ARG,8,false,false,false,reflexes,positioning
+Jorge Cabello,CB,R,24,ARG,8,true,false,false,marking,pace
+Tomás Lecanda,CB,R,24,ARG,4,true,false,false,heading,stamina
+Facundo Sánchez,CB,R,24,ARG,7,false,false,false,tackling,marking
+Alan Aguirre,CB,R,33,ARG,3,false,false,false,tackling,pace
+Milton Ramos,CB,R,32,ARG,9,false,false,false,tackling,pace
+Danilo Actis,FB,R,24,ARG,9,true,false,false,tackling,marking
+Enzo Aguirre,FB,R,24,ARG,6,true,false,false,tackling,pace
+Federico Pérez,FB,R,40,ARG,4,false,false,false,tackling,pace
+Matías Molina,FB,R,33,ARG,4,false,false,false,tackling,marking
+Rodrigo Castro,MF,R,33,ARG,3,true,false,false,passing,pace
+Jorge Valdez Chamorro,MF,R,32,ARG,6,true,false,false,finishing,playmaking
+Martín Corda,MF,R,24,ARG,7,true,false,false,playmaking,finishing
+Antonio Napolitano,MF,R,27,ARG,9,true,false,false,playmaking,passing
+Braian Aranda,MF,R,24,ARG,6,false,false,false,tackling,heading
+Braian Rojas,MF,R,24,ARG,6,false,false,false,playmaking,passing
+Santiago Gallucci,MF,R,35,ARG,5,false,false,false,tackling,heading
+Damián Lemos,MF,R,37,ARG,7,false,false,false,tackling,heading
+Brian Blando,FW,R,31,ARG,3,true,false,false,finishing,heading
+Carlos Auzqui,FW,R,35,ARG,7,true,false,false,finishing,pace
+Lorenzo Barrera,FW,R,24,ARG,9,false,false,false,finishing,passing
+Danilo Ruiz Díaz,FW,R,24,ARG,8,false,false,false,finishing,stamina
+Rodrigo Mosqueira,FW,R,24,ARG,8,false,false,false,pace,finishing
+Alejandro Gagliardi,FW,R,37,ARG,6,false,false,false,finishing,dribbling
+Diego Vásquez,FW,R,24,ARG,8,false,false,false,finishing,heading

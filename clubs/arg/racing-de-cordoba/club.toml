@@ -1,0 +1,13 @@
+name = "Racing de Córdoba"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#27BEF8", "#000000"]
+
+[stadium]
+name = "Miguel Sancho"
+capacity = 15000
+
+[coach]
+name = "Hernán Medina"
+country = "ARG"

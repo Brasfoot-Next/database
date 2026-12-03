@@ -1,0 +1,13 @@
+name = "Gimnasia y Tiro"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Gigante del Norte"
+capacity = 24300
+
+[coach]
+name = "Juan Manuel Azconzábal"
+country = "ARG"

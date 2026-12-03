@@ -1,0 +1,13 @@
+name = "Arenas Club"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FF0000", "#000000"]
+
+[stadium]
+name = "Gobela"
+capacity = 2000
+
+[coach]
+name = "Jon Erice"
+country = "ESP"

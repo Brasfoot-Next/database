@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Darío Sand,GK,R,24,ARG,7,true,false,false,positioning,penalty-saving
+Nicolás Carrizo,GK,R,24,ARG,7,false,false,false,penalty-saving,reflexes
+Juan Jaime,GK,R,24,ARG,5,false,false,false,positioning,rushing-out
+Mateo Pérez,CB,R,24,ARG,5,true,false,false,tackling,pace
+Claudio Araujo,CB,R,24,PAR,6,true,false,false,tackling,heading
+Franco Quiroz,CB,R,24,ARG,5,false,false,false,marking,pace
+Federico Murillo,CB,R,24,ARG,5,false,false,false,tackling,pace
+Guillermo Rodríguez,CB,R,24,ARG,8,false,false,false,tackling,stamina
+Juan Orellana,FB,R,24,ARG,7,true,false,false,marking,pace
+Mauro Osores,FB,R,24,ARG,5,true,false,false,tackling,pace
+Hernán Zuliani,FB,R,24,ARG,5,false,false,false,tackling,stamina
+Tiago Peñalba,FB,R,24,ARG,3,false,false,false,tackling,marking
+Gustavo Abregú,MF,R,24,ARG,8,true,false,false,marking,passing
+Matías García,MF,R,24,ARG,4,true,false,false,marking,passing
+Agustín Prokop,MF,R,24,ARG,4,true,false,false,playmaking,passing
+Jesús Soraire,MF,R,24,ARG,6,true,false,false,marking,stamina
+Pablo Hernández,MF,R,24,ARG,5,false,false,false,tackling,finishing
+Leonardo Monje,MF,R,24,ARG,9,false,false,false,finishing,playmaking
+Gabriel Hachen,MF,R,24,ARG,9,false,false,false,playmaking,passing
+Juan Cuevas,MF,R,24,ARG,5,false,false,false,playmaking,dribbling
+Juan Cruz Esquivel,FW,R,24,ARG,7,true,false,false,dribbling,finishing
+Gonzalo Rodríguez,FW,R,24,ARG,4,false,false,false,pace,finishing
+Martín Pino,FW,R,24,ARG,5,false,false,false,finishing,heading
+Nicolás Moreno,FW,R,24,ARG,6,false,false,false,finishing,stamina
+Mauro Verón,FW,R,24,ARG,5,false,false,false,pace,finishing
+Lautaro Taboada,FW,R,24,ARG,6,false,false,false,pace,finishing

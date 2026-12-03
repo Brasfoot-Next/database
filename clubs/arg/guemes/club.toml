@@ -1,0 +1,13 @@
+name = "Güemes"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#0000FF", "#000040"]
+
+[stadium]
+name = "Arturo Miranda"
+capacity = 15000
+
+[coach]
+name = "Pablo Guiñazú"
+country = "ARG"

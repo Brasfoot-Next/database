@@ -1,0 +1,13 @@
+name = "Cartagena"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Cartagonova"
+capacity = 15105
+
+[coach]
+name = "Iñigo Vélez"
+country = "ESP"

@@ -1,0 +1,13 @@
+name = "Real Unión"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Stadium Gal"
+capacity = 5000
+
+[coach]
+name = "Ramsés Gil"
+country = "ESP"

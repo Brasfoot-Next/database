@@ -1,0 +1,13 @@
+name = "Barakaldo"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FFD700", "#000000"]
+
+[stadium]
+name = "Lasesarre"
+capacity = 7960
+
+[coach]
+name = "Imanol de la Sota"
+country = "ESP"

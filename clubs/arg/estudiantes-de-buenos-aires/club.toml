@@ -1,0 +1,13 @@
+name = "Estudiantes de Buenos Aires"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Ciudad de Caseros"
+capacity = 16740
+
+[coach]
+name = "Alfredo Grelak"
+country = "ARG"

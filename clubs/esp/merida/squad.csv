@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Adrián Csenterics,GK,R,24,HUN,8,true,false,false,rushing-out,penalty-saving
+Bence Juhász,GK,R,24,HUN,3,false,false,false,penalty-saving,reflexes
+Álex Gil,GK,R,24,ESP,4,false,false,false,positioning,reflexes
+Alejandro Jay,CB,R,24,ESP,8,true,false,false,tackling,stamina
+Chechu Martínez,CB,R,24,ESP,6,true,false,false,tackling,heading
+Nacho González,CB,R,24,ESP,9,false,false,false,tackling,pace
+Hugo Sanz,CB,R,24,ESP,6,false,false,false,tackling,finishing
+Hugo Carrillo,FB,R,24,ESP,7,true,false,false,tackling,stamina
+Adrián Salguero,FB,R,24,ESP,6,true,false,false,tackling,marking
+Fito,FB,R,24,ESP,5,false,false,false,marking,pace
+Barbu,FB,R,25,ESP,7,false,false,false,marking,pace
+Jota,MF,R,24,ESP,4,true,false,false,tackling,finishing
+Javi Areso,MF,R,24,ESP,5,true,false,false,tackling,passing
+Martín Solar,MF,R,26,ESP,4,true,false,false,marking,pace
+Carlos Doncel,MF,R,30,ESP,8,true,false,false,marking,stamina
+Darwin Guagua,MF,R,19,ECU,6,false,false,false,marking,pace
+Benny Dibrani,MF,R,24,ALB,7,false,false,false,tackling,pace
+Dani Sandoval,MF,R,28,ESP,4,false,false,false,passing,finishing
+Raúl Beneit,MF,R,24,ESP,9,false,false,false,tackling,finishing
+Antonio Aranda,MF,R,24,ESP,5,false,false,false,playmaking,passing
+Geo Almeida,MF,R,24,POR,7,false,false,false,passing,pace
+Sigurður Bjartur Hallsson,FW,R,24,ISL,5,true,false,false,finishing,heading
+Sofiane El Ftouhi,FW,R,26,FRA,4,true,false,false,finishing,heading
+Lacine Koné,FW,R,24,CIV,4,false,false,false,pace,finishing

@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Álex Domínguez,GK,R,28,ESP,5,true,false,false,reflexes,positioning
+Alvin Abajas,GK,R,24,ESP,6,false,false,false,penalty-saving,reflexes
+Amir Abedzadeh,GK,R,33,IRN,5,false,false,false,positioning,reflexes
+David Andújar,CB,R,35,ESP,6,true,false,false,heading,stamina
+Sergio Nieto,CB,R,24,ESP,4,true,false,false,tackling,finishing
+Aymane Jelbat,CB,R,24,MAR,4,false,false,false,tackling,stamina
+Eneko Undabarrena,CB,R,33,ESP,8,false,false,false,tackling,marking
+José Luis Aranda,FB,R,24,ESP,8,true,false,false,tackling,marking
+Lucas Macazaga,FB,R,20,BOL,5,true,false,false,tackling,stamina
+Emi Hernández,FB,R,24,ARG,8,false,false,false,tackling,marking
+Aleix Roig,FB,R,24,ESP,8,false,false,false,tackling,finishing
+Fede San Emeterio,MF,R,29,ESP,5,true,false,false,playmaking,pace
+Arturo Molina,MF,R,30,ESP,8,true,false,false,passing,finishing
+Óscar Vacas,MF,R,24,ESP,7,true,false,false,tackling,passing
+Ntji Tounkara,MF,R,21,ESP,6,true,false,false,playmaking,passing
+Koke Iglesias,MF,R,21,ESP,8,false,false,false,playmaking,finishing
+Carlos Calderón,FW,R,31,ESP,6,true,false,false,finishing,stamina
+Slavy,FW,R,24,BUL,5,true,false,false,pace,finishing
+Borja Valle,FW,R,34,ESP,6,false,false,false,dribbling,passing
+Quicala Bari,FW,R,24,GNB,7,false,false,false,finishing,pace
+Unai Sabroso,FW,R,24,ESP,4,false,false,false,pace,dribbling
+Josué Chibozo,FW,R,24,BEN,7,false,false,false,dribbling,passing
+José de León,FW,R,22,DOM,6,false,false,false,finishing,heading
+Pablo Muñoz,FW,R,23,ESP,6,false,false,false,pace,finishing
+Serigne Faye,FW,R,24,SEN,4,false,false,false,finishing,heading

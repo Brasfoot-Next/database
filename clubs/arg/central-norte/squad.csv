@@ -1,0 +1,32 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Enzo Vázquez,GK,R,24,ARG,8,true,false,false,positioning,penalty-saving
+Fabricio Hass,GK,R,24,ARG,7,false,false,false,positioning,reflexes
+Tobías Pantoja,GK,R,24,ARG,8,false,false,false,rushing-out,penalty-saving
+Arián Pucheta,CB,R,31,ARG,5,true,false,false,tackling,pace
+Gonzalo Castilla,CB,R,24,ARG,8,true,false,false,tackling,heading
+Ramiro Enríquez,CB,R,24,ARG,4,false,false,false,tackling,marking
+Agustín Aleo,CB,R,28,ARG,6,false,false,false,tackling,finishing
+Pedro Sanz,CB,R,24,ARG,6,false,false,false,marking,pace
+Mauricio Rosales,CB,R,34,ARG,5,false,false,false,tackling,stamina
+Mauro Matorras,CB,R,24,ARG,7,false,false,false,tackling,marking
+Martín Lucero,CB,R,24,ARG,4,false,false,false,marking,pace
+Agustín Lamosa,FB,R,24,ARG,9,true,false,false,tackling,finishing
+Elías Calderón,FB,R,25,ARG,5,true,false,false,tackling,pace
+Maximiliano Padilla (captain),FB,R,24,ARG,6,false,false,false,heading,stamina
+Leonardo Felissia,FB,R,24,ARG,6,false,false,false,marking,pace
+Matías Villarreal,MF,R,34,ARG,5,true,false,false,tackling,heading
+Maximiliano Ribero,MF,R,29,ARG,9,true,false,false,tackling,marking
+Matías Moravec,MF,R,24,ARG,5,true,false,false,marking,stamina
+Gianluca Mancuso,MF,R,28,ARG,7,true,false,false,tackling,marking
+Agustín Bustinduy,MF,R,24,ARG,8,false,false,false,tackling,passing
+Gonzalo Álvez,MF,R,23,ARG,4,false,false,false,playmaking,pace
+Ronaldo Abondetto,MF,R,24,ARG,9,false,false,false,tackling,passing
+Kevin Fernández,MF,R,24,ARG,4,false,false,false,passing,finishing
+Joaquín Mateo,MF,R,24,ARG,8,false,false,false,tackling,passing
+Paolo Dorini,MF,R,24,ARG,9,false,false,false,marking,passing
+Tiziano Cabrera,MF,R,24,ARG,4,false,false,false,marking,passing
+Kevin Isa Luna,FW,R,25,ARG,9,true,false,false,dribbling,finishing
+Franco Vedoya,FW,R,24,ARG,7,true,false,false,finishing,pace
+Ramiro Costa,FW,R,34,ARG,5,false,false,false,finishing,heading
+Francisco Borda,FW,R,24,ARG,9,false,false,false,dribbling,finishing
+Tiago Taobas,FW,R,24,ARG,8,false,false,false,finishing,dribbling

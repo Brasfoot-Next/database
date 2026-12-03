@@ -1,0 +1,22 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Álex Daza,GK,R,24,ESP,4,true,false,false,positioning,reflexes
+Emilio Bernad,GK,R,27,ESP,4,false,false,false,rushing-out,penalty-saving
+Dani Morer,CB,R,28,ESP,8,true,false,false,tackling,stamina
+Mikel Serrano,CB,R,24,ESP,8,true,false,false,tackling,marking
+Ramiro Mayor,CB,R,35,ESP,8,false,false,false,tackling,marking
+Gorka Rivera,CB,R,22,ESP,5,false,false,false,tackling,pace
+Abde Saidi,FB,R,24,ALG,5,true,false,false,tackling,marking
+Christian Mutilva,FB,R,24,ESP,6,true,false,false,tackling,marking
+Retu,FB,R,24,ESP,6,false,false,false,tackling,pace
+Diego Caballo,FB,R,32,ESP,5,false,false,false,tackling,pace
+Luis Alcalde,MF,R,24,ESP,6,true,false,false,passing,pace
+Juanma Lendínez,MF,R,23,ESP,5,true,false,false,dribbling,passing
+Carlos de la Nava,MF,R,24,ESP,5,true,false,false,marking,passing
+Alejandro Marcelo,MF,R,24,ESP,9,false,false,false,marking,passing
+Arnau Casas,MF,R,22,ESP,4,false,false,false,dribbling,passing
+Gonzalo Pastor,MF,R,20,ESP,8,false,false,false,tackling,pace
+Hugo de Bustos,FW,R,24,ESP,5,true,false,false,pace,dribbling
+Pau Ferrer,FW,R,24,ESP,3,true,false,false,finishing,heading
+Álvaro Gómez,FW,R,29,ESP,7,false,false,false,finishing,pace
+Dani González,FW,R,24,ESP,9,false,false,false,pace,finishing
+Willy Chatiliez,FW,R,21,CHI,8,false,false,false,pace,dribbling

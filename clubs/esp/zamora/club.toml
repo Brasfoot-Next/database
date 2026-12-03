@@ -1,0 +1,13 @@
+name = "Zamora"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FF0000", "#000000"]
+
+[stadium]
+name = "Ruta de la Plata"
+capacity = 7813
+
+[coach]
+name = "Óscar Cano"
+country = "ESP"

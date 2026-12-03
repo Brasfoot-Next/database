@@ -1,0 +1,13 @@
+name = "San Miguel"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Malvinas Argentinas"
+capacity = 7176
+
+[coach]
+name = "Sebastián Battaglia"
+country = "ARG"

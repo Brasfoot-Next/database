@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Jon Tena,GK,R,24,ESP,6,true,false,false,positioning,rushing-out
+Lander Emery,GK,R,24,ESP,8,false,false,false,rushing-out,penalty-saving
+Odei Rodríguez,GK,R,24,ESP,6,false,false,false,positioning,rushing-out
+Javi Fontán,CB,R,24,ESP,6,true,false,false,tackling,heading
+Álvaro Mateo,CB,R,24,ESP,7,true,false,false,tackling,marking
+Jordi González-Pola,CB,R,26,ESP,7,false,false,false,tackling,pace
+Gaizka Martínez,FB,R,24,ESP,6,true,false,false,tackling,pace
+Paul Álvarez,FB,R,24,ESP,3,true,false,false,tackling,marking
+Unai Medina,FB,R,36,ESP,3,false,false,false,marking,passing
+Urtzi Albizua,FB,R,24,ESP,8,false,false,false,tackling,heading
+Beñat Gaubeka,MF,R,24,ESP,5,true,false,false,tackling,passing
+Unai García,MF,R,24,ESP,8,true,false,false,dribbling,passing
+Martín Arruti,MF,R,24,ESP,9,true,false,false,finishing,passing
+Yassin Tallal,MF,R,21,ESP,7,true,false,false,playmaking,dribbling
+Martín Merquelanz,MF,R,31,ESP,7,false,false,false,tackling,passing
+Ander Martín,MF,R,26,ESP,7,false,false,false,tackling,passing
+Juan de la Mata,MF,R,24,ESP,8,false,false,false,tackling,passing
+Luca Sangalli,MF,R,31,ESP,5,false,false,false,tackling,passing
+Mustapha Muhammad,MF,R,24,NGA,4,false,false,false,tackling,marking
+Markel Mancisidor,MF,R,24,ESP,6,false,false,false,tackling,marking
+Peru Ruiz,FW,R,24,ESP,6,true,false,false,pace,dribbling
+Aitor Galarza,FW,R,24,ESP,7,true,false,false,finishing,dribbling
+Ekain Azkune,FW,R,24,ESP,5,false,false,false,dribbling,passing

@@ -1,0 +1,13 @@
+name = "San Telmo"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#00BFFF", "#000040"]
+
+[stadium]
+name = "Osvaldo Baletto"
+capacity = 2000
+
+[coach]
+name = "Aníbal Biggeri"
+country = "ARG"

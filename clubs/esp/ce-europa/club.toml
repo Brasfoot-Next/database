@@ -1,0 +1,13 @@
+name = "CE Europa"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#0000FF"]
+
+[stadium]
+name = "Can Dragó"
+capacity = 3000
+
+[coach]
+name = "Luis Blanco"
+country = "ESP"

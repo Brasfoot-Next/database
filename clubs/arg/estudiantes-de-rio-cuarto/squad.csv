@@ -1,5 +1,4 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Lucas Bruera,GK,R,29,ARG,5,true,false,false,rushing-out,penalty-saving
 Francisco Gualtieri,GK,R,25,ARG,4,false,false,false,positioning,reflexes
 Agustín Lastra,GK,R,25,ARG,3,false,false,false,reflexes,positioning
 Gonzalo Maffini,CB,R,25,ARG,3,true,false,false,marking,pace
@@ -10,15 +9,11 @@ Gonzalo González,CB,R,25,ARG,5,false,false,false,heading,stamina
 Matías Ruiz Díaz,CB,R,30,ARG,5,false,false,false,marking,pace
 Fernando Rodríguez,CB,R,25,ARG,6,false,false,false,tackling,stamina
 Agustín Quiroga,CB,R,25,ARG,4,false,false,false,tackling,finishing
-Sergio Ojeda,FB,L,34,ARG,8,true,false,false,heading,stamina
-Facundo Cobos,FB,R,33,ARG,4,true,false,false,marking,finishing
 Matías Valenti,FB,R,25,ARG,8,false,false,false,tackling,marking
-Raúl Lozano,FB,R,29,ARG,6,false,false,false,tackling,heading
 Alejandro Cabrera,MF,R,34,ARG,8,true,false,false,tackling,pace
 Siro Rosané,MF,R,25,ARG,7,true,false,false,marking,pace
 Francisco Romero,MF,R,27,ARG,5,true,false,false,tackling,heading
 Gabriel Alanís,MF,R,32,ARG,6,false,false,false,marking,passing
-Nicolás Talpone,MF,R,30,ARG,5,false,false,false,tackling,pace
 Juan Garro,MF,R,34,ARG,9,false,false,false,passing,finishing
 Francesco Lo Celso,MF,R,26,ARG,5,false,false,false,passing,pace
 Lucas González,FW,R,29,ARG,6,true,false,false,finishing,passing

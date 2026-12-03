@@ -1,0 +1,13 @@
+name = "Unionistas"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Reina Sofía"
+capacity = 5000
+
+[coach]
+name = "Óscar Gilsanz"
+country = "ESP"

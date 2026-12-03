@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Ibon Ispizua,GK,R,24,ESP,8,true,false,false,reflexes,positioning
+Gaizka Campos,GK,R,29,ESP,8,false,false,false,reflexes,positioning
+Sergio Camus,CB,R,29,ESP,8,true,false,false,tackling,stamina
+Óscar Marotías,CB,R,24,ESP,4,true,false,false,heading,stamina
+Aritz Muguruza,CB,R,24,ESP,5,false,false,false,tackling,stamina
+Pablo Trigueros,CB,R,33,ESP,7,false,false,false,tackling,stamina
+Ander Zoilo,FB,R,26,ESP,5,true,false,false,crossing,pace
+Beñat Gómez,FB,R,24,ESP,5,true,false,false,tackling,marking
+Samu Calera,FB,R,24,ESP,9,false,false,false,tackling,stamina
+Ander Sustatxa,FB,R,24,ESP,8,false,false,false,tackling,heading
+Unai Naveira,MF,R,24,ESP,3,true,false,false,finishing,playmaking
+Julen Huidobro,MF,R,24,ESP,4,true,false,false,marking,pace
+Álvaro Peña,MF,R,35,ESP,6,true,false,false,tackling,finishing
+Iván Castillo,MF,R,24,ESP,6,true,false,false,playmaking,passing
+Xemi Fernández,MF,R,31,ESP,6,false,false,false,finishing,playmaking
+Markel Ruiz,MF,R,24,ESP,5,false,false,false,tackling,pace
+Jon Cabo,FW,R,24,ESP,3,true,false,false,finishing,dribbling
+Xavi Sola,FW,R,24,ESP,4,true,false,false,heading,pace
+Carlos Mattheus,FW,R,24,ESP,4,false,false,false,finishing,pace
+Urko Collado,FW,R,24,ESP,8,false,false,false,finishing,stamina
+Ángel Troncho,FW,R,24,ESP,6,false,false,false,dribbling,passing
+Okolo,FW,R,24,ESP,8,false,false,false,pace,dribbling
+Endika Mateos,FW,R,24,ESP,5,false,false,false,finishing,stamina

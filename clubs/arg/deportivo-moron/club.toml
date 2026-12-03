@@ -1,0 +1,13 @@
+name = "Deportivo Morón"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Nuevo Francisco Urbano"
+capacity = 32000
+
+[coach]
+name = "Walter Otta"
+country = "ARG"

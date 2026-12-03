@@ -1,0 +1,13 @@
+name = "Hércules"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "José Rico Pérez"
+capacity = 30000
+
+[coach]
+name = "Beto Company"
+country = "ESP"

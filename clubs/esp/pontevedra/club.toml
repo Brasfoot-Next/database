@@ -1,0 +1,13 @@
+name = "Pontevedra"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#660000", "#00529F"]
+
+[stadium]
+name = "Pasarón"
+capacity = 12000
+
+[coach]
+name = "Rubén Domínguez"
+country = "ESP"

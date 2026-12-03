@@ -1,0 +1,13 @@
+name = "Deportivo Madryn"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Abel Sastre"
+capacity = 8000
+
+[coach]
+name = "Luis García"
+country = "ARG"

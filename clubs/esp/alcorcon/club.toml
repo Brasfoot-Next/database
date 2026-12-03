@@ -1,0 +1,13 @@
+name = "Alcorcón"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FFD000", "#FFFFFF"]
+
+[stadium]
+name = "Santo Domingo"
+capacity = 5100
+
+[coach]
+name = "Fran Justo"
+country = "ESP"

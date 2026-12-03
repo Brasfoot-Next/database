@@ -1,0 +1,34 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Mauro Leguiza,GK,R,24,ARG,6,true,false,false,positioning,rushing-out
+Santiago Garcia Rossi,GK,R,24,ARG,5,false,false,false,penalty-saving,reflexes
+Lucas Escobar,GK,R,24,ARG,9,false,false,false,penalty-saving,reflexes
+Genaro Cepeda,CB,R,24,ARG,6,true,false,false,tackling,finishing
+Pablo Casarico,CB,R,24,ARG,5,true,false,false,tackling,heading
+Rodrigo Figueroa,CB,R,24,ARG,7,false,false,false,tackling,pace
+Fernando González,CB,R,24,ARG,3,false,false,false,tackling,stamina
+Leonel Gigli,CB,R,24,ARG,4,false,false,false,tackling,pace
+Emilio Porro,CB,R,30,ARG,5,false,false,false,tackling,finishing
+Mariano Penepil,CB,R,24,ARG,4,false,false,false,tackling,pace
+Tomás Muia,FB,R,24,ARG,7,true,false,false,marking,pace
+Pedro Castorani,FB,R,24,ARG,5,true,false,false,tackling,finishing
+Joel Canalda,FB,R,24,ARG,5,false,false,false,tackling,heading
+Lautaro Díaz Laharque,FB,R,24,ARG,8,false,false,false,tackling,pace
+Maximiliano Rogoski,MF,R,32,ARG,5,true,false,false,marking,passing
+Dylan Aguilar,MF,R,24,ARG,7,true,false,false,tackling,passing
+Matías Abruzzese,MF,R,24,ARG,5,true,false,false,marking,passing
+Jesús Camaño,MF,R,24,ARG,4,true,false,false,tackling,pace
+Matías Flores,MF,R,24,ARG,8,false,false,false,tackling,heading
+Valentín Gargiulo,MF,R,24,ARG,8,false,false,false,dribbling,passing
+Juan Cruz Vega,MF,R,24,ARG,4,false,false,false,tackling,passing
+Nicolás Violini,MF,R,24,ARG,6,false,false,false,tackling,passing
+Marcos Roseti,MF,R,29,ARG,7,false,false,false,tackling,pace
+Gonzalo Emanuel Gómez,MF,R,24,ARG,4,false,false,false,passing,finishing
+Mauro Frattini,MF,R,24,ARG,9,false,false,false,finishing,passing
+Elías Torancio,FW,R,24,ARG,9,true,false,false,finishing,heading
+Rodrigo Cao,FW,R,24,ARG,5,true,false,false,finishing,heading
+Agustín Campana,FW,R,24,ARG,8,false,false,false,finishing,dribbling
+Jeremías Perales,FW,R,24,ARG,7,false,false,false,finishing,passing
+Valentino Madalón,FW,R,24,ARG,4,false,false,false,finishing,pace
+Lucas Vicó,FW,R,24,ARG,5,false,false,false,pace,finishing
+Santino Primante,FW,R,24,ARG,9,false,false,false,finishing,heading
+Diago Guzmán,FW,R,24,ARG,3,false,false,false,finishing,passing

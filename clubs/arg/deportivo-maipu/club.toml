@@ -1,0 +1,13 @@
+name = "Deportivo Maipú"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Omar Higinio Sperdutti"
+capacity = 8000
+
+[coach]
+name = "Alexis Matteo"
+country = "ARG"

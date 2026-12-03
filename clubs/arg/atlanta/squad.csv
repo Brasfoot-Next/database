@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Ignacio Bessone,GK,R,24,ARG,8,true,false,false,reflexes,positioning
+Juan Francisco Rago,GK,R,38,ARG,8,false,false,false,positioning,rushing-out
+Nicolás Sumavil,GK,R,24,ARG,6,false,false,false,rushing-out,penalty-saving
+Alan Gorosito,CB,R,24,ARG,4,true,false,false,heading,stamina
+Martin López,CB,R,24,ARG,7,true,false,false,heading,stamina
+Alan Pérez,CB,R,35,ARG,4,false,false,false,tackling,marking
+Gabriel Carrasco,FB,R,29,ARG,6,true,false,false,tackling,marking
+Rodrigo Colombo,FB,R,34,ARG,6,true,false,false,tackling,marking
+Augusto Gallo,FB,R,24,ARG,6,false,false,false,tackling,finishing
+Martín García,FB,R,24,ARG,4,false,false,false,tackling,stamina
+Federico Bisanz,MF,R,24,ARG,5,true,false,false,tackling,passing
+Alejo Dramisino,MF,R,24,ARG,4,true,false,false,playmaking,passing
+Ramón Fernández,MF,R,24,ARG,3,true,false,false,passing,finishing
+Juan Galeano,MF,R,24,ARG,3,true,false,false,marking,pace
+Maximiliano González,MF,R,32,ARG,7,false,false,false,tackling,passing
+Federico Marín,MF,R,28,ARG,5,false,false,false,finishing,passing
+Franco Perinciolo,MF,R,29,ARG,5,false,false,false,playmaking,passing
+Daniel Saggiomo,MF,R,28,VEN,5,false,false,false,passing,pace
+Evelio Cardozo,FW,R,25,ARG,3,true,false,false,finishing,heading
+Gonzalo Berterame,FW,R,24,ARG,3,true,false,false,pace,dribbling
+Juan Bisanz,FW,R,24,ARG,5,false,false,false,finishing,passing
+Matías Donato,FW,R,24,ARG,7,false,false,false,finishing,pace
+Gonzalo Klusener,FW,R,43,ARG,8,false,false,false,finishing,passing
+Julián Marcioni,FW,R,28,ARG,5,false,false,false,dribbling,passing
+Fabricio Pedrozo,FW,R,34,ARG,3,false,false,false,heading,pace
+Lucas Ríos,FW,R,24,ARG,8,false,false,false,heading,pace

@@ -1,0 +1,13 @@
+name = "Villarreal B"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FFFF00", "#FFFFFF"]
+
+[stadium]
+name = "Estadio de la Cerámica"
+capacity = 23000
+
+[coach]
+name = "David Albelda"
+country = "ESP"

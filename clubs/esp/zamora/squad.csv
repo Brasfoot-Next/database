@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Iker Piedra,GK,R,24,ESP,3,true,false,false,positioning,reflexes
+Fran Árbol,GK,R,24,ESP,8,false,false,false,positioning,rushing-out
+Guillem Rodríguez,CB,R,28,ESP,7,true,false,false,tackling,marking
+Luismi Luengo,CB,R,24,ESP,8,true,false,false,tackling,marking
+Unai Dufur,CB,R,27,ESP,5,false,false,false,tackling,marking
+Aleix Gorjón,CB,R,24,ESP,6,false,false,false,tackling,marking
+José Albert,FB,R,24,ESP,7,true,false,false,tackling,pace
+Diego Moreno,FB,R,25,ESP,8,true,false,false,marking,crossing
+Iago Indias,FB,R,30,ESP,7,false,false,false,tackling,stamina
+Eudald Vergés,FB,R,24,ESP,8,false,false,false,tackling,finishing
+Juanje Rodríguez,MF,R,24,ESP,8,true,false,false,marking,stamina
+Carlos Ramos,MF,R,24,ESP,7,true,false,false,finishing,playmaking
+Mauro Costa,MF,R,24,ESP,5,true,false,false,playmaking,passing
+Isaiah Navarro,MF,R,24,ESP,9,true,false,false,marking,passing
+Fabián Urzain,MF,R,24,ESP,7,false,false,false,marking,pace
+Alex Hidalgo,MF,R,24,ESP,7,false,false,false,marking,passing
+Eric Gómez,MF,R,24,ESP,7,false,false,false,tackling,passing
+Javier Carbonell,FW,R,29,ESP,4,true,false,false,pace,dribbling
+Mario Losada,FW,R,29,ESP,6,true,false,false,finishing,heading
+Jaime Sancho,FW,R,24,ESP,4,false,false,false,finishing,heading
+Pau Mascaró,FW,R,24,ESP,6,false,false,false,finishing,heading
+Izan Yurrieta,FW,R,23,ESP,7,false,false,false,finishing,dribbling
+Dani Fernández,FW,R,24,ESP,5,false,false,false,finishing,pace

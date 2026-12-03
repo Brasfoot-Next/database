@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Javier Belman,GK,R,28,ESP,9,true,false,false,positioning,rushing-out
+Javi Cuenca,GK,R,24,ESP,9,false,false,false,rushing-out,penalty-saving
+Rodrigo Ajegun,CB,R,24,ESP,5,true,false,false,marking,pace
+Martín Krug,CB,R,20,PAN,6,true,false,false,tackling,stamina
+Mati Barboza,CB,R,24,ESP,9,false,false,false,tackling,stamina
+Javi Mérida,CB,R,24,ESP,8,false,false,false,tackling,stamina
+Daniel Igweike,CB,R,24,NGA,9,false,false,false,tackling,marking
+Manu Sánchez,CB,R,30,ESP,3,false,false,false,tackling,heading
+Mateo Prevedini,FB,R,24,ARG,5,true,false,false,heading,stamina
+Mamadouba Diaby,FB,R,29,CIV,5,true,false,false,tackling,marking
+Max Petersson,FB,R,24,ESP,6,false,false,false,tackling,stamina
+Emin Grozdanic,FB,R,27,SWE,9,false,false,false,tackling,pace
+Ángel Climent,MF,R,24,ESP,5,true,false,false,playmaking,passing
+Cristian Rodríguez,MF,R,30,ESP,8,true,false,false,playmaking,dribbling
+Dominique Moubeke,MF,R,21,CMR,4,true,false,false,tackling,heading
+Wilfrid Kaptoum,MF,R,30,CMR,4,true,false,false,playmaking,passing
+Julian Brandes,MF,R,22,NED,4,false,false,false,passing,pace
+Pau Pérez,FW,R,24,ESP,6,true,false,false,pace,dribbling
+Dioni,FW,R,37,ESP,5,true,false,false,finishing,stamina
+Ivan Laća,FW,R,23,CRO,7,false,false,false,finishing,pace
+Oscar Buch,FW,R,24,DEN,8,false,false,false,dribbling,passing
+Nico Njalla,FW,R,24,CMR,8,false,false,false,pace,finishing
+Ifenna Dorgu,FW,R,20,DEN,7,false,false,false,finishing,stamina

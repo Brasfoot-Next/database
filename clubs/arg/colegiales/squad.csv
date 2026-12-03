@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Marcos Yamil Jara,GK,R,24,ARG,9,true,false,false,penalty-saving,reflexes
+Nicolás Angellotti,GK,R,36,ARG,4,false,false,false,rushing-out,penalty-saving
+Milton Álvarez,GK,R,37,ARG,9,false,false,false,positioning,rushing-out
+Gastón Molina,GK,R,24,ARG,8,false,false,false,reflexes,positioning
+Germán Mendoza,CB,R,24,ARG,5,true,false,false,tackling,finishing
+Gonzalo Torres,CB,R,27,ARG,9,true,false,false,tackling,heading
+Lucas Faggioli,CB,R,29,ARG,5,false,false,false,tackling,marking
+Matías Muñoz,CB,R,30,ARG,5,false,false,false,marking,pace
+Diego Magallanes,CB,R,29,ARG,3,false,false,false,tackling,marking
+Santiago Tallarico,CB,R,29,ARG,5,false,false,false,tackling,finishing
+Esteban Giambuzzi,CB,R,37,ARG,5,false,false,false,tackling,marking
+Claudio Verino,FB,R,42,ARG,7,true,false,false,crossing,pace
+Facundo Nasif,FB,R,39,ARG,9,true,false,false,tackling,heading
+Nahuel Amarilla,FB,R,30,ARG,8,false,false,false,tackling,pace
+Gastón Mansilla,MF,R,29,ARG,3,true,false,false,passing,finishing
+Héctor Buzzi,MF,R,24,ARG,4,true,false,false,marking,stamina
+Facundo Stable,MF,R,31,ARG,5,true,false,false,playmaking,dribbling
+Franco González,MF,R,24,ARG,5,true,false,false,tackling,pace
+Elías Borrego,MF,R,36,ARG,6,false,false,false,finishing,passing
+Gonzálo Torres,MF,R,24,ARG,8,false,false,false,tackling,heading
+Tobías Moriceau,MF,R,29,ARG,8,false,false,false,marking,pace
+Alejandro Cuevas,MF,R,24,ARG,4,false,false,false,playmaking,finishing
+Franco Gómez,MF,R,32,ARG,6,false,false,false,passing,finishing
+Diego Chávez,MF,R,29,ARG,5,false,false,false,playmaking,dribbling
+Juan Manuel Tolosa,FW,R,24,ARG,5,true,false,false,finishing,heading
+Franco Toloza,FW,R,32,ARG,8,true,false,false,dribbling,finishing
+Cristian Vergara,FW,R,24,ARG,6,false,false,false,finishing,heading
+Lucas Poletto,FW,R,32,ARG,9,false,false,false,finishing,passing

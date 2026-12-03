@@ -1,0 +1,13 @@
+name = "Chacarita Juniors"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Chacarita Juniors"
+capacity = 19000
+
+[coach]
+name = "Sergio Rondina"
+country = "ARG"

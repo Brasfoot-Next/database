@@ -1,0 +1,13 @@
+name = "Jaén"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "La Victoria"
+capacity = 12569
+
+[coach]
+name = "Manolo Herrero"
+country = "ESP"

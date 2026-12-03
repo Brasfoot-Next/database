@@ -1,0 +1,13 @@
+name = "Algeciras"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FF0000", "#0000FF"]
+
+[stadium]
+name = "Nuevo Mirador"
+capacity = 7200
+
+[coach]
+name = "Adrián Colunga"
+country = "ESP"

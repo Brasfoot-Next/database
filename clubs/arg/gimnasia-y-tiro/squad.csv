@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Martín Perelman,GK,R,41,ARG,7,true,false,false,positioning,rushing-out
+Ariel Paniego,GK,R,24,ARG,7,false,false,false,penalty-saving,reflexes
+Marcos Mamani,GK,R,24,ARG,4,false,false,false,reflexes,positioning
+Nicolas Aguirre,CB,R,24,ARG,9,true,false,false,tackling,marking
+Ignacio Ameli,CB,R,24,ARG,4,true,false,false,tackling,pace
+Leonardo Federico Rodríguez,CB,R,24,ARG,7,false,false,false,tackling,marking
+Luciano Estrada,FB,R,24,ARG,7,true,false,false,tackling,pace
+Facundo Vega,FB,R,24,ARG,3,true,false,false,tackling,pace
+Gaston Suso,FB,R,24,ARG,6,false,false,false,tackling,marking
+Rubén Villarreal,MF,R,24,ARG,6,true,false,false,dribbling,passing
+Pablo Saucedo,MF,R,44,ARG,7,true,false,false,playmaking,dribbling
+Gastón Valente,MF,R,24,ARG,8,true,false,false,marking,pace
+Daniel Ramasco,MF,R,24,ARG,3,true,false,false,playmaking,dribbling
+Leandro Navarro,MF,R,34,ARG,7,false,false,false,tackling,heading
+Vicente Monje,MF,R,33,ARG,7,false,false,false,playmaking,dribbling
+Tomás Basualdo,MF,R,24,ARG,5,false,false,false,playmaking,dribbling
+Juan Chanquia,MF,R,24,ARG,7,false,false,false,passing,finishing
+Franco Flores,MF,R,39,ARG,6,false,false,false,tackling,pace
+Miguel Guglielmi,MF,R,24,ARG,9,false,false,false,tackling,passing
+Nicolás Gianni,MF,R,44,ARG,4,false,false,false,tackling,passing
+Francisco Vazzoler,FW,R,37,ARG,6,true,false,false,finishing,heading
+Diego Bielkiewicz,FW,R,35,ARG,7,true,false,false,finishing,dribbling
+Emiliano Piecenti,FW,R,24,ARG,6,false,false,false,finishing,stamina
+Marcos Navarro,FW,R,22,ARG,8,false,false,false,finishing,dribbling
+Leandro Zárate,FW,R,42,ARG,3,false,false,false,finishing,pace

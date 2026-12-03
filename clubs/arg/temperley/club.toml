@@ -1,0 +1,13 @@
+name = "Temperley"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#4ABBFF", "#000000"]
+
+[stadium]
+name = "Alfredo Beranger"
+capacity = 13000
+
+[coach]
+name = "Nicolás Domingo"
+country = "ARG"

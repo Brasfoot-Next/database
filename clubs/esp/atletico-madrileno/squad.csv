@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Mario de Luis,GK,R,24,ESP,6,true,false,false,penalty-saving,reflexes
+Ander Astralaga,GK,R,22,ESP,4,false,false,false,reflexes,positioning
+Sergio Díez,CB,R,24,ESP,5,true,false,false,tackling,marking
+Javi Gil,CB,R,20,ESP,7,true,false,false,tackling,stamina
+Antal Yaakobishvili,CB,R,22,HUN,8,false,false,false,tackling,marking
+Carlos Giménez,FB,R,23,ESP,3,true,false,false,tackling,pace
+Aleksa Purić,FB,R,23,SRB,9,true,false,false,marking,pace
+Romeo Hueso,FB,R,19,ESP,4,false,false,false,tackling,heading
+Arnau Solà,FB,R,23,ESP,4,false,false,false,tackling,pace
+David Muñoz,MF,R,24,ESP,7,true,false,false,playmaking,dribbling
+Jorge Castillo,MF,R,24,ESP,3,true,false,false,marking,stamina
+David García,MF,R,23,ESP,7,true,false,false,tackling,passing
+Thiago Helguera,MF,R,20,URU,4,true,false,false,tackling,passing
+Álvaro Justo,MF,R,24,ESP,4,false,false,false,marking,pace
+Taufik Seidu,MF,R,18,ESP,3,false,false,false,playmaking,dribbling
+Edgar Alcañiz,MF,R,21,ESP,9,false,false,false,finishing,playmaking
+Jesús Barrios,MF,R,20,ESP,8,false,false,false,dribbling,passing
+Koke Mota,MF,R,24,ESP,7,false,false,false,marking,passing
+Sergio Esteban,FW,R,19,ESP,4,true,false,false,finishing,heading
+Miguel Cubo,FW,R,18,ESP,6,true,false,false,finishing,pace
+Álvaro Santos,FW,R,24,ESP,8,false,false,false,finishing,pace
+Marc Domènech,FW,R,20,ESP,7,false,false,false,dribbling,finishing
+Issiaka Kamate,FW,R,22,FRA,5,false,false,false,finishing,dribbling

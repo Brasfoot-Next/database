@@ -1,0 +1,13 @@
+name = "Agropecuario Argentino"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#008000"]
+
+[stadium]
+name = "Ofelia Rosenzuaig"
+capacity = 8000
+
+[coach]
+name = "Adrián Adrover"
+country = "ARG"

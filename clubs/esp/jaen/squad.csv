@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Jaime Morillas,GK,R,24,ESP,6,true,false,false,reflexes,positioning
+Salvi Carrasco,GK,R,25,ESP,4,false,false,false,rushing-out,penalty-saving
+David Montejano,CB,R,24,ESP,8,true,false,false,tackling,heading
+David Serrano,CB,R,24,ESP,5,true,false,false,marking,pace
+Jaume Pol,CB,R,24,ESP,7,false,false,false,tackling,marking
+David Márquez,CB,R,24,ESP,7,false,false,false,tackling,marking
+Cristian Pehlivanov,FB,R,24,BUL,7,true,false,false,tackling,marking
+Javi Moyano,FB,R,40,ESP,5,true,false,false,tackling,marking
+Mauro Cabello,FB,R,24,ESP,3,false,false,false,tackling,pace
+Álex Pérez,FB,R,24,ESP,7,false,false,false,tackling,stamina
+José Álvarez,MF,R,24,ESP,9,true,false,false,tackling,heading
+Fran Gallego,MF,R,24,ESP,9,true,false,false,marking,passing
+Antonio Caballero,MF,R,32,ESP,5,true,false,false,finishing,passing
+Adri Paz,MF,R,24,ESP,5,true,false,false,tackling,marking
+Peque Polo,MF,R,24,ESP,3,false,false,false,tackling,finishing
+Nacho Castillo,MF,R,26,ESP,9,false,false,false,marking,stamina
+Óscar Lozano,MF,R,30,ESP,8,false,false,false,marking,stamina
+Busi,MF,R,24,ESP,4,false,false,false,playmaking,finishing
+Marco Siverio,FW,R,32,ESP,7,true,false,false,dribbling,passing
+Mario Martos,FW,R,35,ESP,7,true,false,false,dribbling,finishing
+Yanis Senhadji,FW,R,21,ALG,3,false,false,false,finishing,passing
+Diego Fuentes,FW,R,23,ESP,8,false,false,false,finishing,heading
+Moha Keita,FW,R,24,MLI,6,false,false,false,finishing,dribbling
+Moha Sanhaji,FW,R,27,MAR,6,false,false,false,heading,pace

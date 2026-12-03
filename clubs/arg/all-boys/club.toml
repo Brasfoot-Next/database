@@ -1,0 +1,13 @@
+name = "All Boys"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Islas Malvinas"
+capacity = 12199
+
+[coach]
+name = "Aníbal Biggeri"
+country = "ARG"

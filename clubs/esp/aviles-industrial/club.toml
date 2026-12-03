@@ -1,0 +1,13 @@
+name = "Avilés Industrial"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#0000FF"]
+
+[stadium]
+name = "Román Suárez Puerta"
+capacity = 5400
+
+[coach]
+name = "Yago Iglesias"
+country = "ESP"

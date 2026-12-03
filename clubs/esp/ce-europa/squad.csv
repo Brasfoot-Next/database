@@ -1,0 +1,22 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Lucas Madrigal,GK,R,24,ESP,5,true,false,false,positioning,rushing-out
+Nil Ruiz,GK,R,23,ESP,3,false,false,false,reflexes,positioning
+Enol Coto,CB,R,25,ESP,7,true,false,false,tackling,marking
+Marcel Sgrò,CB,R,24,ESP,6,true,false,false,heading,stamina
+Àlex Cano,CB,R,38,ESP,9,false,false,false,tackling,marking
+Arnau Campeny,CB,R,29,ESP,4,false,false,false,marking,pace
+Joan Puig,FB,R,24,ESP,7,true,false,false,marking,pace
+Víctor Edo,FB,R,24,ESP,3,true,false,false,tackling,heading
+Pedro Cancelo,FB,R,24,POR,5,false,false,false,tackling,heading
+Santi Pallarés,FB,R,24,ESP,7,false,false,false,heading,stamina
+Gori,MF,R,24,ESP,8,true,false,false,marking,passing
+Marc Anglès,MF,R,24,ESP,3,true,false,false,finishing,passing
+Víctor Morales,MF,R,24,ESP,5,true,false,false,finishing,passing
+Guillem Cardelús,MF,R,24,ESP,4,true,false,false,tackling,pace
+Joan Mascaró,MF,R,24,ESP,6,false,false,false,passing,pace
+Tito Tolosa,MF,R,24,ESP,3,false,false,false,playmaking,finishing
+Flavio Ribeiro,FW,R,24,ESP,8,true,false,false,dribbling,passing
+Khalid Noureddine,FW,R,24,ESP,6,true,false,false,dribbling,finishing
+Youssef Zayzoun,FW,R,24,ESP,7,false,false,false,finishing,dribbling
+Teto,FW,R,24,ESP,8,false,false,false,finishing,passing
+Adriá Padillo,FW,R,24,ESP,6,false,false,false,dribbling,finishing

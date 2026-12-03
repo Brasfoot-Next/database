@@ -1,0 +1,13 @@
+name = "Real Murcia"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#EF0000", "#FFFFFF"]
+
+[stadium]
+name = "Enrique Roca"
+capacity = 31179
+
+[coach]
+name = "Sergi Guilló"
+country = "ESP"

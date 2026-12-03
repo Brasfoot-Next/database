@@ -1,0 +1,13 @@
+name = "Mitre de Santiago del Estero"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#FFDD00", "#FFFFFF"]
+
+[stadium]
+name = "José y Antonio Castiglione"
+capacity = 10500
+
+[coach]
+name = "Gonzalo Salgueiro"
+country = "ARG"

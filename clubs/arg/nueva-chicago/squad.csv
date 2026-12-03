@@ -1,0 +1,30 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Facundo Ferrero,GK,R,31,ARG,8,false,false,false,reflexes,positioning
+Juan Cruz Carranza,GK,R,24,ARG,4,false,false,false,positioning,penalty-saving
+Lucas Vesco,CB,R,35,ARG,6,true,false,false,marking,pace
+Tobías Ostchega,CB,R,24,ARG,5,true,false,false,tackling,stamina
+Gustavo Mendoza,CB,R,24,ARG,4,false,false,false,tackling,heading
+Facundo Monteseirín,CB,R,31,ARG,6,false,false,false,tackling,stamina
+Juan Manuel Fedorco,CB,R,26,ARG,4,false,false,false,tackling,finishing
+Brayan Sosa,FB,R,24,ARG,3,true,false,false,tackling,finishing
+Julián Gauna,FB,R,24,ARG,7,true,false,false,heading,stamina
+Lautaro Amarilla,FB,R,24,ARG,5,false,false,false,tackling,marking
+José Tomino,FB,R,24,ARG,7,false,false,false,heading,stamina
+Gaspar Vega,MF,R,34,ARG,7,true,false,false,tackling,marking
+Esteban Obregón,MF,R,25,ARG,4,true,false,false,marking,passing
+Ezequiel Gallegos,MF,R,35,ARG,3,true,false,false,passing,finishing
+Diego Mercado,MF,R,29,ARG,8,false,false,false,tackling,passing
+Matías Bergara,MF,R,24,ARG,7,false,false,false,dribbling,passing
+Gonzalo Aguirre,MF,R,24,PER,8,false,false,false,playmaking,passing
+Fabricio Brener,MF,R,28,ARG,4,false,false,false,tackling,pace
+Franco Cáceres,MF,R,24,ARG,4,false,false,false,tackling,passing
+Román Digión,MF,R,24,ARG,5,false,false,false,finishing,playmaking
+Nahuel Rivero,MF,R,24,ARG,8,false,false,false,tackling,finishing
+Tomás Rodríguez,MF,R,24,ARG,7,false,false,false,playmaking,dribbling
+Luciano Romero,MF,R,33,ARG,8,false,false,false,finishing,playmaking
+Aaron Spetale,FW,R,24,ARG,8,true,false,false,dribbling,finishing
+Agustín Curruhinca,FW,R,26,ARG,4,true,false,false,finishing,passing
+Maximiliano Brito,FW,R,35,URU,3,false,false,false,finishing,heading
+Lautaro Ortega,FW,R,24,ARG,9,false,false,false,finishing,heading
+Catriel Quinteros,FW,R,24,ARG,7,false,false,false,dribbling,passing
+Ignacio Zanzi,FW,R,24,ARG,4,false,false,false,heading,pace

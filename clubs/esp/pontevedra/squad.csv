@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Raúl Marqueta,GK,R,24,ESP,9,true,false,false,positioning,rushing-out
+Iker Galindo,GK,R,24,ESP,9,false,false,false,reflexes,positioning
+Adrián Argos,CB,R,24,ESP,6,true,false,false,tackling,marking
+Juanra,CB,R,31,ESP,9,true,false,false,tackling,stamina
+Álvaro Pérez,FB,R,24,ESP,9,true,false,false,tackling,heading
+David Alba,FB,R,27,ESP,5,true,false,false,marking,pace
+Reda Ergouai,FB,R,24,MAR,5,false,false,false,tackling,marking
+Rui Pedro,FB,R,24,POR,4,false,false,false,tackling,marking
+Iker Ivorra,MF,R,24,ESP,5,true,false,false,passing,pace
+Jerin Ramos,MF,R,24,CPV,8,true,false,false,marking,pace
+Yelko Pino,MF,R,30,ESP,4,true,false,false,tackling,marking
+Luisao Macías,MF,R,24,ESP,4,true,false,false,playmaking,finishing
+Ander Vidorreta,MF,R,29,ESP,4,false,false,false,tackling,passing
+Ilias Charid,MF,R,24,ESP,4,false,false,false,finishing,passing
+Marcos Bravo,MF,R,24,ESP,6,false,false,false,dribbling,passing
+Tiago Rodríguez,MF,R,24,ESP,6,false,false,false,tackling,finishing
+Papa Gaye,FW,R,24,SEN,5,true,false,false,finishing,heading
+Álex González,FW,R,24,ESP,8,true,false,false,dribbling,finishing
+Domingo Mba,FW,R,24,EQG,6,false,false,false,pace,finishing
+Iñaki Elejalde,FW,R,27,ESP,8,false,false,false,finishing,passing
+Alberto Gil,FW,R,24,ESP,4,false,false,false,finishing,heading
+Bob Omoregbe,FW,R,23,ITA,5,false,false,false,pace,dribbling
+Alex Comparada,FW,R,24,ESP,4,false,false,false,finishing,stamina

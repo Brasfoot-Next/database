@@ -1,0 +1,13 @@
+name = "Mérida"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Estadio Romano"
+capacity = 14600
+
+[coach]
+name = "Fran Beltrán"
+country = "ESP"

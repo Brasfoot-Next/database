@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Fernando Monetti,GK,R,37,ARG,6,true,false,false,positioning,penalty-saving
+Lucas Ruiz,GK,R,24,ARG,9,false,false,false,positioning,penalty-saving
+Leandro Peña Biafore,CB,R,24,ARG,3,true,false,false,marking,pace
+Misael Tarón,CB,R,24,ARG,6,true,false,false,tackling,heading
+Federico Tévez,CB,R,24,ARG,6,false,false,false,tackling,stamina
+Fernando Torrent,CB,R,35,ARG,8,false,false,false,tackling,heading
+Matías Zubowicz,CB,R,24,ARG,3,false,false,false,tackling,heading
+Gustavo Canto,FB,R,32,ARG,4,true,false,false,tackling,heading
+Sebastián Corda,FB,R,31,ARG,4,true,false,false,tackling,marking
+Nazareno Kihm,FB,R,24,ARG,4,false,false,false,tackling,finishing
+Juan Orellana,FB,R,29,ARG,7,false,false,false,marking,pace
+Martín Campos,MF,R,24,ARG,6,true,false,false,finishing,playmaking
+Gonzalo Castellani,MF,R,39,ARG,6,true,false,false,passing,finishing
+Sebastián Flores,MF,R,24,ARG,6,true,false,false,playmaking,finishing
+Santiago García,MF,R,24,ARG,3,true,false,false,tackling,marking
+Nicolás Gómez,MF,R,30,ARG,7,false,false,false,passing,pace
+Enzo Hoyos,MF,R,26,ARG,8,false,false,false,playmaking,passing
+Matías Kabalin,MF,R,28,ARG,7,false,false,false,marking,passing
+Laureano Marra,MF,R,24,ARG,4,false,false,false,playmaking,finishing
+Felipe Obradovich,MF,R,24,ARG,6,false,false,false,marking,passing
+Gino Olguín,MF,R,24,ARG,3,false,false,false,marking,pace
+Emanuel Dening,FW,R,38,ARG,4,true,false,false,finishing,passing
+Franco García,FW,R,24,URU,4,true,false,false,finishing,heading
+Jonathan Menéndez,FW,R,32,ARG,9,false,false,false,heading,pace
+Nicolás Reniero,FW,R,31,ARG,8,false,false,false,dribbling,finishing

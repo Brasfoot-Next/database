@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Cristian Correa,GK,R,35,ARG,6,true,false,false,rushing-out,penalty-saving
+Ezequiel Bacher,GK,R,24,ARG,8,false,false,false,reflexes,positioning
+Leonel Canzoniero,CB,R,24,ARG,7,true,false,false,tackling,marking
+Lautaro Cardozo,CB,R,24,ARG,6,true,false,false,heading,stamina
+Gabriel Tomasini,CB,R,24,ARG,5,false,false,false,tackling,marking
+Nicolás Pantaleone,CB,R,33,ARG,4,false,false,false,tackling,stamina
+Maximiliano Oliva,CB,R,36,ARG,7,false,false,false,tackling,marking
+Mariano Bettini,CB,R,30,ARG,8,false,false,false,tackling,finishing
+Nahuel Tecilla,FB,R,31,ARG,9,true,false,false,tackling,finishing
+Brian Cucco,FB,R,24,ARG,7,false,false,false,tackling,pace
+Iago Iriarte,FB,R,24,ARG,7,false,false,false,tackling,pace
+Ángel Almada,MF,R,24,ARG,8,true,false,false,playmaking,pace
+Mateo Comignaghi,MF,R,24,ARG,7,true,false,false,passing,finishing
+Braian Aquino,MF,R,24,ARG,7,true,false,false,finishing,passing
+Maximiliano Brambillo,MF,R,24,ARG,3,true,false,false,marking,passing
+Franco Quiroga,MF,R,40,ARG,6,false,false,false,marking,stamina
+Enzo Arreguín,MF,R,24,ARG,5,false,false,false,finishing,passing
+Leonardo Villalba,MF,R,32,ARG,4,false,false,false,marking,stamina
+Braian Miranda,MF,R,33,ARG,6,false,false,false,dribbling,passing
+Emanuel Molina,MF,R,39,ARG,7,false,false,false,marking,stamina
+Cristian Núñez,FW,R,26,PAR,4,true,false,false,finishing,heading
+Brian Oyola,FW,R,24,ARG,9,true,false,false,heading,pace
+Nicolás Messiniti,FW,R,30,ARG,8,false,false,false,finishing,passing
+Fabián Garay,FW,R,24,ARG,8,false,false,false,heading,pace
+Lautaro Villanueva,FW,R,24,ARG,4,false,false,false,finishing,dribbling

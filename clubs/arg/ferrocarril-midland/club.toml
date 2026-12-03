@@ -1,0 +1,13 @@
+name = "Ferrocarril Midland"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Ciudad de Libertad"
+capacity = 9000
+
+[coach]
+name = "Joaquín Iturrería"
+country = "ARG"

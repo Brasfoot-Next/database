@@ -1,0 +1,13 @@
+name = "Atlanta"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#FFDD00", "#0000FF"]
+
+[stadium]
+name = "Don León Kolbowski"
+capacity = 14000
+
+[coach]
+name = "Cristian Pellerano"
+country = "ARG"

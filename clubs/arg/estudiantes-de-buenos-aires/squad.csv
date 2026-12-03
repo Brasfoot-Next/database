@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Lucas Bruera,GK,R,29,ARG,5,true,false,false,rushing-out,penalty-saving
+Daniel Monllor,GK,R,42,ARG,3,false,false,false,penalty-saving,reflexes
+Juan Randazzo,CB,R,24,ARG,5,true,false,false,heading,stamina
+Delfor Minervino,CB,R,24,ARG,7,false,false,false,tackling,heading
+Stefano Brundo,FB,R,33,ARG,5,true,false,false,tackling,marking
+Iván Zafarana,FB,R,31,ARG,6,true,false,false,tackling,pace
+Diego López,FB,R,34,ARG,7,false,false,false,tackling,finishing
+Lautaro Lusnig,FB,R,28,ARG,8,false,false,false,tackling,heading
+Nicolás Pelaitay,MF,R,34,ARG,5,true,false,false,dribbling,passing
+Enzo Acosta,MF,R,24,ARG,9,true,false,false,marking,stamina
+Sebastián Mayorga,MF,R,24,ARG,7,true,false,false,playmaking,passing
+Facundo Pereyra,MF,R,39,ARG,9,true,false,false,tackling,finishing
+Iván Smith,MF,R,27,ARG,9,false,false,false,marking,pace
+Fernando Miranda,MF,R,29,ARG,8,false,false,false,playmaking,pace
+Luca Andrada,MF,R,25,ARG,7,false,false,false,tackling,heading
+Facundo Castelli,FW,R,31,ARG,7,true,false,false,dribbling,passing
+Kevin González,FW,R,24,ARG,4,true,false,false,finishing,passing
+Ramon Villalba,FW,R,24,ARG,7,false,false,false,finishing,stamina
+Franco Lonardi,FW,R,24,ARG,4,false,false,false,pace,finishing
+Tomás Bolzicco,FW,R,32,ARG,4,false,false,false,finishing,pace
+Lautaro Parisi,FW,R,32,ARG,4,false,false,false,finishing,heading
+Alan Cantero,FW,R,28,ARG,4,false,false,false,dribbling,passing
+Emiliano López,FW,R,24,ARG,6,false,false,false,finishing,passing

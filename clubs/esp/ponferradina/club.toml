@@ -1,0 +1,13 @@
+name = "Ponferradina"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#0000DD"]
+
+[stadium]
+name = "El Toralín"
+capacity = 8400
+
+[coach]
+name = "Mehdi Nafti"
+country = "TUN"

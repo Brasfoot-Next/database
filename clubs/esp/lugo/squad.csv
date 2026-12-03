@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Marc Martínez,GK,R,36,ESP,5,true,false,false,positioning,rushing-out
+Jorge Candal,GK,R,24,ESP,5,false,false,false,penalty-saving,reflexes
+Fernando Embadje,GK,R,24,GNB,8,false,false,false,reflexes,positioning
+Achore Sánchez,CB,R,24,ETH,6,true,false,false,tackling,finishing
+Pere Haro,CB,R,22,ESP,4,true,false,false,tackling,finishing
+Ibaider Garriz,CB,R,24,ESP,7,false,false,false,tackling,heading
+Pol Moreno,CB,R,32,ESP,6,false,false,false,tackling,marking
+Kike Hermoso,FB,R,27,ESP,6,true,false,false,tackling,pace
+Rufino Lucero,FB,R,24,ARG,3,true,false,false,tackling,pace
+Hugo Pascual,FB,R,21,ESP,6,false,false,false,tackling,heading
+Simón Luca,FB,R,24,ESP,4,false,false,false,tackling,pace
+Kevin Presa,MF,R,24,ESP,8,true,false,false,playmaking,passing
+Antonio Perera,MF,R,29,ESP,6,true,false,false,passing,pace
+Álex Gallar,MF,R,34,ESP,7,true,false,false,marking,stamina
+Pablo Parrilla,MF,R,24,ESP,6,true,false,false,playmaking,passing
+Alberto Ulloa,MF,R,24,ESP,4,false,false,false,playmaking,passing
+Guille Berzal,MF,R,24,ESP,5,false,false,false,playmaking,pace
+Mateo Muñoz,MF,R,24,ESP,5,false,false,false,marking,passing
+Mario Nájera,MF,R,24,ESP,6,false,false,false,marking,stamina
+Tornike Morchiladze,FW,R,24,GEO,4,true,false,false,dribbling,finishing
+Álex Costa,FW,R,24,ESP,3,true,false,false,dribbling,passing
+Alan Godoy,FW,R,23,ESP,4,false,false,false,dribbling,finishing
+Mo Dauda,FW,R,28,GHA,9,false,false,false,finishing,passing
+Arturo Palma,FW,R,24,MEX,9,false,false,false,finishing,heading
+Chiqui,FW,R,29,ESP,7,false,false,false,dribbling,passing

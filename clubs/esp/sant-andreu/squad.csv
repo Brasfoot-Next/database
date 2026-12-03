@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Ramón Juan,GK,R,27,ESP,7,true,false,false,rushing-out,penalty-saving
+Iñaki Álvarez,GK,R,24,ESP,3,false,false,false,positioning,rushing-out
+Félix Garreta,CB,R,22,ESP,6,true,false,false,tackling,stamina
+Andreu Hernández,CB,R,24,ESP,4,true,false,false,tackling,marking
+Carlos Blanco,CB,R,30,ESP,8,false,false,false,tackling,pace
+Lucas Viña,CB,R,24,ESP,7,false,false,false,heading,stamina
+Jordi Méndez,CB,R,24,ESP,8,false,false,false,heading,stamina
+Joan Anaya,FB,R,24,ESP,9,true,false,false,tackling,finishing
+Javi Gómez,FB,R,24,ESP,8,true,false,false,tackling,pace
+Nil Jiménez,FB,R,24,ESP,9,false,false,false,tackling,marking
+Antonio Montoro,FB,R,24,ESP,5,false,false,false,tackling,marking
+Óscar Carrasco,MF,R,24,ESP,7,true,false,false,marking,pace
+Pau Darbra,MF,R,24,ESP,4,true,false,false,playmaking,finishing
+Albertito,MF,R,28,ESP,5,true,false,false,tackling,passing
+Dani Torices,MF,R,24,ESP,4,true,false,false,passing,finishing
+Marc Delgado,MF,R,24,ESP,5,false,false,false,playmaking,finishing
+Pablo Agudín,MF,R,19,ESP,6,false,false,false,playmaking,pace
+Mirei Sugiura,MF,R,24,JPN,8,false,false,false,tackling,marking
+Noel Carbonell,MF,R,24,ESP,7,false,false,false,playmaking,passing
+Jaume Tovar,FW,R,24,ESP,5,true,false,false,finishing,stamina
+Alexis García,FW,R,24,ESP,5,true,false,false,dribbling,finishing
+Álex Bermejo,FW,R,28,ESP,6,false,false,false,finishing,passing
+Sergi Armero,FW,R,24,ESP,5,false,false,false,pace,dribbling
+Carles Garrido,FW,R,24,ESP,7,false,false,false,finishing,heading
+Sergi Serrano,FW,R,24,ESP,6,false,false,false,pace,dribbling
+Jeremy de León,FW,R,22,PUR,4,false,false,false,finishing,pace

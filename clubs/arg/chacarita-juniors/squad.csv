@@ -1,0 +1,33 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Gaston Brambatti,GK,R,24,ARG,6,true,false,false,positioning,penalty-saving
+Federico Losas,GK,R,24,ARG,7,false,false,false,positioning,penalty-saving
+Alejandro Manchot,CB,R,24,ARG,5,true,false,false,tackling,pace
+Abel Masuero,CB,R,38,ARG,5,true,false,false,tackling,heading
+Federico Rosso,CB,R,39,ARG,4,false,false,false,heading,stamina
+Facundo Tallarico,CB,R,27,ARG,9,false,false,false,tackling,stamina
+Juan Alvacete,FB,R,35,ARG,5,true,false,false,tackling,marking
+Tomás Berra,FB,R,35,ARG,9,true,false,false,tackling,finishing
+Lautaro Formica,FB,R,40,ARG,8,false,false,false,tackling,pace
+Leandro Lacunza,FB,R,29,ARG,3,false,false,false,tackling,heading
+Exequiel Benavídez,MF,R,37,ARG,6,true,false,false,tackling,marking
+Ricardo Blanco,MF,R,24,ARG,8,true,false,false,marking,pace
+Tobías Fernández,MF,R,24,ARG,5,true,false,false,finishing,passing
+Hernán Fredes,MF,R,39,ARG,4,true,false,false,tackling,pace
+Juan Cruz González,MF,R,30,ARG,4,false,false,false,dribbling,passing
+Rodrigo González,MF,R,24,ARG,4,false,false,false,tackling,pace
+Enzo Hoyos,MF,R,24,ARG,8,false,false,false,playmaking,passing
+Saúl Nelle,MF,R,33,ARG,4,false,false,false,playmaking,finishing
+Luciano Perdomo,MF,R,30,ARG,3,false,false,false,dribbling,passing
+Agustín Piñeyro,MF,R,24,ARG,5,false,false,false,finishing,playmaking
+Mariano Del Col,MF,R,24,ARG,8,false,false,false,dribbling,passing
+Gonzalo Groba,MF,R,30,ARG,5,false,false,false,playmaking,passing
+Nahuel Maidana,FW,R,28,ARG,6,true,false,false,pace,finishing
+Nicolás Chávez,FW,R,25,ARG,8,true,false,false,finishing,heading
+Santiago Godoy,FW,R,25,ARG,7,false,false,false,dribbling,passing
+José Méndez,FW,R,33,ARG,9,false,false,false,finishing,stamina
+Facundo Parra,FW,R,41,ARG,8,false,false,false,finishing,heading
+Ignacio Russo,FW,R,26,ARG,7,false,false,false,dribbling,passing
+Mauricio Tévez,FW,R,30,ARG,4,false,false,false,dribbling,finishing
+Ronaldo Peña,FW,R,29,VEN,9,false,false,false,finishing,pace
+Ariel López,FW,R,26,ARG,7,false,false,false,finishing,heading
+Elías Alderete,FW,R,31,ARG,8,false,false,false,finishing,pace

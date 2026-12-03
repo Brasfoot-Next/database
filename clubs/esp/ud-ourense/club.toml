@@ -1,0 +1,13 @@
+name = "UD Ourense"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FF0000", "#0000FF"]
+
+[stadium]
+name = "O Couto"
+capacity = 5659
+
+[coach]
+name = "Agustín Ruiz"
+country = "ESP"

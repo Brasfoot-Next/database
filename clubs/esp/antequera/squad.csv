@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Fer Pérez,GK,R,24,ESP,7,true,false,false,positioning,penalty-saving
+Dani Alcover,GK,R,24,ESP,7,false,false,false,rushing-out,penalty-saving
+Samu Pérez,GK,R,29,ESP,6,false,false,false,reflexes,positioning
+Javi Antón,CB,R,24,ESP,8,true,false,false,tackling,finishing
+Julio Martínez,CB,R,24,ESP,7,true,false,false,tackling,stamina
+Iván Pérez,CB,R,24,ESP,3,false,false,false,tackling,pace
+Alberto Quintana,CB,R,25,ESP,9,false,false,false,heading,stamina
+Raúl Giménez,FB,R,24,ESP,6,true,false,false,tackling,heading
+David Cuenca,FB,R,24,ESP,6,true,false,false,tackling,pace
+Raúl Alarcón,FB,R,24,ESP,3,false,false,false,tackling,marking
+Samu Almagro,FB,R,24,ESP,7,false,false,false,marking,pace
+Rafa Diz,MF,R,24,ESP,4,true,false,false,marking,pace
+Luismi Gutiérrez,MF,R,24,ESP,8,true,false,false,passing,pace
+Carlos Mangada,MF,R,24,ESP,6,true,false,false,marking,stamina
+Moha Bassèle,MF,R,24,SEN,8,true,false,false,marking,passing
+Juan Aspra,MF,R,24,ESP,8,false,false,false,tackling,pace
+Drake Hadeed,MF,R,19,ATG,7,false,false,false,finishing,passing
+Destiny Ilahude,FW,R,24,NGA,8,true,false,false,finishing,passing
+Pablo Rodríguez,FW,R,24,ESP,4,true,false,false,finishing,heading
+Moi Parra,FW,R,24,ESP,8,false,false,false,finishing,dribbling
+Agüero,FW,R,24,ESP,9,false,false,false,finishing,heading
+Adrià Gené,FW,R,24,ESP,7,false,false,false,finishing,pace
+Antonio Zarzana,FW,R,24,ESP,4,false,false,false,pace,dribbling
+Isra Domínguez,FW,R,24,ESP,8,false,false,false,finishing,heading

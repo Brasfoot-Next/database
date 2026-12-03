@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Ignacio Pietrobono,GK,R,24,ARG,4,true,false,false,positioning,penalty-saving
+Joaquín Ledesma,GK,R,24,ARG,6,false,false,false,rushing-out,penalty-saving
+Gastón Unrein,GK,R,24,ARG,5,false,false,false,rushing-out,penalty-saving
+Gianfranco Herdt,CB,R,24,ARG,5,true,false,false,tackling,heading
+Martín Vázquez,CB,R,24,ARG,4,true,false,false,marking,pace
+Segundo Rodríguez,CB,R,24,ARG,3,false,false,false,tackling,stamina
+Franco Ferrari,CB,R,34,ARG,8,false,false,false,tackling,finishing
+Martín Rodríguez,CB,R,24,ARG,4,false,false,false,tackling,heading
+Luciano Correa,CB,R,24,ARG,6,false,false,false,tackling,marking
+Mateo Maldonado,CB,R,24,ARG,6,false,false,false,tackling,marking
+Iván Antunes,CB,R,24,ARG,6,false,false,false,marking,pace
+Brian Mieres,CB,R,31,ARG,6,false,false,false,tackling,marking
+Tiago Ferreyra,FB,R,24,URU,4,true,false,false,tackling,heading
+Maximiliano Romero,FB,R,24,ARG,8,true,false,false,tackling,heading
+Pablo Minissale,FB,R,25,ARG,9,false,false,false,marking,pace
+Daniel Abello,FB,R,24,ARG,5,false,false,false,tackling,pace
+Juan Alessandroni,MF,R,38,ARG,3,true,false,false,dribbling,passing
+Matías Ferrari,MF,R,24,ARG,3,true,false,false,tackling,pace
+Marcos Machado,MF,R,24,ARG,3,true,false,false,playmaking,dribbling
+Mateo Montenegro,MF,R,28,ARG,4,true,false,false,playmaking,dribbling
+Gonzalo Córdoba,MF,R,26,ARG,6,false,false,false,marking,pace
+Alan López,MF,R,24,ARG,7,false,false,false,playmaking,pace
+Santiago Rosales,FW,R,31,ARG,8,true,false,false,finishing,heading
+Agustín Ramírez,FW,R,26,ARG,5,true,false,false,dribbling,finishing
+Enzo Avaro,FW,R,24,ARG,6,false,false,false,finishing,dribbling
+Claudio Salto,FW,R,31,ARG,5,false,false,false,dribbling,passing
+Gustavo Fernández,FW,R,24,ARG,6,false,false,false,finishing,pace
+Juan Pablo Zárate,FW,R,24,ARG,7,false,false,false,heading,pace

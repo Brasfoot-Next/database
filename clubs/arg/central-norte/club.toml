@@ -1,0 +1,13 @@
+name = "Central Norte"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Padre Ernesto Martearena"
+capacity = 20408
+
+[coach]
+name = "Adrián Bastía"
+country = "ARG"

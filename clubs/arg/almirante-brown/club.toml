@@ -1,0 +1,13 @@
+name = "Almirante Brown"
+country = "ARG"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Fragata Presidente Sarmiento"
+capacity = 25000
+
+[coach]
+name = "Rodrigo Alonso"
+country = "ARG"

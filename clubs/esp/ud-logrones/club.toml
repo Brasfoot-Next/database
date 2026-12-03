@@ -1,0 +1,13 @@
+name = "UD Logroñés"
+country = "ESP"
+level = 1
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Las Gaunas"
+capacity = 16000
+
+[coach]
+name = "Unai Mendia"
+country = "ESP"
