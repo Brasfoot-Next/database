@@ -1,19 +1,19 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Sami Habib Beldi,GK,R,29,ALG,7,true,false,false,penalty-saving,reflexes
-Sami Mazen,GK,R,24,QAT,7,false,false,false,penalty-saving,reflexes
+Sami Mazen,GK,R,25,QAT,7,false,false,false,penalty-saving,reflexes
 Mahmud Abunada,GK,R,26,QAT,6,false,false,false,positioning,penalty-saving
-Abdalla Yousif,CB,R,24,QAT,4,true,false,false,tackling,finishing
-David García,CB,L,32,ESP,7,true,false,false,marking,stamina
+Abdalla Yousif,CB,R,25,QAT,4,true,false,false,tackling,finishing
+Hazem Shehata,CB,R,28,QAT,8,true,false,false,passing,pace
+David García,CB,L,32,ESP,7,false,false,false,marking,stamina
 André Amaro,CB,R,24,POR,6,false,false,false,tackling,stamina
 Yousef Aymen,CB,R,27,QAT,6,false,false,false,tackling,stamina
-Hassan Al-Ghareeb,CB,R,24,QAT,8,false,false,false,marking,pace
-Daouda Diakité,FB,L,23,MLI,6,true,false,false,tackling,stamina
+Hassan Al-Ghareeb,CB,R,25,QAT,8,false,false,false,marking,pace
+Daouda Diakité,FB,L,24,MLI,6,true,false,false,tackling,stamina
 Ahmed Al-Minhali,FB,R,27,QAT,5,true,false,false,crossing,pace
 Mohammed Saleh,FB,R,33,PLE,6,false,false,false,tackling,stamina
-Abdullah Al-Ali,FB,R,24,QAT,6,false,false,false,tackling,pace
-Hazem Shehata,MF,R,28,QAT,8,true,false,false,passing,pace
+Abdullah Al-Ali,FB,R,25,QAT,6,false,false,false,tackling,pace
 Julien De Sart,MF,R,32,BEL,1,true,false,false,passing,finishing
-Abdulaziz Hatem,MF,R,36,QAT,6,false,false,false,tackling,passing
+Abdulaziz Hatem,MF,R,36,QAT,6,true,false,false,tackling,passing
 Jassem Gaber,MF,R,24,QAT,6,true,false,false,playmaking,dribbling
 Gabriel Pereira,MF,R,25,BRA,8,true,false,false,heading,tackling
 Mostafa Essam,MF,R,23,QAT,1,false,false,false,stamina,pace
@@ -21,12 +21,12 @@ Jassem Al-Sharshani,MF,R,23,QAT,7,false,false,false,playmaking,passing
 Khalid Ali Sabah,MF,R,25,QAT,6,false,false,false,crossing,pace
 Ibrahim Al-Hassan,MF,R,21,QAT,4,false,false,false,playmaking,dribbling
 Otávio,MF,R,31,POR,8,false,false,false,marking,passing
-Osama Al-Tairi,MF,R,25,QAT,6,false,false,false,pace,dribbling
-Diogo Amaro,MF,L,22,POR,9,false,false,false,tackling,heading
+Osama Al-Tairi,MF,R,26,QAT,6,false,false,false,pace,dribbling
+Diogo Amaro,MF,L,23,POR,9,false,false,false,tackling,heading
 Gregore,MF,R,32,BRA,5,false,false,false,playmaking,dribbling
 Wesley,FW,R,27,BRA,5,true,false,false,pace,heading
 Aleksandar Mitrović,FW,R,32,SRB,7,true,false,false,dribbling,finishing
 Róger Guedes,FW,R,30,BRA,6,false,false,false,finishing,dribbling
 Ahmed Al-Rawi,FW,R,22,QAT,5,false,false,false,finishing,stamina
-Ahmed Al-Ganehi,FW,R,26,QAT,5,false,false,false,finishing,pace
+Ahmed Al-Ganehi,FW,R,27,QAT,5,false,false,false,finishing,pace
 Ahmed Alaaeldin,FW,L,33,QAT,1,false,false,false,heading,pace

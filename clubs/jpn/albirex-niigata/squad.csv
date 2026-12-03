@@ -1,34 +1,34 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Daisuke Yoshimitsu,GK,R,33,JPN,5,false,false,false,rushing-out,positioning
-Hiroto Matsuura,GK,R,18,JPN,7,false,false,false,reflexes,penalty-saving
-Atomu Sato Type 2,GK,R,24,JPN,4,false,false,false,rushing-out,penalty-saving
+Hiroto Matsuura,GK,R,19,JPN,7,false,false,false,reflexes,penalty-saving
+Atomu Sato Type 2,GK,R,25,JPN,4,false,false,false,rushing-out,penalty-saving
 Noam Baumann,GK,R,30,DOM,2,true,false,false,positioning,penalty-saving
-Shota Uchiyama,GK,L,20,JPN,6,false,false,false,positioning,penalty-saving
+Shota Uchiyama,GK,L,21,JPN,6,false,false,false,positioning,penalty-saving
 Michael Fitzgerald,CB,R,38,NZL,4,false,false,false,tackling,pace
 Fumiya Hayakawa,CB,R,32,JPN,4,false,false,false,tackling,pace
-Rita Mori,CB,R,24,JPN,8,false,false,false,tackling,marking
+Rita Mori,CB,R,25,JPN,8,false,false,false,tackling,marking
 Yudai Fujiwara,CB,L,24,JPN,7,true,false,false,tackling,heading
-Kodai Mori,CB,R,28,JPN,5,true,false,false,tackling,heading
-Mihiro Sato,FB,L,20,JPN,6,false,false,false,marking,crossing
+Kodai Mori,CB,R,29,JPN,5,true,false,false,tackling,heading
+Mihiro Sato,FB,L,21,JPN,6,false,false,false,marking,crossing
 Kakeru Funaki,FB,L,28,JPN,7,true,false,false,crossing,passing
 Jason Geria,FB,R,33,AUS,2,true,false,false,marking,pace
-Tetsuya Kato,FB,R,31,JPN,4,false,false,false,stamina,crossing
-Toshiya Matsuoka,FB,R,19,JPN,6,false,false,false,passing,crossing
-Keisuke Kasai,MF,R,24,JPN,5,false,false,false,finishing,passing
-Yusuke Onishi,MF,R,26,JPN,7,true,false,false,dribbling,pace
+Tetsuya Kato,FB,R,32,JPN,4,false,false,false,stamina,crossing
+Toshiya Matsuoka,FB,R,20,JPN,6,false,false,false,passing,crossing
+Keisuke Kasai,MF,R,25,JPN,5,false,false,false,finishing,passing
+Yusuke Onishi,MF,R,27,JPN,7,true,false,false,dribbling,pace
 Eiji Shirai,MF,R,31,JPN,2,false,false,false,tackling,passing
 Danilo Gomes,MF,R,27,BRA,5,false,false,false,pace,finishing
 Riku Ochiai,MF,L,27,JPN,5,true,false,false,finishing,passing
-Chihiro Konagaya,MF,R,25,JPN,9,false,false,false,pace,dribbling
+Chihiro Konagaya,MF,R,26,JPN,9,false,false,false,pace,dribbling
 Kazuyoshi Shimabuku,MF,L,27,JPN,8,true,false,false,pace,crossing
 Yuji Hoshi,MF,R,34,JPN,6,false,false,false,finishing,passing
 Taiki Arai,MF,L,29,JPN,5,false,false,false,playmaking,finishing
 Masahiro Sekiguchi,MF,L,28,JPN,6,false,false,false,tackling,stamina
-Aozora Ishiyama,MF,L,21,JPN,6,false,false,false,dribbling,passing
+Aozora Ishiyama,MF,L,22,JPN,6,false,false,false,dribbling,passing
 Ryosuke Maeda,MF,R,28,JPN,7,true,false,false,finishing,passing
 Iury Castilho,FW,L,31,BRA,5,false,false,false,dribbling,finishing
 Tomoya Osawa,FW,R,24,JPN,9,false,false,false,dribbling,finishing
 Yamato Wakatsuki,FW,R,24,JPN,6,false,false,false,finishing,pace
-Kanji Kuwayama,FW,R,24,JPN,5,true,false,false,dribbling,finishing
+Kanji Kuwayama,FW,R,25,JPN,5,true,false,false,dribbling,finishing
 Matheus Moraes,FW,R,26,BRA,4,false,false,false,pace,crossing
 Yuji Ono,FW,R,34,JPN,6,true,false,false,pace,crossing

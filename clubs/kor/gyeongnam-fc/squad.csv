@@ -1,38 +1,38 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Sin Jun-seo,GK,R,24,KOR,8,true,false,false,positioning,rushing-out
-Lee Ki-hyun,GK,R,24,KOR,5,false,false,false,positioning,rushing-out
-An Ho-jin,GK,R,24,KOR,3,false,false,false,positioning,rushing-out
+Sin Jun-seo,GK,R,25,KOR,8,true,false,false,positioning,rushing-out
+Lee Ki-hyun,GK,R,25,KOR,5,false,false,false,positioning,rushing-out
+An Ho-jin,GK,R,25,KOR,3,false,false,false,positioning,rushing-out
 Lee Bum-soo,GK,R,36,KOR,7,false,false,false,penalty-saving,reflexes
-Kim Tae-hoon,GK,R,24,KOR,4,false,false,false,reflexes,positioning
-Cho Woo-young,CB,R,24,KOR,4,true,false,false,tackling,heading
-Lee Chan-ouk,CB,R,24,KOR,8,true,false,false,tackling,marking
-Choi Sung-hoon,CB,R,24,KOR,6,false,false,false,tackling,pace
-Jeon Min-su,CB,R,24,KOR,7,false,false,false,heading,stamina
-Kim Sun-ho,CB,R,24,KOR,5,false,false,false,heading,stamina
-Lee Gyu-baek,CB,R,24,KOR,5,false,false,false,tackling,marking
+Kim Tae-hoon,GK,R,25,KOR,4,false,false,false,reflexes,positioning
+Cho Woo-young,CB,R,25,KOR,4,true,false,false,tackling,heading
+Lee Chan-ouk,CB,R,25,KOR,8,true,false,false,tackling,marking
+Choi Sung-hoon,CB,R,25,KOR,6,false,false,false,tackling,pace
+Jeon Min-su,CB,R,25,KOR,7,false,false,false,heading,stamina
+Kim Sun-ho,CB,R,25,KOR,5,false,false,false,heading,stamina
+Lee Gyu-baek,CB,R,25,KOR,5,false,false,false,tackling,marking
 Son Ho-jun,CB,R,24,KOR,6,false,false,false,tackling,heading
-Aleksa Karadzić,CB,R,21,MNE,10,false,false,false,heading,passing
-Jeong Hyun-wook,CB,R,24,KOR,9,false,false,false,tackling,finishing
+Aleksa Karadzić,CB,R,22,MNE,10,false,false,false,heading,passing
+Jeong Hyun-wook,CB,R,25,KOR,9,false,false,false,tackling,finishing
 Bae Hyun Seo,FB,L,21,KOR,7,true,false,false,pace,stamina
-Kim Yeon-su,FB,R,24,KOR,8,false,false,false,tackling,stamina
+Kim Yeon-su,FB,R,25,KOR,8,false,false,false,tackling,stamina
 Lucão,FB,R,24,BRA,7,true,false,false,tackling,marking
-Jang Seung-woo,FB,R,24,KOR,6,false,false,false,tackling,marking
-Im Eun-su,MF,R,24,KOR,8,true,false,false,marking,pace
+Jang Seung-woo,FB,R,25,KOR,6,false,false,false,tackling,marking
+Im Eun-su,MF,R,25,KOR,8,true,false,false,marking,pace
 Lee Chan-dong,MF,R,33,KOR,4,true,false,false,marking,stamina
-Lim Hyun-sub,MF,R,24,KOR,6,true,false,false,playmaking,dribbling
-Kim Hyeong-won,MF,R,24,KOR,5,true,false,false,playmaking,passing
+Lim Hyun-sub,MF,R,25,KOR,6,true,false,false,playmaking,dribbling
+Kim Hyeong-won,MF,R,25,KOR,5,true,false,false,playmaking,passing
 Choi Jung-won,MF,R,31,KOR,6,false,false,false,tackling,pace
 Kim Jun-ho,MF,R,24,KOR,4,false,false,false,passing,finishing
-Song Hong-min,MF,R,24,KOR,7,false,false,false,tackling,passing
-Kim Ha-min,MF,R,24,KOR,8,false,false,false,tackling,heading
-Choi Min-seo,MF,R,24,KOR,6,false,false,false,passing,pace
-Kim Su-min,FW,R,24,KOR,4,true,false,false,finishing,dribbling
+Song Hong-min,MF,R,25,KOR,7,false,false,false,tackling,passing
+Kim Ha-min,MF,R,25,KOR,8,false,false,false,tackling,heading
+Choi Min-seo,MF,R,25,KOR,6,false,false,false,passing,pace
+Kim Su-min,FW,R,25,KOR,4,true,false,false,finishing,dribbling
 Chigozie Mbah,FW,R,29,NGA,8,true,false,false,finishing,dribbling
-Cho Jin Hyuk,FW,R,27,KOR,5,false,false,false,pace,dribbling
+Cho Jin Hyuk,FW,R,28,KOR,5,false,false,false,pace,dribbling
 Kwon Gi-pyo,FW,R,29,KOR,6,false,false,false,finishing,passing
 Yun Il Lok,FW,R,34,KOR,7,false,false,false,pace,dribbling
 Cho Sang-jun,FW,R,27,KOR,9,false,false,false,heading,pace
-Felipe Fonseca,FW,R,24,BRA,9,false,false,false,pace,crossing
-Lee Heon Jae,FW,R,21,KOR,7,false,false,false,pace,dribbling
+Felipe Fonseca,FW,R,25,BRA,9,false,false,false,pace,crossing
+Lee Heon Jae,FW,R,22,KOR,7,false,false,false,pace,dribbling
 Kim Hyeon-oh,FW,R,19,KOR,7,false,false,false,heading,pace
-Lee Jung-min,FW,R,24,KOR,9,false,false,false,heading,pace
+Lee Jung-min,FW,R,25,KOR,9,false,false,false,heading,pace

@@ -5,9 +5,9 @@ reputation = 2
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Anyang Sports Complex"
+capacity = 17143
 
 [coach]
-name = "Lim Woo"
-country = "BRA"
+name = "Ryu Byeong-hoon"
+country = "KOR"

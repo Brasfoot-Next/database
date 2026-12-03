@@ -1,23 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Morlaye Sylla,MF,R,28,GUI,5,true,false,false,stamina,pace
-Yakou Meite,FW,L,30,CIV,6,false,false,false,pace,heading
-Jesus Medina,FW,L,29,PAR,1,true,false,false,playmaking,stamina
-Abdulrahman Al Obaid,FB,L,33,KSA,4,true,false,false,pace,crossing
-Assan Ceesay,FW,L,32,GAM,5,true,false,false,pace,heading
-Nabil Alioui,FW,L,27,FRA,7,false,false,false,dribbling,pace
-Khaled Al Samiri,MF,R,29,KSA,1,true,false,false,stamina,dribbling
+Ahmed Asiri,GK,R,24,KSA,6,true,false,false,penalty-saving,reflexes
+Nasser Al Ghamdi,GK,R,26,KSA,5,false,false,false,penalty-saving,positioning
+Moataz Al-Baqaawi,GK,R,28,KSA,5,false,false,false,reflexes,positioning
+Ahmed Al-Rashidi,GK,R,24,KSA,7,false,false,false,penalty-saving,reflexes
 Abdelkader Bedrane,CB,L,34,ALG,6,true,false,false,stamina,heading
-Dhari Al Enazi,FB,L,26,KSA,7,true,false,false,stamina,pace
-Sanousi Hawsawi,FB,R,28,KSA,2,false,false,false,pace,stamina
-Yahya Al Najai,FW,R,27,KSA,5,false,false,false,pace,dribbling
-Hazzaa Al Ghamdi,FW,R,25,KSA,6,false,false,false,pace,stamina
-Abdullah Al Qahtani,FW,L,27,KSA,7,false,false,false,pace,stamina
-Noor Al Rashidi,CB,R,31,KSA,3,false,false,false,stamina,tackling
-Jawad Al Hassan,FW,R,22,KSA,5,false,false,false,dribbling,stamina
-Jamal Harkass,CB,R,30,MAR,5,true,false,false,heading,stamina
-David Kaiki,FW,R,22,BRA,6,false,false,false,pace,dribbling
-Abdulrahman Al Khaibari,FB,R,26,KSA,7,false,false,false,tackling,stamina
-Hassan Ali Rabea,CB,R,23,KSA,5,false,false,false,stamina,pace
-Moataz Al Baqawi,GK,L,28,KSA,8,false,false,false,reflexes,penalty-saving
-Yahya Abu Dahi,GK,R,20,KSA,4,false,false,false,reflexes,positioning
-Nasser Al Ghamdi,GK,R,25,KSA,5,false,false,false,penalty-saving,positioning
+Noor Al Rashidi,CB,R,31,KSA,3,true,false,false,stamina,tackling
+Hassan Rabei,CB,R,24,KSA,7,false,false,false,tackling,pace
+Jawad Al Hassan,CB,R,23,KSA,5,false,false,false,dribbling,stamina
+Riyadh Yami,FB,L,24,KSA,3,true,false,false,tackling,stamina
+Sanousi Hawsawi,FB,R,28,KSA,2,true,false,false,pace,stamina
+Abdullah Al-Yousef,FB,R,29,KSA,7,false,false,false,marking,passing
+Ali Al-Shaqiqi,FB,R,24,KSA,6,false,false,false,heading,stamina
+Morlaye Sylla,MF,R,28,GUI,5,true,false,false,stamina,pace
+Issam Al-Qarni,MF,R,31,KSA,7,true,false,false,tackling,pace
+Yahya Sunbul,MF,R,28,KSA,7,true,false,false,playmaking,dribbling
+Naif Al-Ghamdi,MF,R,24,KSA,7,true,false,false,passing,finishing
+Ibrahim Al-Harbi,MF,R,31,KSA,5,false,false,false,marking,passing
+Ahmed Omar,MF,R,24,KSA,5,false,false,false,tackling,heading
+Ahmed Namazi,MF,R,24,KSA,5,false,false,false,tackling,finishing
+Osama Al-Khalaf,MF,R,30,KSA,5,false,false,false,marking,stamina
+Yakou Meite,FW,L,30,CIV,6,true,false,false,pace,heading
+Mohammad Alsalkhadi,FW,R,25,SYR,3,true,false,false,finishing,stamina
+Mohammed Al-Amri,FW,R,24,KSA,5,false,false,false,finishing,heading
+Yahya Al-Najei,FW,R,27,KSA,5,false,false,false,dribbling,passing
+Freej Al-Jizani,FW,R,24,KSA,7,false,false,false,finishing,heading

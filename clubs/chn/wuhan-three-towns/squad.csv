@@ -1,5 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-He Jianqiu,GK,R,24,CHN,3,true,false,false,reflexes,positioning
+He Jianqiu,GK,R,25,CHN,3,true,false,false,reflexes,positioning
 Fang Jingqi,GK,R,33,CHN,6,false,false,false,rushing-out,penalty-saving
 Guo Jiayu,GK,R,22,CHN,7,false,false,false,positioning,reflexes
 He Guan,CB,R,33,CHN,5,false,false,false,pace,heading
@@ -8,7 +8,7 @@ Li Ang,CB,L,33,CHN,5,false,false,false,stamina,heading
 Liao Chengjian,CB,R,33,CHN,6,true,false,false,stamina,pace
 Liu Yiming,CB,R,31,CHN,5,true,false,false,stamina,heading
 Denny Wang,CB,R,28,ITA,3,false,false,false,marking,pace
-Yu Tianle,CB,R,24,CHN,3,false,false,false,tackling,marking
+Yu Tianle,CB,R,25,CHN,3,false,false,false,tackling,marking
 Chen Zhechao,FB,L,31,CHN,7,true,false,false,stamina,pace
 Xu Haofeng,FB,R,27,CHN,6,true,false,false,pace,stamina
 Ming Tian,FB,R,31,CHN,5,false,false,false,stamina,pace
@@ -16,18 +16,18 @@ Long Wei,MF,R,31,CHN,7,true,false,false,stamina,pace
 Gustavo Sauer,MF,L,33,BRA,6,true,false,false,stamina,pace
 Wang Jinxian,MF,L,30,CHN,6,true,false,false,pace,stamina
 Zheng Kaimu,MF,R,34,CHN,5,false,false,false,stamina,heading
-Min Zixi,MF,R,22,CHN,2,true,false,false,stamina,pace
-Halit Abdugheni,MF,R,24,CHN,6,false,false,false,playmaking,finishing
+Min Zixi,MF,R,23,CHN,2,true,false,false,stamina,pace
+Halit Abdugheni,MF,R,25,CHN,6,false,false,false,playmaking,finishing
 Zhang Xiaobin,MF,R,33,CHN,2,false,false,false,stamina,marking
 Adriano,MF,R,27,BRA,4,false,false,false,tackling,marking
-Xiong Jizheng,MF,R,24,CHN,4,false,false,false,tackling,marking
-Xia Zihao,MF,R,24,CHN,5,false,false,false,marking,pace
+Xiong Jizheng,MF,R,25,CHN,4,false,false,false,tackling,marking
+Xia Zihao,MF,R,25,CHN,5,false,false,false,marking,pace
 Zhong Jinbao,MF,L,32,CHN,7,false,false,false,stamina,playmaking
 Liu Binbin,MF,R,33,CHN,2,false,false,false,pace,playmaking
 Antoine Leautey,MF,R,30,FRA,8,false,false,false,stamina,pace
-Xu Zhengpeng,MF,R,24,CHN,8,false,false,false,playmaking,passing
+Xu Zhengpeng,MF,R,25,CHN,8,false,false,false,playmaking,passing
 Zheng Haoqian,FW,R,28,CHN,6,true,false,false,stamina,finishing
 Kilian Bevis,FW,R,28,GLP,9,true,false,false,finishing,stamina
-Jiang Lixun,FW,R,24,CHN,7,false,false,false,finishing,dribbling
+Jiang Lixun,FW,R,25,CHN,7,false,false,false,finishing,dribbling
 Jhonder Cádiz,FW,R,31,VEN,4,false,false,false,finishing,passing
-Wang Kang,FW,L,21,CHN,7,false,false,false,pace,stamina
+Wang Kang,FW,L,22,CHN,7,false,false,false,pace,stamina

@@ -1,37 +1,37 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Lennart Moser,GK,R,27,GER,5,true,false,false,reflexes,rushing-out
-Shun Matsuda,GK,R,20,JPN,3,false,false,false,positioning,penalty-saving
+Shun Matsuda,GK,R,21,JPN,3,false,false,false,positioning,penalty-saving
 Kewin,GK,R,31,BRA,9,false,false,false,reflexes,positioning
-Taro Hamada,GK,R,27,JPN,6,false,false,false,reflexes,rushing-out
+Taro Hamada,GK,R,28,JPN,6,false,false,false,reflexes,rushing-out
 Goro Kawanami,GK,R,35,JPN,7,false,false,false,positioning,reflexes
-Shu Ikedo,CB,R,24,JPN,7,false,false,false,tackling,stamina
+Shu Ikedo,CB,R,25,JPN,7,false,false,false,tackling,stamina
 Hiroshi Omori,CB,L,24,JPN,6,false,false,false,marking,passing
 Daichi Tagami,CB,R,33,JPN,9,false,false,false,tackling,heading
 Haruka Motoyama,CB,R,27,JPN,7,false,false,false,passing,stamina
-Ryo Senda,CB,R,24,JPN,8,false,false,false,tackling,finishing
+Ryo Senda,CB,R,25,JPN,8,false,false,false,tackling,finishing
 Yoshitake Suzuki,CB,R,28,JPN,6,true,false,false,heading,tackling
 Yugo Tatsuta,CB,R,28,JPN,5,true,false,false,tackling,heading
-Ryoya Ogawa,FB,L,30,JPN,4,false,false,false,passing,pace
-Soichiro Mori,FB,L,20,JPN,6,true,false,false,tackling,marking
+Ryoya Ogawa,FB,L,31,JPN,4,false,false,false,passing,pace
+Soichiro Mori,FB,L,21,JPN,6,true,false,false,tackling,marking
 Kosuke Shirai,FB,R,32,JPN,5,true,false,false,passing,crossing
-Yota Fujii,FB,R,21,JPN,4,false,false,false,tackling,stamina
+Yota Fujii,FB,R,22,JPN,4,false,false,false,tackling,stamina
 Ryo Takeuchi,MF,R,35,JPN,4,false,false,false,passing,tackling
 Ataru Esaka,MF,R,34,JPN,6,true,false,false,passing,finishing
-Ryo Tabei,MF,R,28,JPN,4,false,false,false,passing,tackling
+Ryo Tabei,MF,R,29,JPN,4,false,false,false,passing,tackling
 Rui Sueyoshi,MF,L,30,JPN,4,false,false,false,pace,crossing
 Ibuki Fujita,MF,R,35,JPN,10,false,false,false,stamina,tackling
 Takaya Kimura,MF,L,28,JPN,7,true,false,false,pace,crossing
 Masaya Matsumoto,MF,R,31,JPN,6,true,false,false,pace,crossing
 Yuta Kamiya,MF,L,29,JPN,6,false,false,false,dribbling,passing
-Kosei Ogura,MF,L,22,JPN,6,false,false,false,passing,playmaking
+Kosei Ogura,MF,L,23,JPN,6,false,false,false,passing,playmaking
 Eiji Miyamoto,MF,R,28,JPN,8,false,false,false,marking,passing
 Jun Nishikawa,MF,R,24,JPN,5,true,false,false,finishing,stamina
 Noah Kenshin Browne,MF,L,25,JPN,6,false,false,false,finishing,dribbling
 Oberdan,MF,R,31,BRA,7,false,false,false,dribbling,passing
 Towa Yamane,MF,L,27,JPN,1,false,false,false,pace,crossing
-Léo Gaúcho,FW,R,25,BRA,1,true,false,false,heading,finishing
+Léo Gaúcho,FW,R,26,BRA,1,true,false,false,heading,finishing
 Na Sang-ho,FW,R,30,KOR,7,true,false,false,finishing,dribbling
 Ryoga Sato,FW,R,27,JPN,4,false,false,false,heading,stamina
 Kota Kawano,FW,R,23,JPN,6,false,false,false,finishing,dribbling
-Kanshiro Suemune,FW,R,24,JPN,8,false,false,false,finishing,pace
+Kanshiro Suemune,FW,R,25,JPN,8,false,false,false,finishing,pace
 Lucão,FW,R,31,BRA,5,false,false,false,finishing,stamina

@@ -1,8 +1,8 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Xue Qinghao,GK,R,26,CHN,7,true,false,false,reflexes,rushing-out
 Ma Zhen,GK,R,28,CHN,5,false,false,false,rushing-out,reflexes
-Sun Dongyang,GK,R,24,CHN,5,false,false,false,positioning,rushing-out
-Wang Jie,GK,R,24,CHN,9,false,false,false,penalty-saving,reflexes
+Sun Dongyang,GK,R,25,CHN,5,false,false,false,positioning,rushing-out
+Wang Jie,GK,R,25,CHN,9,false,false,false,penalty-saving,reflexes
 Jin Shunkai,CB,R,25,CHN,7,false,false,false,stamina,pace
 Jiang Shenglong,CB,R,26,CHN,5,true,false,false,pace,heading
 Zhu Chenjie,CB,L,26,CHN,6,true,false,false,pace,stamina
@@ -10,9 +10,9 @@ Li Songyi,CB,R,33,CHN,7,false,false,false,stamina,heading
 Zhu Yue,CB,R,25,CHN,5,false,false,false,tackling,pace
 Yang Shuai,CB,R,29,CHN,5,false,false,false,stamina,heading
 Shinichi Chan,CB,R,24,HKG,5,false,false,false,finishing,stamina
-Jiang Hongyu,CB,R,24,CHN,9,false,false,false,tackling,marking
-Zhao Shuyi,CB,R,24,CHN,3,false,false,false,tackling,marking
-Zhang Bin,CB,R,22,CHN,6,false,false,false,stamina,pace
+Jiang Hongyu,CB,R,25,CHN,9,false,false,false,tackling,marking
+Zhao Shuyi,CB,R,25,CHN,3,false,false,false,tackling,marking
+Zhang Bin,CB,R,23,CHN,6,false,false,false,stamina,pace
 Wilson Manafá,FB,L,32,POR,3,true,false,false,pace,stamina
 Yang Zexiang,FB,L,32,CHN,4,false,false,false,pace,stamina
 Wang Shilong,FB,R,25,CHN,5,true,false,false,stamina,pace
@@ -22,14 +22,14 @@ Wu Xi,MF,R,37,CHN,7,false,false,false,stamina,marking
 Gao Tianyi,MF,L,28,CHN,6,true,false,false,stamina,passing
 Xu Haoyang,MF,L,27,CHN,3,true,false,false,pace,stamina
 Wang Haijian,MF,R,26,CHN,3,true,false,false,pace,tackling
-Huang Ming,MF,R,24,CHN,9,false,false,false,playmaking,pace
+Huang Ming,MF,R,25,CHN,9,false,false,false,playmaking,pace
 Wu Qipeng,MF,R,19,CHN,10,false,false,false,pace,stamina
 Yang Haoyu,MF,R,20,CHN,6,false,false,false,stamina,pace
-Han Jiawen,MF,L,23,CHN,6,false,false,false,pace,dribbling
-Wang Shilin,MF,R,24,CHN,6,false,false,false,tackling,finishing
+Han Jiawen,MF,L,24,CHN,6,false,false,false,pace,dribbling
+Wang Shilin,MF,R,25,CHN,6,false,false,false,tackling,finishing
 Rafael Ratão,FW,R,31,BRA,6,true,false,false,finishing,pace
 Liu Chengyu,FW,R,20,CHN,7,false,false,false,pace,finishing
 Luís Asué,FW,L,25,EQG,5,true,false,false,finishing,heading
 Makhtar Gueye,FW,R,29,SEN,5,false,false,false,heading,stamina
 Xie Pengfei,FW,L,33,CHN,5,false,false,false,stamina,pace
-Cheng Tianle,FW,R,24,CHN,4,false,false,false,heading,pace
+Cheng Tianle,FW,R,25,CHN,4,false,false,false,heading,pace

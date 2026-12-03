@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Ahmed Al-Hosani,GK,R,32,UAE,7,true,false,false,reflexes,rushing-out
+Ahmed Al-Hosani,GK,R,33,UAE,7,true,false,false,reflexes,rushing-out
 Rashed Ali,GK,R,37,UAE,5,false,false,false,penalty-saving,reflexes
-Rashid Abdalla,GK,R,24,UAE,4,false,false,false,penalty-saving,reflexes
-Rashed Al-Naour,GK,R,24,UAE,5,false,false,false,positioning,reflexes
-Kayque Campos,CB,R,24,BRA,6,true,false,false,heading,tackling
-Rafael Pereira,CB,R,27,BRA,6,false,false,false,stamina,heading
-Ahmed Jshak,CB,R,24,UAE,3,false,false,false,tackling,marking
+Rashid Abdalla,GK,R,25,UAE,4,false,false,false,penalty-saving,reflexes
+Rashed Al-Naour,GK,R,25,UAE,5,false,false,false,positioning,reflexes
+Kayque Campos,CB,R,25,BRA,6,true,false,false,heading,tackling
+Rafael Pereira,CB,R,28,BRA,6,false,false,false,stamina,heading
+Ahmed Jshak,CB,R,25,UAE,3,false,false,false,tackling,marking
+Luis Haquín,CB,R,29,BOL,9,false,false,false,marking,stamina
+Saeed Ahmed Abdulla,CB,R,32,UAE,3,false,false,false,finishing,passing
 Serano Seymor,CB,R,24,NED,7,true,false,false,heading,marking
-Yousef Al-Ameri,FB,L,29,UAE,6,true,false,false,marking,crossing
-Ilyass Lagrimi,FB,L,23,MAR,6,false,false,false,passing,crossing
+Yousef Al-Ameri,FB,L,30,UAE,6,true,false,false,marking,crossing
+Ilyass Lagrimi,FB,L,24,MAR,6,false,false,false,passing,crossing
 Pedro Pavlov,FB,L,26,ARG,7,false,false,false,dribbling,pace
-Akram Nakach,FB,R,24,MAR,6,false,false,false,dribbling,pace
+Akram Nakach,FB,R,24,MAR,6,true,false,false,dribbling,pace
 Junior Flemmings,MF,R,30,JAM,4,true,false,false,playmaking,finishing
 Abdullah Al-Naqbi,MF,R,33,UAE,6,false,false,false,marking,stamina
 Ahmed Barman,MF,R,32,UAE,5,true,false,false,tackling,passing
-Luis Haquín,MF,R,29,BOL,9,false,false,false,marking,stamina
 Selim Amallah,MF,R,30,MAR,7,true,false,false,passing,playmaking
-Khalid Al-Hanaai,MF,R,24,UAE,4,false,false,false,tackling,marking
+Khalid Al-Hanaai,MF,R,25,UAE,4,false,false,false,tackling,marking
 Ahmadou Camara,MF,R,23,GUI,8,false,false,false,playmaking,passing
-Rilwanu Sarki,MF,R,23,NGA,5,false,false,false,pace,dribbling
+Rilwanu Sarki,MF,R,24,NGA,5,false,false,false,pace,dribbling
 Jean N'Guessan,MF,L,23,CIV,7,true,false,false,finishing,playmaking
-Mohamed Al-Eter,MF,R,24,UAE,8,false,false,false,marking,pace
+Mohamed Al-Eter,MF,R,25,UAE,8,false,false,false,marking,pace
 Ramiro Vaca,MF,R,27,BOL,5,false,false,false,finishing,playmaking
 Tarik Tissoudali,FW,R,33,MAR,7,true,false,false,dribbling,finishing
 Aylton Boa Morte,FW,L,33,POR,2,true,false,false,finishing,dribbling
-Yahya Yousri,FW,R,24,EGY,5,false,false,false,dribbling,passing
-Saeed Ahmed Abdulla,FW,R,32,UAE,3,false,false,false,finishing,passing
-Adama Diallo,FW,R,24,CIV,3,false,false,false,dribbling,pace
+Yahya Yousri,FW,R,25,EGY,5,false,false,false,dribbling,passing
+Adama Diallo,FW,R,25,CIV,3,false,false,false,dribbling,pace
 Oumar Traoré,FW,R,24,UAE,5,false,false,false,heading,stamina

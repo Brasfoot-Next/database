@@ -1,39 +1,39 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 José Aurelio Suárez,GK,R,31,ESP,7,true,false,false,positioning,rushing-out
-Haruto Usui,GK,R,28,JPN,5,false,false,false,penalty-saving,reflexes
+Haruto Usui,GK,R,29,JPN,5,false,false,false,penalty-saving,reflexes
 Ryota Suzuki,GK,R,32,JPN,4,false,false,false,positioning,rushing-out
-Michiya Okamoto,GK,R,32,JPN,6,false,false,false,positioning,penalty-saving
+Michiya Okamoto,GK,R,33,JPN,6,false,false,false,positioning,penalty-saving
 Boniface Nduka,CB,R,30,JPN,5,true,false,false,heading,marking
-Ryota Kuboniwa,CB,L,25,JPN,3,false,false,false,heading,passing
+Ryota Kuboniwa,CB,L,26,JPN,3,false,false,false,heading,passing
 Daisuke Suzuki,CB,R,36,JPN,5,false,false,false,heading,stamina
 Takayuki Mae,CB,R,33,JPN,7,false,false,false,tackling,stamina
 Koji Toriumi,CB,L,31,JPN,4,true,false,false,heading,stamina
 Takashi Kawano,CB,R,30,JPN,6,false,false,false,tackling,heading
-Yuzuta Sato DSP,CB,R,24,JPN,9,false,false,false,tackling,pace
-Shunji Saito Type 2,CB,R,24,JPN,5,false,false,false,tackling,pace
+Yuzuta Sato DSP,CB,R,25,JPN,9,false,false,false,tackling,pace
+Shunji Saito Type 2,CB,R,25,JPN,5,false,false,false,tackling,pace
 Dan Hall,CB,R,27,FIJ,7,false,false,false,tackling,stamina
 Yuta Ueda,FB,L,22,JPN,3,false,false,false,crossing,passing
-Rikuto Ishio,FB,L,25,JPN,6,true,false,false,crossing,passing
+Rikuto Ishio,FB,L,26,JPN,6,true,false,false,crossing,passing
 Takahiro Iida,FB,R,32,JPN,7,true,false,false,tackling,stamina
 Taishi Taguchi,MF,R,35,JPN,7,false,false,false,tackling,marking
 Yusuke Kobayashi,MF,R,32,JPN,6,true,false,false,passing,finishing
-Takumi Tsukui,MF,R,25,JPN,6,false,false,false,finishing,dribbling
+Takumi Tsukui,MF,R,26,JPN,6,false,false,false,finishing,dribbling
 Koki Yonekura,MF,L,38,JPN,6,false,false,false,tackling,pace
 Naoki Tsubaki,MF,R,26,JPN,7,false,false,false,finishing,pace
 Naohiro Sugiyama,MF,R,28,JPN,5,false,false,false,finishing,pace
 Matheus Índio,MF,L,27,BRA,4,false,false,false,stamina,pace
-Makoto Himeno,MF,L,18,JPN,6,false,false,false,pace,crossing
+Makoto Himeno,MF,L,19,JPN,6,false,false,false,pace,crossing
 Taiki Amagasa,MF,R,26,JPN,5,false,false,false,tackling,passing
 Takuya Yasui,MF,R,28,JPN,4,true,false,false,marking,passing
 Zain Issaka,MF,R,29,JPN,4,false,false,false,dribbling,playmaking
 Manato Shinada,MF,R,27,JPN,4,true,false,false,passing,finishing
-Haru Ito Type 2,MF,R,24,JPN,8,false,false,false,dribbling,passing
+Haru Ito Type 2,MF,R,25,JPN,8,false,false,false,dribbling,passing
 Hinata Kida,MF,R,26,JPN,7,false,false,false,passing,finishing
 Masaru Hidaka,MF,R,31,JPN,7,false,false,false,tackling,pace
 Kazuki Tanaka,FW,R,26,JPN,5,true,false,false,pace,crossing
 Hiroto Goya,FW,R,32,JPN,2,false,false,false,dribbling,pace
 Daichi Ishikawa,FW,L,30,JPN,5,false,false,false,crossing,pace
 Ken Yamura,FW,L,29,JPN,5,false,false,false,pace,dribbling
-Takumi Matsumura,FW,R,23,JPN,5,false,false,false,dribbling,playmaking
+Takumi Matsumura,FW,R,24,JPN,5,false,false,false,dribbling,playmaking
 Leonardo Rocha,FW,R,29,POR,4,true,false,false,heading,finishing
 Erison,FW,R,27,BRA,7,false,false,false,playmaking,finishing

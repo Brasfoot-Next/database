@@ -1,22 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Alireza Rezaei,GK,R,22,IRN,4,false,false,false,rushing-out,penalty-saving
-Hosseini,GK,R,30,IRN,3,true,false,false,penalty-saving,reflexes
-Sina Saeidifar,GK,L,21,IRN,1,false,false,false,rushing-out,penalty-saving
-Abolfazl Jalali,FB,R,24,IRN,10,true,false,false,crossing,pace
-Saleh Hardani,FB,L,23,IRN,5,true,false,false,finishing,passing
-Kayhan Vali,FB,L,26,IRN,6,false,false,false,crossing,marking
-Aref Gholami,CB,R,25,IRN,2,true,false,false,heading,stamina
-Behafarin,CB,L,23,IRN,5,false,false,false,marking,pace
-Moradmand,CB,R,29,IRN,6,false,false,false,tackling,stamina
-Raphael Silva,CB,L,30,BRA,2,true,false,false,tackling,marking
-Arash Rezavand,MF,R,28,IRN,3,false,false,false,finishing,passing
-Azizbek Amanov,MF,R,24,UZB,9,false,false,false,dribbling,playmaking
-Hosseinzadeh,MF,L,21,IRN,6,true,false,false,playmaking,passing
-Mehdi Mehdipour,MF,L,27,IRN,7,true,false,false,marking,finishing
-Roozbeh Cheshmi,MF,R,29,IRN,4,true,false,false,tackling,finishing
-Saeid Mehri,MF,R,26,IRN,4,false,false,false,marking,finishing
-Zobeir Niknafs,MF,R,29,IRN,9,true,false,false,tackling,marking
-Jafar Salmani,FW,L,25,IRN,6,false,false,false,finishing,pace
-Kevin Yamga,FW,R,25,FRA,3,false,false,false,finishing,dribbling
-Motahari,FW,R,29,IRN,8,true,false,false,finishing,dribbling
-Sobhan Khaghani,FW,L,22,IRN,8,true,false,false,finishing,pace
+Ahoora Nabizadeh U21,GK,R,24,IRN,3,true,false,false,positioning,rushing-out
+Seyed Arya Hosseinifard U23,GK,R,24,IRN,9,false,false,false,rushing-out,penalty-saving
+Habib Far Abbasi,GK,R,29,IRN,8,false,false,false,positioning,reflexes
+Rustam Ashurmatov,CB,R,30,UZB,4,true,false,false,tackling,finishing
+Saman Fallah,CB,R,25,IRN,7,true,false,false,tackling,stamina
+Abolfazl Zoleykhaei U21,CB,R,24,IRN,3,false,false,false,tackling,pace
+Saman Touranian U25,CB,R,25,IRN,6,false,false,false,tackling,marking
+Hossein Goudarzi U25,CB,R,24,IRN,7,false,false,false,tackling,heading
+Saleh Hardani,FB,L,30,IRN,5,true,false,false,finishing,passing
+Aref Aghasi,FB,R,29,IRN,8,true,false,false,tackling,marking
+Iliya Ebrahimi U19,FB,R,24,IRN,8,false,false,false,tackling,stamina
+Hossein Gharloghi U23,FB,R,24,IRN,5,false,false,false,tackling,heading
+Roozbeh Cheshmi,MF,R,30,IRN,4,true,false,false,tackling,finishing
+Amirmohammad Razzaghinia U21,MF,R,20,IRN,8,true,false,false,marking,pace
+Abolfazl Zamani U21,MF,R,20,IRN,7,true,false,false,tackling,heading
+Mehdi Ghayedi Heydari U21,MF,R,24,IRN,6,true,false,false,playmaking,finishing
+Alireza Mohebali U21,MF,R,24,IRN,3,false,false,false,marking,pace
+Esmaeil Gholizadeh U21,MF,R,20,IRN,8,false,false,false,tackling,finishing
+Mehran Ahmadi INJ,MF,R,29,IRN,9,false,false,false,marking,stamina
+Jasir Asani,FW,R,31,ALB,6,true,false,false,pace,finishing
+Mohammadreza Azadi,FW,R,24,IRN,8,true,false,false,finishing,heading
+Jaloliddin Masharipov,FW,R,33,UZB,7,false,false,false,pace,finishing
+Saeed Saharkhizan U23,FW,R,24,IRN,7,false,false,false,finishing,pace
+Alireza Koushki,FW,R,26,IRN,3,false,false,false,crossing,pace
+Ehsan Kheradpishe U19,FW,R,24,IRN,7,false,false,false,finishing,dribbling
+Mohammadhossein Eslami,FW,R,24,IRN,4,false,false,false,finishing,passing

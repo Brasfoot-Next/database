@@ -1,32 +1,32 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Mohammed Khalaf,GK,R,37,UAE,5,true,false,false,positioning,reflexes
-Luiz Turatto,GK,R,21,BRA,5,false,false,false,reflexes,positioning
+Luiz Turatto,GK,R,22,BRA,5,false,false,false,reflexes,positioning
 Adel Fadaaq,GK,R,34,UAE,6,false,false,false,penalty-saving,reflexes
 Fahad Al-Dhanhani,GK,R,35,UAE,3,false,false,false,reflexes,positioning
-Mahamadou Camara,CB,L,25,MLI,7,true,false,false,tackling,heading
+Mahamadou Camara,CB,L,26,MLI,7,true,false,false,tackling,heading
 Hassan Al-Moharrami,CB,R,30,UAE,6,true,false,false,tackling,marking
 Khalid Al-Hashemi,CB,R,29,UAE,4,false,false,false,tackling,pace
-Nemanja Dekovic,FB,L,24,SRB,9,true,false,false,tackling,marking
+Khamis Al Hammadi,CB,R,28,UAE,6,false,false,false,tackling,passing
+Nemanja Dekovic,FB,L,25,SRB,9,true,false,false,tackling,marking
 João Victor,FB,R,26,BRA,6,true,false,false,pace,dribbling
-Khamis Al-Mansoori,FB,R,23,UAE,3,false,false,false,passing,marking
-Khalifa Al-Wahidi,FB,R,24,UAE,4,false,false,false,tackling,marking
+Khamis Al-Mansoori,FB,R,24,UAE,3,false,false,false,passing,marking
+Khalifa Al-Wahidi,FB,R,25,UAE,4,false,false,false,tackling,marking
 Solomon Sosu,MF,R,21,UAE,5,false,false,false,marking,crossing
-Jacob Awoute,MF,R,24,GHA,3,false,false,false,playmaking,pace
+Jacob Awoute,MF,R,25,GHA,3,false,false,false,playmaking,pace
 Fawaz Awana,MF,L,38,UAE,3,true,false,false,finishing,playmaking
-Matar Al-Hosani,MF,R,24,UAE,4,false,false,false,tackling,finishing
+Matar Al-Hosani,MF,R,25,UAE,4,false,false,false,tackling,finishing
 Lionel Verde,MF,R,22,ARG,6,false,false,false,marking,passing
 Suhail Al-Noubi,MF,R,30,UAE,5,false,false,false,playmaking,pace
-Saif Al-Menhali,MF,R,24,UAE,5,false,false,false,marking,stamina
+Saif Al-Menhali,MF,R,25,UAE,5,false,false,false,marking,stamina
 Mackenzie Hunt,MF,R,25,UAE,7,true,false,false,pace,crossing
-Khamis Al Hammadi,MF,R,28,UAE,6,false,false,false,tackling,passing
 Burak İnce,MF,R,22,TUR,6,true,false,false,finishing,stamina
-Alassane Diallo,MF,R,24,MLI,8,false,false,false,passing,pace
+Alassane Diallo,MF,R,25,MLI,8,false,false,false,passing,pace
 Saviour Godwin,MF,R,30,NGA,5,true,false,false,crossing,pace
-Ali Al-Mosaabi,MF,R,24,UAE,6,false,false,false,passing,pace
-Saleh Al-Hosani,MF,R,24,UAE,6,false,false,false,finishing,playmaking
+Ali Al-Mosaabi,MF,R,25,UAE,6,false,false,false,passing,pace
+Saleh Al-Hosani,MF,R,25,UAE,6,false,false,false,finishing,playmaking
 Azizjon Ganiev,MF,R,28,UZB,7,false,false,false,playmaking,finishing
 Ahmed Fawzi,FW,R,25,UAE,6,true,false,false,heading,pace
 Youssoufou Niakaté,FW,R,34,MLI,4,false,false,false,finishing,heading
-Rocky Marciano,FW,R,25,CMR,6,false,false,false,crossing,pace
+Rocky Marciano,FW,R,26,CMR,6,false,false,false,crossing,pace
 Mohamed Awad Alla,FW,R,24,UAE,7,true,false,false,pace,finishing
 Hazza Subait,FW,R,23,UAE,4,false,false,false,finishing,passing

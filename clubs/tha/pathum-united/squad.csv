@@ -1,24 +1,39 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Chatchai Budprom,GK,L,35,THA,2,true,false,false,rushing-out,penalty-saving
-Niamthaisong,GK,L,21,THA,5,false,false,false,rushing-out,penalty-saving
-Saharat Pongsuwan,FB,L,26,THA,5,true,false,false,marking,passing
-Channgom,FB,R,25,THA,10,true,false,false,crossing,marking
-Andres Tunez,CB,L,35,VEN,1,true,false,false,tackling,marking
-Irfan Fandi,CB,R,24,SGP,7,true,false,false,marking,pace
-Surachat Sareepim,MF,R,36,THA,7,true,false,false,playmaking,pace
-Supasak Sarapee,MF,L,22,THA,3,true,false,false,passing,finishing
-Sarach Yooyen,MF,R,30,THA,7,true,false,false,tackling,pace
-Diogo,FW,L,35,BRA,3,true,false,false,finishing,pace
-Teerasil Dangda,FW,R,34,THA,4,true,false,false,dribbling,finishing
-Phuthawchueak,GK,L,32,THA,8,false,false,false,positioning,penalty-saving
-Nakin Wisetchat,FB,R,23,THA,3,false,false,false,marking,passing
-Ernesto Phumipha,FB,L,32,THA,8,false,false,false,crossing,pace
-Chirachin,CB,L,21,THA,10,false,false,false,heading,stamina
-Jakkaphan Praisuwan,CB,R,27,THA,6,false,false,false,heading,stamina
-Kanitsribumphen,MF,R,24,THA,8,true,false,false,marking,passing
-Jaroensak Wonggorn,MF,R,25,THA,5,false,false,false,finishing,passing
-Xaysensourinthone,FW,L,27,THA,5,false,false,false,finishing,dribbling
-Tawan Khotrsupho,FW,R,22,THA,9,false,false,false,playmaking,finishing
-Thongkiri,MF,L,25,THA,2,false,false,false,tackling,heading
-Sukjitthammakul,MF,R,27,THA,4,false,false,false,tackling,finishing
-Kanokpon Buspakom,MF,R,22,THA,10,false,false,false,marking,finishing
+Issarapong Waewdee,GK,R,24,THA,6,true,false,false,rushing-out,penalty-saving
+Saranon Anuin,GK,R,32,THA,6,false,false,false,positioning,rushing-out
+Nalawich Intacharoen,GK,R,24,THA,4,false,false,false,positioning,reflexes
+Phattharapong Rawangpai,GK,R,24,THA,4,false,false,false,reflexes,positioning
+Chanasorn Kaewyos,GK,R,24,THA,8,false,false,false,reflexes,positioning
+Ashiravit Nutsuntia,GK,R,24,THA,8,false,false,false,penalty-saving,reflexes
+Chanon Tamma,CB,R,22,THA,8,true,false,false,tackling,finishing
+Chanapach Buaphan,CB,R,22,THA,7,true,false,false,tackling,marking
+Takahiro Yanagi,CB,R,29,JPN,3,false,false,false,tackling,finishing
+Elias Dolah,CB,R,33,THA,5,false,false,false,tackling,pace
+Pawee Tanthatemee,CB,R,30,THA,9,false,false,false,tackling,pace
+Saharat Pongsuwan,FB,L,30,THA,5,true,false,false,marking,passing
+Marko Nikolić,FB,R,28,SRB,7,true,false,false,tackling,pace
+Waris Choolthong,FB,R,22,THA,6,false,false,false,tackling,heading
+Edin Osmanovic,FB,R,24,LUX,4,false,false,false,tackling,finishing
+Yeferson Quintana,MF,R,30,URU,4,true,false,false,marking,passing
+Leon James,MF,R,25,THA,7,true,false,false,tackling,marking
+Kritsada Kaman,MF,R,27,THA,6,true,false,false,finishing,playmaking
+Sarach Yooyen,MF,R,34,THA,7,true,false,false,tackling,pace
+Akarapong Pumwisat,MF,R,31,THA,9,false,false,false,dribbling,passing
+Lucas Andersen,MF,R,32,DEN,7,false,false,false,tackling,marking
+Chanathip Songkrasin,MF,R,33,THA,8,false,false,false,marking,stamina
+Pasqual Verkamp,MF,R,29,THA,6,false,false,false,tackling,finishing
+Anthony Belmonte,MF,R,31,FRA,7,false,false,false,dribbling,passing
+Jonathan Scherzer,MF,R,31,AUT,7,false,false,false,marking,pace
+Hugo Rama,MF,R,30,ESP,6,false,false,false,playmaking,dribbling
+Ryan Edwards,MF,R,24,AUS,8,false,false,false,playmaking,pace
+Fabio Kaufmann,MF,R,34,GER,4,false,false,false,tackling,passing
+Tanasith Siripala,MF,R,31,THA,5,false,false,false,tackling,pace
+Krttapat Seangsawat,MF,R,24,THA,3,false,false,false,finishing,passing
+Raniel,FW,R,30,BRA,6,true,false,false,finishing,heading
+Surachat Sareepim,FW,R,40,THA,7,true,false,false,playmaking,pace
+Patrik Gustavsson,FW,R,25,THA,9,false,false,false,dribbling,passing
+Ashley Coffey,FW,R,33,ENG,4,false,false,false,finishing,pace
+Matheus Costa,FW,R,24,BRA,8,false,false,false,dribbling,finishing
+João Magno,FW,R,29,BRA,7,false,false,false,finishing,heading
+Pichaya Chaiwarangkun,FW,R,24,THA,5,false,false,false,finishing,dribbling
+Ratthasat Buaban,FW,R,24,THA,3,false,false,false,dribbling,finishing

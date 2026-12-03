@@ -2,8 +2,8 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Li Hao,GK,R,22,CHN,7,true,false,false,reflexes,positioning
 Liu Shibo,GK,R,29,CHN,8,false,false,false,reflexes,positioning
 Dong Hang,GK,R,33,CHN,5,false,false,false,penalty-saving,reflexes
-Qi Bingyu,GK,R,22,CHN,5,false,false,false,penalty-saving,positioning
-Wang Ziquan,GK,R,24,CHN,7,false,false,false,rushing-out,penalty-saving
+Qi Bingyu,GK,R,23,CHN,5,false,false,false,penalty-saving,positioning
+Wang Ziquan,GK,R,25,CHN,7,false,false,false,rushing-out,penalty-saving
 Bruno Viana,CB,R,31,BRA,6,true,false,false,stamina,heading
 Elnizar Lohman,CB,R,18,CHN,7,false,false,false,marking,pace
 Samir Memišević,CB,R,33,BIH,9,false,false,false,tackling,marking
@@ -14,11 +14,11 @@ Sun Jie,CB,R,35,CHN,3,false,false,false,stamina,heading
 Zhao Honglue,FB,L,37,CHN,6,true,false,false,stamina,crossing
 Ding Haifeng,FB,L,35,CHN,6,false,false,false,pace,playmaking
 Dong Yu,FB,R,32,CHN,7,true,false,false,stamina,dribbling
-Jin Shiming,MF,R,24,CHN,5,true,false,false,playmaking,dribbling
+Jin Shiming,MF,R,25,CHN,5,true,false,false,playmaking,dribbling
 Zhang Xiuwei,MF,R,30,CHN,6,true,false,false,stamina,pace
 Barak Braunshtain,MF,R,27,HKG,6,true,false,false,tackling,passing
 He Longhai,MF,R,25,CHN,7,true,false,false,pace,dribbling
-Meng Jingchao,MF,R,23,CHN,5,false,false,false,stamina,pace
+Meng Jingchao,MF,R,24,CHN,5,false,false,false,stamina,pace
 Wang Gengrui,MF,R,18,CHN,8,false,false,false,finishing,playmaking
 Peng Xinli,MF,L,35,CHN,5,false,false,false,stamina,pace
 Yang Zhanpeng,MF,R,19,CHN,6,false,false,false,marking,pace
@@ -29,4 +29,4 @@ Nélson da Luz,FW,L,28,ANG,7,false,false,false,pace,stamina
 Davidson,FW,L,35,BRA,5,true,false,false,stamina,pace
 Afrden Asqer,FW,R,23,CHN,9,false,false,false,finishing,pace
 Jia Weiwei,FW,R,19,CHN,9,false,false,false,finishing,stamina
-Zhang Boxuan,FW,R,19,CHN,1,false,false,false,finishing,pace
+Zhang Boxuan,FW,R,20,CHN,1,false,false,false,finishing,pace

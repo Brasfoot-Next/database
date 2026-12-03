@@ -5,8 +5,8 @@ reputation = 1
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "JRD Tata Sports Complex"
+capacity = 24424
 
 [coach]
 name = "Rei Barla"

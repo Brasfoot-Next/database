@@ -1,32 +1,32 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 No Dong-geon,GK,R,35,KOR,8,true,false,false,positioning,penalty-saving
 Cho Sung-hoon,GK,R,28,KOR,8,false,false,false,reflexes,positioning
-Cho Sung-bin,GK,R,24,KOR,5,false,false,false,penalty-saving,reflexes
-Gong Tae-yun,GK,R,24,KOR,7,false,false,false,positioning,penalty-saving
-Lee Seung-hwan,GK,R,24,KOR,4,false,false,false,penalty-saving,reflexes
-Cho Yoon-sung,CB,R,24,KOR,6,true,false,false,tackling,marking
+Cho Sung-bin,GK,R,25,KOR,5,false,false,false,penalty-saving,reflexes
+Gong Tae-yun,GK,R,25,KOR,7,false,false,false,positioning,penalty-saving
+Lee Seung-hwan,GK,R,25,KOR,4,false,false,false,penalty-saving,reflexes
+Cho Yoon-sung,CB,R,25,KOR,6,true,false,false,tackling,marking
 Bak Keon-woo,CB,R,25,KOR,4,true,false,false,tackling,finishing
-Lee Min-hyung,CB,R,24,KOR,9,false,false,false,tackling,heading
+Lee Min-hyung,CB,R,25,KOR,9,false,false,false,tackling,heading
+Jo Ju-young,CB,R,32,KOR,8,false,false,false,finishing,stamina
 Rafael Bandeira,CB,R,25,POR,4,false,false,false,marking,pace
-Park Jin Young,CB,R,25,KOR,6,false,false,false,heading,passing
-Kang Eui-bin,FB,L,24,KOR,4,true,false,false,tackling,pace
+Park Jin Young,CB,R,26,KOR,6,false,false,false,heading,passing
+Kang Eui-bin,FB,L,25,KOR,4,true,false,false,tackling,pace
 Yun Suk-young,FB,R,36,KOR,6,true,false,false,crossing,passing
-Lee Kang-han,FB,R,24,KOR,4,false,false,false,tackling,marking
-Lee Chang-hoon,FB,R,24,KOR,9,false,false,false,tackling,stamina
+Lee Kang-han,FB,R,25,KOR,4,false,false,false,tackling,marking
+Lee Chang-hoon,FB,R,25,KOR,9,false,false,false,tackling,stamina
 Kim Sun-min,MF,R,35,KOR,4,true,false,false,tackling,marking
-Heo Seung-chan,MF,R,24,KOR,6,true,false,false,marking,passing
-Lee Dong-won,MF,R,24,KOR,4,true,false,false,tackling,marking
-Min Ji Hoon,MF,R,22,KOR,7,true,false,false,pace,passing
-Jung Jin-woo,MF,R,24,KOR,3,false,false,false,finishing,passing
-Ju Na-mu,MF,R,24,KOR,8,false,false,false,tackling,marking
+Heo Seung-chan,MF,R,25,KOR,6,true,false,false,marking,passing
+Lee Dong-won,MF,R,25,KOR,4,true,false,false,tackling,marking
+Min Ji Hoon,MF,R,23,KOR,7,true,false,false,pace,passing
+Jung Jin-woo,MF,R,25,KOR,3,false,false,false,finishing,passing
+Ju Na-mu,MF,R,25,KOR,8,false,false,false,tackling,marking
 Francisco Geraldes,MF,R,31,POR,4,false,false,false,playmaking,passing
 Baek Sung-dong,FW,R,35,KOR,9,false,false,false,pace,dribbling
-Kim Doo-hyeon,FW,R,24,KOR,4,true,false,false,finishing,stamina
+Kim Doo-hyeon,FW,R,25,KOR,4,true,false,false,finishing,stamina
 Mender García,FW,R,28,COL,7,true,false,false,heading,stamina
-Lee Jong-eon,FW,R,24,KOR,8,false,false,false,dribbling,passing
-Seo Jae-won,FW,R,24,KOR,7,false,false,false,finishing,stamina
-Jo Ju-young,FW,R,32,KOR,8,false,false,false,finishing,stamina
-Song Chang-seok,FW,R,24,KOR,8,false,false,false,finishing,stamina
-Yang Young-bin,FW,R,24,KOR,7,false,false,false,heading,pace
-Lee Yun-hwan,FW,R,24,KOR,7,false,false,false,finishing,dribbling
-Lee Dong-jin,FW,R,24,KOR,6,false,false,false,finishing,heading
+Lee Jong-eon,FW,R,25,KOR,8,false,false,false,dribbling,passing
+Seo Jae-won,FW,R,25,KOR,7,false,false,false,finishing,stamina
+Song Chang-seok,FW,R,25,KOR,8,false,false,false,finishing,stamina
+Yang Young-bin,FW,R,25,KOR,7,false,false,false,heading,pace
+Lee Yun-hwan,FW,R,25,KOR,7,false,false,false,finishing,dribbling
+Lee Dong-jin,FW,R,25,KOR,6,false,false,false,finishing,heading

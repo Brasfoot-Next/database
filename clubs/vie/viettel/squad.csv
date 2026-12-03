@@ -1,22 +1,33 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Manh Tran,GK,R,30,VIE,4,true,false,false,positioning,penalty-saving
-Tai Quang,GK,L,25,VIE,6,false,false,false,penalty-saving,reflexes
-Son Ngo,GK,R,25,VIE,9,false,false,false,positioning,penalty-saving
-Chien Nguyen,FB,R,23,VIE,8,true,false,false,finishing,passing
-Thang Nguyen,FB,L,22,VIE,1,false,false,false,finishing,passing
-Cao Tran,FB,L,23,VIE,4,true,false,false,finishing,pace
-Kien Nguyen,FB,R,22,VIE,7,false,false,false,crossing,marking
-Binh Nguyen,CB,L,21,VIE,1,true,false,false,marking,pace
-Dung Bui,CB,R,26,VIE,5,false,false,false,heading,stamina
-Thiet Truong,CB,R,27,VIE,5,true,false,false,tackling,stamina
-Thuong Bui,MF,R,26,VIE,5,true,false,false,passing,finishing
-Duc Nguyen,MF,L,24,VIE,10,true,false,false,passing,finishing
-Son Tran,MF,L,25,VIE,9,false,false,false,passing,finishing
-Nguyen,MF,R,24,VIE,10,false,false,false,marking,finishing
-Ngoc Ho,MF,L,29,VIE,8,false,false,false,marking,passing
-Geovane Magno,MF,L,28,BRA,9,true,false,false,finishing,passing
-Abdumuminov,MF,L,29,UZB,4,true,false,false,tackling,pace
-Hao Duong,FW,R,25,VIE,7,false,false,false,heading,finishing
-Pedro Paulo,FW,L,28,BRA,7,true,false,false,pace,finishing
-Caíque Lemes,FW,L,29,BRA,3,false,false,false,dribbling,finishing
-Anh Truong,FW,R,23,VIE,7,true,false,false,finishing,stamina
+Lawrence Caruso,GK,R,29,AUS,7,true,false,false,positioning,penalty-saving
+Nguyễn Văn Việt,GK,R,24,VIE,6,false,false,false,positioning,rushing-out
+Phí Minh Long,GK,R,31,VIE,3,false,false,false,reflexes,positioning
+Lương Chí Khải,CB,R,27,VIE,8,true,false,false,tackling,pace
+Nguyễn Thanh Bình,CB,R,26,VIE,7,true,false,false,marking,pace
+Bùi Tiến Dũng,CB,R,31,VIE,7,false,false,false,tackling,stamina
+Phan Tuấn Tài,CB,R,25,VIE,8,false,false,false,tackling,marking
+Đào Văn Nam,FB,L,30,VIE,8,true,false,false,tackling,pace
+Lucas Alves,FB,R,34,BRA,5,false,false,false,finishing,dribbling
+Phạm Trung Hiếu,FB,R,28,VIE,9,true,false,false,tackling,marking
+Đinh Viết Tú,FB,R,34,VIE,4,false,false,false,tackling,pace
+André Luiz,MF,R,24,BRA,5,true,false,false,tackling,marking
+Wesley Natã,MF,R,31,BRA,5,true,false,false,playmaking,dribbling
+Nguyễn Hữu Thắng,MF,R,26,VIE,8,true,false,false,marking,pace
+Khuất Văn Khang,MF,R,23,VIE,5,true,false,false,marking,stamina
+Paulinho Curuá,MF,R,29,BRA,6,false,false,false,playmaking,dribbling
+Nguyễn Đức Hoàng Minh,MF,R,24,VIE,7,false,false,false,dribbling,passing
+Đinh Xuân Tiến,MF,R,23,VIE,5,false,false,false,marking,pace
+Nguyễn Hoàng Khanh,MF,R,24,VIE,6,false,false,false,tackling,passing
+Doãn Ngọc Tân,MF,R,32,VIE,9,false,false,false,passing,pace
+Damian Vu Thanh,MF,R,23,POL,8,false,false,false,marking,pace
+Hoàng Văn Thái,MF,R,24,VIE,8,false,false,false,marking,pace
+Nguyễn Hữu Nam,MF,R,24,VIE,7,false,false,false,tackling,passing
+Nguyễn Văn Tú,MF,R,24,VIE,7,false,false,false,marking,passing
+Lê Quốc Nhật Nam,MF,R,25,VIE,5,false,false,false,dribbling,passing
+Triệu Việt Hưng,MF,R,29,VIE,9,false,false,false,tackling,pace
+Trần Danh Trung,FW,R,26,VIE,4,true,false,false,dribbling,passing
+Ribamar,FW,R,29,BRA,7,true,false,false,pace,dribbling
+Hernandes Rodrigues,FW,R,27,BRA,5,false,false,false,finishing,heading
+Rimario Gordon,FW,R,32,JAM,7,false,false,false,pace,dribbling
+Nhâm Mạnh Dũng,FW,R,26,VIE,4,false,false,false,pace,dribbling
+Júnior Brandão,FW,R,31,BRA,4,false,false,false,finishing,dribbling

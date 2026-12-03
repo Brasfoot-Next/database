@@ -1,21 +1,34 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Set Aung,GK,R,21,MYA,3,true,false,false,positioning,penalty-saving
-Richard Zhang,GK,R,20,MYA,3,false,false,false,positioning,penalty-saving
-Myint Aris,GK,R,22,MYA,6,false,false,false,reflexes,positioning
-Hein Mann,FB,R,25,MYA,9,true,false,false,crossing,pace
-Jimmy Hu,FB,L,24,MYA,8,true,false,false,marking,passing
-Michael Oo,FB,L,19,MYA,1,false,false,false,marking,pace
-Ronald Htun,CB,R,19,MYA,2,true,false,false,tackling,heading
-Ba Zhao,CB,L,21,MYA,2,true,false,false,tackling,heading
-Tihamér Min,CB,R,26,MYA,10,false,false,false,heading,stamina
-Sara Oo,CB,L,26,MYA,3,false,false,false,marking,pace
-Ba Maung,MF,L,27,MYA,7,true,false,false,tackling,marking
-Moe Min,MF,R,28,MYA,9,true,false,false,tackling,heading
-Sara Aung,MF,R,18,MYA,7,true,false,false,marking,finishing
-Sara Crampton,MF,R,29,MYA,6,true,false,false,passing,playmaking
-Stanley Bao,MF,R,18,MYA,3,false,false,false,playmaking,pace
-Myint Khin,MF,R,28,MYA,8,false,false,false,passing,finishing
-John Aung,FW,R,18,MYA,10,true,false,false,pace,finishing
-Peter Bao,FW,L,19,MYA,2,true,false,false,pace,finishing
-Moe Aung,FW,R,23,MYA,2,false,false,false,pace,finishing
-Eike Oo,FW,L,19,MYA,3,false,false,false,heading,pace
+Pyae Phyo Thu,GK,R,24,MYA,4,true,false,false,rushing-out,penalty-saving
+Sai Thiha Naing,GK,R,24,MYA,9,false,false,false,positioning,rushing-out
+Kyaw Zin Phyo,GK,R,32,MYA,6,false,false,false,positioning,reflexes
+Pyae Phyo Aung,GK,R,35,MYA,4,false,false,false,rushing-out,penalty-saving
+Ye Min Thu,CB,R,29,MYA,5,true,false,false,heading,stamina
+Aung Wunna Soe,CB,R,24,MYA,6,true,false,false,tackling,heading
+Naung Naung Soe,CB,R,24,MYA,7,false,false,false,marking,pace
+Phyo Pyae Sone,CB,R,24,MYA,6,false,false,false,tackling,finishing
+Everett Boateng,CB,R,24,GHA,4,false,false,false,tackling,marking
+Kaung Min Htut,CB,R,24,MYA,8,false,false,false,marking,pace
+Nanda Kyaw,FB,L,30,MYA,4,true,false,false,marking,passing
+Hein Thiha Zaw,FB,R,31,MYA,4,true,false,false,crossing,pace
+Thet Hein Soe,FB,R,24,MYA,7,false,false,false,marking,pace
+Rodrigue Nanitelamio,FB,R,24,FRA,4,false,false,false,tackling,stamina
+Stephen Owusu,MF,R,24,GHA,8,true,false,false,playmaking,pace
+Lwin Moe Aung,MF,R,27,MYA,7,true,false,false,playmaking,dribbling
+Ye Yint Aung,MF,R,24,MYA,4,true,false,false,marking,passing
+Soe Min Oo,MF,R,24,MYA,6,true,false,false,passing,pace
+Lin Htet Soe,MF,R,24,MYA,4,false,false,false,playmaking,dribbling
+Thet Wai Moe,MF,R,24,MYA,5,false,false,false,passing,finishing
+Kaung Myat Kyaw,MF,R,24,MYA,5,false,false,false,playmaking,dribbling
+Daniel Tokaren,MF,R,24,RUS,8,false,false,false,tackling,passing
+Myo Ko Tun,MF,R,31,MYA,9,false,false,false,finishing,passing
+Nyein Chan Aung,MF,R,30,MYA,5,false,false,false,tackling,marking
+Mark Sekyi,MF,R,24,GHA,4,false,false,false,marking,passing
+Kyaw Min Oo,MF,R,30,MYA,7,false,false,false,tackling,passing
+Carlos Damian,FW,R,24,BRA,4,true,false,false,dribbling,passing
+Sa Aung Pyae Ko,FW,R,28,MYA,5,true,false,false,dribbling,finishing
+Peter Aunng Wai Htoo,FW,R,24,MYA,4,false,false,false,finishing,heading
+Zwe Man Thar,FW,R,24,MYA,8,false,false,false,dribbling,finishing
+Thu Rein Tun,FW,R,24,MYA,7,false,false,false,finishing,heading
+Aung Kyaw Naing,FW,R,32,MYA,6,false,false,false,pace,dribbling
+Edson Dos Santos,FW,R,24,BRA,7,false,false,false,heading,pace

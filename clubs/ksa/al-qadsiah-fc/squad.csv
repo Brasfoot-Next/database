@@ -1,17 +1,17 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Koen Casteels,GK,L,34,BEL,10,true,false,false,reflexes,positioning
 Ahmed Al Kassar,GK,R,35,KSA,1,false,false,false,reflexes,rushing-out
-Abdullah Al-Muhaysin,GK,R,24,KSA,9,false,false,false,positioning,penalty-saving
+Abdullah Al-Muhaysin,GK,R,25,KSA,9,false,false,false,positioning,penalty-saving
 Meshari Sunyur,GK,R,25,KSA,7,false,false,false,positioning,reflexes
-Wafi Al-Aklabi,GK,R,24,KSA,9,false,false,false,positioning,rushing-out
+Wafi Al-Aklabi,GK,R,25,KSA,9,false,false,false,positioning,rushing-out
 Jehad Thakri,CB,R,25,KSA,3,true,false,false,tackling,marking
-Abdulelah Al-Ghwayzan,CB,R,24,KSA,3,false,false,false,heading,stamina
+Abdulelah Al-Ghwayzan,CB,R,25,KSA,3,false,false,false,heading,stamina
 Gaston Alvarez,CB,L,26,URU,4,true,false,false,pace,marking
 Waleed Al Ahmed,CB,L,27,KSA,7,false,false,false,heading,tackling
 Mohammed Qassem,CB,R,31,KSA,6,false,false,false,tackling,heading
-Ali Badra Diabaté,CB,R,24,CIV,5,false,false,false,tackling,stamina
-Ahmed Al-Siyahi,CB,R,24,KSA,8,false,false,false,tackling,pace
-Abdulaziz Al-Qarawi,CB,R,24,KSA,5,false,false,false,tackling,marking
+Ali Badra Diabaté,CB,R,25,CIV,5,false,false,false,tackling,stamina
+Ahmed Al-Siyahi,CB,R,25,KSA,8,false,false,false,tackling,pace
+Abdulaziz Al-Qarawi,CB,R,25,KSA,5,false,false,false,tackling,marking
 Nacho,FB,L,36,ESP,7,true,false,false,marking,finishing
 Yasser Al Shahrani,FB,L,34,KSA,7,false,false,false,stamina,pace
 Mohammed Abu Al Shamat,FB,R,24,KSA,8,true,false,false,stamina,pace
@@ -24,7 +24,7 @@ Tijjani Reijnders,MF,L,28,NED,7,true,true,false,stamina,passing
 Mohammed Al Qahtani,MF,L,24,KSA,5,false,false,false,pace,dribbling
 Abdulmalik Al Jaber,MF,R,22,KSA,6,false,false,false,stamina,pace
 Christopher Bonsu Baah,MF,L,22,GHA,9,false,false,false,pace,dribbling
-Eyad Housa,MF,R,24,KSA,3,false,false,false,passing,pace
+Eyad Housa,MF,R,25,KSA,3,false,false,false,passing,pace
 Abdulaziz Al-Aliwa,MF,R,22,KSA,7,false,false,false,playmaking,dribbling
 Abdullah Al Salem,FW,R,34,KSA,6,false,false,false,stamina,finishing
 Haitham Asiri,FW,R,25,KSA,9,false,false,false,pace,dribbling

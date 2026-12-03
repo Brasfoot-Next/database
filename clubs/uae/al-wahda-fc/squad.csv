@@ -1,21 +1,21 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Facundo Lirussi,GK,R,21,PAR,7,false,false,false,reflexes,rushing-out
-Hazaa Ammar,GK,R,27,UAE,6,true,false,false,reflexes,penalty-saving
+Facundo Lirussi,GK,R,22,PAR,7,false,false,false,reflexes,rushing-out
+Hazaa Ammar,GK,R,28,UAE,6,true,false,false,reflexes,penalty-saving
 Zayed Al-Hammadi,GK,R,30,UAE,7,false,false,false,positioning,penalty-saving
 Lucas Pimenta,CB,R,26,UAE,6,true,false,false,heading,marking
-Lautaro Montenegro,CB,R,24,ARG,5,false,false,false,tackling,marking
+Lautaro Montenegro,CB,R,25,ARG,5,false,false,false,tackling,marking
 Ala Zhir,CB,L,26,UAE,7,true,false,false,heading,marking
-Hazaa Shehab,CB,R,24,UAE,4,false,false,false,tackling,marking
-Favour Ogbu,CB,R,24,NGA,7,false,false,false,tackling,marking
-Amenallah Majhed,CB,R,24,TUN,4,false,false,false,heading,stamina
-Rashed Issam,CB,R,24,UAE,6,false,false,false,tackling,heading
+Hazaa Shehab,CB,R,25,UAE,4,false,false,false,tackling,marking
+Favour Ogbu,CB,R,25,NGA,7,false,false,false,tackling,marking
+Amenallah Majhed,CB,R,25,TUN,4,false,false,false,heading,stamina
+Rashed Issam,CB,R,25,UAE,6,false,false,false,tackling,heading
 Renne Rivas,FB,L,23,VEN,6,true,false,false,tackling,marking
-Mansour Burghash,FB,R,22,UAE,7,false,false,false,stamina,crossing
-Guga,FB,R,23,POR,6,true,false,false,crossing,pace
+Mansour Burghash,FB,R,23,UAE,7,false,false,false,stamina,crossing
+Guga,FB,R,24,POR,6,true,false,false,crossing,pace
 Mohammad Ghorbani,MF,R,25,IRN,10,true,false,false,marking,passing
 Adam Gnezda Cerin,MF,R,27,SVN,6,true,false,false,stamina,passing
 Abdulla Hamad,MF,L,25,UAE,5,true,false,false,playmaking,dribbling
-Mobin Dehghan,MF,L,21,IRN,6,false,false,false,passing,playmaking
+Mobin Dehghan,MF,L,22,IRN,6,false,false,false,passing,playmaking
 Gerónimo Rivera,MF,R,23,ARG,7,false,false,false,heading,finishing
 Jadsom,MF,R,25,BRA,5,true,false,false,passing,finishing
 Arnau Pradas,MF,R,20,ESP,5,false,false,false,pace,crossing
@@ -27,4 +27,4 @@ Facundo Kruspzky,FW,L,24,ARG,2,false,false,false,finishing,stamina
 Asher Agbinone,FW,R,21,ENG,6,true,false,false,finishing,dribbling
 Christian Benteke,FW,R,36,BEL,2,true,false,false,heading,finishing
 Omar Khribin,FW,L,32,SYR,7,false,false,false,finishing,pace
-Abdulqader Al-Somhi,FW,R,24,YEM,8,false,false,false,finishing,passing
+Abdulqader Al-Somhi,FW,R,25,YEM,8,false,false,false,finishing,passing

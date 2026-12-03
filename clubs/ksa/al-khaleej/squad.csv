@@ -1,15 +1,16 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Mohammed Al Ibrahim,GK,R,24,KSA,6,false,false,false,reflexes,positioning
-Mohammed Al Ghanem,GK,R,20,KSA,5,false,false,false,penalty-saving,reflexes
+Mohammed Al Ibrahim,GK,R,25,KSA,6,false,false,false,reflexes,positioning
+Mohammed Al Ghanem,GK,R,21,KSA,5,false,false,false,penalty-saving,reflexes
 Anthony Moris,GK,L,36,LUX,6,true,false,false,positioning,reflexes
 Marwan Al Haidari,GK,L,30,KSA,4,false,false,false,positioning,reflexes
 Mohammed Al-Khabrani,CB,R,33,KSA,6,false,false,false,tackling,pace
 Kiki Kouyaté,CB,R,29,GUI,5,true,false,false,tackling,marking
 Ahmed Assiri,CB,R,35,KSA,7,false,false,false,tackling,marking
-Ali Al-Shaafi,CB,R,24,KSA,8,false,false,false,tackling,stamina
+Ali Al-Shaafi,CB,R,25,KSA,8,false,false,false,tackling,stamina
 Abdullah Al Hafith,CB,R,34,KSA,7,true,false,false,stamina,heading
-Hamed Al-Zahri,CB,R,24,KSA,6,false,false,false,tackling,pace
-Raed Al-Shanqiti,CB,R,24,KSA,6,false,false,false,tackling,marking
+Hamed Al-Zahri,CB,R,25,KSA,6,false,false,false,tackling,pace
+Fawaz Al-Sqoor,CB,R,30,KSA,8,false,false,false,finishing,playmaking
+Raed Al-Shanqiti,CB,R,25,KSA,6,false,false,false,tackling,marking
 Pedro Rebocho,FB,L,31,POR,10,true,false,false,stamina,pace
 Abdullah Al Ammar,FB,L,32,KSA,7,false,false,false,stamina,pace
 Hamad Al Jayzani,FB,R,33,KSA,7,true,false,false,stamina,pace
@@ -22,16 +23,15 @@ Mansour Hamzi,MF,R,34,KSA,6,true,false,false,stamina,pace
 Bader Munshi,MF,R,27,KSA,7,false,false,false,playmaking,passing
 Nawaf Al-Sadi,MF,R,26,KSA,6,false,false,false,tackling,finishing
 Miguel Crespo,MF,R,30,POR,6,false,false,false,stamina,dribbling
-Rakan Al-Kaabi,MF,R,24,KSA,4,false,false,false,tackling,pace
-Ali Abdulrouf,MF,R,24,KSA,4,false,false,false,passing,pace
-Fawaz Al-Sqoor,MF,R,30,KSA,8,false,false,false,finishing,playmaking
+Rakan Al-Kaabi,MF,R,25,KSA,4,false,false,false,tackling,pace
+Ali Abdulrouf,MF,R,25,KSA,4,false,false,false,passing,pace
 Hussain Al-Eisa,MF,R,26,KSA,8,false,false,false,tackling,finishing
-Faisal Al-Bakr,MF,R,24,KSA,4,false,false,false,dribbling,passing
-Abdoulie Mboge,MF,R,24,GAM,5,false,false,false,passing,finishing
+Faisal Al-Bakr,MF,R,25,KSA,4,false,false,false,dribbling,passing
+Abdoulie Mboge,MF,R,25,GAM,5,false,false,false,passing,finishing
 Fahad Al Rashidi,MF,R,29,KSA,6,false,false,false,pace,dribbling
 Joshua King,FW,L,34,NOR,5,true,false,false,dribbling,pace
-Mateo Benegas,FW,R,24,ARG,6,true,false,false,finishing,heading
-Witcha,FW,R,24,CPV,7,false,false,false,finishing,heading
+Mateo Benegas,FW,R,25,ARG,6,true,false,false,finishing,heading
+Witcha,FW,R,25,CPV,7,false,false,false,finishing,heading
 Thamer Al Khaibari,FW,L,21,KSA,6,false,false,false,stamina,pace
-Abdulmajeed Al Khathami,FW,R,22,KSA,2,false,false,false,pace,heading
+Abdulmajeed Al Khathami,FW,R,23,KSA,2,false,false,false,pace,heading
 Musa Barrow,FW,L,28,GAM,9,false,false,false,pace,dribbling

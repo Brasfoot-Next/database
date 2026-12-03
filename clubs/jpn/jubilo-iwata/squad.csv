@@ -2,20 +2,20 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Eiji Kawashima,GK,R,43,JPN,7,false,false,false,positioning,penalty-saving
 Ayumi Niekawa,GK,R,32,JPN,4,true,false,false,rushing-out,positioning
 Ryuki Miura,GK,L,34,JPN,5,false,false,false,penalty-saving,reflexes
-Keitaro Nakajima,GK,R,26,JPN,9,false,false,false,positioning,rushing-out
+Keitaro Nakajima,GK,R,27,JPN,9,false,false,false,positioning,rushing-out
 Danilo Cardoso,CB,R,29,BRA,8,true,false,false,tackling,marking
-Takuro Ezaki,CB,L,27,JPN,7,false,false,false,stamina,heading
-Daisuke Kato,CB,R,28,JPN,5,true,false,false,tackling,marking
+Takuro Ezaki,CB,L,28,JPN,7,false,false,false,stamina,heading
+Daisuke Kato,CB,R,29,JPN,5,true,false,false,tackling,marking
 Katsunori Ueebisu,CB,R,30,JPN,5,false,false,false,passing,marking
 Kosuke Yamazaki,CB,L,31,JPN,6,false,false,false,marking,heading
-Yua Kai,CB,L,20,JPN,6,false,false,false,heading,stamina
+Yua Kai,CB,L,21,JPN,6,false,false,false,heading,stamina
 Ikki Kawasaki,CB,R,29,JPN,6,false,false,false,pace,crossing
-Hinata Nishino,CB,R,24,JPN,6,false,false,false,tackling,stamina
+Hinata Nishino,CB,R,25,JPN,6,false,false,false,tackling,stamina
 Shunsuke Nishikubo,FB,L,23,JPN,7,true,false,false,stamina,crossing
-Ryusei Yoshimura,FB,L,24,JPN,3,false,false,false,tackling,marking
+Ryusei Yoshimura,FB,L,25,JPN,3,false,false,false,tackling,marking
 Ko Matsubara,FB,R,30,JPN,7,true,false,false,stamina,pace
-Kota Kuwabara,FB,R,22,JPN,4,false,false,false,passing,crossing
-Sora Masuda,FB,R,19,JPN,5,false,false,false,tackling,pace
+Kota Kuwabara,FB,R,23,JPN,4,false,false,false,passing,crossing
+Sora Masuda,FB,R,20,JPN,5,false,false,false,tackling,pace
 Daiki Kaneko,MF,R,28,JPN,5,true,false,false,tackling,passing
 Rikiya Uehara,MF,R,30,JPN,7,false,false,false,tackling,passing
 Hirotaka Tameda,MF,L,33,JPN,2,false,false,false,pace,crossing
@@ -23,17 +23,18 @@ Motoki Ohara,MF,R,26,JPN,5,true,false,false,stamina,passing
 Yuri Lara,MF,R,32,BRA,6,true,false,false,dribbling,pace
 Kento Nishioka Type 2,MF,R,18,JPN,8,false,false,false,playmaking,finishing
 Shion Inoue,MF,R,29,JPN,2,false,false,false,finishing,playmaking
-Naoya Koike DSP,MF,R,24,JPN,4,false,false,false,dribbling,passing
-Tokumo Kawai,MF,R,20,JPN,5,false,false,false,playmaking,passing
-Rea Ishizuka,MF,R,19,JPN,5,false,false,false,playmaking,passing
+Naoya Koike DSP,MF,R,25,JPN,4,false,false,false,dribbling,passing
+Tokumo Kawai,MF,R,21,JPN,5,false,false,false,playmaking,passing
+Rea Ishizuka,MF,R,20,JPN,5,false,false,false,playmaking,passing
 Daiki Sato,MF,L,27,JPN,7,false,false,false,pace,crossing
 Yuki Aida,MF,R,28,JPN,6,true,false,false,dribbling,playmaking
-Hiroto Uemura,MF,R,25,JPN,6,false,false,false,pace,crossing
-Yuma Okuda,MF,R,24,JPN,3,false,false,false,tackling,passing
+Hiroto Uemura,MF,R,26,JPN,6,false,false,false,pace,crossing
+Yuma Okuda,MF,R,25,JPN,3,false,false,false,tackling,passing
 Kensuke Fujiwara,MF,R,23,JPN,5,false,false,false,finishing,passing
 Ryo Watanabe,FW,R,30,JPN,5,false,false,false,heading,finishing
 Matheus Peixoto,FW,R,31,BRA,10,false,false,false,finishing,pace
 Leon Nozawa,FW,R,23,JPN,7,true,false,false,crossing,pace
 Takashi Inui,FW,R,38,JPN,5,true,false,false,heading,stamina
 Iago Teles,FW,L,26,BRA,4,false,false,false,pace,dribbling
-Ryunosuke Ota,FW,R,25,JPN,1,false,false,false,heading,finishing
+Ryunosuke Ota,FW,R,26,JPN,1,false,false,false,heading,finishing
+João Victor,FW,R,23,BRA,6,false,false,false,pace,dribbling

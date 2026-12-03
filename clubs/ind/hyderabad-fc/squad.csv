@@ -1,24 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Andrei Alba,MF,L,31,BRA,1,true,false,false,passing,pace
-Lenny Rodrigues,MF,R,39,IND,5,false,false,false,stamina,passing
-Isaac Vanmalsawma,MF,R,29,IND,5,true,false,false,pace,stamina
-Allan Paulista,FW,R,27,BRA,6,true,false,false,pace,finishing
-Edmilson Correia,FW,L,26,GNB,7,false,false,false,pace,dribbling
-Ayush Adhikari,MF,R,26,IND,3,true,false,false,pace,passing
-Lalchhanhima Sailo,MF,R,23,IND,5,true,false,false,pace,tackling
-Ramhlunchhunga Ramhlunchhunga,FW,L,25,IND,6,false,false,false,pace,stamina
-Devendra Murgaonkar,FW,R,27,IND,7,true,false,false,pace,finishing
-Abhijith PA,MF,R,23,IND,7,false,false,false,passing,playmaking
-Manoj Mohammad,FB,L,27,IND,3,true,false,false,stamina,pace
-Parag Shrivas,FB,L,29,IND,5,false,false,false,stamina,tackling
+Nora Fernandes,GK,R,28,IND,6,true,false,false,rushing-out,penalty-saving
+Tajamul Islam,GK,R,24,IND,5,false,false,false,positioning,reflexes
+Vishal Yadav,GK,R,33,IND,7,false,false,false,reflexes,positioning
+Mohammed Kaif,CB,R,24,IND,6,true,false,false,tackling,stamina
+Clarence Fernandes,CB,R,24,IND,6,true,false,false,tackling,heading
+Yanglem Sanatomba Singh,CB,R,24,IND,4,false,false,false,tackling,pace
+Duván Viáfara,FB,L,24,COL,7,true,false,false,tackling,pace
+Ashutosh Mehta,FB,R,35,IND,5,true,false,false,stamina,pace
+Manoj Mohammed,FB,R,27,IND,7,false,false,false,heading,stamina
+Akshat Mehra,FB,R,24,IND,9,false,false,false,tackling,marking
+Lalrinliana Hnamte,MF,R,23,IND,7,true,false,false,marking,pace
+David Richard Ndayishimiye,MF,R,24,BDI,5,true,false,false,marking,stamina
+Juan Peña,MF,R,24,COL,4,true,false,false,tackling,marking
+Lamgoulen Hangshing,MF,R,29,IND,3,true,false,false,playmaking,passing
+Kharon Subba,MF,R,24,IND,7,false,false,false,tackling,passing
+Mohammed Azhar,MF,R,23,IND,8,false,false,false,marking,stamina
+Thokchom Diamond Singh,MF,R,24,IND,7,false,false,false,playmaking,pace
+Rodriguinho,FW,R,25,BRA,3,true,false,false,dribbling,finishing
+Alan Saji,FW,R,24,IND,7,true,false,false,finishing,dribbling
+Joseph Sunny,FW,R,23,IND,4,false,false,false,dribbling,finishing
+Augustine Lalrochana,FW,R,22,IND,5,false,false,false,finishing,pace
+Mohammed Aimen,FW,R,23,IND,9,false,false,false,pace,dribbling
 Sourav K,FW,R,25,IND,6,false,false,false,pace,dribbling
-Leander Dcunha,FB,R,28,IND,7,true,false,false,tackling,marking
-Joseph Sunny,FW,R,22,IND,4,false,false,false,dribbling,finishing
-Muhammed Rafi,FB,R,25,IND,6,false,false,false,marking,stamina
-Soyal Joshy,FB,R,24,IND,7,false,false,false,pace,stamina
-Laldanmawia Hrangthankima,FB,L,22,IND,4,false,false,false,stamina,pace
-Aaron Vanlalrinchhana,FW,R,22,IND,7,false,false,false,pace,finishing
-Karanjit Singh,GK,R,40,IND,3,false,false,false,reflexes,positioning
-Arshdeep Singh,GK,R,28,IND,5,true,false,false,positioning,rushing-out
-Lalbiakhlua Jongte,GK,L,24,IND,6,false,false,false,penalty-saving,reflexes
-Aaryan Saroha,GK,R,25,IND,7,false,false,false,reflexes,rushing-out
+KS Shikhar,FW,R,24,IND,6,false,false,false,finishing,pace
+Carlos Fortes,FW,R,32,CPV,3,false,false,false,finishing,heading

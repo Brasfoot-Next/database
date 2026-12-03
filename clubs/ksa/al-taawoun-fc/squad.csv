@@ -1,33 +1,33 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Mailson,GK,R,30,BRA,7,true,false,false,rushing-out,positioning
-Abdulrahman Al-Senaid,GK,R,24,KSA,6,false,false,false,positioning,rushing-out
+Abdulrahman Al-Senaid,GK,R,25,KSA,6,false,false,false,positioning,rushing-out
 Abdullah Al-Jadaani,GK,R,35,KSA,7,false,false,false,positioning,reflexes
-Abdulrahman Al Ghamdi,GK,R,21,KSA,6,false,false,false,reflexes,penalty-saving
-Zineddine Belaid,CB,R,28,ALG,7,true,false,false,tackling,stamina
-Adeeb Al-Hassan,CB,R,24,KSA,6,true,false,false,heading,stamina
-Anas Al-Ghamdi,CB,R,24,KSA,4,false,false,false,tackling,heading
-Nawaf Al-Huwairy,CB,R,24,KSA,8,false,false,false,marking,pace
+Abdulrahman Al Ghamdi,GK,R,22,KSA,6,false,false,false,reflexes,penalty-saving
+Zineddine Belaid,CB,R,29,ALG,7,true,false,false,tackling,stamina
+Adeeb Al-Hassan,CB,R,25,KSA,6,true,false,false,heading,stamina
+Anas Al-Ghamdi,CB,R,25,KSA,4,false,false,false,tackling,heading
+Nawaf Al-Huwairy,CB,R,25,KSA,8,false,false,false,marking,pace
 Jair Collahuazo,CB,L,20,ECU,7,false,false,false,passing,marking
-Ali Sharahili,CB,R,24,KSA,7,false,false,false,tackling,pace
+Ali Sharahili,CB,R,25,KSA,7,false,false,false,tackling,pace
 Awn Al-Saluli,CB,R,28,KSA,7,false,false,false,tackling,marking
 Muteb Al Mufarrij,FB,L,30,KSA,7,true,false,false,heading,tackling
-Nasser Al Hulayel,FB,R,27,KSA,3,true,false,false,pace,stamina
+Nasser Al Hulayel,FB,R,28,KSA,3,true,false,false,pace,stamina
 Bassam Al Hurayji,FB,R,26,KSA,6,false,false,false,pace,stamina
 Mohammed Al Kuwaykibi,MF,L,32,KSA,3,true,false,false,pace,dribbling
 Parfait Guiagon,MF,R,25,CIV,4,true,false,false,passing,finishing
 Nedim Bajrami,MF,R,27,ALB,7,true,false,false,dribbling,passing
-Faris Al-Ghamdi,MF,R,24,KSA,8,false,false,false,finishing,passing
+Faris Al-Ghamdi,MF,R,25,KSA,8,false,false,false,finishing,passing
 Mohammed Al Aqel,MF,R,26,KSA,6,false,false,false,pace,stamina
 Aschraf El Mahdioui,MF,R,30,MAR,8,true,false,false,stamina,passing
 Oscar Dorley,MF,R,28,LBR,8,false,false,false,tackling,finishing
-Rakan Al Tulayhi,MF,L,24,KSA,6,false,false,false,pace,playmaking
-Abdulrahman Al-Marwani,MF,R,24,KSA,4,false,false,false,tackling,marking
+Rakan Al Tulayhi,MF,L,25,KSA,6,false,false,false,pace,playmaking
+Abdulrahman Al-Marwani,MF,R,25,KSA,4,false,false,false,tackling,marking
 Ibrahim Mahnashi,MF,R,27,KSA,7,false,false,false,pace,tackling
-Mohammed Al-Saadi,MF,R,24,KSA,7,false,false,false,tackling,passing
-Adel Fallatah,MF,R,24,KSA,7,false,false,false,dribbling,passing
-Abdulrahman Hindi,MF,R,24,KSA,6,false,false,false,passing,finishing
+Mohammed Al-Saadi,MF,R,25,KSA,7,false,false,false,tackling,passing
+Adel Fallatah,MF,R,25,KSA,7,false,false,false,dribbling,passing
+Abdulrahman Hindi,MF,R,25,KSA,6,false,false,false,passing,finishing
 Marin Petkov,MF,R,23,BUL,6,false,false,false,playmaking,dribbling
 Abderrazak Hamdallah,FW,R,36,MAR,7,true,false,false,finishing,heading
 Saif Rajab,FW,L,22,KSA,6,true,false,false,pace,dribbling
-Bassem Al-Arini,FW,R,24,KSA,4,false,false,false,dribbling,finishing
-Younes El Bahraoui,FW,R,22,MAR,7,false,false,false,pace,finishing
+Bassem Al-Arini,FW,R,25,KSA,4,false,false,false,dribbling,finishing
+Younes El Bahraoui,FW,R,23,MAR,7,false,false,false,pace,finishing

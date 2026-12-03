@@ -1,24 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Nadeo Argawinata,GK,R,25,IDN,4,true,false,false,positioning,penalty-saving
-Rakasurya Handika,GK,L,22,IDN,8,false,false,false,positioning,rushing-out
-Komang Aryantara,GK,R,17,IDN,4,false,false,false,reflexes,positioning
-Ricky Fajrin,FB,L,26,IDN,3,true,false,false,finishing,pace
-Made Andhika,FB,R,26,IDN,2,true,false,false,marking,finishing
-Ardi Idrus,FB,L,29,IDN,9,false,false,false,marking,passing
-Gede Agus,FB,R,20,IDN,5,false,false,false,crossing,pace
-Willian Pacheco,CB,R,30,BRA,8,true,false,false,tackling,stamina
-Leonard Tupamahu,CB,L,39,IDN,2,true,false,false,tackling,stamina
-Haudi Abdillah,CB,L,29,IDN,5,false,false,false,tackling,marking
-Komang Arta,CB,R,20,IDN,1,false,false,false,tackling,stamina
-Sidik Saimima,MF,R,25,IDN,9,true,false,false,finishing,passing
-Fadhil Sausu,MF,L,37,IDN,7,false,false,false,tackling,pace
-Hariono,MF,R,36,IDN,2,false,false,false,tackling,marking
-Kadek Agung,MF,L,24,IDN,7,false,false,false,playmaking,finishing
-Éber Bessa,MF,L,30,BRA,7,true,false,false,finishing,passing
-Brwa Nouri,MF,R,35,IRQ,7,true,false,false,marking,passing
-Rizky Pellu,MF,L,30,IDN,7,true,false,false,marking,passing
-Ramdani Lestaluhu,MF,R,30,IDN,10,false,false,false,finishing,passing
-Yabes Roni,FW,L,27,IDN,5,false,false,false,finishing,pace
-Muhammad Rahmat,FW,R,34,IDN,8,false,false,false,pace,finishing
-Ilija Spasojević,FW,L,34,IDN,8,true,false,false,dribbling,finishing
-Privat Mbarga,FW,R,30,CMR,2,true,false,false,pace,finishing
+Mike Hauptmeijer,GK,R,29,NED,7,true,false,false,reflexes,positioning
+Wayan Arta,GK,R,24,IDN,6,false,false,false,positioning,reflexes
+Fitrul Dwi Rustapa,GK,R,31,IDN,6,false,false,false,reflexes,positioning
+Kadek Arel,CB,R,21,IDN,5,true,false,false,marking,pace
+Bagas Adi Nugroho,CB,R,29,IDN,6,true,false,false,tackling,stamina
+Thomas Lam,CB,R,33,FIN,7,false,false,false,tackling,marking
+Ricky Fajrin,FB,L,31,IDN,3,true,false,false,finishing,pace
+Tim Geypens,FB,R,21,IDN,5,true,false,false,tackling,stamina
+Putu Panji,FB,R,24,IDN,9,false,false,false,tackling,stamina
+Agung Dwi,FB,R,24,IDN,4,false,false,false,tackling,heading
+Brandon Wilson,MF,R,29,AUS,9,true,false,false,playmaking,finishing
+Thijmen Goppel,MF,R,29,NED,7,true,false,false,tackling,heading
+Teppei Yachida,MF,R,25,JPN,8,true,false,false,tackling,passing
+Jay Herdman,MF,R,22,NZL,3,true,false,false,playmaking,passing
+Tim Receveur,MF,R,35,NED,4,false,false,false,tackling,finishing
+Rizky Dwi Febrianto,MF,R,29,IDN,7,false,false,false,tackling,passing
+Kadek Agung,MF,L,28,IDN,7,false,false,false,playmaking,finishing
+Reyner Barusu,MF,R,24,IDN,6,false,false,false,playmaking,passing
+Irfan Jaya,MF,R,30,IDN,3,false,false,false,passing,finishing
+Maouri Simon,MF,R,20,IDN,6,false,false,false,marking,pace
+Rahmat Arjuna,MF,R,22,IDN,7,false,false,false,playmaking,passing
+Made Tito,MF,R,23,IDN,3,false,false,false,marking,pace
+Aris Sanjaya,MF,R,24,IDN,6,false,false,false,passing,pace
+Queven,MF,R,28,BRA,5,false,false,false,finishing,playmaking
+Remco Balk,FW,R,25,NED,8,true,false,false,heading,pace
+Jens Raven,FW,R,21,IDN,4,false,false,false,heading,pace
+Jort van der Sande,FW,R,30,IDN,8,true,false,false,dribbling,finishing
+Marko Dugandžić,FW,R,32,CRO,4,false,false,false,heading,pace

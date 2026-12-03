@@ -1,24 +1,40 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Farizal Marlias,GK,L,36,MAS,7,true,false,false,positioning,rushing-out
-Tarmizi,GK,R,31,MAS,10,false,false,false,reflexes,positioning
-Haziq Nadzli,GK,L,24,MAS,9,false,false,false,penalty-saving,reflexes
-Corbin-Ong,FB,L,31,MAS,1,true,false,false,marking,passing
-Kunanlan,FB,R,35,MAS,3,false,false,false,finishing,pace
-Matthew Davies,FB,R,27,MAS,4,true,false,false,crossing,marking
-Syahmi Safari,FB,L,24,MAS,8,false,false,false,crossing,marking
-Nor Azlin,CB,L,26,MAS,1,false,false,false,tackling,heading
-Zafuan,CB,R,34,MAS,10,false,false,false,tackling,stamina
-Shahrul Saad,CB,R,29,MAS,9,true,false,false,tackling,marking
-Shane Lowry,CB,L,33,AUS,1,true,false,false,tackling,stamina
-Velázquez,MF,L,33,ARG,8,true,false,false,playmaking,pace
-Abba,MF,R,24,MAS,4,false,false,false,passing,finishing
-Afiq Fazail,MF,L,27,MAS,6,true,false,false,tackling,marking
-Natxo Insa,MF,R,36,MAS,8,true,false,false,marking,finishing
-Mansor,MF,R,27,MAS,3,true,false,false,finishing,passing
-Liridon Krasniqi,MF,L,30,MAS,9,false,false,false,finishing,passing
-Hong Wan,MF,L,21,MAS,8,false,false,false,marking,passing
-Safiq Rahim,MF,R,35,MAS,8,false,false,false,dribbling,pace
-Akhyar Rashid,FW,R,23,MAS,6,false,false,false,dribbling,finishing
-Safawi Rasid,FW,R,25,MAS,8,true,false,false,finishing,pace
-Syafiq Ahmad,FW,L,27,MAS,9,false,false,false,heading,pace
-Fernando Forestieri,FW,L,32,ITA,5,true,false,false,heading,pace
+Christian Abad,GK,R,20,ESP,4,true,false,false,rushing-out,penalty-saving
+Syihan Hazmi,GK,R,30,MAS,7,false,false,false,positioning,reflexes
+Andoni Zubiaurre,GK,R,30,ESP,7,false,false,false,rushing-out,penalty-saving
+Shahrul Saad,CB,R,33,MAS,9,true,false,false,tackling,marking
+Antonio Glauder,CB,R,31,ESP,8,false,false,false,tackling,heading
+Shane Lowry,CB,L,34,MAS,1,true,false,false,tackling,stamina
+Feroz Baharudin,CB,R,26,MAS,6,false,false,false,tackling,marking
+Jon Irazábal,CB,R,30,ESP,8,false,false,false,tackling,marking
+Dani Bolt,CB,R,27,BRA,6,false,false,false,tackling,marking
+Gabriel Palmero,CB,R,24,ESP,4,false,false,false,tackling,marking
+Carlos Akapo,CB,R,33,EQG,6,false,false,false,tackling,stamina
+Kevin Medina,CB,R,33,COL,4,false,false,false,tackling,pace
+La'Vere Corbin-Ong,FB,L,35,MAS,5,true,false,false,marking,pace
+Syahmi Safari,FB,L,28,MAS,8,false,false,false,crossing,marking
+Matthew Davies,FB,R,31,MAS,4,true,false,false,crossing,marking
+Jonathan Silva,FB,R,32,ARG,6,false,false,false,crossing,pace
+Afiq Fazail,MF,L,32,MAS,6,true,false,false,tackling,marking
+Hong Wan,MF,L,26,MAS,8,true,false,false,marking,passing
+Hector Hevel,MF,R,30,NED,8,true,false,false,dribbling,passing
+Arif Aiman,MF,R,24,MAS,3,false,false,false,marking,passing
+Stuart Wilkin,MF,R,28,MAS,6,false,false,false,tackling,passing
+Nené,MF,R,31,POR,8,false,false,false,playmaking,pace
+Stoichkov,MF,R,33,ESP,4,false,false,false,tackling,marking
+Dejan Petrovič,MF,R,28,SVN,4,false,false,false,playmaking,passing
+Eddy Israfilov,MF,R,34,AZE,5,false,false,false,tackling,pace
+Óscar Arribas,MF,R,28,ESP,6,false,false,false,tackling,marking
+Brad Tapp,MF,R,25,MAS,4,false,false,false,passing,finishing
+Nacho Méndez,MF,R,28,ESP,5,false,false,false,tackling,passing
+Natxo Insa,MF,R,40,MAS,8,true,false,false,marking,finishing
+Syamer Kutty,MF,R,29,MAS,4,false,false,false,finishing,playmaking
+Ager Aketxe,MF,R,33,ESP,4,false,false,false,playmaking,finishing
+Matías Nahuel,MF,R,30,ESP,6,false,false,false,playmaking,passing
+Manuel Hidalgo,MF,R,27,MAS,5,false,false,false,tackling,pace
+Marcos Guilherme,MF,R,31,BRA,4,false,false,false,tackling,passing
+Shahab Zahedi,FW,R,31,IRN,5,true,false,false,finishing,heading
+Bérgson,FW,R,24,MAS,8,true,false,false,dribbling,finishing
+Jairo,FW,R,34,BRA,4,false,false,false,finishing,stamina
+João Figueiredo,FW,R,30,BRA,5,false,false,false,heading,pace
+Yago,FW,R,29,BRA,8,false,false,false,finishing,pace

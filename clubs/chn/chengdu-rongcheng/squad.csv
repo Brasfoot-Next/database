@@ -1,8 +1,8 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Jian Tao,GK,R,25,CHN,6,true,false,false,rushing-out,reflexes
-Ran Weifeng,GK,R,25,CHN,7,false,false,false,reflexes,penalty-saving
+Ran Weifeng,GK,R,26,CHN,7,false,false,false,reflexes,penalty-saving
 Liu Dianzuo,GK,R,36,CHN,4,false,false,false,positioning,reflexes
-Peng Haochen,GK,R,22,CHN,4,false,false,false,rushing-out,positioning
+Peng Haochen,GK,R,23,CHN,4,false,false,false,rushing-out,positioning
 Alexander Jojo,CB,R,27,HKG,4,true,false,false,tackling,finishing
 Han Pengfei,CB,L,33,CHN,5,false,false,false,stamina,heading
 Dong Yanfeng,CB,R,30,CHN,7,false,false,false,pace,stamina
@@ -11,17 +11,17 @@ Yegor Sorokin,CB,R,31,RUS,4,false,false,false,tackling,heading
 He Yiran,FB,L,21,CHN,5,false,false,false,marking,stamina
 Wang Dongsheng,FB,L,29,CHN,2,true,false,false,stamina,pace
 Hu Hetao,FB,R,25,CHN,6,true,false,false,stamina,pace
-Wang Ziteng,FB,R,22,CHN,1,false,false,false,stamina,pace
+Wang Ziteng,FB,R,23,CHN,1,false,false,false,stamina,pace
 Matheus Jussa,MF,L,30,BRA,3,true,false,false,stamina,tackling
 Feng Zhuoyi,MF,R,37,CHN,4,false,false,false,tackling,finishing
 Rômulo,MF,L,31,BRA,5,true,false,false,stamina,pace
-Yang Mingyang,MF,R,32,CHN,5,true,false,false,stamina,pace
+Yang Mingyang,MF,R,33,CHN,5,true,false,false,stamina,pace
 Chen Shihan,MF,R,21,CHN,6,false,false,false,playmaking,finishing
 Liao Lisheng,MF,R,33,CHN,5,false,false,false,pace,tackling
 Mirahmetjan Muzepper,MF,R,35,CHN,3,false,false,false,tackling,heading
 Mutellip Iminqari,MF,L,22,CHN,5,false,false,false,dribbling,crossing
 Gan Chao,MF,R,31,CHN,5,true,false,false,pace,stamina
-Li Moyu,MF,R,22,CHN,6,false,false,false,pace,stamina
+Li Moyu,MF,R,23,CHN,6,false,false,false,pace,stamina
 Liao Rongxiang,MF,R,22,CHN,5,false,false,false,pace,stamina
 Wei Shihao,FW,L,31,CHN,7,true,false,false,pace,stamina
 Felipe Silva,FW,L,34,BRA,3,true,false,false,stamina,heading
@@ -29,5 +29,5 @@ Wellington Silva,FW,L,33,BRA,5,false,false,false,pace,stamina
 Wang Ziming,FW,L,30,CHN,5,false,false,false,pace,stamina
 Tang Chuang,FW,R,30,CHN,5,false,false,false,pace,heading
 Behram Abduweli,FW,R,23,CHN,6,false,false,false,pace,stamina
-Ezimet Qeyser,FW,R,24,CHN,6,false,false,false,finishing,heading
+Ezimet Qeyser,FW,R,25,CHN,6,false,false,false,finishing,heading
 Shuai Weihao,FW,R,17,CHN,6,false,false,false,finishing,heading

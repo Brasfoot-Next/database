@@ -5,7 +5,7 @@ reputation = 3
 colors = ["#002010", "#FFFFFF"]
 
 [stadium]
-name = "Prince Mohamed bin Fahd Stadium (Dammam)"
+name = "Prince Mohamed bin Fahd Stadium"
 capacity = 22042
 
 [coach]

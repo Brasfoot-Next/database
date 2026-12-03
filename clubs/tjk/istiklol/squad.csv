@@ -1,21 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Rustam Yatimov,GK,R,24,TJK,4,true,false,false,positioning,penalty-saving
-Olimdzhon Dzhuraev,GK,R,30,TJK,7,false,false,false,positioning,penalty-saving
-Mukhriddin Khasanov,GK,L,19,TJK,7,false,false,false,rushing-out,penalty-saving
-Tabrezi Davlatmir,FB,L,24,TJK,8,true,false,false,finishing,passing
-Akhtam Nazarov,FB,R,29,TJK,2,true,false,false,crossing,marking
-Daler Imomnazarov,FB,L,27,TJK,5,false,false,false,marking,finishing
-Temur Partsvaniya,CB,R,31,UKR,2,true,false,false,tackling,heading
-Vladislav Kosmynin,CB,L,32,BLR,1,true,false,false,tackling,stamina
-Karomatullozoda,CB,L,20,TJK,4,false,false,false,tackling,marking
-Shervoni Mabatshoev,MF,L,21,TJK,7,true,false,false,playmaking,finishing
-Shonazarov,MF,R,32,TJK,6,true,false,false,passing,finishing
-Shakhrom Sulaymonov,MF,R,25,TJK,1,true,false,false,passing,finishing
-Islom Zoirov,MF,R,20,TJK,1,true,false,false,playmaking,passing
-Vadim Hoji,MF,L,23,TJK,9,false,false,false,marking,pace
-Ismail Abdumannonov,MF,R,25,TJK,1,false,false,false,tackling,marking
-Yury Umarov,MF,R,28,TJK,1,false,false,false,tackling,heading
-Rakhimov,FW,R,23,TJK,4,true,false,false,dribbling,pace
-Rustam Soirov,FW,L,19,TJK,7,true,false,false,dribbling,finishing
-Sayedi Kovussho,FW,R,27,TJK,5,false,false,false,finishing,dribbling
-Dzhalilov,FW,R,31,TJK,7,false,false,false,dribbling,pace
+Muzaffar Safaralii,GK,R,24,TJK,8,true,false,false,positioning,rushing-out
+Denis Kavlinov,GK,R,31,RUS,4,false,false,false,reflexes,positioning
+Mukhriddin Khasanov,GK,L,24,TJK,7,false,false,false,rushing-out,penalty-saving
+Tabrez Islomov,CB,R,28,TJK,3,true,false,false,tackling,stamina
+Sodikjon Kurbonov,CB,R,24,TJK,6,true,false,false,tackling,finishing
+Alidzhon Karomatullozoda,CB,R,24,TJK,7,false,false,false,tackling,pace
+Frane Ikić,CB,R,32,CRO,3,false,false,false,heading,stamina
+Mustafa Kasanbekov,CB,R,24,TJK,3,false,false,false,tackling,heading
+Manuchekhr Safarov,FB,L,25,TJK,5,true,false,false,tackling,heading
+Josip Tomašević,FB,R,32,CRO,8,true,false,false,tackling,stamina
+Vahdat Hanonov,FB,R,26,TJK,4,false,false,false,tackling,heading
+Mikhail Tikhonov,FB,R,28,RUS,5,false,false,false,tackling,heading
+Amirbek Juraboev,MF,R,30,TJK,9,true,false,false,playmaking,dribbling
+Alisher Dzhalilov,MF,R,33,TJK,9,true,false,false,pace,dribbling
+Mukhammadzhon Rakhimov,MF,R,28,TJK,3,true,false,false,tackling,passing
+Mekhrubon Odilzoda,MF,R,24,TJK,7,true,false,false,playmaking,pace
+Ehson Panjshanbe,MF,R,27,TJK,6,false,false,false,marking,passing
+Alisher Shukurov,MF,R,24,TJK,7,false,false,false,finishing,playmaking
+Shervoni Mabatshoyev,MF,R,26,TJK,4,false,false,false,playmaking,dribbling
+Alidzhoni Ayni,MF,R,22,TJK,5,false,false,false,playmaking,passing
+Oleksiy Shchebetun,FW,R,29,UKR,3,true,false,false,pace,dribbling
+Rustam Soirov,FW,L,24,TJK,7,true,false,false,dribbling,finishing
+Daler Sharipov,FW,R,22,TJK,5,false,false,false,finishing,heading
+Shahrom Samiev,FW,R,25,TJK,7,false,false,false,finishing,dribbling
+Masrur Gafurov,FW,R,24,TJK,6,false,false,false,finishing,dribbling

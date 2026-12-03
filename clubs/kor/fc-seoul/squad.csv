@@ -1,38 +1,38 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Lim Jun Sub,GK,R,24,KOR,2,false,false,false,reflexes,rushing-out
+Lim Jun Sub,GK,R,25,KOR,2,false,false,false,reflexes,rushing-out
 Gu Sung-yun,GK,R,32,KOR,8,false,false,false,reflexes,positioning
 Baek Jong-bum,GK,R,25,KOR,9,false,false,false,positioning,penalty-saving
 Kang Hyeon Mu,GK,R,31,KOR,5,true,false,false,reflexes,penalty-saving
 Yun Ki Wook,GK,L,20,KOR,7,false,false,false,reflexes,rushing-out
 Lee Sang Min,CB,R,28,KOR,7,true,false,false,pace,heading
 Yazan Al Arab,CB,L,31,JOR,5,true,false,false,pace,marking
-Ahn Jae-min,CB,R,24,KOR,6,false,false,false,tackling,marking
+Ahn Jae-min,CB,R,25,KOR,6,false,false,false,tackling,marking
 Lee Han Do,CB,L,32,KOR,8,false,false,false,stamina,pace
-Kim Ji-won,CB,R,24,KOR,4,false,false,false,tackling,stamina
+Kim Ji-won,CB,R,25,KOR,4,false,false,false,tackling,stamina
+Juan Antonio Ros,CB,R,30,ESP,4,false,false,false,tackling,heading
 Park Seong-hoon,CB,R,23,KOR,5,false,false,false,heading,stamina
-Lee Seo-hyeon,CB,R,24,KOR,5,false,false,false,tackling,marking
-Shin Ji-seop,CB,R,24,KOR,4,false,false,false,marking,pace
-Kim Gang-joon,CB,R,24,KOR,4,false,false,false,tackling,marking
+Lee Seo-hyeon,CB,R,25,KOR,5,false,false,false,tackling,marking
+Shin Ji-seop,CB,R,25,KOR,4,false,false,false,marking,pace
+Kim Gang-joon,CB,R,25,KOR,4,false,false,false,tackling,marking
 Kim Jin Su,FB,L,34,KOR,8,false,false,false,pace,stamina
 Park Soo Il,FB,L,30,KOR,1,true,false,false,stamina,pace
 Choi Jun,FB,R,27,KOR,6,true,false,false,stamina,pace
 Hrvoje Babec,MF,R,27,CRO,4,true,false,false,marking,passing
 Jeong Seung Won,MF,R,29,KOR,7,true,false,false,stamina,pace
 Lee Seung Mo,MF,R,28,KOR,6,true,false,false,stamina,pace
-Jeong Ha-won,MF,R,24,KOR,5,false,false,false,tackling,passing
-Ko Pil-kwan,MF,R,24,KOR,6,false,false,false,passing,pace
-Kim Min-joon,MF,R,24,KOR,3,false,false,false,tackling,passing
+Jeong Ha-won,MF,R,25,KOR,5,false,false,false,tackling,passing
+Ko Pil-kwan,MF,R,25,KOR,6,false,false,false,passing,pace
+Kim Min-joon,MF,R,25,KOR,3,false,false,false,tackling,passing
 Paik Sang-hoon,MF,R,24,KOR,8,false,false,false,marking,stamina
-Juan Antonio Ros,MF,R,30,ESP,4,false,false,false,tackling,heading
 Hwang Do Yun,MF,L,23,KOR,10,true,false,false,stamina,pace
 Son Jeong-beom,MF,R,19,KOR,5,false,false,false,tackling,passing
-Park Jang Han Gyeol,MF,R,23,KOR,3,false,false,false,pace,passing
+Park Jang Han Gyeol,MF,R,24,KOR,3,false,false,false,pace,passing
 Patryk Klimala,FW,R,28,POL,7,true,false,false,pace,finishing
 Anderson Oliveira,FW,L,28,BRA,5,true,false,false,pace,stamina
 Leonardo Acevedo,FW,R,30,COL,3,false,false,false,finishing,heading
-Jeong Hyun-woo,FW,R,24,KOR,7,false,false,false,finishing,heading
+Jeong Hyun-woo,FW,R,25,KOR,7,false,false,false,finishing,heading
 Cho Young Wook,FW,R,27,KOR,7,false,false,false,pace,stamina
 Cheon Seong Hoon,FW,R,26,KOR,8,false,false,false,heading,finishing
 Moon Seon Min,FW,L,34,KOR,4,false,false,false,pace,dribbling
-Jeong Hyeon-ung,FW,R,24,KOR,8,false,false,false,finishing,heading
+Jeong Hyeon-ung,FW,R,25,KOR,8,false,false,false,finishing,heading
 Gbato Seloh Samuel,FW,L,20,CIV,3,false,false,false,pace,dribbling

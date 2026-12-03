@@ -1,21 +1,21 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Nawaf Al Aqidi,GK,R,26,KSA,2,false,false,false,penalty-saving,reflexes
-Abdulhadi Al-Alwan,GK,R,24,KSA,5,false,false,false,reflexes,positioning
+Abdulhadi Al-Alwan,GK,R,25,KSA,5,false,false,false,reflexes,positioning
 Bento,GK,R,27,BRA,7,true,false,false,reflexes,positioning
 Raghed Al-Najjar,GK,R,30,KSA,4,false,false,false,rushing-out,penalty-saving
-Abdulrahman Al-Otaibi,GK,R,24,KSA,3,false,false,false,rushing-out,penalty-saving
-Mubarak Al-Buainain,GK,R,24,KSA,9,false,false,false,positioning,penalty-saving
-Sultan Almas,GK,R,24,KSA,7,false,false,false,positioning,reflexes
+Abdulrahman Al-Otaibi,GK,R,25,KSA,3,false,false,false,rushing-out,penalty-saving
+Mubarak Al-Buainain,GK,R,25,KSA,9,false,false,false,positioning,penalty-saving
+Sultan Almas,GK,R,25,KSA,7,false,false,false,positioning,reflexes
 Mohamed Simakan,CB,R,26,FRA,6,true,false,false,tackling,heading
 Nader Al Sharari,CB,R,30,KSA,7,false,false,false,pace,stamina
 Abdulelah Al Amri,CB,R,29,KSA,9,false,false,false,heading,stamina
 Iñigo Martínez,CB,L,35,ESP,8,true,true,false,tackling,marking
-Youssef Al-Tahan,CB,R,24,KSA,5,false,false,false,tackling,heading
-Rakan Al Ghamdi,CB,R,22,KSA,9,false,false,false,pace,crossing
+Youssef Al-Tahan,CB,R,25,KSA,5,false,false,false,tackling,heading
+Rakan Al Ghamdi,CB,R,23,KSA,9,false,false,false,pace,crossing
 Saad Al Nasser,FB,L,25,KSA,7,false,false,false,pace,stamina
 Nawaf Boushal,FB,L,27,KSA,5,true,false,false,stamina,pace
 Majed Qasheesh,FB,L,25,KSA,4,false,false,false,pace,stamina
-Awad Aman,FB,L,22,KSA,5,false,false,false,pace,stamina
+Awad Aman,FB,L,23,KSA,5,false,false,false,pace,stamina
 Salem Al Najdi,FB,L,23,KSA,6,false,false,false,pace,stamina
 Sultan Al Ghannam,FB,R,32,KSA,9,true,false,false,stamina,pace
 Hayder Abdulkareem,MF,R,22,IRQ,7,true,false,false,dribbling,passing
@@ -25,13 +25,13 @@ Abdullah Al Khaibari,MF,R,30,KSA,5,true,false,false,stamina,passing
 Ângelo Gabriel,MF,R,22,BRA,6,false,false,false,tackling,marking
 Ayman Yahya,MF,L,25,KSA,9,false,false,false,pace,stamina
 Abdulrahman Ghareeb,MF,L,29,KSA,6,false,false,false,pace,dribbling
-Yassine Sallem,MF,R,24,TUN,5,false,false,false,tackling,marking
-Bassam Hazazi,MF,R,22,KSA,7,false,false,false,pace,stamina
+Yassine Sallem,MF,R,25,TUN,5,false,false,false,tackling,marking
+Bassam Hazazi,MF,R,23,KSA,7,false,false,false,pace,stamina
 Cristiano Ronaldo,FW,R,41,POR,6,true,true,false,finishing,heading
 Abdullah Al Hamdan,FW,R,27,KSA,6,false,false,false,pace,playmaking
 Sadio Mane,FW,L,34,SEN,5,false,false,false,dribbling,pace
 Mohammed Maran,FW,R,25,KSA,8,false,false,false,finishing,heading
 Kingsley Coman,FW,R,30,FRA,5,true,false,false,dribbling,pace
-Saad Haqawi,FW,R,24,KSA,7,false,false,false,finishing,dribbling
+Saad Haqawi,FW,R,25,KSA,7,false,false,false,finishing,dribbling
 João Félix,FW,R,27,POR,6,false,false,false,dribbling,playmaking
-Abdulrahaman Sufyani,FW,R,24,KSA,7,false,false,false,finishing,pace
+Abdulrahaman Sufyani,FW,R,25,KSA,7,false,false,false,finishing,pace

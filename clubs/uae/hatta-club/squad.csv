@@ -1,41 +1,41 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Marzooq Al-Badwawi,GK,R,24,UAE,4,true,false,false,positioning,penalty-saving
+Marzooq Al-Badwawi,GK,R,25,UAE,4,true,false,false,positioning,penalty-saving
 Ibrahim Essa,GK,R,32,UAE,6,false,false,false,rushing-out,penalty-saving
-Saeed Al-Mesmari,GK,R,24,UAE,5,false,false,false,reflexes,positioning
-Ahmed Al-Badwawi,GK,R,24,UAE,8,false,false,false,penalty-saving,reflexes
+Saeed Al-Mesmari,GK,R,25,UAE,5,false,false,false,reflexes,positioning
+Ahmed Al-Badwawi,GK,R,25,UAE,8,false,false,false,penalty-saving,reflexes
 Saeed Suleiman,CB,R,27,UAE,5,true,false,false,marking,heading
 Abdullah Jassim,CB,R,29,UAE,6,true,false,false,tackling,stamina
-Hamad Al-Badwawi,CB,R,24,UAE,5,false,false,false,tackling,heading
-Hamad Al-Baloushi,CB,R,24,OMA,7,false,false,false,heading,stamina
+Hamad Al-Badwawi,CB,R,25,UAE,5,false,false,false,tackling,heading
+Hamad Al-Baloushi,CB,R,25,OMA,7,false,false,false,heading,stamina
 Bruno Leonardo,CB,L,30,BRA,5,false,false,false,heading,tackling
 Khalid Abdulla,CB,R,29,UAE,5,false,false,false,tackling,marking
-Jocelyn Doumbia,CB,R,24,CIV,5,false,false,false,tackling,stamina
-Kaua Bastian,CB,L,22,BRA,4,false,false,false,heading,tackling
+Jocelyn Doumbia,CB,R,25,CIV,5,false,false,false,tackling,stamina
+Kaua Bastian,CB,L,23,BRA,4,false,false,false,heading,tackling
 Mohamad El Housseini,FB,L,24,LBN,8,true,false,false,tackling,finishing
 Adham Khalid,FB,L,24,EGY,7,false,false,false,stamina,crossing
-Omar Saeed,FB,R,28,UAE,3,true,false,false,passing,crossing
-Saad Farid,FB,R,24,MAR,8,false,false,false,tackling,stamina
-Khalid Mubarak,MF,R,24,UAE,6,true,false,false,playmaking,passing
+Omar Saeed,FB,R,29,UAE,3,true,false,false,passing,crossing
+Saad Farid,FB,R,25,MAR,8,false,false,false,tackling,stamina
+Khalid Mubarak,MF,R,25,UAE,6,true,false,false,playmaking,passing
 Rashid Mubarak,MF,R,27,UAE,7,true,false,false,dribbling,playmaking
 Mateo Andačić,MF,R,29,CRO,8,true,false,false,playmaking,passing
 Firas Ben Larbi,MF,R,30,TUN,9,true,false,false,playmaking,pace
 Abdullah Kazim,MF,R,30,UAE,6,false,false,false,passing,pace
-Cheikh Keita,MF,R,24,MLI,6,false,false,false,tackling,pace
-Mansoor Al-Badwawi,MF,R,24,UAE,8,false,false,false,tackling,heading
+Cheikh Keita,MF,R,25,MLI,6,false,false,false,tackling,pace
+Mansoor Al-Badwawi,MF,R,25,UAE,8,false,false,false,tackling,heading
 Hassan Ibrahim Saqer,MF,R,36,UAE,3,false,false,false,playmaking,passing
-Atiq Walid,MF,R,24,UAE,4,false,false,false,dribbling,passing
+Atiq Walid,MF,R,25,UAE,4,false,false,false,dribbling,passing
 Hamdan Humaid,MF,R,24,UAE,3,false,false,false,playmaking,finishing
-Drissa Coulibaly,MF,R,21,MLI,7,false,false,false,heading,stamina
+Drissa Coulibaly,MF,R,22,MLI,7,false,false,false,heading,stamina
 Khalid Al-Baloushi,MF,R,27,UAE,4,false,false,false,playmaking,pace
-Mateja Radonjic,MF,R,21,SRB,4,false,false,false,stamina,passing
+Mateja Radonjic,MF,R,22,SRB,4,false,false,false,stamina,passing
 Gerónimo Poblete,MF,L,33,ARG,6,false,false,false,marking,passing
 Ghaith Ouahabi,MF,R,23,TUN,6,false,false,false,tackling,finishing
-Pablo Sánchez,MF,R,24,ESP,7,false,false,false,playmaking,passing
-Khauan Schlickmann,MF,R,21,BRA,2,false,false,false,stamina,passing
-Ayman Rchoq,FW,R,26,MAR,6,true,false,false,pace,dribbling
-Saif Mubarak,FW,R,24,UAE,8,true,false,false,finishing,dribbling
-Ebrima Jeng,FW,R,24,GAM,4,false,false,false,pace,finishing
-Mohammed Al-Marbuii,FW,R,32,OMA,2,false,false,false,dribbling,finishing
-Bernard Faye,FW,L,24,SEN,3,false,false,false,finishing,dribbling
+Pablo Sánchez,MF,R,25,ESP,7,false,false,false,playmaking,passing
+Khauan Schlickmann,MF,R,22,BRA,2,false,false,false,stamina,passing
+Ayman Rchoq,FW,R,27,MAR,6,true,false,false,pace,dribbling
+Saif Mubarak,FW,R,25,UAE,8,true,false,false,finishing,dribbling
+Ebrima Jeng,FW,R,25,GAM,4,false,false,false,pace,finishing
+Mohammed Al-Marbuii,FW,R,33,OMA,2,false,false,false,dribbling,finishing
+Bernard Faye,FW,L,25,SEN,3,false,false,false,finishing,dribbling
 Pedrinho,FW,R,23,BRA,5,false,false,false,finishing,dribbling
 Seifeddine Jaziri,FW,R,33,TUN,6,false,false,false,heading,stamina

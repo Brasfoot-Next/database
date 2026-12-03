@@ -1,21 +1,21 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Vishal Kaith,GK,R,30,IND,7,true,false,false,reflexes,positioning
-Syed Zahid Hussain Bukhari,GK,R,24,IND,3,false,false,false,rushing-out,penalty-saving
-Priyansh Dubey,GK,R,24,IND,5,false,false,false,reflexes,positioning
-Deeprovat Ghosh,GK,R,24,IND,6,false,false,false,reflexes,positioning
+Syed Zahid Hussain Bukhari,GK,R,25,IND,3,false,false,false,rushing-out,penalty-saving
+Priyansh Dubey,GK,R,25,IND,5,false,false,false,reflexes,positioning
+Deeprovat Ghosh,GK,R,25,IND,6,false,false,false,reflexes,positioning
 Rahul Bheke,CB,L,36,IND,5,false,false,false,stamina,passing
-Raj Basfore,CB,R,24,IND,6,false,false,false,marking,pace
+Raj Basfore,CB,R,25,IND,6,false,false,false,marking,pace
 Mehtab Singh,CB,R,28,IND,7,true,false,false,tackling,passing
 Subhasish Bose,CB,L,31,IND,2,true,false,false,stamina,marking
 Alberto Rodríguez,CB,R,34,ESP,5,false,false,false,tackling,heading
 Abhishek Singh Tekcham,CB,R,21,IND,4,false,false,false,tackling,finishing
 Alex Saji,CB,L,26,IND,3,false,false,false,stamina,pace
-Sandeep Malik,CB,R,24,IND,7,false,false,false,tackling,pace
-Robilal Mandi,CB,R,24,IND,8,false,false,false,tackling,stamina
-Thangjam Roshan Singh,FB,L,24,IND,3,true,false,false,tackling,marking
+Sandeep Malik,CB,R,25,IND,7,false,false,false,tackling,pace
+Robilal Mandi,CB,R,25,IND,8,false,false,false,tackling,stamina
+Thangjam Roshan Singh,FB,L,25,IND,3,true,false,false,tackling,marking
 Asish Rai,FB,R,27,IND,5,true,false,false,stamina,pace
-Thumsol Tongsin,FB,R,24,IND,8,false,false,false,marking,pace
-Karan Rai,FB,R,24,IND,4,false,false,false,tackling,marking
+Thumsol Tongsin,FB,R,25,IND,8,false,false,false,marking,pace
+Karan Rai,FB,R,25,IND,4,false,false,false,tackling,marking
 Anirudh Thapa,MF,R,28,IND,5,true,false,false,stamina,tackling
 Samir Zeljković,MF,R,29,BIH,7,true,false,false,passing,pace
 Miguel Figueira,MF,R,26,BRA,7,false,false,false,dribbling,passing
@@ -23,14 +23,14 @@ Abhishek Suryavanshi,MF,R,25,IND,2,false,false,false,passing,playmaking
 Kiyan Nassiri,MF,R,26,IND,5,false,false,false,pace,finishing
 Sahal Abdul Samad,MF,R,29,IND,5,false,false,false,crossing,playmaking
 Deepak Tangri,MF,R,27,IND,3,true,false,false,stamina,passing
-Tanmoy Ghosh,MF,R,24,IND,9,false,false,false,playmaking,pace
+Tanmoy Ghosh,MF,R,25,IND,9,false,false,false,playmaking,pace
 Lalengmawia Ralte,MF,R,26,IND,6,true,false,false,stamina,passing
 Dejan Drazic,MF,L,31,SRB,4,false,false,false,stamina,pace
-Liston Colaco,FW,L,28,IND,7,true,false,false,pace,stamina
+Liston Colaco,FW,L,29,IND,7,true,false,false,pace,stamina
 Lallianzuala Chhangte,FW,L,29,IND,6,true,false,false,pace,stamina
 Manvir Singh,FW,R,31,IND,7,false,false,false,pace,stamina
 Sayan Banerjee,FW,L,23,IND,6,false,false,false,pace,dribbling
 Lee Erwin,FW,R,32,SCO,6,false,false,false,dribbling,passing
 Jamie Maclaren,FW,L,33,AUS,6,false,false,false,stamina,pace
-Suhail Bhat,FW,R,22,IND,5,false,false,false,finishing,playmaking
-Umer Mukhtar K P,FW,R,24,IND,8,false,false,false,finishing,stamina
+Suhail Bhat,FW,R,23,IND,5,false,false,false,finishing,playmaking
+Umer Mukhtar K P,FW,R,25,IND,8,false,false,false,finishing,stamina

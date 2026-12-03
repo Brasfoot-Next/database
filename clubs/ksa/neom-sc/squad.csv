@@ -2,29 +2,29 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Marcin Bułka,GK,R,27,POL,4,true,false,false,positioning,penalty-saving
 Abdulrahman Dagriri,GK,R,36,KSA,4,false,false,false,positioning,penalty-saving
 Luís Maximiano,GK,R,27,POR,7,false,false,false,reflexes,penalty-saving
-Mohammed Al Hakim,GK,R,22,KSA,7,false,false,false,reflexes,positioning
+Mohammed Al Hakim,GK,R,23,KSA,7,false,false,false,reflexes,positioning
+Khalifah Al-Dawsari,CB,R,27,KSA,6,true,false,false,tackling,marking
 Malang Sarr,CB,R,27,SEN,4,true,false,false,heading,stamina
+Mohannad Abu Taha,CB,R,23,JOR,8,false,false,false,heading,pace
 Islam Hawsawi,CB,R,25,KSA,7,false,false,false,tackling,heading
-Nathan Zeze,CB,L,21,FRA,5,true,false,false,tackling,marking
-Mohammed Waleed,CB,R,24,KSA,7,false,false,false,marking,pace
-Khalid Al Rammah,FB,L,22,KSA,6,true,false,false,pace,stamina
+Nathan Zeze,FB,L,21,FRA,5,false,false,false,tackling,marking
+Khalid Al Rammah,FB,L,23,KSA,6,true,false,false,pace,stamina
 Mohammed Al-Breik,FB,R,34,KSA,9,true,false,false,marking,pace
-Khalifah Al-Dawsari,MF,R,27,KSA,6,true,false,false,tackling,marking
+Mohammed Waleed,FB,R,25,KSA,7,false,false,false,marking,pace
 Abbas Al Hassan,MF,R,22,KSA,7,true,false,false,pace,stamina
 Faisal Al Ghamdi,MF,R,25,KSA,6,true,false,false,stamina,dribbling
-Said Benrahma,MF,L,31,ALG,5,false,false,false,dribbling,playmaking
-Khalil Al Absi,MF,L,26,KSA,1,false,false,false,pace,stamina
+Said Benrahma,MF,L,31,ALG,5,true,false,false,dribbling,playmaking
+Khalil Al Absi,MF,L,27,KSA,1,false,false,false,pace,stamina
 Abdulmalik Al-Oyayari,MF,R,23,KSA,7,false,false,false,finishing,playmaking
 Alaa Al-Hejji,MF,R,31,KSA,5,false,false,false,tackling,finishing
-Ahmed Al-Anzi,MF,R,24,KSA,6,false,false,false,finishing,passing
+Ahmed Al-Anzi,MF,R,25,KSA,6,false,false,false,finishing,passing
 Valentin Vada,MF,L,30,ARG,4,false,false,false,stamina,playmaking
 Abdulaziz Noor,MF,L,27,KSA,6,false,false,false,pace,playmaking
-Geovanny Balanta,MF,R,24,COL,4,false,false,false,passing,finishing
-Yahya Gharawi,MF,R,24,KSA,8,false,false,false,dribbling,passing
+Geovanny Balanta,MF,R,25,COL,4,false,false,false,passing,finishing
+Yahya Gharawi,MF,R,25,KSA,8,false,false,false,dribbling,passing
 Amadou Kone,MF,L,21,CIV,9,true,false,false,passing,tackling
 Muhannad Al Saad,MF,L,23,KSA,5,false,false,false,pace,dribbling
 Georgios Masouras,FW,R,32,GRE,7,true,false,false,crossing,dribbling
 Abdulaziz Al Othman,FW,R,22,KSA,7,true,false,false,pace,heading
-Mohannad Abu Taha,FW,R,23,JOR,8,false,false,false,heading,pace
 Haroune Camara,FW,R,28,KSA,6,false,false,false,pace,stamina
 Alexandre Lacazette,FW,R,35,FRA,7,false,false,false,finishing,dribbling

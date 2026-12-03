@@ -1,35 +1,36 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Lee Seung-bin,GK,R,36,KOR,4,true,false,false,positioning,reflexes
-Kim Do-dam,GK,R,24,KOR,8,false,false,false,rushing-out,penalty-saving
-Kang Dong-hyun,CB,R,24,KOR,4,true,false,false,tackling,heading
+Kim Do-dam,GK,R,25,KOR,8,false,false,false,rushing-out,penalty-saving
+Kim Min Jae,GK,R,31,KOR,6,false,false,false,tackling,heading
+Kang Dong-hyun,CB,R,25,KOR,4,true,false,false,tackling,heading
 Yeon Jei-min,CB,R,33,KOR,8,false,false,false,tackling,marking
 Milan Obradovic,CB,L,27,SRB,4,true,false,false,tackling,marking
-Song Beom,CB,R,24,KOR,6,false,false,false,tackling,finishing
-Kim Jun-hyeong,FB,L,24,KOR,5,true,false,false,tackling,heading
-Tim Hartzell,FB,R,25,SWE,5,true,false,false,marking,passing
-Lee Hyo-jun,FB,R,24,KOR,8,false,false,false,tackling,marking
-Lee Gyu-bin,FB,R,24,KOR,6,false,false,false,tackling,heading
+Song Beom,CB,R,25,KOR,6,false,false,false,tackling,finishing
+Kim Jun-hyeong,FB,L,25,KOR,5,true,false,false,tackling,heading
+Tim Hartzell,FB,R,26,SWE,5,true,false,false,marking,passing
+Lee Hyo-jun,FB,R,25,KOR,8,false,false,false,tackling,marking
+Lee Gyu-bin,FB,R,25,KOR,6,false,false,false,tackling,heading
 Jang Hyun-soo,MF,R,33,KOR,4,true,false,false,passing,finishing
-Yeon Eung-bin,MF,R,24,KOR,4,true,false,false,passing,finishing
-Park Kyu Min,MF,R,26,KOR,2,true,false,false,pace,dribbling
+Yeon Eung-bin,MF,R,25,KOR,4,true,false,false,passing,finishing
+Park Kyu Min,MF,R,27,KOR,2,true,false,false,pace,dribbling
 Ryu Seung-woo,MF,R,33,KOR,3,false,false,false,playmaking,passing
 Jeong Hyun-woo,MF,R,26,KOR,7,true,false,false,dribbling,passing
 Cho Ji-hun,MF,R,36,KOR,5,false,false,false,playmaking,dribbling
-Rim Ji-min,MF,R,24,KOR,7,false,false,false,dribbling,passing
-Kim Jeong-hyeon,MF,R,24,KOR,7,false,false,false,marking,stamina
-Kim Seung-hyun,MF,R,24,KOR,9,false,false,false,tackling,heading
-Choi Dan,MF,R,24,KOR,5,false,false,false,marking,stamina
-Do Seung-woo,MF,R,24,KOR,9,false,false,false,playmaking,passing
+Rim Ji-min,MF,R,25,KOR,7,false,false,false,dribbling,passing
+Kim Jeong-hyeon,MF,R,25,KOR,7,false,false,false,marking,stamina
+Kim Seung-hyun,MF,R,25,KOR,9,false,false,false,tackling,heading
+Choi Dan,MF,R,25,KOR,5,false,false,false,marking,stamina
+Do Seung-woo,MF,R,25,KOR,9,false,false,false,playmaking,passing
 Machop Chol,FW,R,28,SSD,8,true,false,false,crossing,pace
-Gabriel Lima,FW,R,29,BRA,6,true,false,false,finishing,heading
-Jung Kun-wook,FW,R,24,KOR,5,false,false,false,dribbling,passing
-Kim Geon-oh,FW,R,24,KOR,7,false,false,false,finishing,pace
-Park Chae-jun,FW,R,24,KOR,6,false,false,false,finishing,pace
-Ryu Seung-wan,FW,R,24,KOR,7,false,false,false,finishing,pace
-Park Jun-hyeok,FW,R,24,KOR,5,false,false,false,pace,finishing
-Lee Jae-hwan,FW,R,24,KOR,9,false,false,false,finishing,stamina
-Jin Ho-jin,FW,R,24,KOR,5,false,false,false,dribbling,passing
-Lee Jun-han,FW,R,24,KOR,9,false,false,false,finishing,heading
-Kim Baek-min,FW,R,24,KOR,5,false,false,false,finishing,pace
-Marlon,FW,R,24,BRA,6,false,false,false,crossing,pace
+Gabriel Lima,FW,R,30,BRA,6,true,false,false,finishing,heading
+Jung Kun-wook,FW,R,25,KOR,5,false,false,false,dribbling,passing
+Kim Geon-oh,FW,R,25,KOR,7,false,false,false,finishing,pace
+Park Chae-jun,FW,R,25,KOR,6,false,false,false,finishing,pace
+Ryu Seung-wan,FW,R,25,KOR,7,false,false,false,finishing,pace
+Park Jun-hyeok,FW,R,25,KOR,5,false,false,false,pace,finishing
+Lee Jae-hwan,FW,R,25,KOR,9,false,false,false,finishing,stamina
+Jin Ho-jin,FW,R,25,KOR,5,false,false,false,dribbling,passing
+Lee Jun-han,FW,R,25,KOR,9,false,false,false,finishing,heading
+Kim Baek-min,FW,R,25,KOR,5,false,false,false,finishing,pace
+Marlon,FW,R,25,BRA,6,false,false,false,crossing,pace
 Kim In Sung,FW,L,37,KOR,10,false,false,false,pace,dribbling

@@ -1,12 +1,13 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Kosei Tani,GK,R,26,JPN,1,true,false,false,positioning,penalty-saving
 Tatsuya Morita,GK,R,36,JPN,6,false,false,false,rushing-out,reflexes
-Aki Koch-Kobayashi,GK,R,24,JPN,5,false,false,false,penalty-saving,reflexes
+Aki Koch-Kobayashi,GK,R,25,JPN,5,false,false,false,penalty-saving,reflexes
 Nicholas Guimarães,GK,L,20,PHI,7,false,false,false,positioning,reflexes
 Gen Shoji,CB,R,34,JPN,7,false,false,false,marking,passing
 Ryuho Kikuchi,CB,L,30,JPN,4,true,false,false,heading,passing
 Ibrahim Dresevic,CB,R,29,KVX,3,true,false,false,tackling,heading
-Futo Nishikawa DSP,CB,R,24,JPN,7,false,false,false,tackling,marking
+Kim Min-tae,CB,R,33,KOR,5,false,false,false,playmaking,finishing
+Futo Nishikawa DSP,CB,R,25,JPN,7,false,false,false,tackling,marking
 Daihachi Okamura,CB,R,29,JPN,5,false,false,false,marking,heading
 Henry Heroki Mochizuki,FB,L,25,JPN,6,true,false,false,pace,crossing
 Thomas Ouwejan,FB,R,30,NED,7,true,false,false,crossing,playmaking
@@ -16,13 +17,12 @@ Yusuke Matsuo,MF,L,29,JPN,6,true,false,false,pace,crossing
 Hiroyuki Mae,MF,R,31,JPN,3,true,false,false,passing,tackling
 Hokuto Shimoda,MF,R,35,JPN,6,false,false,false,finishing,passing
 Ryohei Shirasaki,MF,R,33,JPN,6,false,false,false,playmaking,passing
-Kim Min-tae,MF,R,33,KOR,5,false,false,false,playmaking,finishing
-Cha Je-hoon,MF,R,24,KOR,7,false,false,false,playmaking,dribbling
+Cha Je-hoon,MF,R,25,KOR,7,false,false,false,playmaking,dribbling
 Neta Lavi,MF,R,30,ISR,5,true,false,false,stamina,passing
 Takahiro Akimoto,MF,L,28,JPN,5,true,false,false,stamina,pace
 Yuki Soma,FW,R,29,JPN,7,true,false,false,heading,pace
 Koki Ogawa,FW,R,29,JPN,5,true,false,false,heading,finishing
 Mitch Duke,FW,R,35,AUS,3,false,false,false,finishing,heading
 Takuma Nishimura,FW,R,30,JPN,5,false,false,false,finishing,dribbling
-Futa Tokumura,FW,R,19,JPN,5,false,false,false,passing,playmaking
+Futa Tokumura,FW,R,20,JPN,5,false,false,false,passing,playmaking
 Tete Yengi,FW,R,26,AUS,7,false,false,false,pace,stamina

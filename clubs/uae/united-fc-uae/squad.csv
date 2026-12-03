@@ -1,33 +1,33 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Salam Khairi,GK,R,27,UAE,10,true,false,false,reflexes,rushing-out
-Inayatullah Noor,GK,R,24,PAK,7,false,false,false,positioning,penalty-saving
-Stojan Lekovic,GK,R,26,SRB,7,false,false,false,penalty-saving,reflexes
-Moosa Al-Balooshi,GK,L,23,UAE,1,false,false,false,rushing-out,reflexes
-Rashed Salem,GK,L,21,UAE,6,false,false,false,reflexes,rushing-out
-Nagoro Dao,CB,R,24,BFA,3,true,false,false,tackling,finishing
-Othman Ramadan,CB,R,24,JOR,4,false,false,false,tackling,marking
-Sultan Abu Daken,CB,R,28,PLE,7,true,false,false,tackling,stamina
-Khalid Ali,CB,R,24,RUS,5,false,false,false,tackling,pace
+Salam Khairi,GK,R,28,UAE,10,true,false,false,reflexes,rushing-out
+Inayatullah Noor,GK,R,25,PAK,7,false,false,false,positioning,penalty-saving
+Stojan Lekovic,GK,R,27,SRB,7,false,false,false,penalty-saving,reflexes
+Moosa Al-Balooshi,GK,L,24,UAE,1,false,false,false,rushing-out,reflexes
+Rashed Salem,GK,L,22,UAE,6,false,false,false,reflexes,rushing-out
+Nagoro Dao,CB,R,25,BFA,3,true,false,false,tackling,finishing
+Othman Ramadan,CB,R,25,JOR,4,false,false,false,tackling,marking
+Sultan Abu Daken,CB,R,29,PLE,7,true,false,false,tackling,stamina
+Khalid Ali,CB,R,25,RUS,5,false,false,false,tackling,pace
 Kouame Autonne,CB,R,26,UAE,6,false,false,false,tackling,marking
-Marcos Souza,CB,R,24,BRA,6,false,false,false,tackling,heading
+Marcos Souza,CB,R,25,BRA,6,false,false,false,tackling,heading
 Hussain Abbas,FB,L,32,UAE,6,true,false,false,marking,crossing
-Hamid Yahya,FB,R,25,UAE,6,true,false,false,tackling,marking
-Bander Al-Ahbabi,FB,R,24,UAE,6,false,false,false,tackling,pace
-Seif Atef,FB,R,24,EGY,7,false,false,false,tackling,pace
+Hamid Yahya,FB,R,26,UAE,6,true,false,false,tackling,marking
+Bander Al-Ahbabi,FB,R,25,UAE,6,false,false,false,tackling,pace
+Seif Atef,FB,R,25,EGY,7,false,false,false,tackling,pace
 Aniss Karimi,MF,L,26,MAR,4,true,false,false,passing,finishing
 Majed Suroor,MF,R,29,UAE,7,true,false,false,playmaking,dribbling
-Baidy Diakite,MF,R,24,MLI,6,true,false,false,dribbling,passing
+Baidy Diakite,MF,R,25,MLI,6,true,false,false,dribbling,passing
 Mahmoud Dahoud,MF,R,30,SYR,5,false,false,false,playmaking,dribbling
-Mohammed Yousuf,MF,R,27,UAE,7,true,false,false,dribbling,playmaking
-Jonas Naafo,MF,R,24,GHA,4,false,false,false,tackling,passing
+Mohammed Yousuf,MF,R,28,UAE,7,true,false,false,dribbling,playmaking
+Jonas Naafo,MF,R,25,GHA,4,false,false,false,tackling,passing
 Moustapha Name,MF,R,31,SEN,5,false,false,false,playmaking,dribbling
 Adel Al Chadli,MF,R,26,YEM,6,false,false,false,tackling,marking
 Khalil Ibrahim,MF,L,33,UAE,7,false,false,false,finishing,pace
 Habib Al-Fardan,MF,R,36,UAE,7,false,false,false,playmaking,passing
-Pape Gueye,FW,L,28,SEN,7,true,false,false,passing,stamina
+Pape Gueye,FW,L,29,SEN,7,true,false,false,passing,stamina
 Haris Seferovic,FW,R,34,SUI,6,false,false,false,crossing,pace
 Willy Semedo,FW,R,32,CPV,5,true,false,false,finishing,heading
 Dieu-Merci Michel,FW,R,22,CAN,6,false,false,false,playmaking,finishing
-Cédrick Nana,FW,R,24,CMR,5,false,false,false,finishing,heading
+Cédrick Nana,FW,R,25,CMR,5,false,false,false,finishing,heading
 El Mehdi Maouhoub,FW,R,23,MAR,6,false,false,false,pace,crossing
 Shavy Babicka,FW,R,26,GAB,5,false,false,false,finishing,passing

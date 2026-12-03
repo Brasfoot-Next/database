@@ -1,15 +1,15 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Ge Peng,GK,R,26,CHN,6,false,false,false,positioning,rushing-out
+Ge Peng,GK,R,27,CHN,6,false,false,false,positioning,rushing-out
 Liu Weiguo,GK,R,34,CHN,4,false,false,false,rushing-out,penalty-saving
 Huang Zihao,GK,R,25,CHN,5,true,false,false,penalty-saving,reflexes
-Wang Xiaofeng,GK,R,24,CHN,6,false,false,false,positioning,penalty-saving
+Wang Xiaofeng,GK,R,25,CHN,6,false,false,false,positioning,penalty-saving
 Mamadou Traore,CB,R,32,MLI,7,true,false,false,heading,marking
 Song Yue,CB,L,35,CHN,6,true,false,false,pace,heading
 Bi Jinhao,CB,R,35,CHN,7,false,false,false,heading,stamina
 Yang Mingrui,CB,L,19,CHN,4,false,false,false,pace,stamina
 Zhang Chengrui,CB,R,18,CHN,7,false,false,false,tackling,pace
-Zeng Junhao,CB,R,24,CHN,3,false,false,false,tackling,marking
-Xiao Lirong,CB,R,24,CHN,4,false,false,false,tackling,stamina
+Zeng Junhao,CB,R,25,CHN,3,false,false,false,tackling,marking
+Xiao Lirong,CB,R,25,CHN,4,false,false,false,tackling,stamina
 Wen Jiabao,FB,L,27,CHN,5,true,false,false,pace,stamina
 Cao Haiqing,FB,L,33,CHN,8,false,false,false,stamina,marking
 Peng Shunjie,FB,R,19,CHN,6,true,false,false,pace,stamina
@@ -20,8 +20,8 @@ Nicolae Stanciu,MF,R,33,ROU,7,false,false,false,stamina,passing
 Feng Boxuan,MF,R,29,CHN,7,false,false,false,pace,dribbling
 Lü Peng,MF,R,37,CHN,7,false,false,false,stamina,pace
 Mao Weijie,MF,R,21,CHN,6,false,false,false,pace,stamina
-Huang Shan,MF,R,21,CHN,9,false,false,false,pace,stamina
-Sun Kangbo,MF,R,24,CHN,4,false,false,false,tackling,heading
+Huang Shan,MF,R,22,CHN,9,false,false,false,pace,stamina
+Sun Kangbo,MF,R,25,CHN,4,false,false,false,tackling,heading
 Lü Zhuoyi,MF,R,25,CHN,6,true,false,false,stamina,pace
 Liao Jintao,MF,R,26,CHN,2,true,false,false,stamina,passing
 Zhang Huachen,FW,L,28,CHN,7,true,false,false,stamina,pace

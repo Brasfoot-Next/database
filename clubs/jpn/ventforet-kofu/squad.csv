@@ -1,40 +1,40 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Kohei Kawata,GK,R,39,JPN,6,true,false,false,rushing-out,reflexes
-Lee Min-ki,GK,R,24,KOR,8,false,false,false,penalty-saving,reflexes
-Kodai Yamauchi,GK,R,27,JPN,8,false,false,false,positioning,reflexes
-Haruto Goto Type 2,GK,R,24,JPN,7,false,false,false,positioning,penalty-saving
-John Higashi,GK,R,25,JPN,5,false,false,false,rushing-out,positioning
-Miki Inoue,CB,R,26,JPN,6,true,false,false,tackling,pace
+Lee Min-ki,GK,R,25,KOR,8,false,false,false,penalty-saving,reflexes
+Kodai Yamauchi,GK,R,28,JPN,8,false,false,false,positioning,reflexes
+Haruto Goto Type 2,GK,R,25,JPN,7,false,false,false,positioning,penalty-saving
+John Higashi,GK,R,26,JPN,5,false,false,false,rushing-out,positioning
+Miki Inoue,CB,R,27,JPN,6,true,false,false,tackling,pace
 Riku Nozawa,CB,R,28,JPN,5,true,false,false,marking,stamina
 Hideomi Yamamoto,CB,R,33,JPN,7,false,false,false,tackling,stamina
-Taiju Ichinose,CB,L,24,JPN,6,false,false,false,marking,tackling
-Shun Fukumoto,CB,R,23,JPN,6,false,false,false,heading,tackling
+Taiju Ichinose,CB,L,25,JPN,6,false,false,false,marking,tackling
+Shun Fukumoto,CB,R,24,JPN,6,false,false,false,heading,tackling
 Yuta Koide,CB,L,32,JPN,3,false,false,false,tackling,pace
-Kenshin Kawai Type 2,FB,L,24,JPN,4,true,false,false,tackling,heading
-Keita Fukui,FB,L,25,JPN,7,false,false,false,marking,heading
-Ryo Toyoda DSP,FB,R,24,JPN,4,true,false,false,tackling,stamina
+Kenshin Kawai Type 2,FB,L,25,JPN,4,true,false,false,tackling,heading
+Keita Fukui,FB,L,26,JPN,7,false,false,false,marking,heading
+Ryo Toyoda DSP,FB,R,25,JPN,4,true,false,false,tackling,stamina
 Holneiker Mendes,FB,R,31,BRA,9,false,false,false,tackling,marking
 Iwana Kobayashi,MF,L,30,JPN,5,true,false,false,pace,crossing
 Sho Araki,MF,L,31,JPN,4,false,false,false,pace,crossing
 Kojiro Yasuda,MF,R,23,JPN,6,false,false,false,playmaking,passing
-Kotatsu Kumakura,MF,R,25,JPN,6,false,false,false,pace,dribbling
-Yukito Murakami,MF,R,26,JPN,4,true,false,false,playmaking,finishing
-Taiyo Yoneda,MF,R,24,JPN,7,false,false,false,tackling,heading
+Kotatsu Kumakura,MF,R,26,JPN,6,false,false,false,pace,dribbling
+Yukito Murakami,MF,R,27,JPN,4,true,false,false,playmaking,finishing
+Taiyo Yoneda,MF,R,25,JPN,7,false,false,false,tackling,heading
 Hiroya Sueki,MF,R,29,JPN,6,true,false,false,dribbling,playmaking
-Hayata Mizuno,MF,R,27,JPN,9,true,false,false,finishing,stamina
-Hikaru Endo,MF,R,27,JPN,2,false,false,false,passing,tackling
-Keisuke Sato,MF,R,25,JPN,7,false,false,false,marking,pace
+Hayata Mizuno,MF,R,28,JPN,9,true,false,false,finishing,stamina
+Hikaru Endo,MF,R,28,JPN,2,false,false,false,passing,tackling
+Keisuke Sato,MF,R,26,JPN,7,false,false,false,marking,pace
 Yuto Hiratsuka,MF,R,30,JPN,7,false,false,false,finishing,passing
 Kazuhiro Sato,MF,L,36,JPN,5,false,false,false,passing,tackling
 Seigo Takei,MF,L,28,JPN,5,false,false,false,passing,tackling
-Yugen Okajima Type 2,MF,R,24,JPN,7,false,false,false,playmaking,dribbling
-Hokuto Matsuyama DSP,MF,R,24,JPN,6,false,false,false,passing,pace
+Yugen Okajima Type 2,MF,R,25,JPN,7,false,false,false,playmaking,dribbling
+Hokuto Matsuyama DSP,MF,R,25,JPN,6,false,false,false,passing,pace
 Takuya Wada,MF,R,36,JPN,2,false,false,false,marking,passing
-Tomoki Hosaka,MF,R,24,JPN,5,false,false,false,marking,stamina
+Tomoki Hosaka,MF,R,25,JPN,5,false,false,false,marking,stamina
 Atsushi Kurokawa,MF,L,28,JPN,1,false,false,false,playmaking,finishing
 Kazushi Mitsuhira,FW,R,38,JPN,5,true,false,false,playmaking,finishing
 Yamato Naito,FW,R,22,JPN,5,true,false,false,finishing,dribbling
-Kazushi Fujii,FW,L,25,JPN,4,false,false,false,heading,stamina
-Michele Staccioli,FW,R,24,ITA,3,false,false,false,heading,pace
+Kazushi Fujii,FW,L,26,JPN,4,false,false,false,heading,stamina
+Michele Staccioli,FW,R,25,ITA,3,false,false,false,heading,pace
 Koki Oshima,FW,L,30,JPN,7,false,false,false,pace,crossing
-Hiroki Maezawa DSP,FW,R,24,JPN,6,false,false,false,finishing,stamina
+Hiroki Maezawa DSP,FW,R,25,JPN,6,false,false,false,finishing,stamina

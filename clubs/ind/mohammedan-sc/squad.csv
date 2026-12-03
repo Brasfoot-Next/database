@@ -1,19 +1,25 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Sudhiri Parekh,MF,R,30,IND,5,true,false,false,stamina,pace
-Mitar Majumdar,FW,L,34,IND,6,false,false,false,stamina,pace
-Gurdrep Dharr,MF,R,34,IND,4,true,false,false,playmaking,marking
-Hrithikit Iyengar,MF,R,38,IND,5,false,false,false,stamina,heading
-Indria Rayi,MF,L,30,IND,6,true,false,false,stamina,pace
-Nirayi Nagarr,FW,L,30,IND,7,true,false,false,pace,stamina
-Maniy Manne,MF,R,30,IND,4,true,false,false,stamina,heading
-Jajendya Goyal,FW,R,30,IND,5,true,false,false,stamina,playmaking
-Sanjit Divan,FW,R,30,IND,6,false,false,false,pace,stamina
-Parthy Dada,FW,L,34,IND,7,false,false,false,pace,heading
-Munir Radhakrishnann,FB,R,30,IND,5,true,false,false,tackling,stamina
-Many Srivastyava,FW,R,30,IND,6,false,false,false,pace,stamina
-Goni Prasad,FB,R,34,IND,8,true,false,false,stamina,pace
-Vishal Minghi,CB,L,30,IND,4,true,false,false,stamina,pace
-Abhaiy Bawwa,CB,R,30,IND,5,true,false,false,heading,marking
-Punyt Gokchale,CB,R,34,IND,6,false,false,false,stamina,crossing
-Hariy Sundaramm,GK,R,34,IND,8,true,false,false,penalty-saving,rushing-out
-Omar Bingwas,GK,R,34,IND,5,false,false,false,reflexes,penalty-saving
+Padam Chettri,GK,R,24,IND,9,true,false,false,rushing-out,penalty-saving
+Shubhadip Pandit,GK,R,24,IND,8,false,false,false,reflexes,positioning
+Nikhil Deka,GK,R,24,IND,7,false,false,false,positioning,reflexes
+Subhajit Bhattacharjee,GK,R,24,IND,6,false,false,false,positioning,rushing-out
+Pukhrambam Dinesh Meitei,CB,R,24,IND,8,true,false,false,tackling,pace
+Sajad Hussain Parray,CB,R,23,IND,7,true,false,false,tackling,pace
+Zodingliana Ralte,CB,R,31,IND,5,false,false,false,tackling,marking
+Hira Mondal,CB,R,30,IND,4,false,false,false,tackling,marking
+Mohammed Jasim,FB,L,30,IND,7,true,false,false,tackling,marking
+Joe Zoherliana,FB,R,27,IND,5,true,false,false,tackling,marking
+Joseph Lalmuanawma,FB,R,24,IND,5,false,false,false,tackling,heading
+Lalngaihsaka,FB,R,24,IND,7,false,false,false,tackling,marking
+Yash Chickro,MF,R,24,IND,8,true,false,false,tackling,heading
+Amarjit Singh Kiyam,MF,R,25,IND,5,true,false,false,playmaking,dribbling
+Jeremy Laldinpuia,MF,R,26,IND,9,true,false,false,tackling,passing
+Tangva Ragui,MF,R,24,IND,4,true,false,false,playmaking,passing
+Mahitosh Roy,MF,R,24,IND,9,false,false,false,playmaking,pace
+Fardin Ali Molla,FW,R,24,IND,3,true,false,false,finishing,passing
+Lalthankima Khiangte,FW,R,24,IND,3,true,false,false,finishing,heading
+Thokchom Adison Singh,FW,R,24,IND,5,false,false,false,finishing,heading
+Maharabam Maxion,FW,R,24,IND,5,false,false,false,pace,finishing
+Lalremsanga Fanai,FW,R,25,IND,5,false,false,false,dribbling,passing
+Israfil Dewan,FW,R,24,IND,5,false,false,false,finishing,heading
+Juwel Ahmed Mazumder,FW,R,24,IND,9,false,false,false,dribbling,passing

@@ -1,33 +1,33 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Akinori Ichikawa,GK,R,28,JPN,1,true,false,false,penalty-saving,reflexes
-Manato Harada DSP,GK,R,24,JPN,6,false,false,false,positioning,penalty-saving
+Manato Harada DSP,GK,R,25,JPN,6,false,false,false,positioning,penalty-saving
 Ryo Ishii,GK,R,26,JPN,5,false,false,false,penalty-saving,reflexes
 Kyo Hosoi,CB,R,23,JPN,6,true,false,false,heading,marking
 Makito Ito,CB,L,34,JPN,5,false,false,false,stamina,heading
-Hayato Sugita,CB,R,23,JPN,2,false,false,false,tackling,pace
+Hayato Sugita,CB,R,24,JPN,2,false,false,false,tackling,pace
 Katsuya Iwatake,CB,R,30,JPN,7,true,false,false,marking,stamina
-Jui Hata,CB,R,20,JPN,6,false,false,false,heading,marking
-Ryusei Nakamura DSP,CB,R,24,JPN,6,false,false,false,tackling,finishing
+Jui Hata,CB,R,21,JPN,6,false,false,false,heading,marking
+Ryusei Nakamura DSP,CB,R,25,JPN,6,false,false,false,tackling,finishing
 Kaili Shimbo,FB,L,24,JPN,7,true,false,false,tackling,marking
-Kengo Hayashi,FB,R,21,JPN,5,true,false,false,passing,pace
-Sota Tsukuda,FB,R,19,JPN,2,false,false,false,crossing,pace
-Hinata Ogura,MF,R,26,JPN,6,true,false,false,dribbling,pace
+Kengo Hayashi,FB,R,22,JPN,5,true,false,false,passing,pace
+Sota Tsukuda,FB,R,20,JPN,2,false,false,false,crossing,pace
+Hinata Ogura,MF,R,27,JPN,6,true,false,false,dribbling,pace
 Kota Yamada,MF,R,27,JPN,5,true,false,false,passing,playmaking
 Ryo Kubota,MF,L,25,JPN,6,false,false,false,finishing,pace
-Hayase Takashio,MF,R,23,JPN,5,false,false,false,pace,crossing
+Hayase Takashio,MF,R,24,JPN,5,false,false,false,pace,crossing
 Takuya Shimamura,MF,R,27,JPN,7,true,false,false,pace,crossing
 Toma Murata,MF,R,26,JPN,2,true,false,false,finishing,dribbling
 Akiyuki Yokoyama,MF,R,29,JPN,6,false,false,false,tackling,marking
-Koki Kumakura,MF,R,25,JPN,3,false,false,false,passing,stamina
-Koshiro Uda,MF,R,22,JPN,7,false,false,false,playmaking,dribbling
-Yuto Shimizu,MF,R,22,JPN,6,false,false,false,pace,crossing
-Rita Watanabe DSP,MF,R,24,JPN,4,false,false,false,playmaking,passing
+Koki Kumakura,MF,R,26,JPN,3,false,false,false,passing,stamina
+Koshiro Uda,MF,R,23,JPN,7,false,false,false,playmaking,dribbling
+Yuto Shimizu,MF,R,23,JPN,6,false,false,false,pace,crossing
+Rita Watanabe DSP,MF,R,25,JPN,4,false,false,false,playmaking,passing
 Leo Takae,MF,R,28,JPN,5,false,false,false,passing,playmaking
-Ryosuke Iwasaki,MF,L,19,JPN,7,false,false,false,pace,crossing
+Ryosuke Iwasaki,MF,L,20,JPN,7,false,false,false,pace,crossing
 Lukian,FW,R,35,BRA,6,true,false,false,finishing,dribbling
 João Paulo,FW,R,30,BRA,7,true,false,false,playmaking,finishing
-Kantaro Maeda,FW,R,20,JPN,3,false,false,false,finishing,stamina
+Kantaro Maeda,FW,R,21,JPN,3,false,false,false,finishing,stamina
 Kanta Chiba,FW,R,23,JPN,5,false,false,false,finishing,pace
-Kakeru Saito Type 2,FW,R,24,JPN,3,false,false,false,finishing,heading
-Naoya Komazawa,FW,R,25,JPN,7,false,false,false,finishing,stamina
+Kakeru Saito Type 2,FW,R,25,JPN,3,false,false,false,finishing,heading
+Naoya Komazawa,FW,R,26,JPN,7,false,false,false,finishing,stamina
 Adaílton,FW,R,36,BRA,5,false,false,false,finishing,heading

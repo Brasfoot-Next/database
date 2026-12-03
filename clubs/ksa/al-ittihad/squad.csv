@@ -1,13 +1,13 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Predrag Rajkovic,GK,R,31,SRB,5,true,false,false,reflexes,positioning
-Mohammed Al Absi,GK,R,24,KSA,6,false,false,false,penalty-saving,positioning
-Osama Al Mermesh,GK,R,24,KSA,7,false,false,false,reflexes,penalty-saving
+Mohammed Al Absi,GK,R,25,KSA,6,false,false,false,penalty-saving,positioning
+Osama Al Mermesh,GK,R,25,KSA,7,false,false,false,reflexes,penalty-saving
 Jan Carlo Simic,CB,R,21,SRB,9,true,false,false,tackling,marking
 Saad Al Mousa,CB,R,24,KSA,7,true,false,false,tackling,stamina
 Ahmed Sharahili,CB,L,32,KSA,6,false,false,false,heading,stamina
 Muath Faqeehi,CB,R,24,KSA,3,false,false,false,tackling,marking
 Mohammed Barnawi,CB,R,21,KSA,7,false,false,false,pace,stamina
-Yaseen Al-Jaber,CB,R,24,KSA,9,false,false,false,tackling,finishing
+Yaseen Al-Jaber,CB,R,25,KSA,9,false,false,false,tackling,finishing
 Muhannad Al Shanqeeti,FB,L,27,KSA,1,true,false,false,pace,stamina
 Faris Abdi,FB,L,27,KSA,6,false,false,false,stamina,pace
 Hassan Kadesh,FB,R,34,KSA,9,false,false,false,crossing,marking
@@ -19,10 +19,10 @@ Houssem Aouar,MF,R,28,ALG,6,true,false,false,dribbling,passing
 Mahamadou Doumbia,MF,R,22,MLI,7,true,false,false,dribbling,passing
 Marwan Al Sahafi,MF,R,22,KSA,5,false,false,false,pace,dribbling
 Georginio Wijnaldum,MF,R,36,NED,4,false,false,false,passing,playmaking
-Ahmed Al Ghamdi,MF,L,25,KSA,7,false,false,false,pace,dribbling
+Ahmed Al Ghamdi,MF,L,26,KSA,7,false,false,false,pace,dribbling
 Farhah Al-Shamrani,MF,R,20,KSA,4,false,false,false,tackling,marking
 Dion Lopy,MF,L,24,SEN,7,false,false,false,stamina,passing
-Mohammed Fallatah,MF,R,24,KSA,6,false,false,false,dribbling,passing
+Mohammed Fallatah,MF,R,25,KSA,6,false,false,false,dribbling,passing
 Rakan Kaabi,MF,L,24,KSA,6,false,false,false,stamina,pace
 Hamed Al Ghamdi,MF,R,27,KSA,7,false,false,false,dribbling,pace
 Roger Fernandes,FW,L,21,POR,6,true,false,false,pace,dribbling
@@ -30,4 +30,4 @@ George Ilenikhena,FW,L,20,NGA,6,true,false,false,pace,finishing
 Saleh Al Shehri,FW,R,33,KSA,5,false,false,false,heading,finishing
 Youssef En-Nesyri,FW,R,29,MAR,8,false,false,false,finishing,heading
 Steven Bergwijn,FW,L,29,NED,7,false,false,false,dribbling,passing
-Suhaib Hawsawi,FW,R,24,KSA,8,false,false,false,dribbling,finishing
+Suhaib Hawsawi,FW,R,25,KSA,8,false,false,false,dribbling,finishing

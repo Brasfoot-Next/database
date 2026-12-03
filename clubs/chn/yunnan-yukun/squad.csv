@@ -1,15 +1,15 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Bao Yaxiong,GK,R,29,CHN,6,true,false,false,rushing-out,positioning
-Qiu Shengjun,GK,R,25,CHN,7,false,false,false,penalty-saving,rushing-out
+Qiu Shengjun,GK,R,26,CHN,7,false,false,false,penalty-saving,rushing-out
 Wang Xinghao,GK,R,22,CHN,7,false,false,false,positioning,penalty-saving
 Duan Liuyu,GK,R,28,CHN,6,false,false,false,pace,stamina
 Wang Zhifeng,GK,R,29,CHN,5,false,false,false,rushing-out,positioning
-Yu Jianxian,GK,R,25,CHN,2,false,false,false,rushing-out,reflexes
+Yu Jianxian,GK,R,26,CHN,2,false,false,false,rushing-out,reflexes
 Hu Ruibao,CB,L,30,CHN,2,true,false,false,pace,stamina
 Tsui Wang Kit,CB,R,29,HKG,3,false,false,false,tackling,pace
 Shi Ke,CB,L,33,CHN,2,false,false,false,stamina,pace
 Yi Teng,CB,L,36,CHN,5,false,false,false,stamina,passing
-Zhang Zihao,CB,R,24,CHN,9,false,false,false,tackling,heading
+Zhang Zihao,CB,R,25,CHN,9,false,false,false,tackling,heading
 Andrei Burca,CB,R,33,ROU,2,true,false,false,stamina,tackling
 Cui Qi,CB,R,29,CHN,5,false,false,false,stamina,tackling
 Zhang Xiangshuo,FB,L,25,CHN,6,true,false,false,pace,stamina

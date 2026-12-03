@@ -1,7 +1,7 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Yu Jinyong,GK,R,22,CHN,6,false,false,false,reflexes,penalty-saving
 Wang Dalei,GK,R,37,CHN,5,false,false,false,rushing-out,reflexes
-Sun Qihang,GK,R,26,CHN,7,true,false,false,rushing-out,reflexes
+Sun Qihang,GK,R,27,CHN,7,true,false,false,rushing-out,reflexes
 Liu Qiwei,GK,R,21,CHN,5,false,false,false,reflexes,penalty-saving
 Yang Ruiqi,CB,R,22,CHN,5,true,false,false,tackling,playmaking
 Peng Xiao,CB,R,21,CHN,5,false,false,false,tackling,marking
@@ -9,8 +9,8 @@ Zheng Zheng,CB,L,37,CHN,5,false,false,false,playmaking,tackling
 Shi Songchen,CB,R,21,CHN,5,false,false,false,tackling,marking
 Pedro Álvaro,CB,R,26,POR,5,false,false,false,tackling,stamina
 Huang Zhengyu,CB,R,29,CHN,6,true,false,false,stamina,pace
-Qi Qiancheng,CB,R,21,CHN,10,false,false,false,pace,stamina
-Hao Fubo,CB,R,24,CHN,9,false,false,false,tackling,pace
+Qi Qiancheng,CB,R,22,CHN,10,false,false,false,pace,stamina
+Hao Fubo,CB,R,25,CHN,9,false,false,false,tackling,pace
 Liu Yang,FB,L,31,CHN,7,true,false,false,pace,stamina
 Wang Tong,FB,R,33,CHN,6,false,false,false,pace,playmaking
 Gao Zhunyi,FB,R,31,CHN,5,true,false,false,pace,stamina
@@ -19,7 +19,7 @@ Guilherme Madruga,MF,R,26,BRA,7,true,false,false,stamina,pace
 Valeri Qazaishvili,MF,R,33,GEO,6,false,false,false,playmaking,dribbling
 Li Yuanyi,MF,L,33,CHN,4,true,false,false,stamina,pace
 Mewlan Mijit,MF,R,22,CHN,5,false,false,false,passing,finishing
-Yin Jiaxi,MF,R,24,CHN,3,false,false,false,marking,stamina
+Yin Jiaxi,MF,R,25,CHN,3,false,false,false,marking,stamina
 Chen Zeshi,MF,R,21,CHN,1,true,false,false,pace,stamina
 Imran Memet,MF,R,21,CHN,8,false,false,false,passing,pace
 Cryzan,FW,R,30,BRA,5,false,false,false,pace,heading
@@ -27,5 +27,5 @@ Raphael Merkies,FW,L,24,HKG,6,true,false,false,pace,dribbling
 Zeca,FW,L,29,BRA,6,true,false,false,pace,stamina
 Chen Pu,FW,L,29,CHN,7,false,false,false,pace,stamina
 Mei Shuaijun,FW,R,20,CHN,6,false,false,false,pace,stamina
-Lu Junwei,FW,R,24,CHN,7,false,false,false,finishing,dribbling
-Peng Yixiang,FW,R,22,CHN,7,false,false,false,stamina,heading
+Lu Junwei,FW,R,25,CHN,7,false,false,false,finishing,dribbling
+Peng Yixiang,FW,R,23,CHN,7,false,false,false,stamina,heading

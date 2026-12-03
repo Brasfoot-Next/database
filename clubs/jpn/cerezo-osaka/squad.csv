@@ -1,14 +1,14 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Go Kambayashi,GK,R,24,JPN,4,false,false,false,positioning,rushing-out
-Kosuke Nakamura,GK,L,32,JPN,7,true,false,false,reflexes,rushing-out
+Go Kambayashi,GK,R,25,JPN,4,false,false,false,positioning,rushing-out
+Kosuke Nakamura,GK,L,33,JPN,7,true,false,false,reflexes,rushing-out
 Koto Abe,GK,L,29,JPN,9,false,false,false,positioning,reflexes
-Ken Isibor,GK,L,19,JPN,5,false,false,false,positioning,reflexes
+Ken Isibor,GK,L,20,JPN,5,false,false,false,positioning,reflexes
 Rikito Inoue,CB,L,29,JPN,1,true,false,false,heading,passing
 Javi Hernández,CB,L,28,ESP,5,false,false,false,pace,passing
-Seinosuke Kimura DSP,CB,R,24,JPN,8,false,false,false,tackling,finishing
-Chimezie Kai Ezemokwe Type 2,CB,R,24,JPN,7,false,false,false,tackling,pace
+Seinosuke Kimura DSP,CB,R,25,JPN,8,false,false,false,tackling,finishing
+Chimezie Kai Ezemokwe Type 2,CB,R,25,JPN,7,false,false,false,tackling,pace
 Shinnosuke Hatanaka,CB,R,31,JPN,6,true,false,false,tackling,marking
-Travis Takahashi,CB,L,25,JPN,5,false,false,false,heading,stamina
+Travis Takahashi,CB,L,26,JPN,5,false,false,false,heading,stamina
 Kyohei Noborizato,FB,L,36,JPN,1,false,false,false,pace,tackling
 Dion Cools,FB,L,30,MAS,6,true,false,false,marking,crossing
 Takumi Nakamura,FB,R,25,JPN,2,false,false,false,tackling,stamina
@@ -17,15 +17,15 @@ Ayumu Ohata,FB,R,25,JPN,7,true,false,false,passing,crossing
 Satoki Uejo,MF,L,29,JPN,5,false,false,false,pace,crossing
 Shinji Kagawa,MF,R,37,JPN,8,false,false,false,tackling,passing
 Shunta Tanaka,MF,L,29,JPN,5,true,false,false,dribbling,playmaking
-Yumeki Yokoyama,MF,R,21,JPN,6,true,false,false,tackling,passing
-Reiya Sakata,MF,R,23,JPN,7,false,false,false,pace,crossing
+Yumeki Yokoyama,MF,R,22,JPN,6,true,false,false,tackling,passing
+Reiya Sakata,MF,R,24,JPN,7,false,false,false,pace,crossing
 Kosei Okazawa,MF,R,23,JPN,6,false,false,false,tackling,marking
 Jackson Irvine,MF,R,33,AUS,5,false,false,false,stamina,heading
-Teppei Shiojiri Type 2,MF,R,24,JPN,8,false,false,false,finishing,passing
+Teppei Shiojiri Type 2,MF,R,25,JPN,8,false,false,false,finishing,passing
 Masaya Shibayama,MF,R,24,JPN,5,true,false,false,heading,finishing
 Lucas Fernandes,MF,R,32,BRA,6,true,false,false,pace,crossing
 Solomon Sakuragawa,FW,R,25,JPN,9,true,false,false,finishing,pace
 Thiago Andrade,FW,R,26,BRA,4,true,false,false,finishing,stamina
 Pablo Sabbag,FW,R,29,SYR,9,false,false,false,finishing,stamina
 Yota Komi,FW,L,24,JPN,1,false,false,false,pace,crossing
-Koki Nagasoe Type 2,FW,R,24,JPN,4,false,false,false,finishing,passing
+Koki Nagasoe Type 2,FW,R,25,JPN,4,false,false,false,finishing,passing

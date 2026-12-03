@@ -1,21 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Abdel-Sattar,GK,R,36,JOR,5,true,false,false,positioning,penalty-saving
-Al Fakhori,GK,L,21,JOR,9,false,false,false,positioning,rushing-out
-Feras Salem,GK,R,31,JOR,1,false,false,false,rushing-out,penalty-saving
-Al-Dumeiri,FB,L,33,JOR,10,true,false,false,marking,pace
-Abdel Monem,FB,R,27,JOR,6,true,false,false,crossing,marking
-Feras Shelbaieh,FB,R,27,JOR,4,false,false,false,crossing,pace
-Tareq Khattab,CB,L,28,JOR,2,true,false,false,tackling,stamina
-Yazan Al-Arab,CB,R,25,JOR,5,true,false,false,heading,stamina
-Danial Afaneh,CB,L,20,JOR,1,false,false,false,tackling,marking
-Ahmad Samir,MF,R,29,JOR,8,true,false,false,finishing,passing
-Ahmad Elias,MF,L,30,JOR,9,true,false,false,tackling,marking
-Ahmad Haikal,MF,R,23,JOR,2,true,false,false,marking,pace
-Fadi Awad,MF,L,27,JOR,6,true,false,false,marking,finishing
-Saleh Rateb,MF,R,26,JOR,7,false,false,false,tackling,marking
-Abu Amarah,MF,R,28,JOR,10,false,false,false,finishing,passing
-Raja'ei Ayed,MF,L,27,JOR,9,false,false,false,finishing,passing
-Soony Saad,FW,L,28,LBN,4,true,false,false,finishing,pace
-Khaled Essam,FW,R,24,JOR,10,true,false,false,finishing,pace
-Ahmad Zreik,FW,R,31,LBN,1,false,false,false,finishing,dribbling
-Al Awadat,FW,L,22,JOR,2,false,false,false,dribbling,finishing
+Ahmad Erbash,GK,R,24,JOR,7,true,false,false,reflexes,positioning
+Mohammad Al-Tarayreh,GK,R,24,JOR,6,false,false,false,positioning,reflexes
+Mohammed Al-Emwase,GK,R,30,JOR,8,false,false,false,penalty-saving,reflexes
+Mustafa Kamal,CB,R,31,JOR,5,true,false,false,tackling,marking
+Danial Afaneh,CB,L,25,JOR,1,true,false,false,tackling,marking
+Ayham Al-Samamreh,CB,R,20,JOR,8,false,false,false,tackling,finishing
+Muhaisen Abu Jablah,CB,R,24,JOR,6,false,false,false,tackling,marking
+Arafat Al-Haj,CB,R,23,JOR,6,false,false,false,tackling,marking
+Thatayaone Ditlhokwe,FB,L,28,BOT,5,true,false,false,tackling,stamina
+Feras Shelbaieh,FB,R,33,JOR,4,false,false,false,crossing,pace
+Shoqi Al-Quz'a,FB,R,24,JOR,8,true,false,false,tackling,marking
+Nouraldain Yaseen,FB,R,24,JOR,3,false,false,false,heading,stamina
+Mohammad Abu Hazeem,MF,R,23,JOR,9,true,false,false,marking,pace
+Omar Al-Azazmeh,MF,R,24,JOR,6,true,false,false,playmaking,dribbling
+Faouzi Abdoul Mutalib,MF,R,24,MAR,6,true,false,false,tackling,passing
+Ahmad Sabrah,MF,R,24,JOR,5,false,false,false,playmaking,passing
+Fadi Awad,MF,L,33,JOR,6,true,false,false,marking,finishing
+Abdel-Halim Al-Zugheir,MF,R,24,JOR,4,false,false,false,finishing,playmaking
+Abdulrahman Saqallah,MF,R,24,JOR,6,false,false,false,playmaking,pace
+Mohammad Salah Al-Osad,MF,R,24,JOR,7,false,false,false,tackling,pace
+Bashar Al-Diabat,MF,R,24,JOR,3,false,false,false,finishing,playmaking
+Mohammad Al-Dawoud,MF,R,34,JOR,8,false,false,false,passing,finishing
+Mohammed Al-Mawaly,FW,R,24,JOR,6,true,false,false,finishing,heading
+Mahmoud Abu Warda,FW,R,31,PLE,9,true,false,false,finishing,heading
+Bouly Sambou,FW,R,28,SEN,8,false,false,false,finishing,passing
+Hamza Al-Naeem,FW,R,24,JOR,6,false,false,false,finishing,dribbling
+Abdelkader Al-Alem,FW,R,24,JOR,7,false,false,false,dribbling,finishing
+Jaime Siaj,FW,R,31,JOR,4,false,false,false,heading,pace
+Baffa Diop,FW,R,24,SEN,6,false,false,false,heading,pace

@@ -5,9 +5,9 @@ reputation = 0
 colors = ["#F0D010", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Jawaharlal Nehru Stadium"
+capacity = 60254
 
 [coach]
-name = "Alex Singh"
-country = "BRA"
+name = "Tomasz Tchórz"
+country = "IND"
