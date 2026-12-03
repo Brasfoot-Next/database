@@ -1,24 +1,40 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Engoue,GK,L,34,CMR,10,true,false,false,positioning,penalty-saving
-Nlend,GK,R,30,CMR,6,false,false,false,penalty-saving,reflexes
-Anye Derick Fru,GK,R,27,CMR,8,false,false,false,rushing-out,penalty-saving
-Li,FB,L,22,CMR,6,true,false,false,crossing,pace
-Afuanjih,FB,R,21,CMR,7,true,false,false,marking,passing
-Mamoudou Hassana,FB,R,22,CMR,7,false,false,false,marking,pace
-Boubkari Dairou,FB,L,22,CMR,9,false,false,false,marking,pace
-Abdoulaye Alingar,CB,L,32,CMR,4,true,false,false,tackling,marking
-Fabril Kaou,CB,R,28,CMR,3,true,false,false,tackling,stamina
-Ulrich Yampili,CB,L,24,CMR,6,false,false,false,heading,stamina
-Sanda Meteke,CB,R,29,CMR,3,false,false,false,tackling,stamina
-Maikano,MF,R,31,CMR,6,true,false,false,finishing,passing
-Zimbori-Auzingoni,MF,R,33,CTA,4,true,false,false,finishing,passing
-Yaya Ahmadou,MF,R,29,CMR,7,true,false,false,tackling,marking
-Bouhari,MF,R,26,CMR,9,true,false,false,finishing,passing
-Moussa Kalamou,MF,L,27,CMR,4,false,false,false,tackling,heading
-Sibiri Sanou,MF,L,23,BFA,4,false,false,false,finishing,passing
-Koudeka,MF,R,30,TOG,9,false,false,false,marking,pace
-Félix Oukiné,MF,R,22,CMR,7,false,false,false,tackling,marking
-Kamilou Daouda,FW,R,34,NIG,4,true,false,false,finishing,pace
-Wassou,FW,L,18,CMR,8,true,false,false,finishing,dribbling
-Alemi,FW,L,30,CMR,7,false,false,false,finishing,pace
-Souaibou Marou,FW,L,21,CMR,1,false,false,false,crossing,pace
+Jean-Daniel Nyeck,GK,R,24,CMR,9,true,false,false,reflexes,positioning
+Mamoudou Ahamada Saliou,GK,R,24,CMR,7,false,false,false,reflexes,positioning
+Gadin Allambatnan,GK,R,24,CMR,6,false,false,false,positioning,rushing-out
+Youssoufa Houzaifi,CB,R,24,CMR,7,true,false,false,tackling,marking
+Goni Ali,CB,R,24,CMR,7,true,false,false,tackling,finishing
+Franck Baho Henock,CB,R,24,CMR,4,false,false,false,tackling,pace
+Ibrahim Abba,CB,R,24,CMR,9,false,false,false,tackling,heading
+Mamoudou Hassana Abbo,CB,R,24,CMR,4,false,false,false,tackling,marking
+Robert Atsiga,FB,L,24,CMR,8,true,false,false,tackling,marking
+Boubakari Dairou,FB,R,24,CMR,6,true,false,false,tackling,pace
+Siddick Aboubakar,FB,R,24,CMR,4,false,false,false,tackling,finishing
+Marie Mekong,FB,R,24,CMR,9,false,false,false,marking,pace
+Brawdon Eno,MF,R,24,CMR,4,true,false,false,tackling,marking
+Ismaël Ben Youssoufa,MF,R,24,CMR,8,true,false,false,playmaking,dribbling
+Veraloh Macgregor,MF,R,24,CMR,4,true,false,false,dribbling,passing
+Koulagna Aziz Bassane,MF,R,24,CMR,6,true,false,false,finishing,passing
+Philippe Banen,MF,R,24,CMR,6,false,false,false,tackling,finishing
+Reich Kokolo,MF,R,24,CMR,3,false,false,false,playmaking,finishing
+Ako Harry Oru,MF,R,24,CMR,6,false,false,false,dribbling,passing
+Jean-Éric Moursou,MF,R,24,CMR,5,false,false,false,marking,passing
+Djawal Kaïba,MF,R,24,CMR,6,false,false,false,playmaking,dribbling
+Brice Éboudjé,MF,R,24,CMR,5,false,false,false,dribbling,passing
+Félix Oukiné,MF,R,28,CMR,7,false,false,false,tackling,marking
+Frédéric Fomundam,FW,R,24,CMR,6,true,false,false,finishing,heading
+Patient Gouégoué,FW,R,24,CMR,8,true,false,false,dribbling,finishing
+Stanislas Madi,FW,R,24,CMR,4,false,false,false,finishing,stamina
+Stéphane Tchakounte,FW,R,24,CMR,5,false,false,false,pace,finishing
+Jean-Emmanuel Nguéwawe,FW,R,24,CMR,6,false,false,false,pace,finishing
+Ramsès Nguimzeu,FW,R,24,CMR,8,false,false,false,finishing,heading
+François Nkambé,FW,R,24,CMR,8,false,false,false,pace,dribbling
+Marius Kada,FW,R,24,CMR,5,false,false,false,finishing,passing
+Souaibou Marou,FW,L,26,CMR,1,false,false,false,crossing,pace
+Mohamadou Issa,FW,R,24,CMR,6,false,false,false,finishing,dribbling
+Philippe Nziengui,FW,R,24,CMR,7,false,false,false,finishing,dribbling
+Gérald Mbida,FW,R,24,CMR,8,false,false,false,finishing,heading
+Moshood Kasali,FW,R,24,CMR,4,false,false,false,finishing,heading
+Daman Bouba Abdouraman,FW,R,24,CMR,7,false,false,false,finishing,heading
+Moubarak Abdoulaziz,FW,R,24,CMR,6,false,false,false,dribbling,finishing
+Jean-Paul Atangana,FW,R,24,CMR,6,false,false,false,finishing,heading

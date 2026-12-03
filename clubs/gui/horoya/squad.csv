@@ -1,23 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Moussa Camara,GK,L,23,GUI,4,true,false,false,rushing-out,penalty-saving
-Khadim N'Diaye,GK,R,37,SEN,10,false,false,false,reflexes,positioning
-Mohamed Kamara,GK,R,23,SLE,4,false,false,false,positioning,rushing-out
-Khadim Diaw,FB,L,24,SEN,2,true,false,false,marking,pace
-Alsény Camara,FB,R,26,GUI,9,true,false,false,marking,pace
-Samuel Conte,FB,R,22,GUI,4,false,false,false,marking,finishing
-M'Bemba Camara,FB,L,21,GUI,5,false,false,false,crossing,marking
-Abou Mangué,CB,R,26,GUI,7,true,false,false,heading,stamina
-Samassekou,CB,L,32,MLI,5,true,false,false,marking,pace
-Ibrahima Condé,CB,L,24,GUI,7,false,false,false,heading,stamina
-Salif Coulibaly,CB,R,34,MLI,6,false,false,false,tackling,heading
-Dramane Nikièma,MF,L,33,BFA,8,true,false,false,passing,finishing
-Boubacar Diarra,MF,L,28,MLI,10,true,false,false,tackling,heading
-Sebe Baffour,MF,R,26,GHA,8,true,false,false,tackling,finishing
-Mohamed Coumbassa,MF,R,27,GUI,8,true,false,false,passing,finishing
-Ismaël Camara,MF,L,24,GUI,1,false,false,false,passing,finishing
-Camara,MF,R,26,GUI,8,false,false,false,tackling,finishing
-Mory Kanté,MF,L,25,GUI,2,false,false,false,tackling,marking
-Amadou Wonkoye,FW,L,28,NIG,7,true,false,false,finishing,pace
-Boniface Haba,FW,R,25,GUI,8,true,false,false,finishing,dribbling
-Alseny Soumah,FW,L,21,GUI,2,false,false,false,finishing,pace
-Ocansey Mandela,FW,R,32,BFA,2,false,false,false,finishing,pace
+Sekou Sylla,GK,R,28,GUI,3,false,false,false,tackling,pace
+Modibo Touré,GK,R,24,GUI,9,false,false,false,reflexes,positioning
+Moussa Camara,GK,L,24,GUI,4,true,false,false,rushing-out,penalty-saving
+Medo Kamara,GK,R,39,SLE,8,false,false,false,rushing-out,penalty-saving
+El Jireh Nsingani,CB,R,24,COD,6,true,false,false,heading,stamina
+Ibrahima Sow,CB,R,24,GUI,8,true,false,false,tackling,stamina
+Boubacar Samassekou,CB,R,24,MLI,8,false,false,false,marking,pace
+Issaka Samaké,CB,R,24,MLI,7,false,false,false,tackling,marking
+Fode Camara,CB,R,24,GUI,4,false,false,false,tackling,marking
+Ibrahima Sory Doumbouya,CB,R,30,GUI,3,false,false,false,tackling,marking
+Ibrahima Condé,FB,L,28,GUI,7,false,false,false,heading,stamina
+Abou Mangué,FB,L,30,GUI,7,true,false,false,heading,stamina
+Alsény Camara,FB,R,30,GUI,9,true,false,false,marking,pace
+Samuel Conte,FB,R,23,GUI,4,false,false,false,marking,finishing
+Ismaël Camara,MF,L,26,GUI,1,true,false,false,passing,finishing
+Naby Soumah,MF,L,41,GUI,6,false,false,false,stamina,tackling
+Alseny Soumah,MF,L,22,GUI,2,true,false,false,finishing,pace
+Alassane Mendy,MF,R,24,GUI,5,true,false,false,marking,pace
+Abdoulaye Bamba,MF,R,24,GUI,4,false,false,false,playmaking,passing
+Sory Sidibé,MF,R,24,GUI,3,false,false,false,tackling,finishing
+Mohamed Coumbassa,MF,R,31,GUI,8,true,false,false,passing,finishing
+Daouda Camara,FW,R,29,GUI,9,true,false,false,finishing,heading
+Gnagna Barry,FW,R,28,GUI,5,false,false,false,heading,pace
+Boniface Haba,FW,R,30,GUI,8,true,false,false,finishing,dribbling
+Fodé Diabaté,FW,R,24,GUI,7,false,false,false,pace,finishing
+Sekou Keita,FW,R,24,GUI,5,false,false,false,heading,pace
+Sory Traoré,FW,R,24,GUI,6,false,false,false,pace,dribbling

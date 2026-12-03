@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Abdelkader Salhi,GK,R,33,ALG,5,true,false,false,penalty-saving,reflexes
-Abdesslam Hannane,GK,R,24,ALG,4,false,false,false,penalty-saving,reflexes
-Mohamed Merhab,GK,R,24,ALG,8,false,false,false,reflexes,positioning
-Oussama Yerou,CB,R,24,ALG,5,true,false,false,tackling,stamina
-Mohamed Nabi,CB,R,24,ALG,8,false,false,false,tackling,marking
-Fayçal Mebarki,CB,L,26,ALG,7,true,false,false,heading,marking
-Anthony Tra Bi Tra,CB,R,24,CIV,8,false,false,false,tackling,stamina
-Ilyes Haddouche,CB,R,24,ALG,4,false,false,false,heading,stamina
-Amine Benmiloud,FB,L,24,ALG,8,true,false,false,tackling,heading
-Abdenour Barkat,FB,R,23,ALG,6,true,false,false,passing,pace
-Abdelhak Cherir,FB,R,22,ALG,7,false,false,false,stamina,pace
-Ayoub Karim,FB,R,24,ALG,7,false,false,false,heading,stamina
-Abdelhak Khoumani,MF,R,24,ALG,7,true,false,false,playmaking,pace
-Mohamed Fenniri,MF,R,24,ALG,5,true,false,false,tackling,heading
-Khalid Dahamni,MF,R,27,ALG,5,true,false,false,finishing,playmaking
-Mohamed Goumaidi,MF,R,22,ALG,9,false,false,false,playmaking,dribbling
-Ilyes Atallah,MF,R,25,ALG,5,false,false,false,finishing,playmaking
-Constant Wayou,MF,R,30,CIV,4,true,false,false,finishing,passing
-Mostapha Badaoui,MF,R,20,ALG,8,false,false,false,passing,finishing
-Khaled Allaoui,MF,R,24,ALG,5,false,false,false,marking,pace
-Oussama Daibeche,MF,L,28,ALG,5,false,false,false,dribbling,passing
-Dhiyaeddine Benyahia,FW,R,24,ALG,6,true,false,false,finishing,pace
-Mohamed Belghanami,FW,R,24,ALG,4,true,false,false,pace,finishing
+Abdesslam Hannane,GK,R,25,ALG,4,false,false,false,penalty-saving,reflexes
+Mohamed Merhab,GK,R,25,ALG,8,false,false,false,reflexes,positioning
+Oussama Yerou,CB,R,25,ALG,5,true,false,false,tackling,stamina
+Mohamed Nabi,CB,R,25,ALG,8,false,false,false,tackling,marking
+Fayçal Mebarki,CB,L,27,ALG,7,true,false,false,heading,marking
+Anthony Tra Bi Tra,CB,R,25,CIV,8,false,false,false,tackling,stamina
+Ilyes Haddouche,CB,R,25,ALG,4,false,false,false,heading,stamina
+Amine Benmiloud,FB,L,25,ALG,8,true,false,false,tackling,heading
+Abdenour Barkat,FB,R,24,ALG,6,true,false,false,passing,pace
+Abdelhak Cherir,FB,R,23,ALG,7,false,false,false,stamina,pace
+Ayoub Karim,FB,R,25,ALG,7,false,false,false,heading,stamina
+Abdelhak Khoumani,MF,R,25,ALG,7,true,false,false,playmaking,pace
+Mohamed Fenniri,MF,R,25,ALG,5,true,false,false,tackling,heading
+Khalid Dahamni,MF,R,28,ALG,5,true,false,false,finishing,playmaking
+Mohamed Goumaidi,MF,R,23,ALG,9,false,false,false,playmaking,dribbling
+Ilyes Atallah,MF,R,26,ALG,5,false,false,false,finishing,playmaking
+Constant Wayou,MF,R,31,CIV,4,true,false,false,finishing,passing
+Mostapha Badaoui,MF,R,21,ALG,8,false,false,false,passing,finishing
+Khaled Allaoui,MF,R,25,ALG,5,false,false,false,marking,pace
+Oussama Daibeche,MF,L,29,ALG,5,false,false,false,dribbling,passing
+Dhiyaeddine Benyahia,FW,R,25,ALG,6,true,false,false,finishing,pace
+Mohamed Belghanami,FW,R,25,ALG,4,true,false,false,pace,finishing
 Nour El Islam Fettouhi,FW,R,27,ALG,5,false,false,false,heading,finishing
-Mohamed Bouklila,FW,R,24,ALG,3,false,false,false,finishing,stamina
-Oussama Bouguerri,FW,L,21,ALG,2,false,false,false,heading,stamina
-Oussama Bentaleb,FW,L,25,ALG,3,false,false,false,pace,finishing
-Merouane Boussalem,FW,R,24,ALG,5,false,false,false,finishing,heading
-Ashiraf Ojo,FW,R,22,CIV,7,false,false,false,pace,finishing
+Mohamed Bouklila,FW,R,25,ALG,3,false,false,false,finishing,stamina
+Oussama Bouguerri,FW,L,22,ALG,2,false,false,false,heading,stamina
+Oussama Bentaleb,FW,L,26,ALG,3,false,false,false,pace,finishing
+Merouane Boussalem,FW,R,25,ALG,5,false,false,false,finishing,heading
+Ashiraf Ojo,FW,R,23,CIV,7,false,false,false,pace,finishing

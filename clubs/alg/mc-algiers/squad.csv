@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Abdelatif Ramdane,GK,R,25,ALG,7,true,false,false,positioning,penalty-saving
-Yassine Gourari Tebaa,GK,R,24,ALG,9,false,false,false,penalty-saving,reflexes
-Mastias Hammache,GK,R,24,ALG,4,false,false,false,positioning,penalty-saving
+Yassine Gourari Tebaa,GK,R,25,ALG,9,false,false,false,penalty-saving,reflexes
+Mastias Hammache,GK,R,25,ALG,4,false,false,false,positioning,penalty-saving
 Ayoub Abdellaoui,CB,R,33,ALG,2,false,false,false,tackling,marking
 Ayoub Ghezala,CB,R,31,ALG,6,true,false,false,marking,passing
 Réda Halaïmia,CB,R,30,ALG,8,false,false,false,tackling,stamina
-Yacine Chaib,CB,R,24,ALG,5,false,false,false,tackling,marking
-Abdelkader Menezla,CB,L,26,ALG,7,true,false,false,tackling,pace
-Yakoub Gassi,FB,L,21,ALG,2,true,false,false,marking,crossing
+Yacine Chaib,CB,R,25,ALG,5,false,false,false,tackling,marking
+Abdelkader Menezla,CB,L,27,ALG,7,true,false,false,tackling,pace
+Yakoub Gassi,FB,L,22,ALG,2,true,false,false,marking,crossing
 Aimen Bouguerra,FB,L,29,ALG,7,false,false,false,passing,pace
-Marwane Khelif,FB,R,27,ALG,5,true,false,false,tackling,pace
-Abdelouahab Satta,MF,R,24,ALG,8,false,false,false,playmaking,passing
-Mohammed Benkhemassa,MF,R,24,ALG,3,false,false,false,marking,pace
+Marwane Khelif,FB,R,28,ALG,5,true,false,false,tackling,pace
+Abdelouahab Satta,MF,R,25,ALG,8,false,false,false,playmaking,passing
+Mohammed Benkhemassa,MF,R,25,ALG,3,false,false,false,marking,pace
 Mohamed Zougrana,MF,R,25,BFA,7,true,false,false,playmaking,passing
 Chahreddine Boukholda,MF,R,30,ALG,6,true,false,false,tackling,marking
 Mohamed Islam Abdelkader,MF,R,22,ALG,1,false,false,false,pace,dribbling
-Merouane Mehdaoui,MF,R,29,ALG,5,true,false,false,pace,dribbling
-Oussama Benhaoua,MF,R,25,ALG,5,true,false,false,tackling,marking
+Merouane Mehdaoui,MF,R,30,ALG,5,true,false,false,pace,dribbling
+Oussama Benhaoua,MF,R,26,ALG,5,true,false,false,tackling,marking
 Sofiane Bayazid,FW,R,30,ALG,8,true,false,false,pace,finishing
 Zinedine Ferhat,FW,L,33,ALG,6,true,false,false,playmaking,finishing
 Ali Azaizeh,FW,R,22,JOR,5,false,false,false,finishing,heading
-Mossi Nduwumwe,FW,R,24,BDI,6,false,false,false,heading,pace
-Yacine Hamadouche,FW,L,22,ALG,5,false,false,false,pace,finishing
-Ben Ahmed Kohili,FW,L,22,ALG,5,false,false,false,dribbling,pace
-Mehdi Boucherit,FW,R,25,ALG,7,false,false,false,finishing,dribbling
+Mossi Nduwumwe,FW,R,25,BDI,6,false,false,false,heading,pace
+Yacine Hamadouche,FW,L,23,ALG,5,false,false,false,pace,finishing
+Ben Ahmed Kohili,FW,L,23,ALG,5,false,false,false,dribbling,pace
+Mehdi Boucherit,FW,R,26,ALG,7,false,false,false,finishing,dribbling
 Mohamed Saliou Bangoura,FW,R,22,GUI,4,false,false,false,pace,dribbling
-Siriman Konaté,FW,R,23,ALG,6,false,false,false,heading,pace
+Siriman Konaté,FW,R,24,ALG,6,false,false,false,heading,pace
 Zakaria Naidji,FW,R,31,ALG,2,false,false,false,pace,dribbling

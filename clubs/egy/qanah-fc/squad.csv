@@ -1,25 +1,25 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Mostafa Mahmoud,GK,L,30,EGY,5,true,false,false,reflexes,rushing-out
+Mostafa Mahmoud,GK,L,31,EGY,5,true,false,false,reflexes,rushing-out
 Mohamed Shaaban,GK,R,42,EGY,5,false,false,false,penalty-saving,reflexes
-Momen Mahdy,CB,R,27,EGY,7,true,false,false,marking,tackling
-Ali Elfil,CB,R,36,EGY,6,false,false,false,marking,passing
+Momen Mahdy,CB,R,28,EGY,7,true,false,false,marking,tackling
+Ali Elfil,CB,R,37,EGY,6,false,false,false,marking,passing
 Mahmoud Rizk,CB,R,33,EGY,3,false,false,false,tackling,finishing
-Ibrahim Samy,CB,L,25,EGY,1,true,false,false,marking,heading
-Mohamed Hany Treka,CB,R,24,EGY,8,false,false,false,tackling,marking
-Mohamed El Shebini,CB,R,36,EGY,5,false,false,false,marking,tackling
-Islam Halima,FB,L,27,EGY,6,true,false,false,passing,pace
-Mohab Samy,FB,R,22,EGY,9,true,false,false,pace,crossing
-Hassan El Shazly,FB,R,32,EGY,6,false,false,false,tackling,marking
-Momen Rady,MF,R,31,EGY,5,true,false,false,tackling,marking
-Mahmoud Hersha,MF,R,31,EGY,6,true,false,false,passing,playmaking
-Mohamed El Kout,MF,R,28,EGY,6,true,false,false,tackling,passing
+Ibrahim Samy,CB,L,26,EGY,1,true,false,false,marking,heading
+Mohamed Hany Treka,CB,R,25,EGY,8,false,false,false,tackling,marking
+Mohamed El Shebini,CB,R,37,EGY,5,false,false,false,marking,tackling
+Islam Halima,FB,L,28,EGY,6,true,false,false,passing,pace
+Mohab Samy,FB,R,23,EGY,9,true,false,false,pace,crossing
+Hassan El Shazly,FB,R,33,EGY,6,false,false,false,tackling,marking
+Momen Rady,MF,R,32,EGY,5,true,false,false,tackling,marking
+Mahmoud Hersha,MF,R,32,EGY,6,true,false,false,passing,playmaking
+Mohamed El Kout,MF,R,29,EGY,6,true,false,false,tackling,passing
 Mohamed Antar,MF,L,33,EGY,3,false,false,false,pace,finishing
 Mohamed Diab,MF,L,33,EGY,6,false,false,false,marking,tackling
-Mostafa Hamada,MF,L,26,EGY,6,false,false,false,dribbling,pace
+Mostafa Hamada,MF,L,27,EGY,6,false,false,false,dribbling,pace
 Mohamed Helal,MF,R,31,EGY,4,false,false,false,playmaking,dribbling
-Mody Shalata,FW,R,25,EGY,6,false,false,false,pace,dribbling
-Mohamed Hamdi,FW,R,35,EGY,6,true,false,false,playmaking,finishing
+Mody Shalata,FW,R,26,EGY,6,false,false,false,pace,dribbling
+Mohamed Hamdi,FW,R,36,EGY,6,true,false,false,playmaking,finishing
 Rudolf Mensah,FW,R,25,GHA,7,false,false,false,finishing,heading
-Mawuli Wayo,FW,R,24,GHA,6,false,false,false,heading,pace
-Ibrahim El Sayed,FW,R,22,EGY,4,false,false,false,finishing,heading
+Mawuli Wayo,FW,R,25,GHA,6,false,false,false,heading,pace
+Ibrahim El Sayed,FW,R,23,EGY,4,false,false,false,finishing,heading
 Ramy Najjarine,FW,R,26,LBN,7,true,false,false,dribbling,pace

@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Oussama Errahmany,GK,R,24,MAR,6,false,false,false,positioning,rushing-out
+Oussama Errahmany,GK,R,25,MAR,6,false,false,false,positioning,rushing-out
 Salaheddine Chihab,GK,R,33,MAR,5,true,false,false,positioning,reflexes
-Walid Laghrissi,GK,L,18,MAR,7,false,false,false,reflexes,rushing-out
-Samba Mbengue,CB,R,20,SEN,3,true,false,false,marking,passing
-Aymane Chbani,CB,R,29,MAR,5,true,false,false,heading,passing
+Walid Laghrissi,GK,L,19,MAR,7,false,false,false,reflexes,rushing-out
+Samba Mbengue,CB,R,21,SEN,3,true,false,false,marking,passing
+Aymane Chbani,CB,R,30,MAR,5,true,false,false,heading,passing
 Adil Rhaili,CB,R,35,MAR,6,false,false,false,tackling,marking
 Abdellah Khafifi,CB,R,33,MAR,6,false,false,false,heading,stamina
 Mohamed Jaouab,CB,R,24,MAR,5,false,false,false,tackling,heading
-Salaheddine Ghedamsi,FB,L,28,TUN,6,true,false,false,stamina,pace
+Salaheddine Ghedamsi,FB,L,29,TUN,6,true,false,false,stamina,pace
 Diogo Calila,FB,R,28,MOZ,5,true,false,false,pace,crossing
-Marouane Ouhrou,FB,R,25,MAR,4,false,false,false,crossing,pace
-Hamza Ait Allal,FB,R,27,MAR,5,false,false,false,stamina,crossing
-Oussama Noureddine,MF,R,26,MAR,3,true,false,false,playmaking,finishing
-Achraf Harmach,MF,L,34,MAR,7,true,false,false,tackling,passing
+Marouane Ouhrou,FB,R,26,MAR,4,false,false,false,crossing,pace
+Hamza Ait Allal,FB,R,28,MAR,5,false,false,false,stamina,crossing
+Oussama Noureddine,MF,R,27,MAR,3,true,false,false,playmaking,finishing
+Achraf Harmach,MF,L,35,MAR,7,true,false,false,tackling,passing
 Anas Tahiri,MF,R,31,MAR,4,true,false,false,finishing,passing
-El Habib Brija,MF,R,27,MAR,6,true,false,false,dribbling,passing
-Hamza Afsal,MF,R,30,MAR,6,false,false,false,playmaking,dribbling
-Mounir El Gouje,MF,R,24,MAR,8,false,false,false,tackling,heading
-Khalid Baba,FW,R,27,MAR,7,true,false,false,dribbling,finishing
+El Habib Brija,MF,R,28,MAR,6,true,false,false,dribbling,passing
+Hamza Afsal,MF,R,31,MAR,6,false,false,false,playmaking,dribbling
+Mounir El Gouje,MF,R,25,MAR,8,false,false,false,tackling,heading
+Khalid Baba,FW,R,28,MAR,7,true,false,false,dribbling,finishing
 Tshegofatso Mabaso,FW,R,30,RSA,5,false,false,false,finishing,pace
-Amine El Farissi,FW,L,28,FRA,5,true,false,false,dribbling,playmaking
+Amine El Farissi,FW,L,29,FRA,5,true,false,false,dribbling,playmaking
 Soulyman Allouch,FW,R,24,NED,3,false,false,false,crossing,pace
-Adam Brika,FW,R,21,MAR,5,false,false,false,finishing,stamina
+Adam Brika,FW,R,22,MAR,5,false,false,false,finishing,stamina
 Anas El Mahraoui,FW,L,25,MAR,6,false,false,false,dribbling,pace
 Christopher Ibayi,FW,R,31,CGO,6,false,false,false,finishing,heading
-Youssef Hafidi,FW,R,24,MAR,8,false,false,false,finishing,heading
+Youssef Hafidi,FW,R,25,MAR,8,false,false,false,finishing,heading
 Devin Titus,FW,R,25,RSA,6,false,false,false,finishing,heading
-Abdoul Kabir Ouédraogo,FW,R,24,BFA,7,false,false,false,finishing,heading
-Zakaria Allaoui,FW,R,21,MAR,6,false,false,false,pace,crossing
+Abdoul Kabir Ouédraogo,FW,R,25,BFA,7,false,false,false,finishing,heading
+Zakaria Allaoui,FW,R,22,MAR,6,false,false,false,pace,crossing

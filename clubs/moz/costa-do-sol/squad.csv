@@ -1,20 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Víctor Guambe,GK,L,23,MOZ,6,true,false,false,penalty-saving,reflexes
-Pinto,GK,R,35,MOZ,6,false,false,false,positioning,penalty-saving
-Danilo,FB,L,25,MOZ,10,true,false,false,crossing,pace
-Manucho,FB,R,32,MOZ,5,true,false,false,finishing,pace
-Jorge,FB,L,33,MOZ,2,false,false,false,finishing,passing
-Abú,CB,R,28,MOZ,10,true,false,false,tackling,heading
-Chico Mioche,CB,L,37,MOZ,10,true,false,false,tackling,heading
-Salomão,CB,L,27,MOZ,1,false,false,false,tackling,marking
-Bernardo,CB,R,27,MOZ,6,false,false,false,tackling,marking
-Nené,MF,L,25,MOZ,4,true,false,false,tackling,marking
-Nilton,MF,R,24,MOZ,10,true,false,false,tackling,pace
-Stephen Seameh,MF,L,25,LBR,8,true,false,false,tackling,finishing
-Mário,MF,R,23,MOZ,8,true,false,false,playmaking,passing
-Nandinho,MF,R,19,MOZ,5,false,false,false,playmaking,passing
-Mambucho,MF,R,31,MOZ,2,false,false,false,tackling,pace
-Isac Carvalho,FW,R,33,MOZ,9,true,false,false,heading,pace
-Nelson Divrassone,FW,L,29,MOZ,8,true,false,false,heading,pace
-Telinho,FW,R,33,MOZ,9,false,false,false,pace,finishing
-Chelito Omar,FW,R,26,MOZ,5,false,false,false,heading,finishing
+Víctor Guambe,GK,L,24,MOZ,6,true,false,false,penalty-saving,reflexes
+Pinto,GK,R,36,MOZ,6,false,false,false,positioning,penalty-saving
+Wilson,GK,R,24,MOZ,8,false,false,false,reflexes,positioning
+Abú,CB,R,29,MOZ,10,true,false,false,tackling,heading
+Chico Mioche,CB,L,38,MOZ,10,true,false,false,tackling,heading
+Mambucho,CB,R,32,MOZ,2,false,false,false,tackling,pace
+Bernardo,CB,R,28,MOZ,6,false,false,false,tackling,marking
+Salomão Mondlane,CB,R,31,MOZ,6,false,false,false,heading,stamina
+Osama Eduardo,CB,R,24,MOZ,5,false,false,false,tackling,pace
+Danilo,FB,L,26,MOZ,10,true,false,false,crossing,pace
+Jorge,FB,L,34,MOZ,2,false,false,false,finishing,passing
+Manucho,FB,R,33,MOZ,5,true,false,false,finishing,pace
+Nené,MF,L,30,MOZ,4,true,false,false,tackling,marking
+Nelson Divrassone,MF,L,30,MOZ,8,true,false,false,heading,pace
+Nilton,MF,R,25,MOZ,10,true,false,false,tackling,pace
+Elmo Kambindu,MF,R,33,NAM,6,false,false,false,playmaking,passing
+Stephen Seameh,MF,L,26,LBR,8,true,false,false,tackling,finishing
+Carrasco,MF,R,24,MOZ,5,false,false,false,playmaking,dribbling
+Nandinho,MF,R,20,MOZ,5,false,false,false,playmaking,passing
+Kissimbo,FW,R,24,TOG,5,true,false,false,dribbling,finishing
+Isac de Carvalho,FW,R,37,MOZ,4,true,false,false,pace,finishing
+Telinho,FW,R,38,MOZ,9,false,false,false,pace,finishing
+Mário Capena,FW,R,24,MOZ,8,false,false,false,finishing,dribbling
+Raymond Murugi,FW,R,24,KEN,8,false,false,false,finishing,passing
+Chelito Omar,FW,R,27,MOZ,5,false,false,false,heading,finishing

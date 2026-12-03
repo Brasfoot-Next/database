@@ -1,24 +1,34 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Nashnush,GK,R,34,LBY,8,true,false,false,rushing-out,penalty-saving
-Ahmed Abdalla,GK,R,29,LBY,9,false,false,false,reflexes,positioning
-Fitouri,GK,L,29,LBY,9,false,false,false,penalty-saving,reflexes
-Youssoufou,FB,R,32,GHA,1,true,false,false,finishing,pace
-Walid Jalal,FB,L,39,LBY,10,true,false,false,marking,passing
-Mohamed Joudur,FB,L,24,LBY,4,false,false,false,marking,passing
-Al Amaami,FB,R,38,LBY,6,false,false,false,finishing,passing
-Ali Alsbaay,CB,L,39,LBY,2,true,false,false,marking,pace
-Khalifa Aribi,CB,R,29,LBY,2,true,false,false,tackling,stamina
-Abdulaziz,CB,R,20,LBY,3,false,false,false,marking,pace
-Saeid,CB,L,23,LBY,1,false,false,false,tackling,heading
-Hammadi,MF,L,39,LBY,9,true,false,false,playmaking,finishing
-Al Triki,MF,L,32,LBY,10,true,false,false,marking,passing
-Adnan Said,MF,R,21,LBY,2,true,false,false,playmaking,pace
-Zakaria Ellafi,MF,R,30,LBY,8,true,false,false,finishing,passing
-Bader Hassan,MF,L,34,LBY,4,false,false,false,tackling,finishing
-Yahya Alzaleetni,MF,R,25,LBY,7,false,false,false,tackling,marking
-Abdalla Abdelrhman,MF,R,25,LBY,10,false,false,false,tackling,marking
-Abdelmouain Khumaj,MF,R,33,LBY,6,false,false,false,playmaking,passing
-El Swanei,FW,R,27,LBY,7,true,false,false,finishing,stamina
-Mohamed Ayad,FW,R,29,LBY,10,true,false,false,dribbling,finishing
-Tawergi,FW,R,30,LBY,5,false,false,false,finishing,dribbling
-Mohamed Anis Saltou,FW,L,30,LBY,3,false,false,false,dribbling,finishing
+Ayman Al-Tihar,GK,R,24,LBY,8,true,false,false,positioning,penalty-saving
+Moad Allafi,GK,R,24,LBY,4,false,false,false,penalty-saving,reflexes
+Nadheer Al Gandoz,GK,R,24,LBY,8,false,false,false,penalty-saving,reflexes
+Hocine Dehiri,CB,R,26,ALG,8,true,false,false,marking,pace
+Abdelaziz Al-Suwaii,CB,R,24,LBY,7,true,false,false,tackling,heading
+Abdullah Al-Houti,CB,R,24,LBY,5,false,false,false,tackling,pace
+Mohamed Al-Ajnaf,CB,R,24,LBY,6,false,false,false,tackling,stamina
+Mohamed El-Munir,CB,R,24,LBY,7,false,false,false,tackling,heading
+Mohamed Amine Tougai,CB,R,26,ALG,7,false,false,false,tackling,pace
+Ahmed Al-Harram,CB,R,24,LBY,8,false,false,false,tackling,stamina
+Mostafa Shakshak,FB,L,24,EGY,8,true,false,false,heading,stamina
+Issahaku Yakubu,FB,R,32,GHA,7,true,false,false,marking,crossing
+Mohamed Khalil,FB,R,33,LBY,7,false,false,false,tackling,pace
+Abdallah Al Seddik,FB,R,24,LBY,6,false,false,false,tackling,stamina
+Mamadou Camara,MF,R,23,SEN,4,true,false,false,playmaking,passing
+Motasem Al-Musrati,MF,R,30,LBY,5,true,false,false,marking,pace
+Tarek Beshara,MF,R,24,LBY,4,true,false,false,tackling,marking
+Bashir Al-Hibeeshi,MF,R,24,LBY,5,true,false,false,marking,passing
+Ahmed El Trbi,MF,R,34,LBY,4,false,false,false,dribbling,passing
+Omran Salem,MF,R,24,LBY,5,false,false,false,playmaking,passing
+Blati Touré,MF,R,32,LBY,9,false,false,false,marking,pace
+Abouqassim Rajab,MF,R,24,LBY,7,false,false,false,tackling,pace
+Faraj Ghidan,MF,R,24,LBY,8,false,false,false,tackling,marking
+Anis Mekraz,MF,R,24,LBY,8,false,false,false,marking,stamina
+Omar El-Harek,MF,R,24,LBY,7,false,false,false,finishing,passing
+Muaid Ellafi,FW,R,30,LBY,3,true,false,false,dribbling,finishing
+Fiston Mayele,FW,R,32,LBY,6,true,false,false,heading,pace
+Hamdou Elhouni,FW,L,32,LBY,2,false,false,false,dribbling,finishing
+Ezoo El Mariamy,FW,R,24,LBY,8,false,false,false,finishing,pace
+Jean Claude Girumugisha,FW,R,22,BDI,7,false,false,false,dribbling,finishing
+Majdi Ben Hayla,FW,R,24,LBY,4,false,false,false,finishing,passing
+Fagrie Lakay,FW,R,29,RSA,4,false,false,false,pace,finishing
+Jaafar Aboltiefa,FW,R,24,LBY,7,false,false,false,finishing,heading

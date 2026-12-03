@@ -9,5 +9,5 @@ name = "Costa do Sol"
 capacity = 10000
 
 [coach]
-name = "Artur Comboio"
-country = "MOZ"
+name = "Horácio Gonçalves"
+country = "POR"

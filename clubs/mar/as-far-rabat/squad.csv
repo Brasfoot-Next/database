@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Ayoub El Khayati,GK,R,29,MAR,10,true,false,false,rushing-out,positioning
+Ayoub El Khayati,GK,R,30,MAR,10,true,false,false,rushing-out,positioning
 Ahmed Reda Tagnaouti,GK,R,30,MAR,6,false,false,false,penalty-saving,reflexes
-Hakim Mesbahi,GK,R,21,MAR,5,false,false,false,positioning,penalty-saving
-Mohamed Jemjami,GK,R,28,MAR,7,false,false,false,reflexes,rushing-out
-Fallou Mendy,CB,R,27,SEN,6,true,false,false,marking,tackling
+Hakim Mesbahi,GK,R,22,MAR,5,false,false,false,positioning,penalty-saving
+Mohamed Jemjami,GK,R,29,MAR,7,false,false,false,reflexes,rushing-out
+Fallou Mendy,CB,R,28,SEN,6,true,false,false,marking,tackling
 Marouane Louadni,CB,R,31,MAR,7,true,false,false,tackling,stamina
-Ayoub Ait Khassou,CB,R,23,MAR,6,false,false,false,heading,tackling
+Ayoub Ait Khassou,CB,R,24,MAR,6,false,false,false,heading,tackling
 Nabil Marmouk,CB,R,28,MAR,5,false,false,false,tackling,pace
 Tó Carneiro,FB,L,31,ANG,8,true,false,false,pace,crossing
-Nadir Lougmani,FB,L,24,MAR,4,false,false,false,tackling,stamina
-Jamal Ech-Chamakh,FB,R,27,MAR,4,true,false,false,tackling,stamina
+Nadir Lougmani,FB,L,25,MAR,4,false,false,false,tackling,stamina
+Jamal Ech-Chamakh,FB,R,28,MAR,4,true,false,false,tackling,stamina
 Anas Bach,MF,R,28,MAR,7,true,false,false,dribbling,playmaking
-Zineddine Derrag,MF,R,28,MAR,5,true,false,false,dribbling,playmaking
-Khalid Aït Ouarkhane,MF,R,27,MAR,5,true,false,false,playmaking,finishing
+Zineddine Derrag,MF,R,29,MAR,5,true,false,false,dribbling,playmaking
+Khalid Aït Ouarkhane,MF,R,28,MAR,5,true,false,false,playmaking,finishing
 Merveil Ndockyt,MF,R,28,CGO,2,true,false,false,playmaking,passing
-Abdelfettah Hadraf,MF,R,29,MAR,7,false,false,false,finishing,playmaking
-Soulaimane El Bouchqali,MF,L,24,MAR,6,false,false,false,passing,stamina
+Abdelfettah Hadraf,MF,R,30,MAR,7,false,false,false,finishing,playmaking
+Soulaimane El Bouchqali,MF,L,25,MAR,6,false,false,false,passing,stamina
 Allan Okello,MF,R,26,UGA,9,false,false,false,tackling,heading
 Youssef El Fahli,FW,R,29,MAR,5,true,false,false,pace,crossing
-Mouhcine Bouriga,FW,R,27,MAR,6,false,false,false,pace,finishing
+Mouhcine Bouriga,FW,R,28,MAR,6,false,false,false,pace,finishing
 Ahmed Hammoudan,FW,R,35,MAR,7,false,false,false,pace,finishing
-Yazid Faffa,FW,R,26,MAR,6,false,false,false,finishing,stamina
-Marouane Oujeddou,FW,R,23,MAR,6,false,false,false,heading,pace
-Jephte Kitambala,FW,R,24,MAR,9,false,false,false,finishing,heading
+Yazid Faffa,FW,R,27,MAR,6,false,false,false,finishing,stamina
+Marouane Oujeddou,FW,R,24,MAR,6,false,false,false,heading,pace
+Jephte Kitambala,FW,R,25,MAR,9,false,false,false,finishing,heading
 Joel Beya,FW,R,27,MAR,2,false,false,false,pace,dribbling
-Salaheddine Errahouli,FW,R,24,MAR,1,true,false,false,dribbling,pace
+Salaheddine Errahouli,FW,R,25,MAR,1,true,false,false,dribbling,pace

@@ -1,24 +1,39 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Onyango,GK,R,37,UGA,0,true,false,false,rushing-out,penalty-saving
-Mweene,GK,L,37,ZAM,0,false,false,false,reflexes,positioning
-Morena,FB,R,28,RSA,10,true,false,false,crossing,marking
-Mosa Lebusa,FB,L,29,RSA,4,true,false,false,finishing,pace
-Khuliso Mudau,FB,R,27,RSA,3,false,false,false,marking,finishing
-Rivaldo Coetzee,CB,L,25,RSA,5,true,false,false,tackling,marking
-Brian Onyango,CB,R,28,KEN,6,true,false,false,marking,pace
-Bangaly Soumahoro,CB,R,31,CIV,4,false,false,false,heading,stamina
-Themba Zwane,MF,R,32,RSA,5,true,false,false,playmaking,passing
-Andile Jali,MF,R,32,RSA,6,true,false,false,dribbling,passing
-Aubrey Modiba,MF,L,27,RSA,4,true,false,false,passing,finishing
-Mothobi Mvala,MF,R,28,RSA,6,true,false,false,tackling,finishing
-Lebohang Maboe,FW,L,27,RSA,4,true,false,false,pace,finishing
-Lyle Lakay,FW,R,30,RSA,10,true,false,false,finishing,dribbling
-Peter Shalulile,FW,R,28,NAM,5,false,false,false,heading,pace
-Kermit Erasmus,FW,L,32,RSA,9,false,false,false,finishing,pace
-Ronwen Williams,GK,L,30,RSA,5,false,false,false,positioning,rushing-out
-Sifiso Ngobeni,FB,L,25,RSA,8,false,false,false,finishing,pace
-Boutouil,CB,L,24,MAR,4,false,false,false,marking,pace
-Luvuyo Phewa,MF,R,22,RSA,3,false,false,false,finishing,passing
-Sphelele Mkhulise,MF,L,26,RSA,4,false,false,false,playmaking,finishing
-Siphesihle Mkhize,MF,R,23,RSA,8,false,false,false,tackling,pace
-Sipho Mbule,MF,L,24,RSA,2,false,false,false,marking,finishing
+Denis Onyango,GK,R,41,UGA,6,true,false,false,positioning,penalty-saving
+Reyaad Pieterse,GK,R,34,RSA,8,false,false,false,positioning,penalty-saving
+Ronwen Williams,GK,L,34,RSA,5,false,false,false,positioning,rushing-out
+Ricardo Goss,GK,R,32,RSA,6,false,false,false,positioning,reflexes
+Malibongwe Khoza,CB,R,22,RSA,7,true,false,false,tackling,marking
+Khulumani Ndamane,CB,R,22,RSA,6,false,false,false,marking,pace
+Divine Lunga,CB,R,31,ZIM,8,false,false,false,tackling,heading
+Aubrey Modiba,CB,L,31,RSA,4,true,false,false,passing,finishing
+Grant Kekana,CB,R,34,RSA,6,false,false,false,tackling,stamina
+Thabang Matuludi,CB,R,27,RSA,8,false,false,false,tackling,pace
+Fawaaz Basadien,CB,R,30,RSA,8,false,false,false,tackling,heading
+Keanu Cupido,CB,R,28,RSA,8,false,false,false,tackling,finishing
+Thapelo Morena,CB,R,33,RSA,7,false,false,false,tackling,pace
+Zuko Mdunyelwa,CB,R,27,RSA,4,false,false,false,tackling,stamina
+Kegan Johannes,CB,R,25,RSA,3,false,false,false,tackling,heading
+Khuliso Mudau,FB,L,31,RSA,3,true,false,false,marking,finishing
+Mothobi Mvala,FB,R,32,RSA,6,true,false,false,tackling,finishing
+Wandile Dube,FB,R,24,RSA,7,false,false,false,tackling,marking
+Deano van Rooyen,FB,R,30,RSA,8,false,false,false,heading,stamina
+Teboho Mokoena,MF,R,29,RSA,3,true,false,false,playmaking,dribbling
+Nuno Santos,MF,L,27,POR,7,true,false,false,dribbling,crossing
+Marcelo Allende,MF,R,27,CHI,7,true,false,false,playmaking,finishing
+Bathusi Aubaas,MF,R,31,RSA,5,false,false,false,marking,stamina
+Themba Zwane,MF,R,37,RSA,5,true,false,false,playmaking,passing
+Sphelele Mkhulise,MF,L,30,RSA,4,false,false,false,playmaking,finishing
+Tsiki Ntsabeleng,MF,R,28,RSA,5,false,false,false,playmaking,passing
+Gomolemo Kekana,MF,R,20,RSA,8,false,false,false,tackling,finishing
+Arthur Sales,FW,R,24,BRA,6,true,false,false,heading,pace
+Brayan León,FW,R,26,COL,6,true,false,false,finishing,heading
+Iqraam Rayners,FW,R,31,RSA,4,false,false,false,finishing,heading
+Monnapule Saleng,FW,R,28,RSA,7,false,false,false,finishing,passing
+Tashreeq Matthews,FW,R,26,RSA,8,false,false,false,finishing,stamina
+Antonio van Wyk,FW,R,24,RSA,5,false,false,false,finishing,heading
+Cassius Mailula,FW,R,25,RSA,7,false,false,false,finishing,heading
+Lebo Mothiba,FW,R,30,RSA,9,false,false,false,pace,dribbling
+Siyanda Ndlovu,FW,R,24,RSA,8,false,false,false,dribbling,finishing
+Kutlwano Letlhaku,FW,R,20,RSA,8,false,false,false,finishing,heading
+Bennett Mokoena,FW,R,24,RSA,9,false,false,false,dribbling,finishing

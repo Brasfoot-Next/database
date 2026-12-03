@@ -5,9 +5,9 @@ reputation = 1
 colors = ["#ffffff", "#000000"]
 
 [stadium]
-name = "Estádio Municipal"
-capacity = 20000
+name = "Stade Amadou Barry,"
+capacity = 5000
 
 [coach]
-name = "Amadou Diédhiou"
-country = "BRA"
+name = "Abdoulaye Mbow"
+country = "SEN"

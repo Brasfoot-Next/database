@@ -6,21 +6,21 @@ Mahmoud Marei,CB,R,28,EGY,6,true,false,false,marking,tackling
 Ahmed Samy,CB,R,34,EGY,5,false,false,false,marking,stamina
 Ali Gabr,CB,R,37,EGY,8,false,false,false,heading,stamina
 Osama Galal,CB,R,29,EGY,7,true,false,false,marking,tackling
+Ahmed Tawfik,CB,R,35,EGY,8,false,false,false,marking,passing
 Mohamed Hamdy,FB,L,31,EGY,4,true,false,false,crossing,marking
 Karim Hafez,FB,L,31,EGY,6,false,false,false,tackling,marking
 Mohamed Chibi,FB,R,33,MAR,7,true,false,false,crossing,passing
 Eyad El Askalany,FB,R,22,EGY,7,false,false,false,passing,crossing
 Youssef Obama,MF,R,31,EGY,8,true,false,false,dribbling,passing
 Mahmoud Saber,MF,L,25,EGY,7,true,false,false,marking,passing
-Ahmed Tawfik,MF,R,35,EGY,8,false,false,false,marking,passing
 Mohanad Lasheen,MF,R,30,EGY,2,false,false,false,playmaking,passing
-Zalaka,MF,R,27,EGY,6,false,false,false,heading,stamina
+Zalaka,MF,R,28,EGY,6,false,false,false,heading,stamina
 Walid El Karti,MF,L,32,MAR,5,true,false,false,tackling,marking
 Otta,MF,R,24,EGY,6,false,false,false,passing,stamina
 Nasser Maher,MF,R,29,EGY,6,true,false,false,passing,stamina
 Ewerton,MF,R,30,BRA,6,false,false,false,dribbling,finishing
-Hassan Tarek,MF,R,22,EGY,6,false,false,false,playmaking,finishing
-Ziad Saoudi,MF,R,18,EGY,5,false,false,false,dribbling,playmaking
+Hassan Tarek,MF,R,23,EGY,6,false,false,false,playmaking,finishing
+Ziad Saoudi,MF,R,19,EGY,5,false,false,false,dribbling,playmaking
 Ahmed Kader,FW,R,27,EGY,8,true,false,false,finishing,passing
 Mostafa Fathi,FW,R,31,EGY,7,true,false,false,dribbling,finishing
 Nadhir Benbouali,FW,R,26,ALG,6,false,false,false,finishing,passing
@@ -28,5 +28,5 @@ Abdel Rahman Magdy,FW,R,29,EGY,9,false,false,false,dribbling,finishing
 Odeh Al-Fakhouri,FW,R,21,JOR,8,false,false,false,pace,finishing
 Mohamed El Gabbas,FW,R,39,EGY,8,false,false,false,finishing,passing
 Mostafa Ziko,FW,R,29,EGY,5,false,false,false,playmaking,finishing
-Ali Hamouda,FW,R,24,EGY,4,false,false,false,finishing,heading
-Mesho,FW,R,24,EGY,5,false,false,false,finishing,heading
+Ali Hamouda,FW,R,25,EGY,4,false,false,false,finishing,heading
+Mesho,FW,R,25,EGY,5,false,false,false,finishing,heading

@@ -1,22 +1,33 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Monged Elneel,GK,R,26,SDN,10,true,false,false,positioning,rushing-out
-Mohamed Mustafa,GK,R,26,SDN,4,false,false,false,positioning,penalty-saving
-Hamza Daoud,FB,R,24,SDN,3,true,false,false,marking,pace
-Bakhit Khamis,FB,L,28,SDN,5,true,false,false,marking,pace
-Bawak Etta,FB,L,28,CMR,7,false,false,false,marking,passing
-Abdalla,FB,R,30,SDN,7,false,false,false,crossing,marking
-Ahmed Mohamed,CB,R,27,SDN,10,true,false,false,heading,stamina
-Salah Nimer,CB,L,30,SDN,6,false,false,false,tackling,marking
-Emad Alsini,CB,R,29,SDN,5,false,false,false,tackling,stamina
-Mustafa Karshom,CB,L,29,SDN,1,true,false,false,tackling,marking
-Suliman,MF,R,30,SDN,0,false,false,false,marking,passing
-Al-Rasheed,MF,L,25,SDN,10,true,false,false,tackling,marking
-Ammar Taifour,MF,R,25,SDN,3,true,false,false,tackling,finishing
-Mahjoub Musa,MF,R,27,SDN,1,true,false,false,finishing,passing
-Al-Gozoli Nooh,MF,L,19,SDN,4,true,false,false,playmaking,finishing
-Mohamed Mokhtar,MF,L,26,SDN,3,false,false,false,playmaking,pace
-Ibrahim Colina,MF,R,23,SDN,10,false,false,false,finishing,playmaking
-Alsawy,FW,L,30,SDN,4,false,false,false,finishing,pace
-Al Madina,FW,R,34,SDN,7,false,false,false,dribbling,playmaking
-Tony Edjomariegwe,FW,L,29,NGA,6,true,false,false,dribbling,finishing
-Ramadan Agab,FW,R,32,SDN,2,true,false,false,heading,pace
+Garas Kafi,GK,R,24,SDN,5,true,false,false,penalty-saving,reflexes
+Muhamed Alnour Abouja,GK,R,24,SDN,8,false,false,false,positioning,rushing-out
+Ladji Sanou,GK,R,24,BFA,9,false,false,false,reflexes,positioning
+Nicolas Randriamanampisoa,CB,R,24,MAD,9,true,false,false,tackling,marking
+Daouda Ba,CB,R,24,MLI,8,true,false,false,tackling,stamina
+Musab Makeen,CB,R,24,SDN,4,false,false,false,tackling,finishing
+Janard Mbemba,CB,R,24,CGO,5,false,false,false,tackling,marking
+Tawfeeg Burae,CB,R,24,SDN,9,false,false,false,tackling,marking
+Daba Sogoba,FB,L,24,SEN,4,true,false,false,tackling,heading
+Ahmed Tabanja,FB,R,26,SDN,3,true,false,false,tackling,stamina
+Amir Kamal,FB,R,34,SDN,7,false,false,false,tackling,pace
+Kone Sidick,FB,R,24,CIV,9,false,false,false,tackling,marking
+Muhamed Alrasheed,MF,R,24,SDN,5,true,false,false,playmaking,dribbling
+Nathan Douala,MF,R,24,CMR,4,true,false,false,tackling,passing
+Muataz Hashem,MF,R,24,SDN,5,true,false,false,playmaking,passing
+Obino Chisala,MF,R,27,ZAM,7,false,false,false,marking,pace
+Mustafa Salah Naji,MF,R,24,SDN,4,false,false,false,tackling,finishing
+Ibrahima Traoré,MF,R,24,MLI,5,false,false,false,tackling,marking
+Waheeb Shendi,MF,R,24,SDN,8,false,false,false,playmaking,finishing
+Fady Coulibaly,MF,R,24,MLI,3,false,false,false,tackling,passing
+Ramadan Agab,MF,R,37,SDN,2,true,false,false,heading,pace
+Jide Fatokun,MF,R,24,NGA,7,false,false,false,finishing,playmaking
+Enoch Morrison,MF,R,26,GHA,5,false,false,false,passing,pace
+Fenohasina Razafimaro,FW,R,24,MAD,7,true,false,false,finishing,heading
+Aboubacar Bangoura,FW,R,24,GUI,8,true,false,false,pace,finishing
+Moussa Moise Camara,FW,R,24,GUI,7,false,false,false,pace,finishing
+Muhamed Gabane,FW,R,24,CIV,6,false,false,false,finishing,heading
+Chikumbutso Salima,FW,R,24,MWI,8,false,false,false,finishing,stamina
+Mujtaba Faisal,FW,R,24,SDN,3,false,false,false,finishing,pace
+Omer Hemed,FW,R,24,SDN,4,false,false,false,pace,dribbling
+Mika Razafimahatana,FW,R,24,MAD,4,false,false,false,pace,finishing
+Muhamed Tia Asad,FW,R,24,SDN,6,false,false,false,finishing,stamina

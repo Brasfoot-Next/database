@@ -1,29 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Ahmed El Nafarawy,GK,L,29,EGY,6,true,false,false,rushing-out,positioning
+Ahmed El Nafarawy,GK,L,30,EGY,6,true,false,false,rushing-out,positioning
 Amer Mohamed,GK,R,39,EGY,7,false,false,false,reflexes,positioning
-Bassam Walid,CB,R,29,EGY,6,true,false,false,playmaking,dribbling
-Ahmed Castelo,CB,R,25,EGY,7,true,false,false,reflexes,penalty-saving
-Ahmed Hakam,CB,R,24,EGY,3,false,false,false,tackling,pace
-Mohamed Gaber,CB,R,24,EGY,4,false,false,false,tackling,marking
-Abdelrahman Body,CB,R,24,EGY,6,false,false,false,heading,stamina
-Abdelrahim Amoory,CB,R,24,EGY,8,false,false,false,tackling,marking
-Abdo Semida,CB,R,24,EGY,9,false,false,false,tackling,marking
-Yehia Zakaria,FB,L,25,EGY,7,true,false,false,marking,crossing
-Osama El Nagar,FB,R,27,EGY,8,true,false,false,crossing,pace
-Abdoul Aziz Coulibaly,FB,R,24,CIV,4,false,false,false,tackling,marking
-Mohamed Nabih,FB,R,21,EGY,6,false,false,false,heading,tackling
-Youssef Hassan,MF,L,28,EGY,1,true,false,false,finishing,playmaking
-Mohamed Osama,MF,R,24,EGY,9,true,false,false,tackling,passing
+Bassam Walid,CB,R,30,EGY,6,true,false,false,playmaking,dribbling
+Ahmed Castelo,CB,R,26,EGY,7,true,false,false,reflexes,penalty-saving
+Amr El Gazar,CB,R,28,EGY,7,false,false,false,heading,marking
+Ahmed Hakam,CB,R,25,EGY,3,false,false,false,tackling,pace
+Mohamed Gaber,CB,R,25,EGY,4,false,false,false,tackling,marking
+Abdelrahman Body,CB,R,25,EGY,6,false,false,false,heading,stamina
+Abdelrahim Amoory,CB,R,25,EGY,8,false,false,false,tackling,marking
+Abdo Semida,CB,R,25,EGY,9,false,false,false,tackling,marking
+Yehia Zakaria,FB,L,26,EGY,7,true,false,false,marking,crossing
+Osama El Nagar,FB,R,28,EGY,8,true,false,false,crossing,pace
+Abdoul Aziz Coulibaly,FB,R,25,CIV,4,false,false,false,tackling,marking
+Mohamed Nabih,FB,R,22,EGY,6,false,false,false,heading,tackling
+Youssef Hassan,MF,L,29,EGY,1,true,false,false,finishing,playmaking
+Mohamed Osama,MF,R,25,EGY,9,true,false,false,tackling,passing
 Ahmed Magdy,MF,R,37,EGY,5,true,false,false,tackling,marking
-Khaled El Akhmimi,MF,R,24,EGY,4,true,false,false,playmaking,passing
-Mohamed Ashraf,MF,L,29,EGY,5,false,false,false,finishing,pace
+Khaled El Akhmimi,MF,R,25,EGY,4,true,false,false,playmaking,passing
+Mohamed Ashraf,MF,L,26,EGY,7,false,false,false,pace,crossing
 Mohamed Essam,MF,R,32,EGY,8,false,false,false,passing,pace
-Abdelnaser Mohamed,MF,R,24,EGY,4,false,false,false,tackling,passing
-Mohamed Ashraf,MF,L,25,EGY,7,false,false,false,pace,crossing
-Mory Touré,MF,R,24,CIV,4,false,false,false,playmaking,passing
-Abdo Yehia,FW,L,28,EGY,1,true,false,false,heading,pace
+Abdelnaser Mohamed,MF,R,25,EGY,4,false,false,false,tackling,passing
+Mohamed Ashraf,MF,L,30,EGY,5,false,false,false,finishing,pace
+Mory Touré,MF,R,25,CIV,4,false,false,false,playmaking,passing
+Abdo Yehia,FW,L,29,EGY,1,true,false,false,heading,pace
 Mohamed Hamdy,FW,R,35,EGY,4,true,false,false,finishing,heading
-Ibrahim Hassan,FW,R,36,EGY,5,false,false,false,playmaking,finishing
-Hazem Abosena,FW,R,26,EGY,7,false,false,false,heading,stamina
-Hossam Greisha,FW,R,30,EGY,4,false,false,false,dribbling,pace
-Mahmoud Sotohi,FW,R,24,EGY,8,false,false,false,finishing,passing
+Ibrahim Hassan,FW,R,37,EGY,5,false,false,false,playmaking,finishing
+Hazem Abosena,FW,R,27,EGY,7,false,false,false,heading,stamina
+Hossam Greisha,FW,R,31,EGY,4,false,false,false,dribbling,pace
+Mahmoud Sotohi,FW,R,25,EGY,8,false,false,false,finishing,passing

@@ -1,22 +1,37 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Simon Omossola,GK,L,24,CMR,6,true,false,false,rushing-out,penalty-saving
-Landú,GK,R,32,ANG,7,false,false,false,reflexes,positioning
-Nathan Mabruki,GK,R,33,COD,5,false,false,false,rushing-out,penalty-saving
-Ebunga Simbi,FB,R,38,COD,2,true,false,false,marking,passing
-Amede Masasi,FB,L,30,COD,6,true,false,false,marking,passing
-Kingu Yallet,FB,L,24,COD,9,false,false,false,finishing,pace
-Varel Rozan,FB,R,27,CGO,6,false,false,false,marking,passing
-Guy Magema,CB,L,26,COD,1,true,false,false,tackling,heading
-Jonathan Mambabua,CB,R,24,BEL,5,true,false,false,tackling,heading
-Ramazani Tshimanga,CB,L,20,COD,9,false,false,false,tackling,heading
-Arnaud Akakpo,CB,R,22,BEN,6,false,false,false,tackling,marking
-Wamba,MF,R,23,COD,9,true,false,false,passing,tackling
-Wangu Mbambu,MF,L,27,COD,9,true,false,false,tackling,marking
-Jeremie Kalenda,MF,R,25,COD,5,true,false,false,dribbling,pace
-Sidi Yacoub,MF,L,26,MTN,8,true,false,false,marking,finishing
-Marouf Tchakei,MF,R,26,TOG,9,false,false,false,stamina,passing
-Zilu Mutumosi,MF,L,24,COD,5,false,false,false,marking,passing
-Makabi Lilepo,FW,R,24,COD,1,true,false,false,dribbling,finishing
-Serbie Alongo,FW,R,26,COD,6,true,false,false,finishing,pace
-Jacques Thémopelé,FW,R,24,CGO,5,false,false,false,finishing,dribbling
-Denis Lumbala,FW,L,23,COD,7,false,false,false,finishing,pace
+Farid Ouédraogo,GK,R,30,BFA,4,true,false,false,penalty-saving,reflexes
+Keni Saidi,GK,R,24,UGA,8,false,false,false,positioning,penalty-saving
+Junior Dande,GK,R,24,CMR,7,false,false,false,rushing-out,penalty-saving
+Siaka Bagayoko,CB,R,28,MLI,8,true,false,false,tackling,stamina
+Yannick Bangala (captain),CB,R,32,COD,5,true,false,false,tackling,marking
+Glen Matondo,CB,R,24,FRA,8,false,false,false,tackling,heading
+Ayrton Mboko,CB,R,29,COD,3,false,false,false,marking,pace
+Pascal Eboussi,CB,R,28,CMR,8,false,false,false,tackling,marking
+Edouard Apataki,CB,R,24,COD,8,false,false,false,marking,pace
+Henoc Lolendo Mansanga,CB,R,24,COD,9,false,false,false,marking,pace
+Patrick Etoga,CB,R,24,CMR,5,false,false,false,tackling,marking
+Jeancy Ngaliema Tampo,CB,R,24,COD,7,false,false,false,tackling,finishing
+Patou Ebunga,FB,L,43,COD,4,true,false,false,tackling,pace
+Dione Bassirou,FB,R,24,SEN,7,true,false,false,tackling,heading
+Djuma Shabani,FB,R,33,COD,5,false,false,false,tackling,pace
+Varel Rozan,FB,R,34,CGO,6,false,false,false,marking,passing
+Aboubacar Diarra,MF,R,33,MLI,5,true,false,false,tackling,pace
+Mahlatsi Makudubela,MF,R,24,RSA,5,true,false,false,playmaking,passing
+Seck Mamadou,MF,R,24,SEN,6,true,false,false,tackling,passing
+Exaucé Kabeya Kanyinda,MF,R,24,COD,5,true,false,false,dribbling,passing
+Ibrahim Ogoulola,MF,R,26,BEN,5,false,false,false,playmaking,pace
+Kevine Makoko,MF,R,24,COD,6,false,false,false,playmaking,pace
+Mardochée Bofaya Mokanga,MF,R,24,COD,9,false,false,false,dribbling,passing
+Amos Ngoy Kabangu,MF,R,24,COD,4,false,false,false,tackling,pace
+Sauveur Nzanga Malamu,MF,R,24,COD,5,false,false,false,passing,finishing
+Dieu-Merci Lukombe,MF,R,24,COD,7,false,false,false,playmaking,passing
+Isaac Diendelay,MF,R,24,COD,6,false,false,false,playmaking,finishing
+Ephraïm Lombo,MF,R,24,COD,3,false,false,false,dribbling,passing
+Héritier Luvumbu,FW,R,39,COD,3,true,false,false,pace,dribbling
+Glody Beyuku Munsi,FW,R,24,COD,4,true,false,false,dribbling,passing
+Denis Modzaka,FW,R,24,GHA,9,false,false,false,dribbling,passing
+Affane Djambae,FW,R,26,COM,3,false,false,false,pace,finishing
+Olorunshola Abayomi,FW,R,24,NGA,6,false,false,false,finishing,passing
+William Likuta,FW,R,29,COD,3,false,false,false,finishing,heading
+Emile Kalume,FW,R,24,COD,5,false,false,false,finishing,heading
+Chico Ushindi,FW,R,24,COD,5,false,false,false,dribbling,finishing

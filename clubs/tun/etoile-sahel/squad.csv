@@ -1,23 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Balbouli,GK,R,37,TUN,8,true,false,false,reflexes,positioning
-Rami Gabsi,GK,L,22,TUN,10,false,false,false,penalty-saving,reflexes
-Ghofrane Naouali,FB,R,23,TUN,9,true,false,false,crossing,pace
-Amine Helal,FB,L,20,TUN,1,true,false,false,finishing,pace
-Baligh Jemmali,FB,L,21,TUN,2,false,false,false,marking,finishing
-Houssem Souissi,FB,R,23,TUN,3,false,false,false,marking,passing
-Ben Aziza,CB,R,31,TUN,9,true,false,false,tackling,stamina
-Sellami,CB,L,25,TUN,3,true,false,false,tackling,stamina
-Ramez Aouani,CB,L,23,TUN,8,false,false,false,marking,pace
-Abdelrazek Bouazra,CB,R,24,TUN,5,false,false,false,heading,stamina
-Iheb Msakni,MF,L,34,TUN,0,true,false,false,playmaking,passing
-Malek Baayou,MF,R,23,TUN,8,true,false,false,tackling,finishing
-Yassine Chikhaoui,MF,R,35,TUN,9,true,false,false,playmaking,finishing
-Amor,MF,L,30,TUN,8,true,false,false,tackling,finishing
-Fraj Kayramani,MF,L,23,TUN,7,false,false,false,passing,finishing
-Ayoub Ayed,MF,R,22,TUN,2,false,false,false,marking,passing
-Yassine Amri,MF,L,26,TUN,6,false,false,false,finishing,passing
-Sik Salem,MF,L,21,TUN,6,false,false,false,tackling,finishing
-Aziz Chtioui,FW,L,24,TUN,7,true,false,false,pace,finishing
-Ben Hassine,FW,R,22,TUN,2,true,false,false,heading,pace
-Nabil Makni,FW,L,20,TUN,6,false,false,false,finishing,pace
-Zinedine Boutmène,FW,R,21,ALG,10,false,false,false,crossing,pace
+Khaled Youssef,GK,R,24,TUN,3,true,false,false,rushing-out,penalty-saving
+Sabri Ben Hessen,GK,R,30,TUN,6,false,false,false,rushing-out,penalty-saving
+Raed Gazzeh,GK,R,24,TUN,7,false,false,false,rushing-out,penalty-saving
+Anas Grira,CB,R,24,TUN,4,true,false,false,tackling,heading
+Philippe Lanquetin,CB,R,24,FRA,5,true,false,false,marking,pace
+Najeh Ferjani,CB,R,24,TUN,7,false,false,false,tackling,marking
+Mohamed Hassine,FB,L,24,TUN,7,true,false,false,tackling,marking
+Babacar Diarra,FB,R,24,SEN,5,true,false,false,tackling,pace
+Azmi Ghouma,FB,R,28,TUN,6,false,false,false,marking,pace
+Houssem Dagdoug,FB,R,28,TUN,4,false,false,false,tackling,finishing
+Wajdi Kechrida,MF,R,31,TUN,3,true,false,false,marking,stamina
+Ambrose Ochigbo,MF,R,24,TUN,9,true,false,false,tackling,passing
+Oussama Abid,MF,R,24,TUN,8,true,false,false,playmaking,passing
+Abdallah Amri,MF,L,25,TUN,5,true,false,false,dribbling,pace
+Ahmed Zorgati,MF,R,24,TUN,7,false,false,false,passing,pace
+Ousmane Diakhaté,MF,R,24,SEN,6,false,false,false,playmaking,dribbling
+Mohamed Bouslama,MF,R,24,TUN,3,false,false,false,tackling,pace
+Raïd Najjar,MF,R,24,FRA,7,false,false,false,finishing,playmaking
+Adem Ouertani,MF,R,24,TUN,7,false,false,false,tackling,passing
+Rayan Gara,MF,R,24,TUN,6,false,false,false,passing,finishing
+Achref Ben Dhiaf,FW,R,24,TUN,6,true,false,false,pace,dribbling
+Mohamed Yassine Chaabani,FW,R,24,TUN,8,true,false,false,finishing,heading
+Ayoub Fajari,FW,R,24,TUN,7,false,false,false,heading,pace
+Nizar Smichi,FW,R,24,TUN,8,false,false,false,pace,dribbling
+Yassine Rjab,FW,R,24,TUN,5,false,false,false,dribbling,finishing
+Sunday Megwo,FW,R,24,TUN,4,false,false,false,finishing,heading
+Moussa Senghor,FW,R,24,SEN,6,false,false,false,finishing,heading
+Mohamed Anan,FW,R,24,TUN,6,false,false,false,finishing,pace
+Oumar Bah,FW,R,24,MLI,4,false,false,false,finishing,stamina
