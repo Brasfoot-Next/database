@@ -1,0 +1,14 @@
+name = "Maranhão"
+country = "BRA"
+state = "MA"
+level = 9
+reputation = 1
+colors = ["#0000DD", "#FFFFFF"]
+
+[stadium]
+name = "Castelão"
+capacity = 40149
+
+[coach]
+name = "Jerson Testoni"
+country = "BRA"

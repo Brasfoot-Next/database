@@ -1,6 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Hatem Bencheikh El Fegoun,GK,R,27,ALG,6,false,false,false,penalty-saving,reflexes
-Oussama Litim,GK,R,37,ALG,1,false,false,false,positioning,penalty-saving
+Oussama Litim,GK,R,36,ALG,1,false,false,false,positioning,penalty-saving
 Yasser Zitouni,GK,R,22,ALG,5,true,false,false,penalty-saving,reflexes
 Imadeddine Boubekeur,CB,R,32,ALG,7,true,false,false,tackling,stamina
 Youcef Douar,CB,R,29,ALG,6,true,false,false,marking,stamina
@@ -10,9 +10,9 @@ Nabil Lamara,FB,L,33,ALG,5,true,false,false,marking,crossing
 Abdelhamid Dris,FB,R,25,ALG,6,true,false,false,tackling,heading
 Ibrahim Hachoud,FB,R,27,ALG,6,false,false,false,marking,passing
 Zakaria Zaitri,FB,R,29,ALG,6,false,false,false,dribbling,pace
-Ahmida Zenasni,MF,R,34,ALG,2,true,false,false,passing,tackling
+Ahmida Zenasni,MF,R,33,ALG,2,true,false,false,passing,tackling
 Abdelhakim Sameur,MF,R,36,ALG,5,true,false,false,tackling,marking
-Mehdi Boukassi,MF,R,24,ALG,7,true,false,false,marking,passing
+Mehdi Boukassi,MF,R,30,ALG,7,true,false,false,marking,passing
 Adem Chaibi,MF,R,24,ALG,8,false,false,false,tackling,marking
 Issouf Kamara,MF,R,24,CIV,4,false,false,false,tackling,marking
 Sid Ahmed Matallah,MF,R,31,ALG,4,false,false,false,finishing,playmaking

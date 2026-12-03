@@ -1,32 +1,32 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Ali Ghulais,GK,R,24,QAT,4,true,false,false,reflexes,positioning
 Abdullah Al-Radhi,GK,R,24,QAT,8,false,false,false,positioning,rushing-out
-Saoud Al-Khater,GK,R,36,QAT,5,false,false,false,positioning,reflexes
+Saoud Al-Khater,GK,R,35,QAT,5,false,false,false,positioning,reflexes
 Babacar Seck,GK,R,32,SEN,3,false,false,false,reflexes,rushing-out
-Pablo Marí,CB,L,34,ESP,6,false,false,false,heading,tackling
-Musab Kheder,CB,R,24,QAT,4,true,false,false,tackling,marking
+Pablo Marí,CB,L,33,ESP,6,true,false,false,heading,tackling
 Hussain Bahzad,CB,R,29,QAT,5,false,false,false,tackling,heading
 Michel Termanini,CB,R,29,PLE,4,true,false,false,tackling,stamina
-Jeison Murillo,CB,R,35,COL,5,false,false,false,tackling,pace
+Jeison Murillo,CB,R,34,COL,5,false,false,false,tackling,pace
 Abdelkarim Hassan,FB,L,33,QAT,4,false,false,false,tackling,marking
 Fahad Waad,FB,L,27,IRQ,8,true,false,false,tackling,marking
-Mouafak Awad,FB,R,30,QAT,6,true,false,false,crossing,passing
+Mouafak Awad,FB,R,29,QAT,6,true,false,false,crossing,passing
+Musab Kheder,FB,R,33,QAT,4,false,false,false,marking,pace
 Federico Bais,FB,R,19,URU,6,false,false,false,passing,pace
-Youssouf Sabaly,FB,R,34,SEN,6,false,false,false,stamina,pace
+Youssouf Sabaly,FB,R,33,SEN,6,false,false,false,stamina,pace
 Mohamed Ali Ben Romdhane,MF,L,27,TUN,8,true,false,false,passing,tackling
-Ali Assadalla,MF,R,24,QAT,7,true,false,false,playmaking,dribbling
-Álex Collado,MF,R,28,ESP,5,true,false,false,playmaking,dribbling
+Ali Assadalla,MF,R,33,QAT,7,true,false,false,playmaking,dribbling
+Álex Collado,MF,R,27,ESP,5,true,false,false,playmaking,dribbling
 Omar Ali,MF,R,34,GHA,7,false,false,false,pace,finishing
-Abdullah Al-Ahrak,MF,R,30,QAT,6,false,false,false,finishing,playmaking
-Adel Bader,MF,L,30,QAT,3,true,false,false,passing,stamina
+Abdullah Al-Ahrak,MF,R,29,QAT,6,false,false,false,finishing,playmaking
+Adel Bader,MF,L,29,QAT,3,true,false,false,passing,stamina
 Ahmed Sayyar,MF,R,33,BHR,2,false,false,false,finishing,passing
 Nassim Benaissa,MF,R,24,ALG,6,false,false,false,playmaking,passing
 Mohamed Rabie Hrimat,MF,R,32,MAR,1,false,false,false,passing,playmaking
-Tiago Silva,MF,R,34,POR,2,false,false,false,passing,stamina
+Tiago Silva,MF,R,33,POR,2,false,false,false,passing,stamina
 Marwan Brimil,MF,R,23,QAT,3,false,false,false,tackling,passing
-Mohamed Rafik Omar,FW,R,24,ALG,4,true,false,false,finishing,dribbling
+Mohamed Rafik Omar,FW,R,22,ALG,4,true,false,false,finishing,dribbling
 Baghdad Bounedjah,FW,R,35,ALG,1,true,false,false,crossing,pace
-Wesley Said,FW,R,32,FRA,6,false,false,false,dribbling,finishing
-Riyad Mahrez,FW,L,36,ALG,6,false,false,false,dribbling,playmaking
+Wesley Said,FW,R,31,FRA,6,false,false,false,dribbling,finishing
+Riyad Mahrez,FW,L,35,ALG,6,false,false,false,dribbling,playmaking
 Ahmad Al-Saeed,FW,R,24,QAT,7,false,false,false,heading,pace
 Ibrahima Coulibaly,FW,R,24,GUI,7,false,false,false,dribbling,finishing

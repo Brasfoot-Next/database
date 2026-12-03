@@ -1,0 +1,14 @@
+name = "Anápolis"
+country = "BRA"
+state = "GO"
+level = 9
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Jonas Duarte"
+capacity = 14000
+
+[coach]
+name = "Luan Carlos"
+country = "BRA"

@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Matias Borgogno,GK,R,29,ARG,5,true,false,false,positioning,rushing-out
+Matias Borgogno,GK,R,28,ARG,5,true,false,false,positioning,rushing-out
 Lautaro Amadé,GK,R,24,ARG,9,false,false,false,reflexes,positioning
 Samuel Lucero,CB,L,22,ARG,4,true,false,false,tackling,stamina
 Ezequiel Burdín,CB,L,22,URU,1,false,false,false,marking,tackling
 Ayrton Portillo,CB,R,27,ARG,6,false,false,false,pace,stamina
-David Martínez,CB,R,24,PAR,6,false,false,false,tackling,heading
+David Martínez,CB,R,28,PAR,6,false,false,false,tackling,heading
 Valentín Loza,CB,R,24,ARG,3,false,false,false,tackling,marking
-Damian Fernandez,CB,R,26,ARG,10,true,false,false,pace,stamina
+Damian Fernandez,CB,R,25,ARG,10,true,false,false,pace,stamina
 Demián Domínguez,CB,R,24,ARG,4,false,false,false,tackling,marking
 Fernando Roman,FB,L,28,PAR,6,true,false,false,pace,stamina
 Nazareno Roselli,FB,R,24,ARG,8,true,false,false,tackling,finishing
 Lucas Souto,FB,R,28,ARG,5,false,false,false,stamina,pace
 Máximo Rodríguez,FB,R,24,ARG,7,false,false,false,tackling,pace
-Julian Lopez,MF,R,27,ARG,7,true,false,false,stamina,dribbling
+Julian Lopez,MF,R,26,ARG,7,true,false,false,stamina,dribbling
 Cesar Perez,MF,L,24,CHI,5,true,false,false,stamina,dribbling
-Aaron Molinas,MF,R,27,ARG,5,true,false,false,stamina,playmaking
-Santiago Sosa,MF,R,22,ARG,5,true,false,false,stamina,marking
+Aaron Molinas,MF,R,26,ARG,5,true,false,false,stamina,playmaking
+Santiago Sosa,MF,R,27,ARG,5,true,false,false,stamina,marking
 Maximiliano Porcel,MF,L,21,ARG,7,false,false,false,dribbling,pace
 Mateo Aguiar,MF,R,20,ARG,8,false,false,false,pace,passing
 Jeremias Lucco,MF,R,21,ARG,5,false,false,false,pace,passing
-Leandro Fernández,FW,R,24,ARG,9,true,false,false,dribbling,finishing
+Leandro Fernández,FW,R,35,ARG,9,true,false,false,dribbling,finishing
 Tiziano Perrotta,FW,L,20,ARG,6,true,false,false,pace,finishing
-Agustin Hausch,FW,R,24,ARG,8,false,false,false,pace,dribbling
-David Barbona,FW,R,32,ARG,4,false,false,false,pace,playmaking
-Juan Manuel Gutierrez,FW,L,25,URU,1,false,false,false,pace,dribbling
+Agustin Hausch,FW,R,23,ARG,8,false,false,false,pace,dribbling
+David Barbona,FW,R,31,ARG,4,false,false,false,pace,playmaking
+Juan Manuel Gutierrez,FW,L,24,URU,1,false,false,false,pace,dribbling
 Facundo Altamira,FW,R,26,ARG,8,false,false,false,pace,crossing
-Domingo Blanco,FW,R,24,ARG,3,false,false,false,finishing,heading
+Domingo Blanco,FW,R,31,ARG,3,false,false,false,finishing,heading

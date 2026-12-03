@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Maxence Prevot,GK,R,30,FRA,5,true,false,false,rushing-out,positioning
+Maxence Prevot,GK,R,29,FRA,5,true,false,false,rushing-out,positioning
 Mouhamed Sissokho,GK,R,24,SEN,5,false,false,false,reflexes,positioning
-Moha Ramos,GK,R,24,ESP,5,false,false,false,positioning,penalty-saving
-Ousmane Toure,CB,R,22,FRA,9,false,false,false,pace,tackling
-Bram Lagae,CB,L,23,BEL,4,false,false,false,tackling,pace
+Moha Ramos,GK,R,26,ESP,5,false,false,false,positioning,penalty-saving
+Ousmane Toure,CB,R,21,FRA,9,false,false,false,pace,tackling
+Bram Lagae,CB,L,22,BEL,4,false,false,false,tackling,pace
 Lenny Dziki Loussilaho,CB,R,24,CGO,9,false,false,false,tackling,stamina
 Victor Mayela,CB,L,23,COD,3,true,false,false,tackling,pace
-Opa Sangante,CB,R,36,GNB,7,true,false,false,marking,stamina
-Lenny Vallier,FB,L,28,FRA,5,true,false,false,stamina,pace
-Allan Linguet,FB,R,28,FRA,1,true,false,false,pace,tackling
-Abner,FB,R,24,BRA,4,false,false,false,tackling,heading
+Opa Sangante,CB,R,35,GNB,7,true,false,false,marking,stamina
+Lenny Vallier,FB,L,27,FRA,5,true,false,false,stamina,pace
+Allan Linguet,FB,R,27,FRA,1,true,false,false,pace,tackling
+Abner,FB,R,30,BRA,4,false,false,false,tackling,heading
 Maedine Makhloufi,FB,R,24,FRA,5,false,false,false,tackling,marking
 Jordan Morel,MF,R,24,FRA,6,true,false,false,marking,stamina
-Adrien Lebeau,MF,R,28,FRA,7,true,false,false,dribbling,playmaking
+Adrien Lebeau,MF,R,27,FRA,7,true,false,false,dribbling,playmaking
 Yegor Prutsev,MF,R,24,RUS,6,true,false,false,tackling,passing
 Steven Nzonzi,MF,R,38,FRA,6,true,false,false,heading,tackling
 Thena Massock,MF,L,19,FRA,5,false,false,false,passing,tackling
 Franck Atoen,MF,R,24,CMR,6,false,false,false,tackling,passing
-Khalil Ayari,FW,R,24,TUN,5,true,false,false,finishing,pace
-Gaëtan Robail,FW,R,24,FRA,4,true,false,false,dribbling,passing
+Khalil Ayari,FW,R,21,TUN,5,true,false,false,finishing,pace
+Gaëtan Robail,FW,R,32,FRA,4,true,false,false,dribbling,passing
 Pape Malick Dieng,FW,R,24,SEN,7,false,false,false,dribbling,passing
 Souleymane Keita,FW,L,21,FRA,5,false,false,false,pace,dribbling
 Arthylio Nade,FW,R,20,CIV,7,false,false,false,dribbling,finishing
 Alex Daho,FW,L,23,FRA,5,false,false,false,finishing,dribbling
 Enzo Mayilla,FW,R,24,FRA,3,false,false,false,dribbling,passing
-M'Baye Niang,FW,R,24,SEN,4,false,false,false,finishing,heading
+M'Baye Niang,FW,R,32,SEN,4,false,false,false,finishing,heading

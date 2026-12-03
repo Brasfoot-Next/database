@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Hans Christian Bernat,GK,R,26,DEN,6,true,false,false,reflexes,penalty-saving
 Ferdinand Gebert,GK,R,24,GER,6,false,false,false,positioning,reflexes
-Robin Himmelmann,GK,R,38,GER,8,false,false,false,reflexes,penalty-saving
-Deniz Ofli,CB,R,24,TUR,8,true,false,false,tackling,heading
-Héliton,CB,R,24,BRA,7,false,false,false,tackling,stamina
-Kwon Hyeok Kyu,CB,R,26,KOR,6,false,false,false,stamina,passing
-Paul Scholl,CB,R,21,GER,5,false,false,false,tackling,heading
-Christoph Kobald,CB,R,30,AUT,7,true,false,false,tackling,heading
-Sandro Trémoulet,CB,R,24,MAD,4,false,false,false,marking,pace
-Viktor Bergh,FB,L,28,SWE,5,true,false,false,pace,stamina
-Sebastian Jung,FB,R,37,GER,1,true,false,false,crossing,marking
-Marcel Franke,FB,R,34,GER,2,false,false,false,tackling,marking
+Robin Himmelmann,GK,R,37,GER,8,false,false,false,reflexes,penalty-saving
+Héliton,CB,R,31,BRA,7,true,false,false,tackling,stamina
+Kwon Hyeok Kyu,CB,R,25,KOR,6,false,false,false,stamina,passing
+Paul Scholl,CB,R,20,GER,5,false,false,false,tackling,heading
+Christoph Kobald,CB,R,29,AUT,7,true,false,false,tackling,heading
+Sandro Trémoulet,CB,R,27,MAD,4,false,false,false,marking,pace
+Marcel Franke,CB,R,33,GER,2,false,false,false,tackling,marking
+Viktor Bergh,CB,L,27,SWE,5,false,false,false,pace,stamina
+Deniz Ofli,FB,L,19,TUR,8,true,false,false,crossing,passing
+Sebastian Jung,FB,R,36,GER,1,true,false,false,crossing,marking
 Rafael Pinto Pedrosa,FB,R,19,GER,6,false,false,false,pace,dribbling
-Santeri Vaananen,MF,R,25,FIN,8,true,false,false,stamina,pace
+Santeri Vaananen,MF,R,24,FIN,8,true,false,false,stamina,pace
 Kevin Wiethaup,MF,R,22,GER,1,true,false,false,pace,playmaking
-Marvin Wanitzek,MF,L,34,GER,1,true,false,false,stamina,passing
-Tim Civeja,MF,R,25,ALB,7,false,false,false,stamina,playmaking
-Lilian Egloff,MF,R,25,GER,7,true,false,false,dribbling,playmaking
+Marvin Wanitzek,MF,L,33,GER,1,true,false,false,stamina,passing
+Tim Civeja,MF,R,24,ALB,7,false,false,false,stamina,playmaking
+Lilian Egloff,MF,R,24,GER,7,true,false,false,dribbling,playmaking
 Danyal Zor,MF,R,24,GER,3,false,false,false,dribbling,passing
 Moritz Broschinski,FW,R,26,GER,9,true,false,false,pace,stamina
-Noel Eichinger,FW,R,26,GER,6,false,false,false,stamina,finishing
-Shio Fukuda,FW,R,23,JPN,5,true,false,false,dribbling,finishing
+Noel Eichinger,FW,R,25,GER,6,false,false,false,stamina,finishing
+Shio Fukuda,FW,R,22,JPN,5,true,false,false,dribbling,finishing
 Eymen Laghrissi,FW,R,24,GER,6,false,false,false,heading,pace
-Louey Ben Farhat,FW,R,21,GER,4,false,false,false,pace,dribbling
+Louey Ben Farhat,FW,R,20,GER,4,false,false,false,pace,dribbling
 John Davis Meyer,FW,R,24,GER,5,false,false,false,dribbling,passing
 Jason Ponente-Ramirez,FW,R,24,ITA,4,false,false,false,finishing,passing

@@ -7,7 +7,6 @@ Serigne Déme,CB,R,21,SEN,7,false,false,false,stamina,heading
 Thierno Barry,CB,R,25,SEN,2,true,false,false,marking,tackling
 Alioune Samb,CB,R,27,SEN,5,true,false,false,marking,tackling
 Abdoul Diallo,CB,R,25,SEN,6,false,false,false,marking,tackling
-Cheikh Diop,CB,R,25,SEN,7,false,false,false,heading,tackling
 Youssou Fall,FB,L,25,SEN,2,true,false,false,marking,crossing
 Ibrahima Djité,FB,R,21,SEN,5,false,false,false,tackling,stamina
 Amath Guèye,FB,R,23,SEN,7,true,false,false,tackling,pace
@@ -15,7 +14,6 @@ Issa Gueye,FB,R,21,SEN,1,false,false,false,pace,crossing
 Souleymane Boiro,MF,R,32,SEN,5,false,false,false,playmaking,passing
 Mame Jallow,MF,R,24,SEN,6,false,false,false,finishing,playmaking
 Bassirou Ndiaye,MF,R,26,SEN,6,true,false,false,playmaking,passing
-Ousmane Sow,MF,L,26,SEN,7,true,false,false,heading,finishing
 Daouda Diaw,MF,L,25,SEN,3,true,false,false,stamina,passing
 Mouhamed Diouf,MF,R,25,SEN,5,true,false,false,dribbling,playmaking
 Djibril Dabo,MF,L,23,SEN,6,false,false,false,pace,crossing

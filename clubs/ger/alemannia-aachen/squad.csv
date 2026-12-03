@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Manuel Riemann,GK,R,24,GER,6,true,false,false,rushing-out,penalty-saving
+Manuel Riemann,GK,R,38,GER,6,true,false,false,rushing-out,penalty-saving
 Tom Hendriks,GK,R,25,NED,5,false,false,false,rushing-out,penalty-saving
 Stefan Bajic,GK,R,25,FRA,6,false,false,false,penalty-saving,rushing-out
-Petros Bagalianis,CB,R,24,GRE,6,true,false,false,tackling,pace
-Dylan Leonard,CB,R,24,AUS,3,false,false,false,tackling,finishing
+Petros Bagalianis,CB,R,25,GRE,6,true,false,false,tackling,pace
+Dylan Leonard,CB,R,19,AUS,3,false,false,false,tackling,finishing
 Mika Hanraths,CB,R,28,GER,6,true,false,false,stamina,tackling
 Gideon Jung,CB,R,32,GER,8,false,false,false,tackling,pace
 Matti Wagner,FB,L,22,GER,5,true,false,false,pace,tackling
 Kacper Koscierski,FB,R,20,GER,3,false,false,false,pace,tackling
-Marius Wegmann,FB,R,29,GER,7,true,false,false,heading,tackling
-Joel da Silva Kiala,FB,R,23,ANG,3,false,false,false,pace,heading
-Lukas Scepanik,MF,L,33,GER,7,true,false,false,stamina,pace
-Mehdi Loune,MF,R,24,GER,6,true,false,false,playmaking,passing
+Marius Wegmann,FB,R,28,GER,7,true,false,false,heading,tackling
+Joel da Silva Kiala,FB,R,22,ANG,3,false,false,false,pace,heading
+Lukas Scepanik,MF,L,32,GER,7,true,false,false,stamina,pace
+Mehdi Loune,MF,R,22,GER,6,true,false,false,playmaking,passing
 Meiko Waschenbach,MF,R,23,GER,6,true,false,false,pace,passing
-Danilo Wiebe,MF,L,33,GER,7,true,false,false,stamina,marking
+Danilo Wiebe,MF,L,32,GER,7,true,false,false,stamina,marking
 Justin Von Der Hitz,MF,R,20,GER,4,false,false,false,pace,dribbling
 Jonas Oehmichen,MF,R,23,GER,7,false,false,false,passing,pace
 Mika Pobric,MF,R,20,GER,8,false,false,false,pace,stamina
 Louis Koster,FW,L,24,GER,1,true,false,false,pace,dribbling
 Daniel Starodid,FW,R,24,GER,8,false,false,false,finishing,stamina
-Fabio Torsiello,FW,R,22,GER,4,false,false,false,pace,dribbling
-Ken Izekor,FW,R,24,GER,4,false,false,false,finishing,stamina
+Fabio Torsiello,FW,R,21,GER,4,false,false,false,pace,dribbling
+Ken Izekor,FW,R,19,GER,4,false,false,false,finishing,stamina
 Nathan Bitumazala,FW,R,24,FRA,4,false,false,false,finishing,heading
 Georg Ermolaev,FW,R,24,GER,4,false,false,false,finishing,heading
 Mika Schroers,FW,L,25,GER,7,true,false,false,pace,finishing
-Valmir Sulejmani,FW,R,31,KVX,5,false,false,false,playmaking,heading
+Valmir Sulejmani,FW,R,30,KVX,5,false,false,false,playmaking,heading

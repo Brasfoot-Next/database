@@ -1,34 +1,34 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Beau Reus,GK,R,24,NED,9,true,false,false,reflexes,positioning
-Zander Clark,GK,R,35,SCO,7,false,false,false,reflexes,positioning
-Ryan Fulton,GK,L,31,SCO,7,false,false,false,reflexes,penalty-saving
-Kieran Wright,GK,R,24,SCO,8,false,false,false,reflexes,positioning
-Christian Borchgrevink,CB,R,24,NOR,4,true,false,false,tackling,stamina
-Stephen Kingsley,CB,L,33,SCO,5,false,false,false,stamina,passing
-Craig Halkett,CB,R,32,SCO,5,true,false,false,heading,marking
-Jamie Mccart,CB,L,30,SCO,6,false,false,false,stamina,heading
-Oisin Mcentee,CB,R,26,IRL,7,false,false,false,stamina,heading
+Beau Reus,GK,R,25,NED,9,true,false,false,reflexes,positioning
+Zander Clark,GK,R,34,SCO,7,false,false,false,reflexes,positioning
+Ryan Fulton,GK,L,30,SCO,7,false,false,false,reflexes,penalty-saving
+Kieran Wright,GK,R,27,SCO,8,false,false,false,reflexes,positioning
+Christian Borchgrevink,CB,R,27,NOR,4,true,false,false,tackling,stamina
+Stephen Kingsley,CB,L,32,SCO,5,true,false,false,stamina,passing
+Craig Halkett,CB,R,31,SCO,5,false,false,false,heading,marking
+Jamie Mccart,CB,L,29,SCO,6,false,false,false,stamina,heading
 Stuart Findlay,FB,L,31,SCO,6,true,false,false,stamina,heading
+Oisin Mcentee,FB,R,25,IRL,7,false,false,false,stamina,heading
 Harry Milne,FB,R,30,SCO,5,true,false,false,stamina,pace
-Jordi Altena,FB,R,24,NED,5,false,false,false,tackling,stamina
 Malachi Fagan-Walcott,FB,R,24,ENG,8,false,false,false,tackling,heading
-Calvin Miller,MF,L,29,SCO,1,true,false,false,pace,playmaking
+Calvin Miller,MF,L,28,SCO,1,true,false,false,pace,playmaking
 Eduardo Ageu,MF,R,24,BRA,7,true,false,false,playmaking,dribbling
-Tom Renaud,MF,R,24,FRA,7,true,false,false,tackling,marking
+Tom Renaud,MF,R,26,FRA,7,true,false,false,tackling,marking
 Blair Spittal,MF,L,31,SCO,4,true,false,false,stamina,pace
 Leart Kabashi,MF,R,24,SUI,8,false,false,false,tackling,finishing
-Tomas Bent Magnusson,MF,R,25,ISL,6,false,false,false,pace,passing
-Sabah Kerjota,MF,L,26,ALB,5,false,false,false,pace,crossing
+Tomas Bent Magnusson,MF,R,24,ISL,6,false,false,false,pace,passing
+Jordi Altena,MF,R,23,NED,5,false,false,false,marking,stamina
+Sabah Kerjota,MF,L,25,ALB,5,false,false,false,pace,crossing
 Yan Dhanda,MF,R,28,ENG,6,false,false,false,dribbling,pace
-Finlay Pollock,MF,R,23,SCO,4,false,false,false,pace,passing
-Laurent Mendy,MF,R,24,FRA,5,false,false,false,marking,pace
-JJ Williams,FW,R,24,USA,7,true,false,false,dribbling,finishing
+Finlay Pollock,MF,R,22,SCO,4,false,false,false,pace,passing
+Laurent Mendy,MF,R,29,FRA,5,false,false,false,marking,pace
+JJ Williams,FW,R,28,USA,7,true,false,false,dribbling,finishing
 Cláudio Braga,FW,L,27,POR,1,true,false,false,stamina,finishing
-Pierre Landry Kabore,FW,L,26,BFA,5,false,false,false,pace,finishing
-Elton Kabangu,FW,L,29,BEL,5,false,false,false,pace,finishing
-Josh McPake,FW,R,24,SCO,8,false,false,false,finishing,heading
-Sabri Guendouz,FW,R,24,FRA,5,false,false,false,dribbling,passing
-James Wilson,FW,R,20,SCO,7,false,false,false,stamina,pace
-Aron Benjaminsen,FW,R,24,FRO,6,false,false,false,heading,pace
-Rogers Mato,FW,R,24,UGA,6,false,false,false,finishing,heading
-Amadou Ba-Sy,FW,R,24,FRA,5,false,false,false,pace,dribbling
+Pierre Landry Kabore,FW,L,25,BFA,5,false,false,false,pace,finishing
+Elton Kabangu,FW,L,28,BEL,5,false,false,false,pace,finishing
+Josh McPake,FW,R,25,SCO,8,false,false,false,finishing,heading
+Sabri Guendouz,FW,R,26,FRA,5,false,false,false,dribbling,passing
+James Wilson,FW,R,19,SCO,7,false,false,false,stamina,pace
+Aron Benjaminsen,FW,R,19,FRO,6,false,false,false,heading,pace
+Rogers Mato,FW,R,23,UGA,6,false,false,false,finishing,heading
+Amadou Ba-Sy,FW,R,25,FRA,5,false,false,false,pace,dribbling

@@ -1,25 +1,25 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Sergio Herrera,GK,R,34,ESP,6,true,false,false,reflexes,penalty-saving
-Aitor Fernández,GK,R,36,ESP,4,false,false,false,reflexes,penalty-saving
-Jorge Herrando,CB,R,24,ESP,4,true,false,false,tackling,marking
+Sergio Herrera,GK,R,33,ESP,6,true,false,false,reflexes,penalty-saving
+Aitor Fernández,GK,R,35,ESP,4,false,false,false,reflexes,penalty-saving
+Jorge Herrando,CB,R,25,ESP,4,true,false,false,tackling,marking
 Flavien Enzo Boyomo,CB,R,25,CMR,6,true,false,false,tackling,stamina
-Alejandro Catena,CB,R,24,ESP,8,false,false,false,tackling,pace
-Iñigo Arguibide,CB,R,24,ESP,4,false,false,false,tackling,stamina
-Rockson Yeboah,CB,R,23,GHA,6,false,false,false,pace,tackling
-Diego Rico,FB,L,34,ESP,6,false,false,false,crossing,playmaking
-Abel Bretones,FB,L,27,ESP,5,true,false,false,stamina,pace
-Valentin Rosier,FB,R,31,FRA,6,true,false,false,pace,stamina
-Lucas Torró,MF,R,33,ESP,9,true,false,false,passing,tackling
-Jon Moncayola,MF,R,24,ESP,8,true,false,false,marking,pace
+Alejandro Catena,CB,R,32,ESP,8,false,false,false,tackling,pace
+Rockson Yeboah,CB,R,22,GHA,6,false,false,false,pace,tackling
+Diego Rico,FB,L,33,ESP,6,false,false,false,crossing,playmaking
+Abel Bretones,FB,L,26,ESP,5,true,false,false,stamina,pace
+Valentin Rosier,FB,R,30,FRA,6,true,false,false,pace,stamina
+Iñigo Arguibide,FB,R,21,ESP,4,false,false,false,marking,finishing
+Lucas Torró,MF,R,32,ESP,9,true,false,false,passing,tackling
+Jon Moncayola,MF,R,28,ESP,8,true,false,false,marking,pace
 Iker Muñoz,MF,R,24,ESP,6,true,false,false,passing,tackling
 Aimar Oroz,MF,L,25,ESP,9,true,false,false,passing,dribbling
-Rubén García,MF,L,34,ESP,6,false,false,false,crossing,passing
-Moi Gómez,MF,R,33,ESP,7,false,false,false,passing,crossing
-Jonathan Dubasin,MF,R,27,BEL,6,false,false,false,finishing,pace
+Rubén García,MF,L,33,ESP,6,false,false,false,crossing,passing
+Moi Gómez,MF,R,32,ESP,7,false,false,false,passing,crossing
+Jonathan Dubasin,MF,R,26,BEL,6,false,false,false,finishing,pace
 Mauro Echegoyen,MF,R,24,ESP,4,false,false,false,marking,pace
-Asier Osambela,MF,R,24,ESP,7,false,false,false,tackling,pace
+Asier Osambela,MF,R,22,ESP,7,false,false,false,tackling,pace
 Raúl García,FW,R,26,ESP,5,true,false,false,heading,finishing
-Kike Barja,FW,R,30,ESP,8,true,false,false,dribbling,playmaking
-Ante Budimir,FW,L,36,CRO,2,false,false,false,heading,finishing
+Kike Barja,FW,R,29,ESP,8,true,false,false,dribbling,playmaking
+Ante Budimir,FW,L,35,CRO,2,false,false,false,heading,finishing
 Raúl Moro,FW,L,24,ESP,5,false,false,false,dribbling,pace
-Romain Del Castillo,FW,L,31,FRA,8,false,false,false,pace,dribbling
+Romain Del Castillo,FW,L,30,FRA,8,false,false,false,pace,dribbling

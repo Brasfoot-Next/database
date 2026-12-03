@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Mikki Van Sas,GK,R,23,NED,2,true,false,false,rushing-out,penalty-saving
-Conor Hazard,GK,L,29,NIR,7,false,false,false,reflexes,positioning
+Mikki Van Sas,GK,R,22,NED,2,true,false,false,rushing-out,penalty-saving
+Conor Hazard,GK,L,28,NIR,7,false,false,false,reflexes,positioning
 Matt Macey,GK,R,32,ENG,4,false,false,false,penalty-saving,rushing-out
-Stuart Moore,GK,R,33,ENG,1,false,false,false,reflexes,penalty-saving
+Stuart Moore,GK,R,32,ENG,1,false,false,false,reflexes,penalty-saving
 Joe Wildsmith,GK,R,31,ENG,6,false,false,false,positioning,rushing-out
 Dan Casey,CB,R,29,IRL,5,true,false,false,heading,stamina
 Connor Taylor,CB,R,25,ENG,9,true,false,false,stamina,tackling
-Steve Cook,CB,R,36,ENG,3,false,false,false,heading,tackling
-Anders Hagelskjær,CB,R,24,DEN,6,false,false,false,tackling,marking
-Daniel Harvie,FB,L,29,SCO,6,true,false,false,stamina,pace
-Jack Grimmer,FB,R,33,SCO,5,true,false,false,stamina,pace
-Sam Parker,FB,R,21,WAL,7,false,false,false,pace,marking
-Josh Scowen,MF,R,34,ENG,8,false,false,false,stamina,playmaking
-Aaron Morley,MF,R,27,ENG,7,true,false,false,stamina,playmaking
-Armando Junior Quitirna,MF,R,24,GNB,9,false,false,false,tackling,passing
-Caolan Boyd Munce,MF,L,27,NIR,8,true,false,false,stamina,tackling
+Steve Cook,CB,R,35,ENG,3,false,false,false,heading,tackling
+Anders Hagelskjær,CB,R,29,DEN,6,false,false,false,tackling,marking
+Daniel Harvie,FB,L,28,SCO,6,true,false,false,stamina,pace
+Jack Grimmer,FB,R,32,SCO,5,true,false,false,stamina,pace
+Sam Parker,FB,R,20,WAL,7,false,false,false,pace,marking
+Josh Scowen,MF,R,33,ENG,8,false,false,false,stamina,playmaking
+Aaron Morley,MF,R,26,ENG,7,true,false,false,stamina,playmaking
+Armando Junior Quitirna,MF,R,26,GNB,9,false,false,false,tackling,passing
+Caolan Boyd Munce,MF,L,26,NIR,8,true,false,false,stamina,tackling
 Luke Leahy,MF,L,34,ENG,5,true,false,false,stamina,pace
-Ewan Henderson,MF,R,27,SCO,6,true,false,false,playmaking,passing
+Ewan Henderson,MF,R,26,SCO,6,true,false,false,playmaking,passing
 Jamie Mullins,MF,R,22,IRL,6,false,false,false,pace,dribbling
 Joseph McCallum,MF,R,24,ENG,8,false,false,false,tackling,passing
-Silko Thomas,FW,L,23,ENG,6,true,false,false,pace,dribbling
+Silko Thomas,FW,L,22,ENG,6,true,false,false,pace,dribbling
 Cauley Woodrow,FW,R,32,ENG,3,true,false,false,finishing,dribbling
-Jayden Wareham,FW,R,24,ENG,6,false,false,false,stamina,pace
+Jayden Wareham,FW,R,23,ENG,6,false,false,false,stamina,pace
 Emre Tezgel,FW,R,21,ENG,7,false,false,false,pace,finishing
-Danny Ings,FW,R,35,ENG,6,false,false,false,finishing,heading
+Danny Ings,FW,R,34,ENG,6,false,false,false,finishing,heading
 Malik Mothersille,FW,L,23,JAM,5,false,false,false,pace,stamina
 Fred Onyedinma,FW,R,30,NGA,5,false,false,false,pace,dribbling

@@ -1,0 +1,14 @@
+name = "Amazonas"
+country = "BRA"
+state = "AM"
+level = 9
+reputation = 2
+colors = ["#FFDD00", "#FFFFFF"]
+
+[stadium]
+name = "Municipal Carlos Zamith"
+capacity = 5000
+
+[coach]
+name = "Rodrigo Santana"
+country = "BRA"

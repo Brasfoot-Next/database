@@ -1,32 +1,32 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Thijmen Nijhuis,GK,R,29,NED,6,true,false,false,penalty-saving,reflexes
+Thijmen Nijhuis,GK,R,28,NED,6,true,false,false,penalty-saving,reflexes
 Jan Niemann,GK,R,24,GER,4,false,false,false,rushing-out,penalty-saving
 Lucien Hawryluk,GK,R,26,GER,7,false,false,false,reflexes,rushing-out
 Moritz Polte,CB,R,24,GER,8,true,false,false,tackling,heading
 Tim Sechelmann,CB,L,28,GER,5,true,false,false,stamina,tackling
 Oluwaseun Ogbemudia,CB,R,21,GER,6,false,false,false,pace,tackling
-Claudio Kammerknecht,CB,R,24,SRI,7,false,false,false,marking,pace
-Darnell Keumo,CB,R,24,GER,8,false,false,false,tackling,stamina
+Claudio Kammerknecht,CB,R,27,SRI,7,false,false,false,marking,pace
+Darnell Keumo,CB,R,19,GER,8,false,false,false,tackling,stamina
 Yannis Hor,FB,L,22,GER,2,true,false,false,pace,tackling
-Lukas Klunter,FB,R,31,GER,3,true,false,false,pace,stamina
+Lukas Klunter,FB,R,30,GER,3,true,false,false,pace,stamina
 Jid Okeke,FB,R,22,GER,7,false,false,false,pace,stamina
-Joey Müller,MF,R,24,GER,6,false,false,false,tackling,pace
+Joey Müller,MF,R,26,GER,6,false,false,false,tackling,pace
 Lovis Bierschenk,MF,R,24,GER,9,false,false,false,marking,passing
-Maximilian Thalhammer,MF,L,30,GER,7,true,false,false,stamina,heading
-Vincent Thill,MF,R,24,LUX,8,false,false,false,passing,finishing
+Maximilian Thalhammer,MF,L,29,GER,7,true,false,false,stamina,heading
+Vincent Thill,MF,R,26,LUX,8,false,false,false,passing,finishing
 Jascha Brandt,MF,L,24,GER,6,false,false,false,pace,passing
 Kushtrim Asallari,MF,L,24,GER,5,false,false,false,pace,dribbling
-Julian Rieckmann,MF,R,27,GER,5,true,false,false,stamina,pace
+Julian Rieckmann,MF,R,26,GER,5,true,false,false,stamina,pace
 Denis Kryeziu,MF,R,24,KVX,7,false,false,false,playmaking,passing
-Adama Diakhaby,MF,L,31,FRA,1,true,false,false,pace,dribbling
+Adama Diakhaby,MF,L,30,FRA,1,true,false,false,pace,dribbling
 Diego Michel,MF,R,29,FRA,6,true,false,false,stamina,dribbling
 Nolan Muteba N'Tumba,MF,R,24,FRA,3,false,false,false,tackling,finishing
 Djayson Mendes,MF,L,23,POR,4,false,false,false,pace,finishing
-Gonçalo Gregório,FW,R,24,POR,5,true,false,false,finishing,dribbling
-Julian Ulbricht,FW,R,24,GER,9,false,false,false,finishing,stamina
-Masca,FW,R,27,POR,4,true,false,false,finishing,heading
-Terrence Boyd,FW,R,36,USA,5,false,false,false,pace,heading
-Leroy-Jacques Mickels,FW,R,24,RWA,5,false,false,false,heading,pace
+Gonçalo Gregório,FW,R,31,POR,5,true,false,false,finishing,dribbling
+Julian Ulbricht,FW,R,27,GER,9,false,false,false,finishing,stamina
+Masca,FW,R,26,POR,4,true,false,false,finishing,heading
+Terrence Boyd,FW,R,35,USA,5,false,false,false,pace,heading
+Leroy-Jacques Mickels,FW,R,31,RWA,5,false,false,false,heading,pace
 Arlind Rexhepi,FW,L,24,ALB,6,false,false,false,pace,dribbling
 Kian Ramadani,FW,R,24,ALB,5,false,false,false,pace,dribbling
-Noah Sarenren Bazee,FW,R,24,GER,7,false,false,false,finishing,passing
+Noah Sarenren Bazee,FW,R,30,GER,7,false,false,false,finishing,passing

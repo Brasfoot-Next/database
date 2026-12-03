@@ -1,28 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Konstantin Heide,GK,R,21,GER,4,false,false,false,reflexes,penalty-saving
-Marius Gersbeck,GK,L,32,GER,7,true,false,false,rushing-out,reflexes
+Konstantin Heide,GK,R,20,GER,4,false,false,false,reflexes,penalty-saving
+Marius Gersbeck,GK,L,31,GER,7,true,false,false,rushing-out,reflexes
 Tim Goller,GK,R,22,GER,6,false,false,false,positioning,penalty-saving
 Niklas Kolbe,CB,L,30,GER,5,true,false,false,pace,stamina
 Jerome Diallo,CB,R,24,GER,7,false,false,false,marking,pace
-Marton Dardai,CB,L,25,HUN,10,true,false,false,stamina,passing
+Marton Dardai,CB,L,24,HUN,10,true,false,false,stamina,passing
 Mayson Grothe,CB,R,24,GER,8,false,false,false,tackling,heading
-Pascal Klemens,CB,R,22,GER,7,false,false,false,pace,stamina
-Linus Gechter,CB,R,23,GER,5,false,false,false,heading,tackling
-Mads Pedersen,FB,L,31,DEN,6,false,false,false,pace,dribbling
-Deyovaisio Zeefuik,FB,L,29,SUR,6,true,false,false,pace,stamina
-Julian Eitschberger,FB,R,23,GER,4,true,false,false,stamina,pace
-Kevin Sessa,MF,R,27,GER,5,true,false,false,pace,stamina
-Oluwaseun Adewumi,MF,R,22,AUT,5,true,false,false,pace,dribbling
+Pascal Klemens,CB,R,21,GER,7,false,false,false,pace,stamina
+Linus Gechter,CB,R,22,GER,5,false,false,false,heading,tackling
+Mads Pedersen,FB,L,30,DEN,6,false,false,false,pace,dribbling
+Deyovaisio Zeefuik,FB,L,28,SUR,6,true,false,false,pace,stamina
+Julian Eitschberger,FB,R,22,GER,4,true,false,false,stamina,pace
+Kevin Sessa,MF,R,26,GER,5,true,false,false,pace,stamina
 Boris Mamuzah Lum,MF,R,19,GER,7,true,false,false,pace,dribbling
-Paul Seguin,MF,R,32,GER,2,true,false,false,stamina,playmaking
-Soufian Gouram,MF,R,24,GER,3,false,false,false,passing,pace
+Paul Seguin,MF,R,31,GER,2,true,false,false,stamina,playmaking
+Soufian Gouram,MF,R,20,GER,3,false,false,false,passing,pace
 Kian Todorović,MF,R,24,TUR,9,false,false,false,tackling,passing
-Selim Telib,MF,R,24,EGY,5,false,false,false,marking,stamina
-Josip Brekalo,FW,L,29,CRO,4,true,false,false,dribbling,passing
-Gustaf Nilsson,FW,R,30,SWE,4,false,false,false,heading,finishing
-Sebastian Grønning,FW,R,24,DEN,5,false,false,false,finishing,pace
-Luca Schuler,FW,R,28,GER,4,true,false,false,pace,stamina
-Farid Alfa Ruprecht,FW,R,21,GER,5,false,false,false,pace,dribbling
-Jón Dagur Þorsteinsson,FW,R,24,ISL,4,false,false,false,finishing,pace
+Selim Telib,MF,R,20,EGY,5,false,false,false,marking,stamina
+Josip Brekalo,FW,L,28,CRO,4,true,false,false,dribbling,passing
+Gustaf Nilsson,FW,R,29,SWE,4,false,false,false,heading,finishing
+Sebastian Grønning,FW,R,29,DEN,5,false,false,false,finishing,pace
+Luca Schuler,FW,R,27,GER,4,true,false,false,pace,stamina
+Farid Alfa Ruprecht,FW,R,20,GER,5,false,false,false,pace,dribbling
+Jón Dagur Þorsteinsson,FW,R,28,ISL,4,false,false,false,finishing,pace
 Niklas Hildebrandt,FW,R,24,GER,8,false,false,false,finishing,pace
 Jelani Ndi,FW,R,24,GER,9,false,false,false,finishing,passing

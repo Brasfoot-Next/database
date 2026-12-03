@@ -1,26 +1,25 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Pablo Campos,GK,R,25,ESP,6,false,false,false,reflexes,penalty-saving
-Mathew Ryan,GK,R,35,AUS,6,true,false,false,reflexes,rushing-out
-Álex Primo,GK,R,23,ESP,7,false,false,false,reflexes,penalty-saving
+Pablo Campos,GK,R,24,ESP,6,false,false,false,reflexes,penalty-saving
+Mathew Ryan,GK,R,34,AUS,6,true,false,false,reflexes,rushing-out
+Álex Primo,GK,R,22,ESP,7,false,false,false,reflexes,penalty-saving
 Aissa Mandi,CB,R,35,ALG,7,true,false,false,heading,tackling
-Ifeanyi Ndukwe,CB,R,19,AUT,5,false,false,false,pace,tackling
-Adrián Dela,CB,R,24,ESP,4,true,false,false,tackling,marking
-Jorge Cabello,CB,R,24,ESP,8,false,false,false,marking,pace
-Víctor García,CB,R,30,ESP,7,false,false,false,stamina,pace
-Marc Santos,CB,R,24,ESP,8,false,false,false,tackling,finishing
-Manu Sánchez,FB,L,27,ESP,5,true,false,false,tackling,passing
-Jeremy Toljan,FB,R,33,GER,6,true,false,false,pace,crossing
-Nacho Pérez,FB,R,19,ESP,6,false,false,false,pace,crossing
+Adrián Dela,CB,R,27,ESP,4,true,false,false,tackling,marking
+Jorge Cabello,CB,R,22,ESP,8,false,false,false,marking,pace
+Víctor García,CB,R,29,ESP,7,false,false,false,stamina,pace
+Marc Santos,CB,R,16,ESP,8,false,false,false,tackling,finishing
+Manu Sánchez,FB,L,26,ESP,5,true,false,false,tackling,passing
+Jeremy Toljan,FB,R,32,GER,6,true,false,false,pace,crossing
+Nacho Pérez,FB,R,18,ESP,6,false,false,false,pace,crossing
 Hugo Sotelo,MF,R,23,ESP,6,true,false,false,passing,playmaking
-Dani Requena,MF,R,23,ESP,7,true,false,false,pace,playmaking
-Jon Ander Olasagasti,MF,R,24,ESP,4,true,false,false,marking,pace
-Axel Tape,MF,R,20,FRA,7,false,false,false,tackling,pace
-Enzo Bardeli,MF,L,26,FRA,3,false,false,false,stamina,playmaking
-Oriol Rey,MF,L,29,ESP,1,true,false,false,stamina,passing
-Thiago Fernandez,MF,L,23,ARG,6,false,false,false,pace,dribbling
-Paco Cortés,MF,L,20,ESP,5,false,false,false,dribbling,pace
-Roger Brugué,FW,R,24,ESP,7,true,false,false,finishing,heading
-Iván Romero,FW,R,26,ESP,6,true,false,false,pace,dribbling
-Petar Ratkov,FW,R,24,SRB,6,false,false,false,heading,pace
-Yanis Musuayi,FW,R,24,BEL,7,false,false,false,pace,finishing
-Karl Etta Eyong,FW,R,24,CMR,3,false,false,false,finishing,heading
+Dani Requena,MF,R,22,ESP,7,true,false,false,pace,playmaking
+Jon Ander Olasagasti,MF,R,26,ESP,4,true,false,false,marking,pace
+Axel Tape,MF,R,19,FRA,7,false,false,false,tackling,pace
+Enzo Bardeli,MF,L,25,FRA,3,false,false,false,stamina,playmaking
+Oriol Rey,MF,L,28,ESP,1,true,false,false,stamina,passing
+Thiago Fernandez,MF,L,22,ARG,6,false,false,false,pace,dribbling
+Paco Cortés,MF,L,19,ESP,5,false,false,false,dribbling,pace
+Roger Brugué,FW,R,30,ESP,7,true,false,false,finishing,heading
+Iván Romero,FW,R,25,ESP,6,true,false,false,pace,dribbling
+Petar Ratkov,FW,R,23,SRB,6,false,false,false,heading,pace
+Yanis Musuayi,FW,R,19,BEL,7,false,false,false,pace,finishing
+Karl Etta Eyong,FW,R,23,CMR,3,false,false,false,finishing,heading

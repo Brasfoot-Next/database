@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Frank Lehmann,GK,R,38,GER,5,false,false,false,penalty-saving,rushing-out
+Frank Lehmann,GK,R,37,GER,5,false,false,false,penalty-saving,rushing-out
 Elias Etringer,GK,R,24,GER,5,false,false,false,positioning,penalty-saving
 Nicolas Kristof,GK,R,27,AUT,5,true,false,false,reflexes,penalty-saving
-Tim Boss,GK,R,34,GER,1,false,false,false,penalty-saving,reflexes
-Florian Le Joncour,CB,L,32,FRA,9,false,false,false,heading,pace
+Tim Boss,GK,R,33,GER,1,false,false,false,penalty-saving,reflexes
+Florian Le Joncour,CB,L,31,FRA,9,false,false,false,heading,pace
 Luis Seifert,CB,R,23,GER,6,false,false,false,tackling,marking
-Lukas Pinckert,CB,R,27,GER,5,true,false,false,pace,stamina
-Luca Sirch,CB,R,28,GER,2,false,false,false,tackling,stamina
-Maximilian Rohr,CB,L,32,GER,4,true,false,false,tackling,marking
-Lasse Gunther,FB,L,24,GER,5,true,false,false,pace,stamina
-Felix Keidel,FB,L,24,GER,7,false,false,false,stamina,passing
-Nicholas Mickelson,FB,R,28,THA,6,true,false,false,stamina,pace
-Jan Gyamerah,FB,R,32,GHA,4,false,false,false,stamina,pace
-Amara Conde,MF,R,30,GUI,7,true,false,false,stamina,passing
-Maurice Krattenmacher,MF,L,22,GER,6,true,false,false,stamina,dribbling
-Łukasz Poręba,MF,R,24,POL,8,true,false,false,playmaking,pace
+Lukas Pinckert,CB,R,26,GER,5,true,false,false,pace,stamina
+Luca Sirch,CB,R,27,GER,2,false,false,false,tackling,stamina
+Maximilian Rohr,CB,L,31,GER,4,true,false,false,tackling,marking
+Lasse Gunther,FB,L,23,GER,5,true,false,false,pace,stamina
+Felix Keidel,FB,L,23,GER,7,false,false,false,stamina,passing
+Nicholas Mickelson,FB,R,27,THA,6,true,false,false,stamina,pace
+Jan Gyamerah,FB,R,31,GHA,4,false,false,false,stamina,pace
+Amara Conde,MF,R,29,GUI,7,true,false,false,stamina,passing
+Maurice Krattenmacher,MF,L,21,GER,6,true,false,false,stamina,dribbling
+Łukasz Poręba,MF,R,26,POL,8,true,false,false,playmaking,pace
 Noah Darvich,MF,L,20,GER,7,false,false,false,pace,dribbling
-Raif Adam,MF,R,24,GER,3,false,false,false,playmaking,pace
+Raif Adam,MF,R,21,GER,3,false,false,false,playmaking,pace
 Frederik Schmahl,MF,R,24,GER,8,true,false,false,passing,stamina
 Tom Zimmerschied,MF,L,28,GER,2,false,false,false,stamina,dribbling
-Cole Campbell,MF,L,21,USA,6,false,false,false,pace,dribbling
-Francis Onyeka,MF,L,20,GER,4,false,false,false,pace,passing
+Cole Campbell,MF,L,20,USA,6,false,false,false,pace,dribbling
+Francis Onyeka,MF,L,19,GER,4,false,false,false,pace,passing
 Noel Futkeu,FW,R,24,GER,5,true,false,false,stamina,pace
-Luca Pfeiffer,FW,R,31,GER,5,true,false,false,heading,finishing
-Luca Schnellbacher,FW,R,33,GER,5,false,false,false,stamina,finishing
+Luca Pfeiffer,FW,R,30,GER,5,true,false,false,heading,finishing
+Luca Schnellbacher,FW,R,32,GER,5,false,false,false,stamina,finishing
 Lukas Petkov,FW,R,26,BUL,4,false,false,false,pace,stamina
-David Mokwa,FW,L,23,FRA,5,false,false,false,finishing,pace
+David Mokwa,FW,L,22,FRA,5,false,false,false,finishing,pace

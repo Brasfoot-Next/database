@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Munir Mohamedi,GK,R,24,MAR,8,true,false,false,rushing-out,penalty-saving
+Munir Mohamedi,GK,R,37,MAR,8,true,false,false,rushing-out,penalty-saving
 Mehdi Miftah,GK,R,24,MAR,3,false,false,false,reflexes,positioning
-Youssef El Motie,GK,R,24,MAR,6,false,false,false,rushing-out,penalty-saving
-Oussama Haddadi,CB,R,35,TUN,6,true,false,false,heading,stamina
+Youssef El Motie,GK,R,32,MAR,6,false,false,false,rushing-out,penalty-saving
+Oussama Haddadi,CB,R,34,TUN,6,true,false,false,heading,stamina
 Jamal Harkass,CB,R,31,MAR,5,false,false,false,heading,stamina
-Adil Tahif,CB,R,24,MAR,3,false,false,false,tackling,marking
-Hamza El Moussaoui,CB,R,24,MAR,7,false,false,false,tackling,marking
+Adil Tahif,CB,R,25,MAR,3,false,false,false,tackling,marking
+Hamza El Moussaoui,CB,R,33,MAR,7,false,false,false,tackling,marking
 Ismaël Kandouss,CB,R,29,MAR,5,true,false,false,tackling,pace
 Et-Tayeb Boukhriss,FB,L,27,MAR,6,true,false,false,crossing,pace
 Mohamed Aymen Sadil,FB,R,31,MAR,2,false,false,false,passing,crossing
-Haytam Manaout,FB,R,26,MAR,5,true,false,false,dribbling,pace
-Youssef Ait Bennasser,MF,R,31,MAR,7,true,false,false,passing,dribbling
-Soumaila Sidibe,MF,R,29,MLI,7,true,false,false,tackling,marking
+Haytam Manaout,FB,R,25,MAR,5,true,false,false,dribbling,pace
+Youssef Ait Bennasser,MF,R,30,MAR,7,true,false,false,passing,dribbling
+Soumaila Sidibe,MF,R,34,MLI,7,true,false,false,tackling,marking
 Ayoub Khairi,MF,R,27,MAR,6,true,false,false,passing,tackling
-Rayane Aabid,MF,R,35,FRA,8,false,false,false,playmaking,dribbling
+Rayane Aabid,MF,R,34,FRA,8,false,false,false,playmaking,dribbling
 Abdelghafour Lamirat,MF,R,29,MAR,6,false,false,false,passing,finishing
 Yassine Labhiri,MF,R,33,MAR,5,false,false,false,dribbling,playmaking
 Mohamed Amine Essahel,MF,R,24,MAR,6,false,false,false,tackling,passing
 Omar El Manssouri,MF,R,24,FRA,6,false,false,false,finishing,passing
-Zinédine Machach,MF,R,24,FRA,5,false,false,false,tackling,heading
+Zinédine Machach,MF,R,30,FRA,5,false,false,false,tackling,heading
 Mohamed Ouyahia,MF,R,22,MAR,4,false,false,false,stamina,passing
 Reda Hajji,MF,R,26,MAR,3,true,false,false,pace,dribbling
-Oussama Lamlioui,FW,L,31,MAR,6,false,false,false,heading,finishing
-Ryan Mendes,FW,R,24,CPV,3,false,false,false,finishing,passing
+Oussama Lamlioui,FW,L,30,MAR,6,false,false,false,heading,finishing
+Ryan Mendes,FW,R,36,CPV,3,false,false,false,finishing,passing
 Youssef Mehri,FW,R,27,MAR,6,true,false,false,finishing,heading
-Mounir Chouiar,FW,R,28,MAR,5,true,false,false,crossing,pace
+Mounir Chouiar,FW,R,27,MAR,5,true,false,false,crossing,pace
 Youness El Kaabi,FW,R,26,MAR,3,false,false,false,pace,finishing

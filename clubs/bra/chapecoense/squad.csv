@@ -1,34 +1,32 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Gabriel Werner,GK,R,24,BRA,5,false,false,false,penalty-saving,reflexes
-Matheus Aurélio,GK,R,28,BRA,4,false,false,false,reflexes,positioning
+Gabriel Werner,GK,R,23,BRA,5,false,false,false,penalty-saving,reflexes
+Matheus Aurélio,GK,R,27,BRA,4,false,false,false,reflexes,positioning
 Kainã,GK,R,24,BRA,7,false,false,false,positioning,rushing-out
-Anderson,GK,R,29,BRA,6,true,false,false,positioning,penalty-saving
-Eduardo Doma,CB,R,24,BRA,3,true,false,false,tackling,pace
-Heitor,CB,R,24,BRA,8,false,false,false,tackling,heading
-Fernando,CB,R,24,BRA,6,false,false,false,marking,pace
-Rafael Thyere,CB,R,34,BRA,6,false,false,false,heading,marking
-Bruno Tubarão,CB,R,24,BRA,9,false,false,false,tackling,stamina
+Eduardo Doma,CB,R,28,BRA,3,true,false,false,tackling,pace
+Heitor,CB,R,26,BRA,8,false,false,false,tackling,heading
+Rafael Thyere,CB,R,33,BRA,6,false,false,false,heading,marking
 Kauan Faria,CB,R,24,BRA,6,false,false,false,heading,marking
 Victor Caetano,CB,R,29,BRA,7,true,false,false,heading,stamina
 Vinicius Eduardo,CB,R,22,BRA,7,false,false,false,marking,stamina
-Everton,FB,L,32,BRA,6,true,false,false,pace,tackling
+Everton,FB,L,31,BRA,6,true,false,false,pace,tackling
 Bruno Pacheco,FB,L,35,BRA,8,false,false,false,crossing,pace
-Mancha,FB,R,26,BRA,7,true,false,false,passing,pace
+Mancha,FB,R,25,BRA,7,true,false,false,passing,pace
 Robert Santos,MF,R,23,BRA,6,true,false,false,dribbling,playmaking
 Giovanni Augusto,MF,R,37,BRA,9,true,false,false,stamina,tackling
-Bruno Matias,MF,R,28,BRA,7,true,false,false,passing,stamina
-Vinicius Balieiro,MF,R,28,BRA,6,false,false,false,playmaking,dribbling
+Bruno Matias,MF,R,27,BRA,7,true,false,false,passing,stamina
+Vinicius Balieiro,MF,R,27,BRA,6,false,false,false,playmaking,dribbling
 David Antunes,MF,R,21,BRA,5,false,false,false,dribbling,playmaking
-Max Alves,MF,R,24,BRA,9,false,false,false,playmaking,passing
-Camilo,MF,R,28,BRA,5,true,false,false,marking,passing
+Bruno Tubarão,MF,R,31,BRA,9,false,false,false,finishing,playmaking
+Max Alves,MF,R,25,BRA,9,false,false,false,playmaking,passing
+Camilo,MF,R,27,BRA,5,true,false,false,marking,passing
 Rosivan,MF,R,24,BRA,7,false,false,false,marking,pace
-Miguel Carvalho,MF,R,24,ESP,3,false,false,false,finishing,passing
-Yago Felipe,MF,L,32,BRA,5,false,false,false,dribbling,passing
-Rafael Carvalheira,MF,R,24,BRA,8,false,false,false,finishing,passing
-Marcinho,FW,R,32,BRA,5,true,false,false,dribbling,pace
+Miguel Carvalho,MF,R,21,ESP,3,false,false,false,finishing,passing
+Yago Felipe,MF,L,31,BRA,5,false,false,false,dribbling,passing
+Rafael Carvalheira,MF,R,27,BRA,8,false,false,false,finishing,passing
+Marcinho,FW,R,31,BRA,5,true,false,false,dribbling,pace
 Tulio Eduardo,FW,R,22,BRA,5,false,false,false,crossing,pace
 Franco Rossi,FW,R,24,URU,7,false,false,false,pace,finishing
-Maurício Garcez,FW,R,30,BRA,7,true,false,false,dribbling,finishing
+Maurício Garcez,FW,R,29,BRA,7,true,false,false,dribbling,finishing
 Rubens Ricoldi,FW,R,24,BRA,4,false,false,false,finishing,heading
-Dylan Borrero,FW,L,25,COL,9,false,false,false,dribbling,pace
-Kevin Ramírez,FW,L,33,URU,6,false,false,false,pace,dribbling
+Dylan Borrero,FW,L,24,COL,9,false,false,false,dribbling,pace
+Kevin Ramírez,FW,L,25,URU,6,false,false,false,pace,dribbling

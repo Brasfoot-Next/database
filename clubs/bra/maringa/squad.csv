@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Gabriel Affonso,GK,R,28,BRA,6,true,false,false,positioning,rushing-out
+Romário,GK,R,24,BRA,9,false,false,false,positioning,reflexes
+Gabriel Souza,CB,R,24,BRA,3,true,false,false,tackling,pace
+Gabriel Santos,CB,R,24,BRA,6,true,false,false,tackling,pace
+Wendel Lomar,CB,R,24,BRA,6,false,false,false,tackling,stamina
+Thiago Rosa,CB,R,24,BRA,3,false,false,false,marking,pace
+Keven,CB,R,24,BRA,8,false,false,false,tackling,stamina
+Felipe,FB,R,24,BRA,5,true,false,false,marking,pace
+Jonathan,FB,R,24,BRA,6,true,false,false,tackling,pace
+Ronald Carvalho,FB,R,24,BRA,7,false,false,false,tackling,marking
+Jesiel,FB,R,32,BRA,8,false,false,false,marking,pace
+Kelvi Gomes,MF,R,24,BRA,6,true,false,false,passing,pace
+Adeílson Maranhão,MF,R,24,BRA,7,true,false,false,tackling,finishing
+Bruno Cheron,MF,R,24,BRA,4,true,false,false,marking,pace
+Lucas Bonifácio,MF,R,24,BRA,7,false,false,false,passing,finishing
+Serginho,MF,R,36,BRA,4,false,false,false,tackling,marking
+Edison Negueba,FW,R,24,BRA,7,true,false,false,finishing,dribbling
+Giovane Gomes,FW,R,31,BRA,5,true,false,false,pace,finishing
+Guilherme Pira,FW,R,26,BRA,4,false,false,false,pace,dribbling
+Rian Patric,FW,R,24,BRA,8,false,false,false,finishing,dribbling
+Iago Santana,FW,R,24,BRA,7,false,false,false,finishing,heading
+Julio Rodrigues,FW,R,24,BRA,6,false,false,false,pace,finishing
+Ronald Camarão,FW,R,24,BRA,6,false,false,false,pace,finishing
+Raí Natalino,FW,R,24,BRA,7,false,false,false,finishing,pace
+Caíque,FW,R,26,BRA,5,false,false,false,finishing,stamina

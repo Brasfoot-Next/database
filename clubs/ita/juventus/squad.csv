@@ -1,30 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Kamil Grabara,GK,R,28,POL,7,true,false,false,reflexes,penalty-saving
-Carlo Pinsoglio,GK,L,37,ITA,6,false,false,false,rushing-out,reflexes
-Guglielmo Vicario,GK,R,30,ITA,6,false,false,false,reflexes,penalty-saving
-Neto,GK,R,24,BRA,5,false,false,false,rushing-out,penalty-saving
-Bremer,CB,R,30,BRA,6,true,true,false,heading,tackling
-Federico Gatti,CB,R,29,ITA,5,false,false,false,tackling,marking
+Kamil Grabara,GK,R,27,POL,7,true,false,false,reflexes,penalty-saving
+Carlo Pinsoglio,GK,L,36,ITA,6,false,false,false,rushing-out,reflexes
+Neto,GK,R,37,BRA,5,false,false,false,rushing-out,penalty-saving
+Bremer,CB,R,29,BRA,6,true,true,false,heading,tackling
+Federico Gatti,CB,R,28,ITA,5,false,false,false,tackling,marking
 Lloyd Kelly,CB,L,28,ENG,6,false,false,false,stamina,heading
-Pierre Kalulu,CB,R,27,FRA,6,true,false,false,tackling,pace
-Andrea Cambiaso,CB,L,27,ITA,8,false,false,false,dribbling,playmaking
-Jhon Lucumi,FB,L,29,COL,9,true,false,false,tackling,marking
-Zeki Celik,FB,R,30,TUR,5,true,false,false,stamina,tackling
-Daniele Rugani,FB,R,33,ITA,8,false,false,false,marking,heading
-Juan Cabal,FB,R,24,COL,9,false,false,false,heading,stamina
-Manuel Locatelli,MF,R,29,ITA,6,true,false,false,stamina,tackling
-Teun Koopmeiners,MF,L,29,NED,7,true,false,false,passing,playmaking
-Douglas Luiz,MF,R,29,BRA,5,false,false,false,playmaking,crossing
+Pierre Kalulu,CB,R,26,FRA,6,true,false,false,tackling,pace
+Andrea Cambiaso,CB,L,26,ITA,8,false,false,false,dribbling,playmaking
+Daniele Rugani,FB,L,32,ITA,8,true,false,false,marking,heading
+Jhon Lucumi,FB,L,28,COL,9,false,false,false,tackling,marking
+Zeki Celik,FB,R,29,TUR,5,true,false,false,stamina,tackling
+Juan Cabal,FB,R,25,COL,9,false,false,false,heading,stamina
+Manuel Locatelli,MF,R,28,ITA,6,true,false,false,stamina,tackling
+Teun Koopmeiners,MF,L,28,NED,7,true,false,false,passing,playmaking
+Douglas Luiz,MF,R,28,BRA,5,false,false,false,playmaking,crossing
 Kerim Alajbegovic,MF,R,19,BIH,5,false,false,false,pace,dribbling
-Khephren Thuram,MF,L,26,FRA,4,true,false,false,tackling,passing
-Weston Mckennie,MF,R,29,USA,6,true,false,false,heading,tackling
-Pape Matar Sarr,MF,R,24,SEN,6,false,false,false,stamina,passing
+Khephren Thuram,MF,L,25,FRA,4,true,false,false,tackling,passing
+Weston Mckennie,MF,R,28,USA,6,true,false,false,heading,tackling
 Francisco Conceição,FW,L,24,POR,7,true,false,false,pace,dribbling
 Randal Kolo Muani,FW,R,28,FRA,6,true,false,false,pace,finishing
-Kenan Yıldız,FW,R,24,TUR,7,false,false,false,pace,finishing
-Edon Zhegrova,FW,L,28,KVX,8,false,false,false,dribbling,pace
-Jeremie Boga,FW,L,30,CIV,7,false,false,false,dribbling,pace
-Arkadiusz Milik,FW,L,33,POL,5,false,false,false,heading,finishing
+Kenan Yıldız,FW,R,21,TUR,7,false,false,false,pace,finishing
+Edon Zhegrova,FW,L,27,KVX,8,false,false,false,dribbling,pace
+Jeremie Boga,FW,L,29,CIV,7,false,false,false,dribbling,pace
+Arkadiusz Milik,FW,L,32,POL,5,false,false,false,heading,finishing
 Jeff Ekhator,FW,R,20,ITA,6,false,false,false,pace,dribbling
-Nick Woltemade,FW,R,25,GER,5,false,false,false,dribbling,finishing
+Nick Woltemade,FW,R,24,GER,5,false,false,false,dribbling,finishing
 Nico Gonzalez,FW,L,29,ARG,9,false,false,false,pace,heading

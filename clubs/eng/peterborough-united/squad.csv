@@ -1,11 +1,11 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Alex Bass,GK,R,29,ENG,6,true,false,false,reflexes,penalty-saving
-Collin Andeng-Ndi,GK,R,24,ITA,7,false,false,false,positioning,penalty-saving
+Alex Bass,GK,R,28,ENG,6,true,false,false,reflexes,penalty-saving
+Collin Andeng-Ndi,GK,R,23,ITA,7,false,false,false,positioning,penalty-saving
 Bastian Smith,GK,R,24,ENG,9,false,false,false,rushing-out,penalty-saving
-Evan Weir,CB,L,25,IRL,4,true,false,false,pace,stamina
-Sam Hughes,CB,R,30,ENG,10,true,false,false,stamina,heading
-Tom O'Connor,CB,R,24,IRL,7,false,false,false,tackling,pace
-Josh Feeney,CB,R,24,SCO,4,false,false,false,tackling,stamina
+Evan Weir,CB,L,24,IRL,4,true,false,false,pace,stamina
+Sam Hughes,CB,R,29,ENG,10,true,false,false,stamina,heading
+Tom O'Connor,CB,R,27,IRL,7,false,false,false,tackling,pace
+Josh Feeney,CB,R,21,SCO,4,false,false,false,tackling,stamina
 Lucca Mendonca,CB,R,19,BRA,4,false,false,false,pace,stamina
 David Okagbue,CB,R,23,IRL,5,false,false,false,stamina,pace
 Noah Freeman,CB,R,24,ENG,3,false,false,false,heading,stamina
@@ -13,25 +13,25 @@ Oliver Arber,CB,R,24,ENG,8,false,false,false,tackling,heading
 Nathaniel Joseph,CB,R,24,ENG,9,false,false,false,tackling,stamina
 Harley Mills,FB,L,21,ENG,10,false,false,false,stamina,pace
 Rio Adebisi,FB,L,26,ENG,5,true,false,false,stamina,pace
-Carl Johnston,FB,R,25,NIR,4,true,false,false,stamina,pace
-James Dornelly,FB,R,22,ENG,6,false,false,false,pace,stamina
+Carl Johnston,FB,R,24,NIR,4,true,false,false,stamina,pace
+James Dornelly,FB,R,21,ENG,6,false,false,false,pace,stamina
 Liam Kelly,MF,R,31,IRL,5,true,false,false,stamina,pace
 Harrison Jones,MF,L,22,ENG,1,true,false,false,pace,playmaking
-Brandon Khela,MF,R,22,ENG,5,true,false,false,passing,playmaking
-Ben Woods,MF,L,24,ENG,4,true,false,false,stamina,pace
-Chris Conn Clarke,MF,R,25,NIR,4,false,false,false,pace,stamina
-Patryk Sykut,MF,R,24,UKR,6,false,false,false,finishing,playmaking
+Brandon Khela,MF,R,21,ENG,5,true,false,false,passing,playmaking
+Ben Woods,MF,L,44,ENG,4,false,false,false,stamina,pace
+Chris Conn Clarke,MF,R,25,NIR,4,true,false,false,pace,stamina
+Patryk Sykut,MF,R,18,UKR,6,false,false,false,finishing,playmaking
 Matt Garbett,MF,R,24,NZL,8,false,false,false,passing,finishing
 Eddie Fox,MF,R,24,SUI,9,false,false,false,finishing,playmaking
-Harry Ashfield,MF,R,21,WAL,5,false,false,false,stamina,pace
+Harry Ashfield,MF,R,20,WAL,5,false,false,false,stamina,pace
 Joe Andrews,MF,R,24,WAL,3,false,false,false,tackling,heading
-Donay O'Brien-Brady,MF,R,24,ENG,6,false,false,false,marking,pace
+Donay O'Brien-Brady,MF,R,22,ENG,6,false,false,false,marking,pace
 Harry Leonard,FW,R,23,ENG,6,true,false,false,pace,finishing
 Ethan Williams,FW,L,21,ENG,7,false,false,false,pace,stamina
-Owura Edwards,FW,L,26,ENG,3,true,false,false,pace,stamina
+Owura Edwards,FW,L,25,ENG,3,true,false,false,pace,stamina
 Vernon Masara,FW,R,24,ZIM,3,false,false,false,finishing,heading
-Bolu Shofowoke,FW,R,24,NGA,4,false,false,false,finishing,dribbling
-Declan Frith,FW,L,25,ENG,5,false,false,false,pace,finishing
+Bolu Shofowoke,FW,R,18,NGA,4,false,false,false,finishing,dribbling
+Declan Frith,FW,L,24,ENG,5,false,false,false,pace,finishing
 Danny Ormerod,FW,R,24,ENG,6,false,false,false,finishing,dribbling
 Ejiro Abbey,FW,R,24,ENG,4,false,false,false,finishing,heading
 Kurtis Simmons,FW,R,24,ENG,4,false,false,false,finishing,heading

@@ -1,0 +1,14 @@
+name = "Barra"
+country = "BRA"
+state = "SC"
+level = 9
+reputation = 1
+colors = ["#0000FF", "#FFFFFF"]
+
+[stadium]
+name = "Arena Barra FC"
+capacity = 5500
+
+[coach]
+name = "Evaristo Piza"
+country = "BRA"

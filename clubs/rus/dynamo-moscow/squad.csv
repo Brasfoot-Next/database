@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Kurban Rasulov,GK,R,21,RUS,2,true,false,false,reflexes,rushing-out
-Igor Leshchuk,GK,R,31,RUS,6,false,false,false,positioning,rushing-out
-Andrey Lunyov,GK,R,24,RUS,4,false,false,false,rushing-out,penalty-saving
-Nicolás Marichal,CB,R,26,URU,2,true,false,false,stamina,heading
-Milan Majstorovic,CB,R,22,SRB,4,true,false,false,tackling,pace
-Roberto Fernández,CB,R,27,PAR,8,false,false,false,marking,stamina
-Dmitri Skopintsev,CB,R,24,RUS,5,false,false,false,tackling,finishing
+Kurban Rasulov,GK,R,20,RUS,2,true,false,false,reflexes,rushing-out
+Igor Leshchuk,GK,R,30,RUS,6,false,false,false,positioning,rushing-out
+Andrey Lunyov,GK,R,35,RUS,4,false,false,false,rushing-out,penalty-saving
+Nicolás Marichal,CB,R,25,URU,2,true,false,false,stamina,heading
+Milan Majstorovic,CB,R,21,SRB,4,false,false,false,tackling,pace
+Roberto Fernández,CB,R,26,PAR,8,true,false,false,marking,stamina
+Maksim Osipenko,CB,R,32,RUS,6,false,false,false,stamina,heading
 David Ricardo,FB,L,24,BRA,6,true,false,false,heading,marking
-Juan José Cáceres,FB,R,27,PAR,2,true,false,false,marking,pace
-Maksim Osipenko,FB,R,33,RUS,6,false,false,false,stamina,heading
-Leon Zaydenzal,FB,R,23,RUS,6,false,false,false,heading,stamina
-Rubens,MF,L,26,BRA,6,false,false,false,marking,crossing
-Bitello,MF,R,27,BRA,6,true,false,false,passing,finishing
+Juan José Cáceres,FB,R,26,PAR,2,true,false,false,marking,pace
+Dmitri Skopintsev,FB,R,29,RUS,5,false,false,false,marking,crossing
+Leon Zaydenzal,FB,R,22,RUS,6,false,false,false,heading,stamina
+Rubens,MF,L,25,BRA,6,false,false,false,marking,crossing
+Bitello,MF,R,26,BRA,6,true,false,false,passing,finishing
 Danil Glebov,MF,L,27,RUS,6,true,false,false,finishing,passing
-Bakhtiyar Zaynutdinov,MF,R,24,KAZ,9,false,false,false,tackling,marking
+Bakhtiyar Zaynutdinov,MF,R,28,KAZ,9,false,false,false,tackling,marking
 Anton Miranchuk,MF,R,31,RUS,7,false,false,false,marking,passing
-Luis Chávez,MF,L,31,MEX,7,true,false,false,marking,passing
-Maximiliano Gutiérrez,MF,R,24,CHI,4,false,false,false,finishing,playmaking
+Luis Chávez,MF,L,30,MEX,7,true,false,false,marking,passing
+Maximiliano Gutiérrez,MF,R,22,CHI,4,false,false,false,finishing,playmaking
 Aleksandr Kutitsky,MF,R,24,RUS,6,false,false,false,marking,pace
-Timofey Marinkin,MF,L,19,RUS,7,false,false,false,passing,playmaking
-Daniil Fomin,MF,R,30,RUS,6,true,false,false,passing,finishing
+Timofey Marinkin,MF,L,18,RUS,7,false,false,false,passing,playmaking
+Daniil Fomin,MF,R,29,RUS,6,true,false,false,passing,finishing
 Viktor Okishor,MF,L,20,RUS,5,false,false,false,finishing,passing
-Arthur Gomes,FW,R,29,BRA,6,false,false,false,heading,finishing
-Ivan Sergeyev,FW,R,24,RUS,6,false,false,false,finishing,heading
-Konstantin Tyukavin,FW,L,25,RUS,7,true,false,false,heading,finishing
-Josué Casimir,FW,R,24,HAI,7,false,false,false,pace,dribbling
-Yaroslav Gladyshev,FW,R,24,RUS,9,true,false,false,playmaking,finishing
+Arthur Gomes,FW,R,28,BRA,6,false,false,false,heading,finishing
+Ivan Sergeyev,FW,R,31,RUS,6,false,false,false,finishing,heading
+Konstantin Tyukavin,FW,L,24,RUS,7,true,false,false,heading,finishing
+Josué Casimir,FW,R,25,HAI,7,false,false,false,pace,dribbling
+Yaroslav Gladyshev,FW,R,23,RUS,9,true,false,false,playmaking,finishing

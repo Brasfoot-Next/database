@@ -1,12 +1,12 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Harvey Cartwright,GK,R,24,ENG,6,false,false,false,rushing-out,penalty-saving
-Christy Pym,GK,R,32,NIR,5,true,false,false,reflexes,rushing-out
+Christy Pym,GK,R,31,NIR,5,true,false,false,reflexes,rushing-out
 Seb Auton,GK,R,24,ENG,3,false,false,false,rushing-out,penalty-saving
 Rhys Hall,GK,R,24,ENG,8,false,false,false,rushing-out,penalty-saving
-Maldini Kacurri,CB,R,24,ALB,7,true,false,false,tackling,marking
-Joe Foulkes,CB,R,24,ENG,3,false,false,false,tackling,pace
-Cameron Mcjannet,CB,L,29,ENG,6,false,false,false,stamina,tackling
-Doug Tharme,CB,R,28,ENG,2,true,false,false,stamina,tackling
+Maldini Kacurri,CB,R,21,ALB,7,true,false,false,tackling,marking
+Joe Foulkes,CB,R,23,ENG,3,false,false,false,tackling,pace
+Cameron Mcjannet,CB,L,28,ENG,6,false,false,false,stamina,tackling
+Doug Tharme,CB,R,27,ENG,2,true,false,false,stamina,tackling
 Edon Pruti,CB,R,24,ALB,5,false,false,false,tackling,finishing
 Charlie Elliott,CB,R,24,ENG,8,false,false,false,tackling,marking
 Malaki Golding,CB,R,24,ENG,3,false,false,false,tackling,marking
@@ -16,20 +16,20 @@ Tyler Pratt,CB,R,24,ENG,4,false,false,false,tackling,marking
 Jayden Sweeney,FB,L,25,ENG,6,true,false,false,pace,tackling
 Reece Staunton,FB,L,25,IRL,6,false,false,false,pace,stamina
 Harvey Rodgers,FB,R,30,ENG,5,true,false,false,stamina,pace
-Kieran Green,MF,R,30,ENG,7,true,false,false,stamina,passing
-Jamie Walker,MF,R,34,SCO,6,false,false,false,pace,stamina
-Cian Doyle,MF,R,24,IRL,5,true,false,false,playmaking,dribbling
-Ryley Reynolds,MF,R,24,ENG,4,true,false,false,playmaking,dribbling
+Kieran Green,MF,R,29,ENG,7,true,false,false,stamina,passing
+Jamie Walker,MF,R,33,SCO,6,true,false,false,pace,stamina
+Cian Doyle,MF,R,21,IRL,5,true,false,false,playmaking,dribbling
+Ryley Reynolds,MF,R,21,ENG,4,false,false,false,playmaking,dribbling
 Justin Amaluzor,MF,L,30,ENG,5,false,false,false,pace,stamina
 Geza David Turi,MF,R,25,FRO,7,true,false,false,stamina,pace
 Kristian Catchpole,MF,R,24,ENG,9,false,false,false,marking,pace
-Fin Cartwright,MF,R,24,ENG,6,false,false,false,tackling,passing
+Fin Cartwright,MF,R,19,ENG,6,false,false,false,tackling,passing
 Mark Shelton,MF,R,30,ENG,4,false,false,false,stamina,pace
 Charles Vernam,MF,L,30,ENG,6,false,false,false,pace,stamina
 Darius Neagu,MF,R,24,ENG,3,false,false,false,tackling,pace
 Noah Hutton,MF,R,24,ENG,5,false,false,false,marking,stamina
-Iwan Morgan,FW,R,24,WAL,8,true,false,false,heading,pace
-Sonny Finch,FW,R,24,ENG,4,true,false,false,dribbling,passing
+Iwan Morgan,FW,R,20,WAL,8,true,false,false,heading,pace
+Sonny Finch,FW,R,21,ENG,4,true,false,false,dribbling,passing
 Josh Andrews,FW,L,25,ENG,5,false,false,false,pace,stamina
 Cameron Gardner,FW,L,21,SCO,6,false,false,false,pace,stamina
 Andy Cook,FW,R,36,ENG,1,false,false,false,stamina,heading

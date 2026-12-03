@@ -4,19 +4,19 @@ Branndon Zapata,GK,R,26,COL,6,false,false,false,reflexes,penalty-saving
 Rogerio Caicedo,GK,R,31,COL,5,true,false,false,reflexes,penalty-saving
 David Quintero,GK,L,26,COL,5,false,false,false,positioning,rushing-out
 Daniel Polanco,CB,R,26,COL,5,true,false,false,marking,tackling
-Jefferson Mena,CB,L,38,COL,6,false,false,false,pace,marking
+Jefferson Mena,CB,L,37,COL,6,false,false,false,pace,marking
 Jhonier Alomía,CB,R,24,COL,5,false,false,false,tackling,heading
-Juan Palma,CB,R,24,COL,6,false,false,false,tackling,marking
+Juan Palma,CB,R,27,COL,6,false,false,false,tackling,marking
 Arlen Banguero,CB,R,24,COL,7,true,false,false,marking,tackling
 Cristian Blanco,FB,L,25,COL,5,true,false,false,marking,pace
 Sander Navarro,FB,L,23,COL,3,false,false,false,crossing,pace
 Cristian Mosquera,FB,L,24,COL,6,false,false,false,passing,pace
 Yaliston Martínez,FB,R,24,COL,6,true,false,false,crossing,pace
 Camilo Quiceno,MF,R,24,COL,5,true,false,false,tackling,finishing
-Juan Carlos Díaz,MF,R,24,COL,8,true,false,false,playmaking,pace
-Sebastián Salazar,MF,R,29,COL,7,false,false,false,passing,stamina
-Yesús Cabrera,MF,R,34,COL,5,false,false,false,passing,finishing
-Delio Ramírez,MF,R,24,COL,5,true,false,false,finishing,passing
+Juan Carlos Díaz,MF,R,25,COL,8,true,false,false,playmaking,pace
+Sebastián Salazar,MF,R,31,COL,7,false,false,false,passing,stamina
+Yesús Cabrera,MF,R,36,COL,5,false,false,false,passing,finishing
+Delio Ramírez,MF,R,26,COL,5,true,false,false,finishing,passing
 Santiago Mera,MF,R,23,COL,2,false,false,false,pace,crossing
 Estiven Sarria,MF,R,24,COL,8,false,false,false,tackling,heading
 Junior Palacios,MF,R,24,COL,4,false,false,false,marking,passing
@@ -24,7 +24,7 @@ Sebastián Viveros,MF,R,20,COL,5,false,false,false,passing,stamina
 Alejandro Maya,MF,R,24,COL,7,false,false,false,playmaking,pace
 Andrés Aedo,MF,R,20,COL,6,true,false,false,finishing,playmaking
 Oscar Caicedo,MF,R,24,COL,5,false,false,false,playmaking,passing
-Juan Peñaloza,MF,L,24,COL,6,false,false,false,crossing,pace
+Juan Peñaloza,MF,L,26,COL,6,false,false,false,crossing,pace
 Jhon Romaña,MF,R,24,COL,3,false,false,false,marking,stamina
 Felipe Cifuentes,FW,R,24,COL,5,true,false,false,finishing,heading
 Isaac Camargo,FW,R,24,COL,7,true,false,false,finishing,heading

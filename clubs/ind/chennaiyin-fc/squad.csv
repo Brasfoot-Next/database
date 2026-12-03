@@ -1,26 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Samik Mitra,GK,R,26,IND,5,false,false,false,reflexes,penalty-saving
-Mohammad Nawaz,GK,R,27,IND,3,true,false,false,reflexes,penalty-saving
-Emmanuel Imanishimwe,CB,R,24,RWA,4,true,false,false,tackling,marking
+Mohammad Nawaz,GK,R,26,IND,3,true,false,false,reflexes,penalty-saving
+Emmanuel Imanishimwe,CB,R,31,RWA,4,true,false,false,tackling,marking
 Laldinpuia,CB,R,24,IND,3,false,false,false,tackling,pace
-Nuno Reis,CB,R,24,POR,3,false,false,false,tackling,marking
-Pritam Kotal,CB,R,34,IND,5,true,false,false,stamina,pace
+Nuno Reis,CB,R,35,POR,3,false,false,false,tackling,marking
+Pritam Kotal,CB,R,33,IND,5,true,false,false,stamina,pace
 Dippendu Biswas,CB,R,24,IND,10,false,false,false,heading,passing
 Klusner Pereira,CB,R,24,IND,4,false,false,false,tackling,finishing
-Muhammed Saheef,FB,L,24,IND,5,false,false,false,stamina,pace
-Vignesh Dakshinamurthy,FB,L,29,IND,7,true,false,false,pace,tackling
-Ankit Mukherjee,FB,R,31,IND,5,true,false,false,pace,stamina
-Namgyal Bhutia,FB,R,28,IND,6,false,false,false,pace,tackling
-Nikola Stojanovic,MF,R,24,SRB,6,true,false,false,playmaking,passing
-Madih Talal,MF,R,30,FRA,6,true,false,false,stamina,dribbling
-Ayush Chhetri,MF,R,24,IND,3,true,false,false,stamina,passing
+Muhammed Saheef,FB,L,23,IND,5,false,false,false,stamina,pace
+Vignesh Dakshinamurthy,FB,L,28,IND,7,true,false,false,pace,tackling
+Ankit Mukherjee,FB,R,30,IND,5,true,false,false,pace,stamina
+Namgyal Bhutia,FB,R,27,IND,6,false,false,false,pace,tackling
+Nikola Stojanovic,MF,R,31,SRB,6,true,false,false,playmaking,passing
+Madih Talal,MF,R,29,FRA,6,true,false,false,stamina,dribbling
+Ayush Chhetri,MF,R,23,IND,3,true,false,false,stamina,passing
 Lalhriatpuia Chawngthu,MF,R,24,IND,8,false,false,false,playmaking,finishing
 Maheson Singh,MF,R,22,IND,7,false,false,false,stamina,dribbling
-Glan Martins,MF,R,33,IND,6,false,false,false,stamina,marking
+Glan Martins,MF,R,32,IND,6,false,false,false,stamina,marking
 Jiteshwor Singh,MF,R,25,IND,6,true,false,false,passing,dribbling
-Brison Fernandes,MF,L,26,IND,5,false,false,false,pace,playmaking
+Brison Fernandes,MF,L,25,IND,5,false,false,false,pace,playmaking
 Nitishkumar Meitei Yengkhom,MF,R,24,IND,7,false,false,false,dribbling,passing
-Ramon Tanque,FW,R,24,BRA,7,true,false,false,finishing,stamina
-Bryce Miranda,FW,R,24,IND,3,false,false,false,dribbling,finishing
+Ramon Tanque,FW,R,28,BRA,7,true,false,false,finishing,stamina
+Bryce Miranda,FW,R,27,IND,3,false,false,false,dribbling,finishing
 Shubham Rawat,FW,R,24,IND,4,false,false,false,finishing,passing
-Irfan Yadwad,FW,L,26,IND,5,true,false,false,playmaking,crossing
+Irfan Yadwad,FW,L,25,IND,5,true,false,false,playmaking,crossing

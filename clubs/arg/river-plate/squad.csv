@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Ezequiel Centurion,GK,R,30,ARG,5,false,false,false,penalty-saving,reflexes
+Ezequiel Centurion,GK,R,29,ARG,5,false,false,false,penalty-saving,reflexes
 Santiago Beltran,GK,L,22,ARG,4,true,false,false,reflexes,penalty-saving
-Jeremías Martinet,GK,R,24,ARG,4,false,false,false,penalty-saving,reflexes
+Jeremías Martinet,GK,R,21,ARG,4,false,false,false,penalty-saving,reflexes
 Tobias Ramirez,CB,R,20,ARG,3,false,false,false,pace,stamina
-Juan Portillo,CB,R,27,ARG,7,false,false,false,stamina,pace
+Juan Portillo,CB,R,26,ARG,7,false,false,false,stamina,pace
 Lautaro Rivero,CB,L,23,ARG,9,true,false,false,heading,marking
-Giovanni González,CB,R,24,URU,3,false,false,false,tackling,finishing
-Lucas Martinez Quarta,CB,R,31,ARG,5,true,false,false,heading,tackling
-Nicolas Otamendi,CB,L,39,ARG,5,false,false,false,stamina,heading
-Facundo González,CB,R,24,ARG,6,false,false,false,marking,pace
-Francisco Ortega,FB,L,28,ARG,5,true,false,false,pace,stamina
+Giovanni González,CB,R,32,URU,3,false,false,false,tackling,finishing
+Lucas Martinez Quarta,CB,R,30,ARG,5,true,false,false,heading,tackling
+Nicolas Otamendi,CB,L,38,ARG,5,false,false,false,stamina,heading
+Facundo González,CB,R,20,ARG,6,false,false,false,marking,pace
+Francisco Ortega,FB,L,27,ARG,5,true,false,false,pace,stamina
 Marcos Acuna,FB,L,35,ARG,6,false,false,false,crossing,dribbling
-Gonzalo Montiel,FB,R,30,ARG,6,true,false,false,stamina,pace
-Aníbal Moreno,MF,R,24,ARG,5,true,false,false,tackling,marking
+Gonzalo Montiel,FB,R,29,ARG,6,true,false,false,stamina,pace
+Aníbal Moreno,MF,R,27,ARG,5,true,false,false,tackling,marking
 Mauro Arambarri,MF,L,31,URU,5,true,false,false,stamina,finishing
-Fausto Vera,MF,R,24,ARG,4,true,false,false,marking,pace
-Thiago Almada,MF,R,26,ARG,9,false,false,false,dribbling,playmaking
-Juan Cruz Meza,MF,R,19,ARG,6,true,false,false,pace,dribbling
-Lautaro Pereyra,MF,R,24,ARG,4,false,false,false,passing,finishing
-Tomas Galvan,MF,R,27,ARG,7,false,false,false,dribbling,pace
-Lucas Silva,MF,R,24,ARG,5,false,false,false,tackling,marking
-Tobias Andrada,MF,R,20,ARG,7,false,false,false,passing,pace
-Sebastian Driussi,FW,R,31,ARG,2,true,false,false,pace,dribbling
-Ángel Correa,FW,R,24,ARG,8,true,false,false,finishing,heading
-Lucas Beltran,FW,R,26,ARG,7,false,false,false,finishing,dribbling
-Rafael Santos Borré,FW,R,24,COL,4,false,false,false,finishing,heading
-Agustin Ruberto,FW,R,21,ARG,8,false,false,false,finishing,pace
+Fausto Vera,MF,R,26,ARG,4,true,false,false,marking,pace
+Thiago Almada,MF,R,25,ARG,9,false,false,false,dribbling,playmaking
+Juan Cruz Meza,MF,R,18,ARG,6,true,false,false,pace,dribbling
+Lautaro Pereyra,MF,R,18,ARG,4,false,false,false,passing,finishing
+Tomas Galvan,MF,R,26,ARG,7,false,false,false,dribbling,pace
+Lucas Silva,MF,R,19,ARG,5,false,false,false,tackling,marking
+Tobias Andrada,MF,R,19,ARG,7,false,false,false,passing,pace
+Sebastian Driussi,FW,R,30,ARG,2,true,false,false,pace,dribbling
+Ángel Correa,FW,R,31,ARG,8,true,false,false,finishing,heading
+Lucas Beltran,FW,R,25,ARG,7,false,false,false,finishing,dribbling
+Rafael Santos Borré,FW,R,31,COL,4,false,false,false,finishing,heading
+Agustin Ruberto,FW,R,20,ARG,8,false,false,false,finishing,pace

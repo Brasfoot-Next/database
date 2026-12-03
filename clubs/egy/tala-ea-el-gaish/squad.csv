@@ -1,19 +1,18 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Omar Radwan,GK,L,29,EGY,5,true,false,false,reflexes,penalty-saving
-Emad El-Sayed,GK,R,23,EGY,6,false,false,false,reflexes,positioning
+Emad El-Sayed,GK,R,40,EGY,6,false,false,false,reflexes,positioning
 Mohamed Magdy,GK,R,32,EGY,7,false,false,false,rushing-out,reflexes
 Moamen Mahmoud,CB,R,24,EGY,4,true,false,false,marking,heading
-Amro Tarek,CB,R,35,EGY,5,false,false,false,tackling,stamina
+Amro Tarek,CB,R,34,EGY,5,false,false,false,tackling,stamina
 Mohamed Camacho,CB,R,34,EGY,5,false,false,false,marking,tackling
 Khaled Stouhi,CB,R,24,EGY,4,false,false,false,heading,stamina
 Mahmoud Shabana,CB,R,32,EGY,7,true,false,false,tackling,heading
 Zaghloul El Zoughbi,CB,R,24,EGY,9,false,false,false,tackling,heading
 Ahmed Zola,FB,L,34,EGY,5,true,false,false,crossing,passing
 Hamed El Gabry,FB,R,28,EGY,6,true,false,false,marking,crossing
-Ahmed Alaa,FB,R,33,EGY,6,false,false,false,marking,passing
 Hossam Awad,FB,R,24,EGY,7,false,false,false,tackling,heading
 Houssem Eddine Souissi,MF,R,29,TUN,8,true,false,false,tackling,passing
-Islam Mohareb,MF,R,35,EGY,5,false,false,false,dribbling,pace
+Islam Mohareb,MF,R,34,EGY,5,false,false,false,dribbling,pace
 Arnaud Komlavi,MF,R,24,TOG,4,false,false,false,marking,pace
 Ahmed Wahid,MF,R,24,EGY,7,false,false,false,tackling,pace
 Mahmoud Abdelaziz,MF,L,25,EGY,7,true,false,false,pace,dribbling
@@ -24,8 +23,8 @@ Yehia Mostafa,MF,L,24,EGY,5,true,false,false,dribbling,playmaking
 Riga,FW,R,33,EGY,3,false,false,false,heading,pace
 Fares Hatem,FW,R,24,EGY,5,false,false,false,dribbling,pace
 Mohamed Hany,FW,L,25,EGY,6,true,false,false,heading,pace
-Karim Tarek,FW,R,24,EGY,5,false,false,false,heading,pace
+Karim Tarek,FW,R,34,EGY,5,false,false,false,heading,pace
 Khaled Aboziada,FW,L,28,EGY,10,true,false,false,stamina,pace
-Ismaïl Ouro-Agoro,FW,R,31,TOG,7,false,false,false,finishing,heading
+Ismaïl Ouro-Agoro,FW,R,30,TOG,7,false,false,false,finishing,heading
 Mohamed Atef,FW,L,24,EGY,5,false,false,false,dribbling,playmaking
 Ayman Amir Abdelaziz,FW,R,24,EGY,8,false,false,false,finishing,stamina

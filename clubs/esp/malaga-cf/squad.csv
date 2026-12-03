@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Alfonso Herrero,GK,R,33,ESP,7,true,false,false,reflexes,positioning
+Alfonso Herrero,GK,R,32,ESP,7,true,false,false,reflexes,positioning
 Carlos López,GK,R,22,ESP,2,false,false,false,reflexes,penalty-saving
-Einar Galilea,CB,L,33,ESP,2,true,false,false,heading,marking
+Einar Galilea,CB,L,32,ESP,2,true,false,false,heading,marking
 Álex Pastor,CB,R,27,ESP,5,true,false,false,heading,marking
-José Salinas,CB,R,24,ESP,5,false,false,false,tackling,heading
-Ángel Recio,CB,R,24,ESP,6,false,false,false,pace,stamina
-Fernando Calero,CB,R,24,ESP,7,false,false,false,heading,stamina
-Juan Berrocal,CB,R,24,ESP,6,false,false,false,heading,stamina
-Rafita,CB,R,24,ESP,9,false,false,false,tackling,marking
-Diego Murillo,FB,L,26,ESP,7,true,false,false,tackling,stamina
-Adam Aznou,FB,L,21,MAR,7,false,false,false,pace,dribbling
+José Salinas,CB,R,26,ESP,5,false,false,false,tackling,heading
+Ángel Recio,CB,R,23,ESP,6,false,false,false,pace,stamina
+Fernando Calero,CB,R,31,ESP,7,false,false,false,heading,stamina
+Juan Berrocal,CB,R,27,ESP,6,false,false,false,heading,stamina
+Rafita,CB,R,22,ESP,9,false,false,false,tackling,marking
+Diego Murillo,FB,L,25,ESP,7,true,false,false,tackling,stamina
+Adam Aznou,FB,L,20,MAR,7,false,false,false,pace,dribbling
 Carlos Puga,FB,R,26,ESP,5,true,false,false,stamina,tackling
-Jens Cajuste,MF,R,24,SWE,4,true,false,false,tackling,passing
-Ramón Enríquez,MF,R,26,ESP,7,true,false,false,stamina,playmaking
+Jens Cajuste,MF,R,27,SWE,4,true,false,false,tackling,passing
+Ramón Enríquez,MF,R,25,ESP,7,true,false,false,stamina,playmaking
 Haitam Abaida,MF,R,24,MAR,8,true,false,false,tackling,marking
-Carlos Dotor,MF,R,24,ESP,7,true,false,false,playmaking,finishing
+Carlos Dotor,MF,R,25,ESP,7,true,false,false,playmaking,finishing
 David Larrubia,MF,R,24,ESP,9,false,false,false,tackling,marking
-Joaquín Muñoz,MF,R,24,ESP,4,false,false,false,tackling,passing
-Rafa,MF,R,24,ESP,8,false,false,false,marking,pace
-Pablo Martínez,MF,R,29,ESP,5,false,false,false,stamina,passing
-Juan Cruz,MF,L,27,ESP,6,false,false,false,dribbling,playmaking
-Dani Lorenzo,MF,R,24,ESP,6,false,false,false,passing,dribbling
-Izan Merino,MF,R,21,ESP,3,false,false,false,stamina,passing
-Julen Lobete,MF,R,24,ESP,9,false,false,false,tackling,heading
+Joaquín Muñoz,MF,R,27,ESP,4,false,false,false,tackling,passing
+Rafa,MF,R,23,ESP,8,false,false,false,marking,pace
+Pablo Martínez,MF,R,28,ESP,5,false,false,false,stamina,passing
+Juan Cruz,MF,L,26,ESP,6,false,false,false,dribbling,playmaking
+Dani Lorenzo,MF,R,23,ESP,6,false,false,false,passing,dribbling
+Izan Merino,MF,R,20,ESP,3,false,false,false,stamina,passing
+Julen Lobete,MF,R,26,ESP,9,false,false,false,tackling,heading
 Aarón Ochoa,MF,R,20,IRL,3,false,false,false,pace,playmaking
-Chupete,FW,R,23,ESP,7,true,false,false,pace,finishing
-Eneko Jauregi,FW,R,24,ESP,8,false,false,false,finishing,pace
-Adrián Niño,FW,R,23,ESP,1,true,false,false,finishing,pace
+Chupete,FW,R,22,ESP,7,true,false,false,pace,finishing
+Eneko Jauregi,FW,R,30,ESP,8,false,false,false,finishing,pace
+Adrián Niño,FW,R,22,ESP,1,true,false,false,finishing,pace

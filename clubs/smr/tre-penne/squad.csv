@@ -1,6 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Mattia Migani,GK,R,30,ITA,9,false,false,false,positioning,penalty-saving
-Alfredo Chierighini,GK,L,56,SMR,3,false,false,false,reflexes,positioning
+Alfredo Chierighini,GK,L,33,SMR,3,false,false,false,reflexes,positioning
 Davide Cesarini,FB,R,27,SMR,3,false,false,false,crossing,marking
 Genestreti,CB,L,38,ITA,2,false,false,false,tackling,heading
 Nicolas Lombardi,CB,R,27,ITA,5,true,false,false,tackling,heading

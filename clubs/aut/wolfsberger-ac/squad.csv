@@ -2,27 +2,27 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Lukas Gutlbauer,GK,R,26,AUT,5,true,false,false,penalty-saving,reflexes
 Lior Gliklich,GK,R,24,ISR,8,false,false,false,penalty-saving,reflexes
 David Skubl,GK,R,25,AUT,7,false,false,false,reflexes,penalty-saving
-Raffael Behounek,CB,R,24,AUT,5,true,false,false,tackling,heading
+Raffael Behounek,CB,R,29,AUT,5,true,false,false,tackling,heading
 Aaron Sky Schwarz,CB,R,24,AUT,7,false,false,false,tackling,finishing
-Cheick Mamadou Diabate,CB,R,23,CIV,6,true,false,false,pace,marking
+Cheick Mamadou Diabate,CB,R,22,CIV,6,true,false,false,pace,marking
 Fabian Wohlmuth,CB,R,24,AUT,3,false,false,false,tackling,marking
 Matteo Kitz,CB,R,24,AUT,6,false,false,false,tackling,marking
-Nicolas Wimmer,FB,L,32,AUT,3,false,false,false,stamina,heading
+Nicolas Wimmer,FB,L,31,AUT,3,false,false,false,stamina,heading
 Rene Renner,FB,L,33,AUT,6,true,false,false,stamina,pace
-Boris Matic,FB,R,23,SRB,7,true,false,false,pace,stamina
+Boris Matic,FB,R,22,SRB,7,true,false,false,pace,stamina
 David Đurić,FB,R,24,SRB,5,false,false,false,tackling,stamina
-Simon Piesinger,MF,L,35,AUT,5,true,false,false,stamina,heading
-Donis Avdijaj,MF,L,31,KVX,3,true,false,false,stamina,pace
+Simon Piesinger,MF,L,34,AUT,5,true,false,false,stamina,heading
+Donis Avdijaj,MF,L,30,KVX,3,true,false,false,stamina,pace
 Marco Schabauer,MF,R,24,AUT,5,false,false,false,playmaking,dribbling
 Michael Schweiger,MF,R,24,AUT,5,false,false,false,marking,pace
-Otar Mamageishvili,MF,R,24,GEO,6,false,false,false,passing,dribbling
+Otar Mamageishvili,MF,R,23,GEO,6,false,false,false,passing,dribbling
 Thorsten Schriebl,MF,R,28,AUT,6,false,false,false,pace,stamina
 Veljko Vukojević,MF,R,24,SRB,7,false,false,false,marking,pace
-Marco Sulzner,MF,R,24,AUT,5,true,false,false,pace,tackling
-Emmanuel Agyemang,MF,R,23,GHA,7,true,false,false,playmaking,dribbling
-Dominik Fitz,MF,R,28,AUT,5,false,false,false,stamina,playmaking
+Marco Sulzner,MF,R,23,AUT,5,true,false,false,pace,tackling
+Emmanuel Agyemang,MF,R,22,GHA,7,true,false,false,playmaking,dribbling
+Dominik Fitz,MF,R,27,AUT,5,false,false,false,stamina,playmaking
 Luca Hassler,FW,R,24,AUT,4,true,false,false,dribbling,finishing
 Giacomo Vrioni,FW,L,28,ALB,8,true,false,false,pace,finishing
 Phillip Verhounig,FW,R,24,AUT,5,false,false,false,finishing,heading
-Markus Pink,FW,R,36,AUT,3,false,false,false,heading,finishing
-Sankara Karamoko,FW,R,24,CIV,3,false,false,false,finishing,passing
+Markus Pink,FW,R,35,AUT,3,false,false,false,heading,finishing
+Sankara Karamoko,FW,R,23,CIV,3,false,false,false,finishing,passing

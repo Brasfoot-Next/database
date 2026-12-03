@@ -2,7 +2,6 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Miguel Martínez,GK,R,27,PAR,6,true,false,false,penalty-saving,reflexes
 Ángel Sánchez,GK,R,24,PAR,7,false,false,false,reflexes,penalty-saving
 Junior Balbuena,GK,R,31,PAR,1,false,false,false,positioning,penalty-saving
-Edilson Salinas,GK,R,24,ARG,5,false,false,false,positioning,reflexes
 Andrea Falabella,CB,R,27,ARG,6,true,false,false,stamina,heading
 Miguel Jacquet,CB,R,31,PAR,7,false,false,false,marking,heading
 Hugo Benítez,CB,R,27,PAR,2,false,false,false,heading,stamina

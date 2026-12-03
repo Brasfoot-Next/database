@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 George Wickens,GK,R,25,ENG,6,false,false,false,reflexes,rushing-out
-Jamie Pardington,GK,R,27,ENG,2,true,false,false,reflexes,penalty-saving
-Joe Gauci,GK,R,27,AUS,5,false,false,false,reflexes,penalty-saving
-Adam Reach,CB,L,34,ENG,6,false,false,false,pace,stamina
+Jamie Pardington,GK,R,26,ENG,2,true,false,false,reflexes,penalty-saving
+Joe Gauci,GK,R,26,AUS,5,false,false,false,reflexes,penalty-saving
+Adam Reach,CB,L,33,ENG,6,false,false,false,pace,stamina
 Andrei Coubis,CB,R,23,ROU,6,true,false,false,tackling,heading
 Sonny Bradley,CB,L,35,ENG,2,false,false,false,heading,tackling
-Callum Elder,CB,L,32,AUS,7,false,false,false,stamina,pace
+Callum Elder,CB,L,31,AUS,7,false,false,false,stamina,pace
 Tom Hamer,CB,R,27,ENG,8,true,false,false,stamina,pace
 Deji Elerewe,CB,R,23,ENG,4,false,false,false,pace,stamina
-Daniel Oyegoke,CB,R,24,ENG,5,false,false,false,pace,tackling
+Daniel Oyegoke,CB,R,23,ENG,5,false,false,false,pace,tackling
 Charlie Parks,CB,R,20,ENG,5,false,false,false,pace,stamina
-Ryley Towler,FB,L,25,ENG,4,true,false,false,pace,heading
-Josh Honohan,FB,L,26,IRL,4,false,false,false,pace,stamina
+Ryley Towler,FB,L,24,ENG,4,true,false,false,pace,heading
+Josh Honohan,FB,L,25,IRL,4,false,false,false,pace,stamina
 Tendayi Darikwa,FB,R,35,ZIM,5,true,false,false,pace,stamina
-Reeco Hackett,MF,L,29,LCA,4,true,false,false,pace,stamina
-Tom Bayliss,MF,L,28,ENG,8,true,false,false,stamina,pace
+Reeco Hackett,MF,L,28,LCA,4,true,false,false,pace,stamina
+Tom Bayliss,MF,L,27,ENG,8,true,false,false,stamina,pace
 Conor Mcgrandles,MF,R,31,SCO,5,true,false,false,stamina,pace
 Dom Jefferies,MF,R,24,WAL,4,false,false,false,dribbling,passing
-Ivan Varfolomeev,MF,R,23,UKR,6,true,false,false,pace,tackling
-Yunus Emre Konak,MF,R,21,TUR,2,false,false,false,passing,playmaking
+Ivan Varfolomeev,MF,R,22,UKR,6,true,false,false,pace,tackling
+Yunus Emre Konak,MF,R,20,TUR,2,false,false,false,passing,playmaking
 Mason Melia,FW,R,19,IRL,3,false,false,false,pace,stamina
-Mikkel Ladefoged,FW,R,24,DEN,6,false,false,false,pace,finishing
-Rob Street,FW,R,24,ENG,4,false,false,false,finishing,heading
-Ben House,FW,R,28,SCO,10,true,false,false,stamina,pace
-Tanto Olaofe,FW,R,24,ENG,7,false,false,false,dribbling,passing
-Chiedozie Ogbene,FW,R,30,IRL,7,false,false,false,pace,stamina
-Ethan Wheatley,FW,R,21,ENG,6,false,false,false,pace,finishing
-Freddie Draper,FW,R,23,ENG,5,true,false,false,heading,finishing
+Mikkel Ladefoged,FW,R,23,DEN,6,false,false,false,pace,finishing
+Rob Street,FW,R,25,ENG,4,false,false,false,finishing,heading
+Ben House,FW,R,27,SCO,10,true,false,false,stamina,pace
+Tanto Olaofe,FW,R,27,ENG,7,false,false,false,dribbling,passing
+Chiedozie Ogbene,FW,R,29,IRL,7,false,false,false,pace,stamina
+Ethan Wheatley,FW,R,20,ENG,6,false,false,false,pace,finishing
+Freddie Draper,FW,R,22,ENG,5,true,false,false,heading,finishing

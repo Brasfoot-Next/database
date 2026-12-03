@@ -1,7 +1,7 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Massimo Sandi,GK,R,25,PER,5,false,false,false,reflexes,rushing-out
+Massimo Sandi,GK,R,24,PER,5,false,false,false,reflexes,rushing-out
 Ángel Zamudio,GK,L,30,PER,7,false,false,false,penalty-saving,reflexes
-Diego Campos,GK,R,31,PER,3,true,false,false,rushing-out,reflexes
+Diego Campos,GK,R,30,PER,3,true,false,false,rushing-out,reflexes
 Aldair Ccorahua,GK,R,26,PER,6,false,false,false,positioning,penalty-saving
 Juan Barreda,CB,R,34,PER,3,true,false,false,marking,tackling
 Jean Falconí,CB,R,24,PER,3,false,false,false,tackling,heading
@@ -22,6 +22,6 @@ Rick Campodónico,FW,R,31,PER,9,false,false,false,finishing,stamina
 Juan Martínez,FW,R,22,PER,7,false,false,false,pace,finishing
 Juan Giménez,FW,L,24,PAR,7,true,false,false,finishing,stamina
 Ronal Huaccha,FW,R,33,PER,5,false,false,false,pace,finishing
-Piero Magallanes,FW,R,26,PER,5,true,false,false,pace,crossing
+Piero Magallanes,FW,R,25,PER,5,true,false,false,pace,crossing
 Daniel Porozo,FW,R,29,ECU,4,false,false,false,dribbling,pace
 Franco Caballero,FW,L,34,ARG,3,false,false,false,finishing,heading

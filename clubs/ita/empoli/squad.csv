@@ -1,26 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Samuele Perisan,GK,L,30,ITA,5,true,false,false,reflexes,penalty-saving
+Samuele Perisan,GK,L,29,ITA,5,true,false,false,reflexes,penalty-saving
 Jacopo Seghetti,GK,R,24,ITA,7,false,false,false,penalty-saving,reflexes
 Emiliano Filippis,GK,R,24,ITA,8,false,false,false,positioning,reflexes
-Simone Romagnoli,CB,R,37,ITA,8,true,false,false,heading,tackling
-Marco Curto,CB,R,28,ITA,6,true,false,false,stamina,tackling
-Cristian Cauz,FB,L,31,ITA,6,true,false,false,pace,tackling
-Niccolo Corrado,FB,L,27,ITA,3,false,false,false,tackling,passing
+Simone Romagnoli,CB,R,36,ITA,8,true,false,false,heading,tackling
+Marco Curto,CB,R,27,ITA,6,true,false,false,stamina,tackling
+Cristian Cauz,FB,L,30,ITA,6,true,false,false,pace,tackling
+Niccolo Corrado,FB,L,26,ITA,3,false,false,false,tackling,passing
 Gabriele Indragoli,FB,R,23,ITA,7,true,false,false,pace,heading
 Roberto Berizzi,FB,R,24,ITA,6,false,false,false,tackling,marking
-Duccio Degli Innocenti,MF,R,24,ITA,1,true,false,false,passing,pace
-Luca Magnino,MF,R,30,ITA,3,true,false,false,pace,stamina
-Joseph Ceesay,MF,R,29,GAM,7,true,false,false,pace,stamina
-Gerard Yepes,MF,L,25,ESP,5,false,false,false,stamina,passing
-Filippo Bandinelli,MF,L,32,ITA,7,false,false,false,stamina,passing
-Matteo Egan,MF,R,24,IRL,6,false,false,false,tackling,heading
-Edoardo Biondini,MF,R,24,ITA,6,false,false,false,playmaking,dribbling
+Duccio Degli Innocenti,MF,R,23,ITA,1,true,false,false,passing,pace
+Luca Magnino,MF,R,29,ITA,3,true,false,false,pace,stamina
+Joseph Ceesay,MF,R,28,GAM,7,true,false,false,pace,stamina
+Gerard Yepes,MF,L,24,ESP,5,false,false,false,stamina,passing
+Filippo Bandinelli,MF,L,31,ITA,7,false,false,false,stamina,passing
+Matteo Egan,MF,R,19,IRL,6,false,false,false,tackling,heading
+Edoardo Biondini,MF,R,17,ITA,6,false,false,false,playmaking,dribbling
 Lapo Deli,MF,R,24,ITA,7,false,false,false,passing,finishing
 Andrea Orlandi,MF,R,24,ITA,5,false,false,false,tackling,pace
-Luca Belardinelli,MF,R,26,ITA,6,true,false,false,passing,pace
-Karim Zedadka,MF,R,24,ALG,9,false,false,false,dribbling,passing
+Luca Belardinelli,MF,R,25,ITA,6,true,false,false,passing,pace
+Karim Zedadka,MF,R,26,ALG,9,false,false,false,dribbling,passing
 Edoardo Saporiti,FW,R,25,ITA,7,true,false,false,pace,dribbling
-Stiven Shpendi,FW,R,24,ALB,7,true,false,false,dribbling,finishing
+Stiven Shpendi,FW,R,23,ALB,7,true,false,false,dribbling,finishing
 Salvatore Monaco,FW,R,24,ITA,6,false,false,false,dribbling,passing
-Filippo Distefano,FW,R,24,ITA,6,false,false,false,finishing,dribbling
-Bohdan Popov,FW,R,24,UKR,8,false,false,false,finishing,heading
+Filippo Distefano,FW,R,23,ITA,6,false,false,false,finishing,dribbling
+Bohdan Popov,FW,R,19,UKR,8,false,false,false,finishing,heading

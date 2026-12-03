@@ -1,24 +1,24 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Raúl Fernández,GK,R,39,ESP,6,true,false,false,positioning,rushing-out
-Luca Zidane,GK,R,24,ALG,8,false,false,false,positioning,rushing-out
-Marvel,CB,L,24,ESP,5,true,false,false,pace,tackling
-Javi Montero,CB,R,24,ESP,5,true,false,false,heading,stamina
-Rubén Pulido,CB,R,27,ESP,7,false,false,false,heading,stamina
+Raúl Fernández,GK,R,38,ESP,6,true,false,false,positioning,rushing-out
+Luca Zidane,GK,R,28,ALG,8,false,false,false,positioning,rushing-out
+Marvel,CB,L,23,ESP,5,true,false,false,pace,tackling
+Javi Montero,CB,R,27,ESP,5,true,false,false,heading,stamina
+Rubén Pulido,CB,R,26,ESP,7,false,false,false,heading,stamina
 Ignasi Miquel,CB,L,34,ESP,3,false,false,false,tackling,marking
-Lalo Aguilar,CB,L,25,ESP,1,false,false,false,tackling,marking
-Naim García,FB,L,25,ESP,7,true,false,false,pace,dribbling
-Rubén Peña,FB,R,36,ESP,6,true,false,false,crossing,passing
-Enric Franquesa,FB,R,24,ESP,8,false,false,false,tackling,finishing
-Álvaro Tejero,FB,R,24,ESP,7,false,false,false,heading,stamina
-Yassine Kechta,MF,L,25,MAR,4,true,false,false,stamina,passing
-Zico Buurmeester,MF,R,25,NED,6,true,false,false,stamina,passing
-Dani Rodríguez,MF,R,39,ESP,6,false,false,false,pace,playmaking
-Ismael Gharbi,MF,L,23,TUN,7,true,false,false,dribbling,pace
-Andrés Campos,MF,L,25,ESP,4,false,false,false,dribbling,pace
-Miguel Atienza,MF,R,24,ESP,7,false,false,false,passing,finishing
-Álex Sancris,MF,R,30,ESP,7,false,false,false,pace,stamina
-Amadou Diawara,MF,L,30,GUI,5,true,false,false,passing,tackling
+Lalo Aguilar,CB,L,24,ESP,1,false,false,false,tackling,marking
+Naim García,FB,L,24,ESP,7,true,false,false,pace,dribbling
+Rubén Peña,FB,R,34,ESP,6,true,false,false,crossing,passing
+Enric Franquesa,FB,R,29,ESP,8,false,false,false,tackling,finishing
+Álvaro Tejero,FB,R,30,ESP,7,false,false,false,heading,stamina
+Yassine Kechta,MF,L,24,MAR,4,true,false,false,stamina,passing
+Zico Buurmeester,MF,R,24,NED,6,true,false,false,stamina,passing
+Dani Rodríguez,MF,R,38,ESP,6,false,false,false,pace,playmaking
+Ismael Gharbi,MF,L,22,TUN,7,true,false,false,dribbling,pace
+Andrés Campos,MF,L,24,ESP,4,false,false,false,dribbling,pace
+Miguel Atienza,MF,R,27,ESP,7,false,false,false,passing,finishing
+Álex Sancris,MF,R,29,ESP,7,false,false,false,pace,stamina
+Amadou Diawara,MF,L,29,GUI,5,true,false,false,passing,tackling
 Alex Millán,FW,R,27,ESP,6,true,false,false,pace,finishing
-Unax del Cura,FW,R,24,ESP,5,true,false,false,finishing,dribbling
-Patrick Soko,FW,R,29,CMR,7,false,false,false,pace,stamina
-Álvaro Morata,FW,R,24,ESP,5,false,false,false,pace,finishing
+Unax del Cura,FW,R,21,ESP,5,false,false,false,finishing,dribbling
+Patrick Soko,FW,R,29,CMR,7,true,false,false,pace,stamina
+Álvaro Morata,FW,R,34,ESP,5,false,false,false,pace,finishing

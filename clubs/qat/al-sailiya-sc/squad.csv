@@ -1,32 +1,32 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Bautista Burke,GK,R,24,ARG,5,false,false,false,positioning,penalty-saving
-Motasem Al-Bustami,GK,R,28,JOR,6,true,false,false,rushing-out,positioning
+Motasem Al-Bustami,GK,R,27,JOR,6,true,false,false,rushing-out,positioning
 Yousef Sayed,GK,R,24,EGY,5,false,false,false,penalty-saving,reflexes
 Abdulla Mahmoud,CB,R,24,QAT,8,true,false,false,tackling,pace
-Ibrahim Majid,CB,R,24,QAT,5,false,false,false,tackling,marking
-Matías Nani,CB,R,29,ARG,6,false,false,false,tackling,marking
+Ibrahim Majid,CB,R,36,QAT,5,false,false,false,tackling,marking
+Matías Nani,CB,R,28,ARG,6,false,false,false,tackling,marking
 Awab El-Awad,CB,R,24,QAT,3,false,false,false,tackling,stamina
 Abdulaziz Al-Omari,CB,R,24,YEM,4,false,false,false,marking,pace
 Kellian van der Kaap,CB,R,28,NED,5,true,false,false,stamina,heading
 Mohammed Osman,CB,R,24,QAT,9,false,false,false,marking,pace
-Abdelaziz Mitwali,FB,L,31,QAT,5,true,false,false,tackling,pace
-Musab Al-Battat,FB,R,24,PLE,5,true,false,false,tackling,pace
-Mouaz Abdalla,FB,R,24,QAT,8,false,false,false,marking,pace
+Abdelaziz Mitwali,FB,L,30,QAT,5,true,false,false,tackling,pace
+Musab Al-Battat,FB,R,33,PLE,5,false,false,false,tackling,pace
+Mouaz Abdalla,FB,R,24,QAT,8,true,false,false,marking,pace
 Salem Al-Sufyani,FB,R,24,QAT,8,false,false,false,tackling,stamina
 Abdulrahman Mohamed,MF,R,24,QAT,6,true,false,false,passing,playmaking
-Moataz Bostami,MF,R,24,JOR,4,false,false,false,tackling,finishing
+Moataz Bostami,MF,R,30,JOR,4,false,false,false,tackling,finishing
 Mohab Mohammed,MF,R,24,EGY,4,false,false,false,tackling,marking
-Ahmed Moein,MF,R,24,QAT,5,false,false,false,playmaking,passing
-Mohamed Taabouni,MF,R,25,NED,6,true,false,false,finishing,stamina
-Mathias Normann,MF,R,31,NOR,5,true,false,false,passing,stamina
-Younès Belhanda,MF,R,37,MAR,3,false,false,false,stamina,tackling
-Anwar El Ghazi,MF,R,32,NED,7,false,false,false,finishing,stamina
-Andri Syahputra,MF,R,24,QAT,9,false,false,false,playmaking,passing
+Ahmed Moein,MF,R,31,QAT,5,false,false,false,playmaking,passing
+Mohamed Taabouni,MF,R,24,NED,6,true,false,false,finishing,stamina
+Mathias Normann,MF,R,30,NOR,5,true,false,false,passing,stamina
+Younès Belhanda,MF,R,36,MAR,3,false,false,false,stamina,tackling
+Anwar El Ghazi,MF,R,31,NED,7,false,false,false,finishing,stamina
+Andri Syahputra,MF,R,27,QAT,9,false,false,false,playmaking,passing
 Raoul Danzabe,MF,R,24,CMR,6,false,false,false,playmaking,dribbling
 Ali Al-Amri,MF,L,28,QAT,4,true,false,false,finishing,passing
 Mohammed Yasser,MF,R,24,QAT,5,false,false,false,playmaking,dribbling
 Yousef Anani,MF,R,24,JOR,6,false,false,false,tackling,heading
-Ali Olwan,FW,R,27,JOR,5,true,false,false,finishing,heading
+Ali Olwan,FW,R,26,JOR,5,true,false,false,finishing,heading
 Hadi Tabasideh,FW,R,25,QAT,3,true,false,false,heading,finishing
-Joselu,FW,R,24,ESP,9,false,false,false,dribbling,passing
+Joselu,FW,R,36,ESP,9,false,false,false,dribbling,passing
 Abdulaziz Al-Bakri,FW,R,22,QAT,6,false,false,false,finishing,dribbling

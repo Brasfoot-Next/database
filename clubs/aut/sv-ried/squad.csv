@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Andreas Leitner,GK,R,33,AUT,1,true,false,false,reflexes,penalty-saving
+Andreas Leitner,GK,R,32,AUT,1,true,false,false,reflexes,penalty-saving
 Dominik Stoger,GK,R,20,AUT,5,false,false,false,reflexes,positioning
 Felix Wimmer,GK,L,29,AUT,6,false,false,false,positioning,reflexes
-Hidajet Hankić,GK,R,24,BIH,8,false,false,false,positioning,reflexes
+Hidajet Hankić,GK,R,32,BIH,8,false,false,false,positioning,reflexes
 Dejan Radonjic,CB,R,21,AUT,4,true,false,false,tackling,pace
-Samuel Chukwudi,CB,R,20,FRO,8,true,false,false,heading,stamina
-Oliver Steurer,FB,L,32,GER,7,true,false,false,pace,heading
+Samuel Chukwudi,CB,R,23,FRO,8,true,false,false,heading,stamina
+Oliver Steurer,FB,L,31,GER,7,true,false,false,pace,heading
 Oliver Sorg,FB,R,20,AUT,6,true,false,false,pace,tackling
-Luka Capan,FB,R,24,CRO,8,false,false,false,tackling,finishing
+Luka Capan,FB,R,31,CRO,8,false,false,false,tackling,finishing
 Alessandro Goiginger,FB,R,24,AUT,4,false,false,false,tackling,heading
-Lukas Malicsek,MF,R,24,AUT,3,true,false,false,marking,passing
-Yusuf Maart,MF,L,32,RSA,4,true,false,false,playmaking,passing
-Martin Rasner,MF,R,32,AUT,5,true,false,false,stamina,dribbling
-Jussef Nasrawe,MF,R,24,IRQ,3,true,false,false,playmaking,passing
-Jaedin Rhodes,MF,R,24,RSA,5,false,false,false,tackling,passing
-Philipp Pomer,MF,L,30,AUT,7,false,false,false,stamina,pace
+Lukas Malicsek,MF,R,27,AUT,3,true,false,false,marking,passing
+Yusuf Maart,MF,L,31,RSA,4,true,false,false,playmaking,passing
+Martin Rasner,MF,R,31,AUT,5,true,false,false,stamina,dribbling
+Jussef Nasrawe,MF,R,19,IRQ,3,false,false,false,playmaking,passing
+Jaedin Rhodes,MF,R,23,RSA,5,true,false,false,tackling,passing
+Philipp Pomer,MF,L,29,AUT,7,false,false,false,stamina,pace
 Fabian Rossdorfer,MF,L,21,AUT,4,false,false,false,pace,crossing
 Stefan Schwab,MF,L,36,AUT,4,false,false,false,playmaking,passing
 Nermin Mesic,MF,R,21,GER,5,false,false,false,pace,passing
 Leonit Zeqiri,MF,R,24,KVX,6,false,false,false,playmaking,dribbling
 Fabian Lechner,MF,R,24,AUT,4,false,false,false,tackling,passing
 Conrad Scholl,MF,R,20,GER,6,false,false,false,pace,tackling
-Niama Pape Sissoko,FW,R,24,MLI,3,true,false,false,finishing,pace
+Niama Pape Sissoko,FW,R,21,MLI,3,true,false,false,finishing,pace
 Ante Bajic,FW,R,32,AUT,6,true,false,false,pace,stamina
 Joris Boguo,FW,R,19,AUT,10,false,false,false,pace,dribbling
 Tobias Lund Jensen,FW,R,24,DEN,9,false,false,false,dribbling,finishing
@@ -29,4 +29,4 @@ Tino Kusanovic,FW,R,19,CRO,5,false,false,false,pace,finishing
 Sefiwu Abubakar,FW,R,24,AUT,3,false,false,false,dribbling,passing
 Evan Eghosa Aisowieren,FW,R,24,AUT,6,false,false,false,pace,dribbling
 Raphael Pesu,FW,R,24,AUT,5,false,false,false,finishing,heading
-Isaac Kiese Thelin,FW,R,24,SWE,4,false,false,false,pace,finishing
+Isaac Kiese Thelin,FW,R,34,SWE,4,false,false,false,pace,finishing

@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Samuel Sahin Radlinger,GK,R,34,AUT,6,true,false,false,rushing-out,reflexes
 Lukas Wedl,GK,R,31,AUT,7,false,false,false,reflexes,penalty-saving
-Mirko Kos,GK,R,30,AUT,2,false,false,false,reflexes,penalty-saving
-Ibrahim Buhari,CB,L,21,NGA,10,true,false,false,marking,pace
+Mirko Kos,GK,R,29,AUT,2,false,false,false,reflexes,penalty-saving
+Ibrahim Buhari,CB,L,25,NGA,10,true,false,false,marking,pace
 Jonas Feddersen,CB,R,24,GER,6,true,false,false,tackling,marking
-Aleksandar Dragovic,CB,R,36,AUT,2,false,false,false,marking,tackling
-Lee Tae Seok,CB,L,25,KOR,6,false,false,false,stamina,pace
-Philipp Wiesinger,CB,L,33,AUT,5,false,false,false,tackling,marking
-Matteo Schablas,FB,L,22,AUT,6,true,false,false,pace,tackling
+Aleksandar Dragovic,CB,R,35,AUT,2,false,false,false,marking,tackling
+Lee Tae Seok,CB,L,24,KOR,6,false,false,false,stamina,pace
+Philipp Wiesinger,CB,L,32,AUT,5,false,false,false,tackling,marking
+Matteo Schablas,FB,L,21,AUT,6,true,false,false,pace,tackling
 Daniel Nnodim,FB,R,24,GER,5,true,false,false,heading,stamina
 Valentin Toifl,FB,R,24,AUT,4,false,false,false,tackling,finishing
-Johannes Handl,FB,R,29,AUT,7,false,false,false,heading,stamina
-Valentino Muller,MF,R,28,AUT,4,true,false,false,stamina,pace
+Johannes Handl,FB,R,28,AUT,7,false,false,false,heading,stamina
+Valentino Muller,MF,R,27,AUT,4,true,false,false,stamina,pace
 Philipp Maybach,MF,R,19,AUT,7,true,false,false,passing,pace
 Vasilije Markovic,MF,R,24,AUT,4,true,false,false,finishing,playmaking
 Sanel Saljic,MF,L,21,AUT,5,true,false,false,dribbling,pace
-Lee Kang Hee,MF,R,26,KOR,2,false,false,false,stamina,pace
-Florian Wustinger,MF,R,24,AUT,6,false,false,false,tackling,passing
-Reinhold Ranftl,MF,R,35,AUT,5,false,false,false,stamina,pace
-Manfred Fischer,MF,R,32,AUT,1,false,false,false,stamina,passing
+Lee Kang Hee,MF,R,25,KOR,2,false,false,false,stamina,pace
+Florian Wustinger,MF,R,23,AUT,6,false,false,false,tackling,passing
+Reinhold Ranftl,MF,R,34,AUT,5,false,false,false,stamina,pace
+Manfred Fischer,MF,R,31,AUT,1,false,false,false,stamina,passing
 Romeo Mörth,MF,R,24,AUT,9,false,false,false,marking,stamina
 Noah Botic,FW,R,25,AUS,5,false,false,false,stamina,finishing
-Manprit Sarkaria,FW,L,31,AUT,6,false,false,false,stamina,pace
-Kelvin Boateng,FW,R,27,UGA,6,true,false,false,pace,heading
-Johannes Eggestein,FW,R,29,GER,5,true,false,false,passing,playmaking
-Julian Hettwer,FW,L,24,GER,5,false,false,false,pace,stamina
+Manprit Sarkaria,FW,L,30,AUT,6,false,false,false,stamina,pace
+Kelvin Boateng,FW,R,26,UGA,6,true,false,false,pace,heading
+Johannes Eggestein,FW,R,28,GER,5,true,false,false,passing,playmaking
+Julian Hettwer,FW,L,23,GER,5,false,false,false,pace,stamina
 Abdoulaye Kante,FW,R,22,CIV,7,false,false,false,stamina,tackling
-Hasan Deshishku,FW,R,24,AUT,7,false,false,false,dribbling,passing
+Hasan Deshishku,FW,R,18,AUT,7,false,false,false,dribbling,passing

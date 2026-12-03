@@ -1,31 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Fabricio Iacovich,GK,L,25,ARG,6,true,false,false,penalty-saving,reflexes
+Fabricio Iacovich,GK,L,24,ARG,6,true,false,false,penalty-saving,reflexes
 Rodrigo Borzone,GK,R,22,ARG,7,false,false,false,positioning,penalty-saving
-Santiago Nunez,CB,L,27,ARG,7,true,false,false,stamina,tackling
-Marcos Rojo,CB,L,37,ARG,9,false,false,false,tackling,heading
-Leandro Gonzalez Pirez,CB,R,35,ARG,5,true,false,false,heading,stamina
-Tomas Palacios,CB,L,24,ARG,7,false,false,false,marking,tackling
-Ramiro Funes Mori,CB,L,36,ARG,6,false,false,false,heading,passing
-Valente Pierani,CB,R,24,ARG,3,false,false,false,tackling,heading
-Eros Mancuso,CB,R,24,ARG,9,false,false,false,tackling,pace
-Gaston Benedetti,FB,L,26,ARG,6,false,false,false,stamina,pace
-Santiago Arzamendia,FB,L,29,PAR,5,false,false,false,pace,tackling
+Santiago Nunez,CB,L,26,ARG,7,true,false,false,stamina,tackling
+Marcos Rojo,CB,L,36,ARG,9,false,false,false,tackling,heading
+Leandro Gonzalez Pirez,CB,R,34,ARG,5,true,false,false,heading,stamina
+Tomas Palacios,CB,L,23,ARG,7,false,false,false,marking,tackling
+Ramiro Funes Mori,CB,L,35,ARG,6,false,false,false,heading,passing
+Valente Pierani,CB,R,20,ARG,3,false,false,false,tackling,heading
+Eros Mancuso,CB,R,27,ARG,9,false,false,false,tackling,pace
+Gaston Benedetti,FB,L,25,ARG,6,false,false,false,stamina,pace
+Santiago Arzamendia,FB,L,28,PAR,5,false,false,false,pace,tackling
 Joaquin Pereyra,FB,L,22,ARG,6,true,false,false,pace,tackling
-Eric Meza,FB,R,28,ARG,8,true,false,false,pace,stamina
-Jose Sosa,MF,R,42,ARG,5,true,false,false,passing,playmaking
-Gabriel Neves,MF,R,30,URU,6,true,false,false,passing,stamina
-Ezequiel Piovi,MF,R,35,ARG,7,true,false,false,stamina,passing
+Eric Meza,FB,R,27,ARG,8,true,false,false,pace,stamina
+Jose Sosa,MF,R,41,ARG,5,true,false,false,passing,playmaking
+Gabriel Neves,MF,R,29,URU,6,true,false,false,passing,stamina
+Ezequiel Piovi,MF,R,34,ARG,7,true,false,false,stamina,passing
 Alexis Castro,MF,L,32,ARG,7,true,false,false,finishing,pace
-Baltasar Rodriguez,MF,R,24,ARG,6,false,false,false,dribbling,passing
-Miguel Monsalve,MF,R,23,COL,7,false,false,false,dribbling,pace
-Jalil Elías,MF,R,24,SYR,5,false,false,false,tackling,finishing
-Bautista Kociubinski,MF,R,24,ARG,8,false,false,false,marking,passing
-Guido Carrillo,FW,R,36,ARG,7,false,false,false,heading,stamina
-Tiago Palacios,FW,R,26,URU,7,true,false,false,pace,stamina
+Baltasar Rodriguez,MF,R,23,ARG,6,false,false,false,dribbling,passing
+Miguel Monsalve,MF,R,22,COL,7,false,false,false,dribbling,pace
+Jalil Elías,MF,R,30,SYR,5,false,false,false,tackling,finishing
+Bautista Kociubinski,MF,R,25,ARG,8,false,false,false,marking,passing
+Guido Carrillo,FW,R,35,ARG,7,false,false,false,heading,stamina
+Tiago Palacios,FW,R,25,URU,7,true,false,false,pace,stamina
 Joaquin Tobio Burgos,FW,L,22,ARG,9,false,false,false,pace,dribbling
-Edwuin Cetre,FW,L,29,COL,6,true,false,false,pace,stamina
-Adolfo Gaich,FW,R,24,ARG,5,false,false,false,finishing,heading
+Edwuin Cetre,FW,L,28,COL,6,true,false,false,pace,stamina
+Adolfo Gaich,FW,R,27,ARG,5,false,false,false,finishing,heading
 Lucas Alario,FW,R,34,ARG,5,false,false,false,heading,passing
-Brian Aguirre,FW,L,24,ARG,5,false,false,false,dribbling,pace
+Brian Aguirre,FW,L,23,ARG,5,false,false,false,dribbling,pace
 Fabricio Perez,FW,R,21,ARG,9,false,false,false,pace,dribbling
 Joaquín Correa,FW,R,32,ARG,6,false,false,false,finishing,dribbling

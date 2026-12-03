@@ -1,31 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Matheus Vidotto,GK,R,24,BRA,7,true,false,false,penalty-saving,reflexes
-Yuya Nagasawa,GK,R,31,JPN,4,false,false,false,reflexes,positioning
+Matheus Vidotto,GK,R,33,BRA,7,true,false,false,penalty-saving,reflexes
+Yuya Nagasawa,GK,R,30,JPN,4,false,false,false,reflexes,positioning
 Hiroki Mawatari,GK,R,32,JPN,5,false,false,false,rushing-out,reflexes
 Keisuke Nakamura,GK,R,22,JPN,6,false,false,false,reflexes,positioning
 Koki Takahashi DSP,GK,R,24,JPN,7,false,false,false,penalty-saving,reflexes
-Naoki Hayashi,CB,R,29,JPN,5,false,false,false,heading,marking
+Naoki Hayashi,CB,R,28,JPN,5,false,false,false,heading,marking
 Ryota Inoue,CB,R,26,JPN,8,true,false,false,tackling,heading
 Kaito Suzuki,CB,R,24,JPN,4,true,false,false,marking,heading
 Maaya Sako,CB,R,24,JPN,6,false,false,false,marking,stamina
 Yoshiki Takushima DSP,CB,R,24,JPN,8,false,false,false,marking,pace
 Haruki Watanabe Type 2,CB,R,24,JPN,8,false,false,false,tackling,marking
 Cheick Sezar Camara Type 2,CB,R,24,JPN,4,false,false,false,tackling,heading
-Cho Yu-min,CB,R,24,KOR,5,false,false,false,tackling,pace
-Kazuya Miyahara,FB,L,31,JPN,7,true,false,false,passing,pace
-Shuhei Mizoguchi,FB,L,23,JPN,4,false,false,false,passing,pace
-Riku Matsuda,FB,L,28,JPN,5,false,false,false,marking,pace
+Cho Yu-min,CB,R,30,KOR,5,false,false,false,tackling,pace
+Kazuya Miyahara,FB,L,30,JPN,7,true,false,false,passing,pace
+Shuhei Mizoguchi,FB,L,22,JPN,4,false,false,false,passing,pace
+Riku Matsuda,FB,L,27,JPN,5,false,false,false,marking,pace
 Yosuke Uchida,FB,R,24,JPN,1,false,false,false,marking,crossing
-Shuto Tanabe,FB,R,25,JPN,5,false,false,false,crossing,pace
+Shuto Tanabe,FB,R,24,JPN,5,false,false,false,crossing,pace
 Taiju Yoshida,FB,R,27,JPN,9,true,false,false,crossing,passing
-Kai Shibato,MF,R,24,JPN,8,false,false,false,tackling,finishing
+Kai Shibato,MF,R,31,JPN,8,false,false,false,tackling,finishing
 Yuan Matsuhashi,MF,L,25,JPN,5,true,false,false,pace,crossing
-Kosuke Saito,MF,R,30,JPN,6,true,false,false,passing,tackling
+Kosuke Saito,MF,R,29,JPN,6,true,false,false,passing,tackling
 Koki Morita,MF,R,26,JPN,6,true,false,false,tackling,passing
-Yuya Fukuda,MF,L,28,JPN,6,false,false,false,pace,crossing
-Rei Hirakawa,MF,L,27,JPN,8,true,false,false,playmaking,passing
-Kanya Fujimoto,MF,L,28,JPN,5,false,false,false,stamina,pace
-Soma Meshino,MF,R,26,JPN,3,false,false,false,tackling,passing
+Yuya Fukuda,MF,L,27,JPN,6,false,false,false,pace,crossing
+Rei Hirakawa,MF,L,26,JPN,8,true,false,false,playmaking,passing
+Kanya Fujimoto,MF,L,27,JPN,5,false,false,false,stamina,pace
+Soma Meshino,MF,R,25,JPN,3,false,false,false,tackling,passing
 Shion Nakayama,MF,L,19,JPN,6,false,false,false,finishing,stamina
 Joi Yamamoto,MF,R,21,JPN,7,false,false,false,passing,stamina
 Gakuto Kawamura,MF,L,21,JPN,7,false,false,false,heading,stamina

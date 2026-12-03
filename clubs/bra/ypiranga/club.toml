@@ -1,0 +1,14 @@
+name = "Ypiranga"
+country = "BRA"
+state = "RS"
+level = 9
+reputation = 1
+colors = ["#FFD700", "#000000"]
+
+[stadium]
+name = "Colosso da Lagoa"
+capacity = 22000
+
+[coach]
+name = "Gabardo Júnior"
+country = "BRA"

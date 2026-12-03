@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Simone Ghidotti,GK,R,27,ITA,7,true,false,false,reflexes,positioning
+Simone Ghidotti,GK,R,26,ITA,7,true,false,false,reflexes,positioning
 Giovanni Daffara,GK,R,22,ITA,4,false,false,false,rushing-out,positioning
-Edoardo Corvi,GK,R,26,ITA,6,false,false,false,reflexes,penalty-saving
-Abdoulaye Ndiaye,CB,L,25,SEN,6,true,false,false,heading,tackling
-Lautaro Valenti,CB,L,28,ARG,7,false,false,false,stamina,pace
+Edoardo Corvi,GK,R,25,ITA,6,false,false,false,reflexes,penalty-saving
+Abdoulaye Ndiaye,CB,L,24,SEN,6,true,false,false,heading,tackling
+Lautaro Valenti,CB,L,27,ARG,7,false,false,false,stamina,pace
 Emanuele Valeri,CB,L,28,ITA,6,false,false,false,stamina,crossing
 Enrico Delprato,CB,R,27,ITA,6,true,false,false,stamina,pace
-Franco Carboni,CB,L,24,ARG,3,false,false,false,stamina,heading
-Sascha Britschgi,FB,L,21,SUI,6,true,false,false,pace,stamina
-Diego Carlos,FB,R,34,BRA,5,false,false,false,tackling,marking
-Mariano Troilo,FB,R,24,ARG,5,true,false,false,heading,tackling
-Dominik Drobnič,FB,R,24,SVN,5,false,false,false,tackling,stamina
+Franco Carboni,CB,L,23,ARG,3,false,false,false,stamina,heading
+Sascha Britschgi,FB,L,20,SUI,6,true,false,false,pace,stamina
+Diego Carlos,FB,R,33,BRA,5,false,false,false,tackling,marking
+Mariano Troilo,FB,R,23,ARG,5,true,false,false,heading,tackling
+Dominik Drobnič,FB,R,19,SVN,5,false,false,false,tackling,stamina
 Vincent Sierro,MF,R,31,SUI,9,true,false,false,stamina,playmaking
-Benjamin Cremaschi,MF,R,22,USA,6,false,false,false,dribbling,pace
-Adrián Bernabé,MF,L,26,ESP,6,true,false,false,stamina,dribbling
-Mandela Keita,MF,L,25,BEL,7,true,false,false,stamina,dribbling
-Christian Ordonez,MF,R,23,ARG,7,true,false,false,stamina,pace
-Hans Nicolussi Caviglia,MF,R,27,ITA,9,false,false,false,passing,stamina
+Benjamin Cremaschi,MF,R,21,USA,6,false,false,false,dribbling,pace
+Adrián Bernabé,MF,L,25,ESP,6,true,false,false,stamina,dribbling
+Mandela Keita,MF,L,24,BEL,7,true,false,false,stamina,dribbling
+Christian Ordonez,MF,R,22,ARG,7,true,false,false,stamina,pace
+Hans Nicolussi Caviglia,MF,R,26,ITA,9,false,false,false,passing,stamina
 Abdou-Salam Konate,MF,R,24,SEN,5,false,false,false,dribbling,passing
-Simone Lontani,MF,R,24,ITA,8,false,false,false,tackling,marking
-Giovanni Fabbian,MF,R,24,ITA,6,false,false,false,passing,playmaking
-Ousmane Diallo,FW,L,27,MLI,4,true,false,false,passing,crossing
-David Romero,FW,R,24,ARG,6,false,false,false,pace,finishing
-Pontus Almqvist,FW,L,28,SWE,7,false,false,false,pace,dribbling
+Simone Lontani,MF,R,18,ITA,8,false,false,false,tackling,marking
+Giovanni Fabbian,MF,R,23,ITA,6,false,false,false,passing,playmaking
+Ousmane Diallo,FW,L,19,MLI,4,false,false,false,passing,crossing
+David Romero,FW,R,23,ARG,6,true,false,false,pace,finishing
+Pontus Almqvist,FW,L,27,SWE,7,false,false,false,pace,dribbling
 El Bilal Toure,FW,R,25,MLI,6,false,false,false,pace,finishing
-Matija Frigan,FW,L,24,CRO,7,true,false,false,pace,stamina
-Nesta Elphege,FW,L,26,FRA,6,false,false,false,heading,stamina
-Thomás de Martis,FW,R,24,ARG,6,false,false,false,heading,pace
+Matija Frigan,FW,L,23,CRO,7,true,false,false,pace,stamina
+Nesta Elphege,FW,L,25,FRA,6,false,false,false,heading,stamina
+Thomás de Martis,FW,R,18,ARG,6,false,false,false,heading,pace

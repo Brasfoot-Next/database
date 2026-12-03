@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Jake Eastwood,GK,R,30,ENG,7,true,false,false,penalty-saving,reflexes
-Gabriel Breeze,GK,R,24,ENG,7,false,false,false,rushing-out,penalty-saving
+Gabriel Breeze,GK,R,23,ENG,7,false,false,false,rushing-out,penalty-saving
 Callum Perry,CB,R,24,ENG,4,true,false,false,tackling,pace
 Patrick Bauer,CB,R,34,GER,7,false,false,false,heading,tackling
 Kelland Watts,CB,L,27,ENG,6,true,false,false,heading,marking
-Cathal Heffernan,CB,R,24,IRL,7,false,false,false,tackling,heading
+Cathal Heffernan,CB,R,21,IRL,7,false,false,false,tackling,heading
 Daniel Herd,CB,R,24,ENG,5,false,false,false,marking,pace
 Jamie Murefu,CB,R,24,ENG,3,false,false,false,tackling,pace
 Zak Bradshaw,FB,L,23,ENG,5,true,false,false,pace,stamina
 Liam Bennett,FB,R,25,ENG,6,true,false,false,stamina,pace
 Sam Curtis,FB,R,21,IRL,6,false,false,false,stamina,pace
-Dominic Ball,MF,R,32,ENG,3,true,false,false,marking,passing
-Owen Moxon,MF,L,29,ENG,5,false,false,false,stamina,pace
-Ben Knight,MF,L,25,ENG,7,true,false,false,dribbling,pace
-Pelly Ruddock Mpanzu,MF,R,33,COD,4,true,false,false,stamina,pace
-Shane Mcloughlin,MF,L,30,IRL,5,true,false,false,pace,stamina
+Dominic Ball,MF,R,31,ENG,3,true,false,false,marking,passing
+Owen Moxon,MF,L,28,ENG,5,false,false,false,stamina,pace
+Ben Knight,MF,L,24,ENG,7,true,false,false,dribbling,pace
+Pelly Ruddock Mpanzu,MF,R,32,COD,4,true,false,false,stamina,pace
+Shane Mcloughlin,MF,L,29,IRL,5,true,false,false,pace,stamina
 Lohan McDougald,MF,R,24,ENG,8,false,false,false,marking,pace
-George Hoddle,MF,R,22,ENG,5,false,false,false,pace,playmaking
+George Hoddle,MF,R,21,ENG,5,false,false,false,pace,playmaking
 Raees Bangura Williams,MF,L,22,ENG,7,false,false,false,pace,passing
 Isaac Heath,FW,L,22,ENG,6,false,false,false,pace,dribbling
-Louis Appere,FW,R,28,SCO,5,true,false,false,stamina,pace
-Sullay Kaikai,FW,L,32,SLE,5,false,false,false,pace,crossing
-Callum Stead,FW,L,27,ENG,4,false,false,false,stamina,pace
+Louis Appere,FW,R,27,SCO,5,true,false,false,stamina,pace
+Sullay Kaikai,FW,L,31,SLE,5,false,false,false,pace,crossing
+Callum Stead,FW,L,32,ENG,4,false,false,false,stamina,pace
 Gassan Ahadme,FW,R,26,MAR,4,false,false,false,heading,stamina
 Shayne Lavery,FW,R,28,NIR,6,true,false,false,pace,stamina
-Glenn Mcconnell,FW,R,22,IRL,6,false,false,false,passing,playmaking
+Glenn Mcconnell,FW,R,21,IRL,6,false,false,false,passing,playmaking
 Daniel Efobi,FW,R,24,ENG,5,false,false,false,finishing,dribbling

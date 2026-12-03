@@ -1,33 +1,33 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Leandro Chichizola,GK,R,37,ARG,6,true,false,false,positioning,reflexes
+Leandro Chichizola,GK,R,36,ARG,6,true,false,false,positioning,reflexes
 Andrea Maran,GK,R,24,ITA,5,false,false,false,reflexes,positioning
 Leonardo Consiglio,GK,R,24,ITA,3,false,false,false,penalty-saving,reflexes
 Abdullah Laidani,GK,R,24,SUI,9,false,false,false,rushing-out,penalty-saving
 Martino Odero,CB,R,24,ITA,8,true,false,false,tackling,marking
-Steven Nador,CB,R,25,TOG,7,true,false,false,heading,tackling
+Steven Nador,CB,R,24,TOG,7,true,false,false,heading,tackling
 Bryant Nieling,CB,L,24,NED,3,false,false,false,heading,tackling
-Francesco Folino,CB,R,25,ITA,6,false,false,false,stamina,marking
-Antonio Cannoni,CB,R,24,CHI,6,false,false,false,tackling,heading
+Francesco Folino,CB,R,24,ITA,6,false,false,false,stamina,marking
+Antonio Cannoni,CB,R,17,CHI,6,false,false,false,tackling,heading
 Treasure Egharevba,FB,L,24,ITA,6,true,false,false,tackling,pace
-Davide Adorni,FB,R,35,ITA,6,false,false,false,stamina,pace
+Davide Adorni,FB,R,34,ITA,6,false,false,false,stamina,pace
 Diego Ronco,FB,R,24,ITA,7,true,false,false,tackling,marking
 Daniel Tonoli,FB,R,25,ITA,5,false,false,false,pace,marking
-Alessandro Sersanti,MF,R,25,ITA,7,true,false,false,stamina,pace
+Alessandro Sersanti,MF,R,24,ITA,7,true,false,false,stamina,pace
 Francesco Zampano,MF,L,33,ITA,5,true,false,false,pace,stamina
 Simone Santoro,MF,L,27,ITA,7,true,false,false,pace,stamina
 Giuseppe Caso,MF,R,28,ITA,7,true,false,false,pace,dribbling
-Tito Fabbri,MF,R,24,ITA,8,false,false,false,tackling,passing
-Gaston Brugman,MF,R,35,URU,7,false,false,false,passing,stamina
-Kleis Bozhanaj,MF,R,26,ALB,3,false,false,false,dribbling,stamina
+Tito Fabbri,MF,R,17,ITA,8,false,false,false,tackling,passing
+Gaston Brugman,MF,R,34,URU,7,false,false,false,passing,stamina
+Kleis Bozhanaj,MF,R,25,ALB,3,false,false,false,dribbling,stamina
 Antonio Imputato,MF,R,24,ITA,7,false,false,false,tackling,pace
-Paulo Azzi,MF,L,33,BRA,6,false,false,false,pace,stamina
+Paulo Azzi,MF,L,32,BRA,6,false,false,false,pace,stamina
 Wisdom Acquah,MF,R,24,ITA,4,false,false,false,finishing,playmaking
 Alessandro Bianco,MF,R,24,ITA,5,false,false,false,marking,passing
-Giacomo Olzer,MF,L,26,ITA,1,false,false,false,pace,passing
+Giacomo Olzer,MF,L,25,ITA,1,false,false,false,pace,passing
 Pietro Arnaboldi,MF,R,24,ITA,7,false,false,false,finishing,playmaking
-Daniele Montevago,FW,R,24,ITA,4,true,false,false,finishing,heading
+Daniele Montevago,FW,R,23,ITA,4,true,false,false,finishing,heading
 Andrea Belotti,FW,R,33,ITA,6,true,false,false,heading,finishing
 Joris Manquant,FW,R,24,FRA,8,false,false,false,dribbling,passing
 Luca Bacchin,FW,R,24,ITA,8,false,false,false,dribbling,passing
-Stênio,FW,R,24,BRA,4,false,false,false,dribbling,passing
+Stênio,FW,R,23,BRA,4,false,false,false,dribbling,passing
 Giuseppe Ambrosino,FW,R,23,ITA,8,false,false,false,pace,stamina

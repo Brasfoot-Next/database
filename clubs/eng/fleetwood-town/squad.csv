@@ -1,23 +1,23 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Jay Lynch,GK,R,34,ENG,7,true,false,false,rushing-out,reflexes
+Jay Lynch,GK,R,33,ENG,7,true,false,false,rushing-out,reflexes
 James Pradic,GK,R,22,WAL,6,false,false,false,penalty-saving,rushing-out
-Finley Potter,CB,L,23,ENG,7,true,false,false,pace,stamina
-Rhys Bennett,CB,R,24,ENG,8,true,false,false,tackling,heading
+Finley Potter,CB,L,22,ENG,7,true,false,false,pace,stamina
+Rhys Bennett,CB,R,23,ENG,8,true,false,false,tackling,heading
 Conor Haughey,CB,R,24,NIR,5,false,false,false,tackling,pace
-Will Johnson,CB,R,22,ENG,6,false,false,false,stamina,pace
+Will Johnson,CB,R,21,ENG,6,false,false,false,stamina,pace
 Kayden Hughes,CB,L,21,ENG,5,false,false,false,pace,stamina
 Danny Andrew,FB,L,36,ENG,5,true,false,false,stamina,crossing
-Jake Batty,FB,L,22,ENG,5,false,false,false,pace,stamina
-Shaun Rooney,FB,R,31,SCO,5,true,false,false,stamina,pace
+Jake Batty,FB,L,21,ENG,5,false,false,false,pace,stamina
+Shaun Rooney,FB,R,30,SCO,5,true,false,false,stamina,pace
 Harrison Neal,MF,R,25,ENG,6,true,false,false,stamina,tackling
-Andy Cannon,MF,R,31,ENG,6,true,false,false,stamina,passing
+Andy Cannon,MF,R,30,ENG,6,true,false,false,stamina,passing
 Kane Thompson Sommers,MF,R,26,ENG,3,true,false,false,pace,stamina
 Mark Helm,MF,R,25,ENG,2,true,false,false,stamina,pace
-Adam Murphy,MF,R,22,IRL,7,false,false,false,pace,stamina
+Adam Murphy,MF,R,21,IRL,7,false,false,false,pace,stamina
 Josh Robertson,MF,R,24,ENG,5,false,false,false,playmaking,finishing
-Will Davies,FW,L,28,ENG,6,true,false,false,pace,stamina
+Will Davies,FW,L,27,ENG,6,true,false,false,pace,stamina
 Josh Thomas,FW,R,24,WAL,5,true,false,false,pace,finishing
-Lewis Mccann,FW,R,26,NIR,5,false,false,false,pace,stamina
+Lewis Mccann,FW,R,25,NIR,5,false,false,false,pace,stamina
 Ched Evans,FW,R,38,WAL,7,false,false,false,heading,finishing
-Ronan Coughlan,FW,R,30,IRL,5,false,false,false,pace,stamina
+Ronan Coughlan,FW,R,31,IRL,5,false,false,false,pace,stamina
 Aaron Loupalo-Bi,FW,R,24,ENG,4,false,false,false,pace,finishing

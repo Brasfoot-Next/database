@@ -2,7 +2,6 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Dmitri Abakumov,GK,R,33,RUS,2,false,false,false,positioning,penalty-saving
 Hayk Khachatryan,GK,L,17,ARM,10,false,false,false,positioning,penalty-saving
 Vsevolod Ermakov,GK,L,26,RUS,1,true,false,false,positioning,rushing-out
-Alemão,FB,R,28,BRA,9,true,false,false,stamina,pace
 David Terteryan,FB,L,24,ARM,10,false,false,false,marking,finishing
 Arman Hovhannisyan,FB,L,29,ARM,6,true,false,false,marking,finishing
 Hakob Hakobyan,FB,R,25,ARM,9,false,false,false,marking,passing

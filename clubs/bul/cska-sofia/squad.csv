@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Fyodor Lapoukhov,GK,R,24,BLR,5,true,false,false,penalty-saving,reflexes
+Fyodor Lapoukhov,GK,R,23,BLR,5,true,false,false,penalty-saving,reflexes
 Dimitar Evtimov,GK,R,33,BUL,7,false,false,false,positioning,rushing-out
-Daniel Nikolov,GK,R,24,BUL,6,false,false,false,positioning,reflexes
-Dinis Almeida,CB,R,24,POR,9,false,false,false,tackling,stamina
+Daniel Nikolov,GK,R,21,BUL,6,false,false,false,positioning,reflexes
+Dinis Almeida,CB,R,31,POR,9,false,false,false,tackling,stamina
 Jean-Philippe Gbamin,CB,R,31,CIV,10,true,false,false,heading,passing
-Teodor Ivanov,CB,R,23,BUL,5,false,false,false,tackling,pace
-Facundo Rodríguez,CB,L,27,ARG,6,true,false,false,passing,tackling
-Aleks Tunchev,CB,R,24,BUL,3,false,false,false,tackling,pace
-Tamimou Ouorou,FB,L,24,BEN,6,false,false,false,crossing,passing
-Ángelo Martino,FB,L,29,ARG,1,true,false,false,pace,tackling
+Teodor Ivanov,CB,R,22,BUL,5,false,false,false,tackling,pace
+Facundo Rodríguez,CB,L,26,ARG,6,true,false,false,passing,tackling
+Aleks Tunchev,CB,R,18,BUL,3,false,false,false,tackling,pace
+Tamimou Ouorou,FB,L,23,BEN,6,false,false,false,crossing,passing
+Ángelo Martino,FB,L,28,ARG,1,true,false,false,pace,tackling
 Andrey Yordanov,FB,L,25,BUL,5,false,false,false,tackling,marking
-Pastor,FB,R,27,BRA,6,true,false,false,passing,crossing
+Pastor,FB,R,26,BRA,6,true,false,false,passing,crossing
 Barry Cotter,FB,R,28,IRL,10,false,false,false,pace,stamina
 Bruno Jordão,MF,R,28,POR,5,true,false,false,dribbling,playmaking
-Max Ebong,MF,R,24,BLR,5,true,false,false,playmaking,pace
+Max Ebong,MF,R,27,BLR,5,true,false,false,playmaking,pace
 Stefano Sensi,MF,R,31,ITA,7,true,false,false,dribbling,pace
 Mohamed Brahimi,MF,R,28,FRA,6,false,false,false,heading,finishing
 Petko Panayotov,MF,L,21,BUL,5,false,false,false,finishing,playmaking
 Cătălin Itu,MF,R,27,ROU,6,false,false,false,pace,dribbling
 Georgi Chorbadzhiyski,MF,L,22,BUL,7,false,false,false,marking,passing
-Isaac Solet,MF,R,26,CTA,6,true,false,false,dribbling,pace
+Isaac Solet,MF,R,25,CTA,6,true,false,false,dribbling,pace
 James Eto'o,MF,L,26,CMR,6,false,false,false,passing,tackling
-Santiago Godoy,FW,R,24,ARG,7,true,false,false,dribbling,passing
-Joël Zwarts,FW,R,28,NED,5,false,false,false,finishing,dribbling
-Ioannis Pittas,FW,R,31,CYP,9,true,false,false,crossing,pace
-Vasil Kaymakanov,FW,R,24,BUL,7,false,false,false,finishing,heading
-Léo Pereira,FW,R,27,BRA,5,false,false,false,crossing,pace
+Santiago Godoy,FW,R,25,ARG,7,true,false,false,dribbling,passing
+Joël Zwarts,FW,R,27,NED,5,false,false,false,finishing,dribbling
+Ioannis Pittas,FW,R,30,CYP,9,true,false,false,crossing,pace
+Vasil Kaymakanov,FW,R,19,BUL,7,false,false,false,finishing,heading
+Léo Pereira,FW,R,26,BRA,5,false,false,false,crossing,pace

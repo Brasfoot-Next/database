@@ -1,0 +1,14 @@
+name = "ASA"
+country = "BRA"
+state = "AL"
+level = 9
+reputation = 1
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Estádio Coaracy da Mata Fonseca"
+capacity = 15332
+
+[coach]
+name = "Léo Goiano"
+country = "BRA"

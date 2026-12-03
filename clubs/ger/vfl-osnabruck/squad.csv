@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Niklas Sauter,GK,R,24,GER,7,true,false,false,penalty-saving,reflexes
+Niklas Sauter,GK,R,23,GER,7,true,false,false,penalty-saving,reflexes
 Jonas Krumrey,GK,R,23,GER,5,false,false,false,penalty-saving,rushing-out
 Luca Böggemann,GK,R,24,GER,5,false,false,false,positioning,reflexes
-Joel Abu Hanna,CB,R,24,ISR,4,false,false,false,tackling,marking
+Joel Abu Hanna,CB,R,28,ISR,4,false,false,false,tackling,marking
 Theo Janotta,CB,R,23,GER,5,false,false,false,heading,pace
-Jannik Muller,CB,R,33,GER,1,false,false,false,marking,pace
+Jannik Muller,CB,R,32,GER,1,false,false,false,marking,pace
 Niklas Wiemann,CB,L,28,GER,6,true,false,false,pace,stamina
 Robin Fabinski,CB,L,24,GER,6,true,false,false,pace,heading
-Patrick Kammerbauer,FB,L,30,GER,4,true,false,false,stamina,passing
+Patrick Kammerbauer,FB,L,29,GER,4,true,false,false,stamina,passing
 Jonathan Gómez,FB,L,23,USA,5,false,false,false,pace,crossing
 Konrad Faber,FB,R,29,GER,4,true,false,false,pace,stamina
-Elias Bakatukanda,FB,R,24,COD,5,false,false,false,heading,stamina
-Bryan Henning,MF,R,32,GER,6,true,false,false,stamina,playmaking
-Daniel Kofi Kyereh,MF,R,31,GHA,6,true,false,false,dribbling,passing
+Elias Bakatukanda,FB,R,22,COD,5,false,false,false,heading,stamina
+Bryan Henning,MF,R,31,GER,6,true,false,false,stamina,playmaking
+Daniel Kofi Kyereh,MF,R,30,GHA,6,true,false,false,dribbling,passing
 Ismail Badjie,MF,R,21,GER,7,true,false,false,pace,finishing
-Bjarke Jacobsen,MF,R,34,DEN,4,false,false,false,stamina,heading
-Leon Flach,MF,L,26,USA,5,false,false,false,pace,tackling
-Adrian Beck,MF,R,30,GER,7,false,false,false,stamina,crossing
+Bjarke Jacobsen,MF,R,33,DEN,4,false,false,false,stamina,heading
+Leon Flach,MF,L,25,USA,5,false,false,false,pace,tackling
+Adrian Beck,MF,R,29,GER,7,false,false,false,stamina,crossing
 Fridolin Wagner,MF,R,29,GER,5,true,false,false,stamina,passing
 Jonathan Wensing,FW,R,24,GER,8,true,false,false,finishing,passing
-Leonhard Munst,FW,L,25,GER,6,false,false,false,passing,dribbling
-Robin Meißner,FW,R,24,GER,3,false,false,false,dribbling,finishing
-Luca Raimund,FW,L,22,GER,6,false,false,false,pace,dribbling
-Leon Opitz,FW,L,22,GER,7,false,false,false,pace,dribbling
+Leonhard Munst,FW,L,24,GER,6,false,false,false,passing,dribbling
+Robin Meißner,FW,R,27,GER,3,false,false,false,dribbling,finishing
+Luca Raimund,FW,L,21,GER,6,false,false,false,pace,dribbling
+Leon Opitz,FW,L,21,GER,7,false,false,false,pace,dribbling
 Bernd Riesselmann,FW,R,22,GER,5,false,false,false,finishing,pace
-Tony Lesueur,FW,L,27,FRA,5,true,false,false,pace,playmaking
+Tony Lesueur,FW,L,26,FRA,5,true,false,false,pace,playmaking

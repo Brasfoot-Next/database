@@ -1,31 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Niklas Hedl,GK,R,26,AUT,4,true,false,false,reflexes,penalty-saving
-Paul Gartler,GK,R,30,AUT,5,false,false,false,penalty-saving,positioning
+Niklas Hedl,GK,R,25,AUT,4,true,false,false,reflexes,penalty-saving
+Paul Gartler,GK,R,29,AUT,5,false,false,false,penalty-saving,positioning
 Laurenz Orgler,GK,R,22,AUT,4,false,false,false,reflexes,penalty-saving
 Benjamin Goschl,GK,R,21,AUT,6,false,false,false,reflexes,positioning
 Eaden Roka,CB,R,24,AUT,4,false,false,false,tackling,finishing
 Jakob Scholler,CB,R,21,AUT,5,false,false,false,pace,heading
-Serge Philippe Raux Yao,CB,L,28,FRA,6,true,false,false,tackling,heading
+Serge Philippe Raux Yao,CB,L,27,FRA,6,true,false,false,tackling,heading
 Ange Ahoussou,CB,L,23,CIV,6,true,false,false,heading,tackling
-Jean Marcelin,CB,R,24,MAD,8,false,false,false,marking,pace
+Jean Marcelin,CB,R,26,MAD,8,false,false,false,marking,pace
 Amin Elias Groller,CB,R,22,TUN,8,false,false,false,pace,stamina
 Dominik Vincze,CB,R,24,AUT,9,false,false,false,tackling,marking
-Nenad Cvetkovic,CB,R,31,SRB,5,false,false,false,heading,tackling
-Jonas Auer,FB,L,27,AUT,5,false,false,false,stamina,pace
-Jannes Horn,FB,L,30,GER,1,true,false,false,stamina,tackling
+Nenad Cvetkovic,CB,R,30,SRB,5,false,false,false,heading,tackling
+Jonas Auer,FB,L,26,AUT,5,false,false,false,stamina,pace
+Jannes Horn,FB,L,29,GER,1,true,false,false,stamina,tackling
 Furkan Demir,FB,R,22,TUR,6,false,false,false,stamina,pace
 Bendeguz Bolla,FB,R,27,HUN,1,true,false,false,stamina,pace
-Martin Ndzie,MF,L,24,CMR,7,true,false,false,heading,tackling
-Matthias Seidl,MF,R,26,AUT,6,true,false,false,stamina,passing
+Martin Ndzie,MF,L,23,CMR,7,true,false,false,heading,tackling
+Matthias Seidl,MF,R,25,AUT,6,true,false,false,stamina,passing
 Louis Schaub,MF,L,32,AUT,5,true,false,false,playmaking,passing
-Yusuf Demir,MF,R,24,AUT,3,true,false,false,tackling,heading
+Yusuf Demir,MF,R,23,AUT,3,true,false,false,tackling,heading
 Nicolas Bajlicz,MF,R,23,AUT,10,false,false,false,dribbling,pace
 Lorenz Szladits,MF,R,24,AUT,4,false,false,false,playmaking,pace
-Marco Tilio,FW,L,26,AUS,2,false,false,false,pace,stamina
+Marco Tilio,FW,L,25,AUS,2,false,false,false,pace,stamina
 Tonni Adamsen,FW,L,32,DEN,4,false,false,false,stamina,pace
-Ercan Kara,FW,R,31,AUT,7,false,false,false,stamina,pace
+Ercan Kara,FW,R,30,AUT,7,false,false,false,stamina,pace
 Petter Nosa Dahl,FW,L,23,NOR,6,true,false,false,pace,dribbling
-Nikolaus Wurmbrand,FW,R,21,AUT,1,true,false,false,pace,dribbling
+Nikolaus Wurmbrand,FW,R,20,AUT,1,true,false,false,pace,dribbling
 Moulaye Haïdara,FW,R,24,MLI,9,false,false,false,dribbling,finishing
-Daniel Nunoo,FW,R,24,GHA,7,false,false,false,finishing,stamina
-Claudy Mbuyi,FW,R,28,COD,6,false,false,false,pace,finishing
+Daniel Nunoo,FW,R,20,GHA,7,false,false,false,finishing,stamina
+Claudy Mbuyi,FW,R,27,COD,6,false,false,false,pace,finishing

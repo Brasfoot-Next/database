@@ -1,31 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Pedro Gallese,GK,L,37,PER,2,false,false,false,reflexes,rushing-out
+Pedro Gallese,GK,L,36,PER,2,false,false,false,reflexes,rushing-out
 Alejandro Rojo,GK,R,18,COL,6,false,false,false,penalty-saving,reflexes
 Alejandro Rodríguez,GK,R,23,COL,7,true,false,false,positioning,rushing-out
-José Moya,CB,R,32,COL,4,true,false,false,marking,stamina
-Fernando Alvarez,CB,L,24,COL,1,false,false,false,pace,stamina
+José Moya,CB,R,34,COL,4,false,false,false,marking,stamina
+Fernando Alvarez,CB,L,23,COL,1,true,false,false,pace,stamina
 José Caldera,CB,L,22,COL,6,true,false,false,marking,stamina
-Keimer Sandoval,CB,R,24,COL,9,false,false,false,marking,pace
+Keimer Sandoval,CB,R,21,COL,9,false,false,false,marking,pace
 Juan José Tello,CB,R,24,COL,8,false,false,false,tackling,heading
 Juan Gómez Miranda,CB,R,24,COL,7,false,false,false,tackling,finishing
 Santiago Vallecilla,CB,R,24,COL,6,false,false,false,tackling,pace
 Mateo Benítez,CB,R,18,COL,7,false,false,false,marking,heading
 Leyser Chaverra,FB,L,27,COL,7,true,false,false,stamina,pace
 Fabián Viáfara,FB,L,32,COL,5,false,false,false,tackling,marking
-Edwin Velasco,FB,L,33,COL,5,false,false,false,marking,crossing
+Edwin Velasco,FB,L,35,COL,5,false,false,false,marking,crossing
 Kalazán Suárez,FB,R,22,COL,1,true,false,false,pace,crossing
-Gustavo Cuéllar,MF,R,24,COL,8,true,false,false,marking,pace
-Daniel Giraldo,MF,R,24,COL,3,true,false,false,marking,stamina
+Gustavo Cuéllar,MF,R,34,COL,8,true,false,false,marking,pace
+Daniel Giraldo,MF,R,34,COL,3,true,false,false,marking,stamina
 Emanuel Reynoso,MF,L,31,ARG,6,true,false,false,playmaking,dribbling
 Ronaldo Pájaro,MF,R,22,COL,4,false,false,false,playmaking,finishing
 Johan Martínez,MF,R,22,COL,3,true,false,false,dribbling,finishing
-Nicolás Benedetti,MF,R,24,COL,4,false,false,false,tackling,finishing
+Nicolás Benedetti,MF,R,29,COL,4,false,false,false,tackling,finishing
 Joan Gómez,MF,R,24,COL,6,false,false,false,marking,pace
 Miguel Correa,MF,R,24,COL,8,false,false,false,tackling,pace
 Santiago Martinez,MF,L,18,COL,2,false,false,false,tackling,passing
-Juan Dinenno,FW,R,24,ARG,6,true,false,false,finishing,heading
-Alexis Manyoma,FW,R,24,COL,5,true,false,false,pace,passing
-Avilés Hurtado,FW,R,37,COL,3,false,false,false,heading,pace
-Eduard Bello,FW,R,24,VEN,4,false,false,false,finishing,heading
-Stiven Rodríguez,FW,R,24,COL,8,false,false,false,pace,dribbling
-Carlos Bacca,FW,R,38,COL,6,false,false,false,finishing,stamina
+Juan Dinenno,FW,R,32,ARG,6,true,false,false,finishing,heading
+Alexis Manyoma,FW,R,23,COL,5,true,false,false,pace,passing
+Avilés Hurtado,FW,R,39,COL,3,false,false,false,heading,pace
+Eduard Bello,FW,R,31,VEN,4,false,false,false,finishing,heading
+Stiven Rodríguez,FW,R,28,COL,8,false,false,false,pace,dribbling
+Carlos Bacca,FW,R,40,COL,6,false,false,false,finishing,stamina

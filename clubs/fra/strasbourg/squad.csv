@@ -1,31 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Filip Jorgensen,GK,R,25,DEN,6,true,false,false,reflexes,positioning
-Miłosz Piekutowski,GK,R,24,POL,4,false,false,false,positioning,penalty-saving
-Jeyland Mitchell,CB,R,24,CRC,8,true,false,false,tackling,finishing
-Ismael Doukoure,CB,L,24,FRA,4,true,false,false,tackling,passing
-Genesis Antwi,CB,R,24,SWE,4,false,false,false,tackling,finishing
-Lucas Høgsberg,CB,R,24,DEN,5,false,false,false,tackling,pace
-Mateo Del Blanco,FB,L,23,ARG,7,true,false,false,stamina,pace
-Karim Coulibaly,FB,L,20,GER,5,false,false,false,tackling,pace
-Oso,FB,R,24,ESP,8,true,false,false,tackling,pace
-Hermann Malonga,FB,R,24,FRA,4,false,false,false,tackling,heading
+Filip Jorgensen,GK,R,24,DEN,6,true,false,false,reflexes,positioning
+Miłosz Piekutowski,GK,R,20,POL,4,false,false,false,positioning,penalty-saving
+Jeyland Mitchell,CB,R,22,CRC,8,true,false,false,tackling,finishing
+Ismael Doukoure,CB,L,23,FRA,4,true,false,false,tackling,passing
+Genesis Antwi,CB,R,19,SWE,4,false,false,false,tackling,finishing
+Lucas Høgsberg,CB,R,20,DEN,5,false,false,false,tackling,pace
+Karim Coulibaly,FB,L,19,GER,5,false,false,false,tackling,pace
+Oso,FB,R,23,ESP,8,true,false,false,tackling,pace
+Hermann Malonga,FB,R,18,FRA,4,false,false,false,tackling,heading
 Maxi Oyedele,MF,R,22,POL,7,true,false,false,passing,tackling
 Gio Reyna,MF,R,24,USA,6,true,false,false,finishing,passing
-Dário Essugo,MF,R,22,POR,7,true,false,false,pace,tackling
-Pape Demba Diop,MF,L,24,SEN,5,false,false,false,pace,passing
-Diogo Sousa,MF,R,24,POR,7,false,false,false,playmaking,pace
+Dário Essugo,MF,R,21,POR,7,false,false,false,pace,tackling
+Pape Demba Diop,MF,L,23,SEN,5,true,false,false,pace,passing
+Diogo Sousa,MF,R,20,POR,7,false,false,false,playmaking,pace
 Omari Kellyman,MF,L,21,ENG,10,false,false,false,dribbling,pace
-Tyrese Noubissie,MF,R,24,FRA,9,false,false,false,dribbling,passing
+Tyrese Noubissie,MF,R,17,FRA,9,false,false,false,dribbling,passing
 Samir El Mourabet,MF,L,21,MAR,7,true,false,false,passing,playmaking
-Benjamin Brantlind,MF,R,19,SWE,3,false,false,false,stamina,playmaking
-Sam Amo-Ameyaw,FW,R,24,ENG,7,false,false,false,finishing,stamina
+Benjamin Brantlind,MF,R,18,SWE,3,false,false,false,stamina,playmaking
+Sam Amo-Ameyaw,FW,R,20,ENG,7,false,false,false,finishing,stamina
 Joaquin Panichelli,FW,R,24,ARG,7,true,false,false,heading,finishing
-Sebastian Nanasi,FW,L,25,SWE,5,true,false,false,dribbling,playmaking
-Fábio Baldé,FW,R,24,POR,7,false,false,false,dribbling,finishing
-Martial Godo,FW,R,24,CIV,5,false,false,false,pace,dribbling
-Jacobo Ortega,FW,R,24,ESP,9,false,false,false,dribbling,passing
+Sebastian Nanasi,FW,L,24,SWE,5,true,false,false,dribbling,playmaking
+Fábio Baldé,FW,R,21,POR,7,false,false,false,dribbling,finishing
+Martial Godo,FW,R,23,CIV,5,false,false,false,pace,dribbling
+Jacobo Ortega,FW,R,20,ESP,9,false,false,false,dribbling,passing
 Ghianny Kodia,FW,R,24,FRA,5,false,false,false,dribbling,finishing
-Conrad Harder,FW,L,22,DEN,6,false,false,false,finishing,heading
-Deivid Washington,FW,R,24,BRA,8,false,false,false,finishing,passing
-Gessime Yassine,FW,R,24,MAR,3,false,false,false,finishing,stamina
-Sekou Mara,FW,R,25,FRA,5,false,false,false,pace,heading
+Conrad Harder,FW,L,21,DEN,6,false,false,false,finishing,heading
+Deivid Washington,FW,R,21,BRA,8,false,false,false,finishing,passing
+Gessime Yassine,FW,R,21,MAR,3,false,false,false,finishing,stamina
+Sekou Mara,FW,R,24,FRA,5,false,false,false,pace,heading

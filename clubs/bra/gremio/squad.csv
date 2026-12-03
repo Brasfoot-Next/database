@@ -1,35 +1,35 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Weverton,GK,R,39,BRA,4,false,false,false,reflexes,positioning
-Gabriel Grando,GK,L,27,BRA,9,true,false,false,positioning,rushing-out
-Thiago Beltrame,GK,R,24,BRA,6,false,false,false,rushing-out,reflexes
+Gabriel Grando,GK,L,26,BRA,9,true,false,false,positioning,rushing-out
+Thiago Beltrame,GK,R,23,BRA,6,false,false,false,rushing-out,reflexes
 Gabriel Menegon,GK,R,18,BRA,6,false,false,false,rushing-out,positioning
 Fabián Balbuena,CB,L,35,PAR,6,false,false,false,marking,tackling
 Wagner Leonardo,CB,L,27,BRA,4,true,false,false,stamina,heading
-Walter Kannemann,CB,R,36,ARG,6,false,false,false,marking,passing
+Walter Kannemann,CB,R,35,ARG,6,false,false,false,marking,passing
 Gustavo Martins,CB,R,24,BRA,7,true,false,false,tackling,heading
 Athos,CB,R,24,BRA,6,false,false,false,tackling,marking
-Luis Eduardo,CB,L,19,BRA,4,false,false,false,tackling,marking
+Luis Eduardo,CB,L,18,BRA,4,false,false,false,tackling,marking
 Wallace,CB,R,22,BRA,8,false,false,false,heading,stamina
 Marcos Rocha,FB,L,38,BRA,5,false,false,false,passing,crossing
 Diego Caito,FB,L,23,BRA,2,false,false,false,pace,tackling
-Caio Paulista,FB,L,29,BRA,5,true,false,false,crossing,pace
+Caio Paulista,FB,L,28,BRA,5,true,false,false,crossing,pace
 João Pedro,FB,R,30,BRA,9,false,false,false,dribbling,pace
-Marlon,FB,R,32,BRA,9,true,false,false,heading,tackling
-Pedro Gabriel,FB,R,20,BRA,6,false,false,false,stamina,crossing
-Juan Nardoni,MF,R,25,ARG,7,true,false,false,tackling,passing
+Marlon,FB,R,29,BRA,9,true,false,false,heading,tackling
+Pedro Gabriel,FB,R,19,BRA,6,false,false,false,stamina,crossing
+Juan Nardoni,MF,R,24,ARG,7,true,false,false,tackling,passing
 Erick Noriega,MF,R,25,PER,7,true,false,false,finishing,playmaking
-Filip Krovinovic,MF,L,32,CRO,6,true,false,false,passing,playmaking
-Danilo Barbosa,MF,R,24,BRA,7,true,false,false,passing,finishing
-Dodi,MF,L,31,BRA,5,false,false,false,passing,tackling
-Mathías Villasanti,MF,R,30,PAR,10,false,false,false,dribbling,pace
+Filip Krovinovic,MF,L,31,CRO,6,true,false,false,passing,playmaking
+Danilo Barbosa,MF,R,30,BRA,7,true,false,false,passing,finishing
+Dodi,MF,L,30,BRA,5,false,false,false,passing,tackling
+Mathías Villasanti,MF,R,29,PAR,10,false,false,false,dribbling,pace
 Tiago,MF,R,24,BRA,6,false,false,false,passing,pace
-Roger,MF,R,19,BRA,5,false,false,false,dribbling,playmaking
+Roger,MF,R,18,BRA,5,false,false,false,dribbling,playmaking
 Riquelme,MF,R,20,BRA,8,false,false,false,pace,dribbling
-Cristian Pavón,FW,R,31,ARG,7,false,false,false,passing,crossing
+Cristian Pavón,FW,R,30,ARG,7,false,false,false,passing,crossing
 Francis Amuzu,FW,R,27,GHA,5,true,false,false,heading,stamina
-Tetê,FW,R,27,BRA,7,true,false,false,playmaking,finishing
-Martin Braithwaite,FW,R,36,DEN,6,false,false,false,dribbling,playmaking
-Matheus Nascimento,FW,R,23,BRA,8,false,false,false,finishing,heading
-Jovane Cabral,FW,R,24,CPV,6,false,false,false,finishing,passing
-Carlos Vinícius,FW,R,32,BRA,6,false,false,false,dribbling,pace
-José Enamorado,FW,R,28,COL,8,false,false,false,heading,pace
+Tetê,FW,R,26,BRA,7,true,false,false,playmaking,finishing
+Martin Braithwaite,FW,R,35,DEN,6,false,false,false,dribbling,playmaking
+Matheus Nascimento,FW,R,22,BRA,8,false,false,false,finishing,heading
+Jovane Cabral,FW,R,28,CPV,6,false,false,false,finishing,passing
+Carlos Vinícius,FW,R,31,BRA,6,false,false,false,dribbling,pace
+José Enamorado,FW,R,27,COL,8,false,false,false,heading,pace

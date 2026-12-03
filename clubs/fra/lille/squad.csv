@@ -1,26 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Berke Ozer,GK,R,27,TUR,5,true,false,false,reflexes,penalty-saving
-Orlando Gill,GK,L,27,PAR,5,false,false,false,positioning,reflexes
-Nathan Ngoy,CB,R,24,BEL,9,true,false,false,pace,tackling
-Alexsandro,CB,L,28,BRA,8,true,false,false,tackling,heading
-Tanguy Nianzou,CB,R,25,FRA,6,false,false,false,heading,tackling
+Berke Ozer,GK,R,26,TUR,5,true,false,false,reflexes,penalty-saving
+Orlando Gill,GK,L,26,PAR,5,false,false,false,positioning,reflexes
+Nathan Ngoy,CB,R,23,BEL,9,true,false,false,pace,tackling
+Alexsandro,CB,L,27,BRA,8,true,false,false,tackling,heading
+Tanguy Nianzou,CB,R,24,FRA,6,false,false,false,heading,tackling
 Isaac Cossier,CB,R,20,FRA,5,false,false,false,tackling,heading
-Maxima Goffi,CB,R,19,FRA,5,false,false,false,pace,tackling
+Maxima Goffi,CB,R,18,FRA,5,false,false,false,pace,tackling
 Romain Perraud,FB,L,29,FRA,6,true,false,false,stamina,crossing
-Calvin Verdonk,FB,L,30,IDN,6,false,false,false,pace,tackling
-Loun Srdanovic,FB,R,21,SUI,1,false,false,false,pace,dribbling
-Tiago Santos,FB,R,25,POR,7,true,false,false,pace,dribbling
+Calvin Verdonk,FB,L,29,IDN,6,false,false,false,pace,tackling
+Loun Srdanovic,FB,R,20,SUI,1,false,false,false,pace,dribbling
+Tiago Santos,FB,R,24,POR,7,true,false,false,pace,dribbling
 Nabil Bentaleb,MF,L,32,ALG,5,true,false,false,passing,playmaking
-Hákon Haraldsson,MF,R,24,ISL,8,true,false,false,passing,pace
-Maurits Kjærgaard,MF,R,24,DEN,8,true,false,false,passing,pace
-Ngal'ayel Mukau,MF,R,24,COD,6,true,false,false,finishing,passing
-Benjamin Andre,MF,R,37,FRA,9,false,false,false,stamina,tackling
-Dilane Bakwa,FW,L,25,FRA,8,false,false,false,pace,dribbling
+Hákon Haraldsson,MF,R,23,ISL,8,true,false,false,passing,pace
+Maurits Kjærgaard,MF,R,23,DEN,8,true,false,false,passing,pace
+Ngal'ayel Mukau,MF,R,22,COD,6,true,false,false,finishing,passing
+Benjamin Andre,MF,R,36,FRA,9,false,false,false,stamina,tackling
+Dilane Bakwa,FW,L,24,FRA,8,false,false,false,pace,dribbling
 Ethan Mbappe,FW,L,20,FRA,7,true,false,false,pace,passing
 Olivier Giroud,FW,L,40,FRA,5,false,false,false,heading,finishing
-Osame Sahraoui,FW,L,26,MAR,6,false,false,false,dribbling,pace
-Ayase Ueda,FW,R,29,JPN,5,false,false,false,heading,finishing
-Basar Onal,FW,L,23,TUR,3,false,false,false,pace,stamina
-Gaëtan Perrin,FW,R,24,FRA,9,false,false,false,finishing,dribbling
+Osame Sahraoui,FW,L,25,MAR,6,false,false,false,dribbling,pace
+Ayase Ueda,FW,R,28,JPN,5,false,false,false,heading,finishing
+Basar Onal,FW,L,22,TUR,3,false,false,false,pace,stamina
+Gaëtan Perrin,FW,R,30,FRA,9,false,false,false,finishing,dribbling
 Hamza Igamane,FW,R,24,MAR,8,true,false,false,pace,dribbling
-Soriba Diaoune,FW,R,24,FRA,8,false,false,false,finishing,stamina
+Soriba Diaoune,FW,R,19,FRA,8,false,false,false,finishing,stamina

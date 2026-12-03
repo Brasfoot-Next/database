@@ -1,25 +1,25 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Simon Eriksson,GK,R,21,SWE,6,true,false,false,rushing-out,reflexes
-Julen Agirrezabala,GK,R,24,ESP,5,false,false,false,positioning,reflexes
-Álvaro Mantilla,CB,R,24,ESP,3,false,false,false,tackling,finishing
-Aarón Martín,CB,R,20,ESP,3,false,false,false,stamina,pace
-Manu Hernando,CB,L,29,ESP,10,true,false,false,stamina,marking
-Pablo Ramón,CB,R,26,ESP,6,true,false,false,tackling,marking
-Facundo Gonzalez,FB,L,24,URU,8,true,false,false,tackling,heading
-Jorge Salinas,FB,L,20,ESP,4,false,false,false,pace,dribbling
-Jeanuel Belocian,FB,L,22,FRA,6,false,false,false,tackling,passing
-Pedro Felipe,FB,R,24,BRA,4,true,false,false,heading,stamina
-Íñigo Sainz-Maza,MF,L,29,ESP,7,true,false,false,stamina,tackling
-André Almeida,MF,R,27,POR,8,true,false,false,playmaking,dribbling
-Iñigo Vicente,MF,R,29,ESP,7,true,false,false,pace,crossing
+Julen Agirrezabala,GK,R,26,ESP,5,false,false,false,positioning,reflexes
+Álvaro Mantilla,CB,R,26,ESP,3,false,false,false,tackling,finishing
+Aarón Martín,CB,R,29,ESP,3,false,false,false,stamina,pace
+Manu Hernando,CB,L,28,ESP,10,true,false,false,stamina,marking
+Pablo Ramón,CB,R,25,ESP,6,true,false,false,tackling,marking
+Facundo Gonzalez,FB,L,23,URU,8,true,false,false,tackling,heading
+Jorge Salinas,FB,L,19,ESP,4,false,false,false,pace,dribbling
+Jeanuel Belocian,FB,L,21,FRA,6,false,false,false,tackling,passing
+Pedro Felipe,FB,R,22,BRA,4,true,false,false,heading,stamina
+Íñigo Sainz-Maza,MF,L,28,ESP,7,true,false,false,stamina,tackling
+André Almeida,MF,R,26,POR,8,true,false,false,playmaking,dribbling
+Iñigo Vicente,MF,R,28,ESP,7,true,false,false,pace,crossing
 Maguette Gueye,MF,L,24,SEN,6,true,false,false,passing,marking
 Matteo Prati,MF,R,23,ITA,8,false,false,false,passing,playmaking
-Sergio Canales,MF,R,24,ESP,6,false,false,false,tackling,passing
-Iván Martín,MF,L,28,ESP,5,false,false,false,crossing,dribbling
-Giorgi Guliashvili,FW,R,21,GEO,7,false,false,false,playmaking,finishing
-Juan Carlos Arana,FW,R,24,ESP,6,true,false,false,dribbling,finishing
-Andrés Martín,FW,L,28,ESP,3,true,false,false,pace,playmaking
-Asier Villalibre,FW,R,24,ESP,7,false,false,false,pace,dribbling
-Pablo García,FW,L,21,ESP,6,false,false,false,pace,playmaking
-Iker Luque,FW,R,24,ESP,7,false,false,false,finishing,heading
-Yassir Zabiri,FW,L,22,MAR,3,false,false,false,pace,dribbling
+Sergio Canales,MF,R,35,ESP,6,false,false,false,tackling,passing
+Iván Martín,MF,L,27,ESP,5,false,false,false,crossing,dribbling
+Giorgi Guliashvili,FW,R,25,GEO,7,true,false,false,playmaking,finishing
+Juan Carlos Arana,FW,R,26,ESP,6,false,false,false,dribbling,finishing
+Andrés Martín,FW,L,27,ESP,3,true,false,false,pace,playmaking
+Asier Villalibre,FW,R,29,ESP,7,false,false,false,pace,dribbling
+Pablo García,FW,L,20,ESP,6,false,false,false,pace,playmaking
+Iker Luque,FW,R,21,ESP,7,false,false,false,finishing,heading
+Yassir Zabiri,FW,L,21,MAR,3,false,false,false,pace,dribbling

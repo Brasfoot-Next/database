@@ -1,0 +1,14 @@
+name = "Volta Redonda"
+country = "BRA"
+state = "RJ"
+level = 9
+reputation = 1
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Raulino de Oliveira"
+capacity = 20255
+
+[coach]
+name = "Neto Colucci"
+country = "BRA"

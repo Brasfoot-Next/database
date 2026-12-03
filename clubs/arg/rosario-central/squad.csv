@@ -1,31 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Axel Werner,GK,R,24,ARG,8,false,false,false,penalty-saving,reflexes
-Conan Ledesma,GK,R,34,ARG,6,false,false,false,reflexes,penalty-saving
+Axel Werner,GK,R,30,ARG,8,false,false,false,penalty-saving,reflexes
+Conan Ledesma,GK,R,33,ARG,6,false,false,false,reflexes,penalty-saving
 Damian Fernandez,GK,R,24,ARG,5,true,false,false,rushing-out,reflexes
 Sebastián Zaracho,CB,R,24,PAR,6,false,false,false,tackling,marking
-Ulises Ciccioli,CB,R,24,ARG,8,false,false,false,heading,stamina
+Ulises Ciccioli,CB,R,23,ARG,8,false,false,false,heading,stamina
 Juan Cruz Komar,CB,R,31,ARG,6,false,false,false,stamina,heading
-Gastón Ávila,CB,R,24,ARG,5,false,false,false,tackling,heading
-Facundo Mallo,CB,R,32,URU,5,true,false,false,tackling,heading
-Juan Gimenez,CB,R,21,ARG,7,true,false,false,tackling,heading
+Gastón Ávila,CB,R,25,ARG,5,false,false,false,tackling,heading
+Facundo Mallo,CB,R,31,URU,5,true,false,false,tackling,heading
+Juan Gimenez,CB,R,33,ARG,7,true,false,false,tackling,heading
 Ignacio Ovando,CB,R,24,ARG,4,false,false,false,tackling,heading
 Luca Raffin,CB,R,24,ARG,5,false,false,false,tackling,heading
-Agustin Sandez,FB,L,26,PAR,6,true,false,false,pace,stamina
+Agustin Sandez,FB,L,25,PAR,6,true,false,false,pace,stamina
 Alexis Soto,FB,L,33,ARG,4,false,false,false,stamina,pace
-Emanuel Coronel,FB,R,30,ARG,6,true,false,false,stamina,tackling
-Franco Ibarra,MF,R,26,ARG,4,true,false,false,stamina,tackling
+Emanuel Coronel,FB,R,29,ARG,6,true,false,false,stamina,tackling
+Franco Ibarra,MF,R,25,ARG,4,true,false,false,stamina,tackling
 Santiago Segovia,MF,R,20,ARG,7,true,false,false,pace,passing
 Vicente Pizarro,MF,L,24,CHI,10,true,false,false,stamina,passing
 Pol Fernández,MF,R,35,ARG,7,false,false,false,passing,stamina
-Federico Navarro,MF,L,27,ARG,7,true,false,false,tackling,pace
-Alan Rodríguez,MF,L,27,URU,6,false,false,false,pace,dribbling
-Jaminton Campaz,FW,L,27,COL,6,true,false,false,pace,dribbling
-Marco Ruben,FW,R,24,ARG,5,false,false,false,dribbling,passing
-Franco Cervi,FW,L,33,ARG,7,false,false,false,pace,dribbling
-Angel Di Maria,FW,L,39,ARG,5,false,false,false,playmaking,dribbling
-Tomás Badaloni,FW,R,24,ARG,5,false,false,false,finishing,pace
-Julian Fernandez,FW,L,23,ARG,3,false,false,false,pace,dribbling
-Enzo Copetti,FW,R,31,ARG,7,false,false,false,stamina,pace
+Federico Navarro,MF,L,26,ARG,7,true,false,false,tackling,pace
+Alan Rodríguez,MF,L,26,URU,6,false,false,false,pace,dribbling
+Jaminton Campaz,FW,L,26,COL,6,true,false,false,pace,dribbling
+Marco Ruben,FW,R,40,ARG,5,false,false,false,dribbling,passing
+Franco Cervi,FW,L,32,ARG,7,false,false,false,pace,dribbling
+Angel Di Maria,FW,L,38,ARG,5,false,false,false,playmaking,dribbling
+Tomás Badaloni,FW,R,26,ARG,5,false,false,false,finishing,pace
+Julian Fernandez,FW,L,22,ARG,3,false,false,false,pace,dribbling
+Enzo Copetti,FW,R,30,ARG,7,false,false,false,stamina,pace
 Giovanni Cantizano,FW,R,20,ARG,5,true,false,false,passing,playmaking
 Gaspar Duarte,FW,R,24,ARG,7,false,false,false,pace,dribbling
 Fabricio Oviedo,FW,R,23,ARG,7,false,false,false,heading,finishing

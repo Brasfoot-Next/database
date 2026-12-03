@@ -1,26 +1,25 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Kevin Trapp,GK,R,37,GER,5,false,false,false,reflexes,penalty-saving
-Obed Nkambadio,GK,R,24,FRA,7,true,false,false,reflexes,penalty-saving
+Kevin Trapp,GK,R,36,GER,5,false,false,false,reflexes,penalty-saving
+Obed Nkambadio,GK,R,23,FRA,7,true,false,false,reflexes,penalty-saving
 Emmanuel Mbemba,CB,R,24,FRA,6,false,false,false,tackling,stamina
-Moustapha Mbow,CB,R,27,SEN,7,true,false,false,marking,tackling
-Otávio,CB,L,25,BRA,1,true,false,false,marking,tackling
-Yoan Koré,CB,R,24,FRA,4,false,false,false,tackling,pace
-Samir Chergui,CB,R,28,ALG,5,false,false,false,passing,tackling
+Moustapha Mbow,CB,R,26,SEN,7,true,false,false,marking,tackling
+Yoan Koré,CB,R,22,FRA,4,false,false,false,tackling,pace
+Samir Chergui,CB,R,27,ALG,5,false,false,false,passing,tackling
 Diego Coppola,CB,R,23,ITA,6,false,false,false,marking,tackling
-Nhoa Sangui,FB,L,21,FRA,5,true,false,false,pace,stamina
-Hamari Traore,FB,R,35,MLI,7,false,false,false,stamina,pace
-Thibault De Smet,FB,R,29,BEL,2,true,false,false,stamina,crossing
-Vincent Marchetti,MF,L,30,FRA,7,true,false,false,stamina,passing
+Nhoa Sangui,FB,L,20,FRA,5,true,false,false,pace,stamina
+Hamari Traore,FB,R,34,MLI,7,false,false,false,stamina,pace
+Thibault De Smet,FB,R,28,BEL,2,true,false,false,stamina,crossing
+Vincent Marchetti,MF,L,29,FRA,7,true,false,false,stamina,passing
 Pablo Pagis,MF,L,24,FRA,5,false,false,false,stamina,dribbling
 Patrick Zabi,MF,R,20,CIV,7,false,false,false,pace,dribbling
-Ilan Kebbal,MF,L,29,ALG,7,true,false,false,stamina,dribbling
+Ilan Kebbal,MF,L,28,ALG,7,true,false,false,stamina,dribbling
 Adama Camara,MF,R,30,MLI,5,true,false,false,passing,playmaking
 Maxime Lopez,MF,R,29,FRA,8,true,false,false,passing,stamina
-Rudy Matondo,MF,R,19,FRA,7,false,false,false,dribbling,passing
-Pierre Lees Melou,MF,R,34,FRA,6,false,false,false,stamina,passing
+Rudy Matondo,MF,R,18,FRA,7,false,false,false,dribbling,passing
+Pierre Lees Melou,MF,R,33,FRA,6,false,false,false,stamina,passing
 Lassine Sinayoko,FW,R,27,MLI,7,true,false,false,pace,finishing
-Jean Philippe Krasso,FW,L,30,CIV,6,false,false,false,finishing,heading
+Jean Philippe Krasso,FW,L,29,CIV,6,false,false,false,finishing,heading
 Luca Koleosho,FW,L,22,ITA,6,false,false,false,pace,dribbling
-Omar Sissoko,FW,R,21,FRA,6,false,false,false,dribbling,finishing
-Moses Simon,FW,L,32,NGA,5,true,false,false,pace,dribbling
-Jonathan Ikone,FW,L,29,FRA,8,false,false,false,pace,dribbling
+Omar Sissoko,FW,R,20,FRA,6,false,false,false,dribbling,finishing
+Moses Simon,FW,L,31,NGA,5,true,false,false,pace,dribbling
+Jonathan Ikone,FW,L,28,FRA,8,false,false,false,pace,dribbling

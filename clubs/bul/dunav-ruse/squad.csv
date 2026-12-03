@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Bartosz Zelazowski,GK,R,22,POL,6,false,false,false,penalty-saving,positioning
-Georgi Kitanov,GK,R,32,BUL,4,true,false,false,reflexes,penalty-saving
-Plamen Pepelyashev,GK,R,24,BUL,5,false,false,false,rushing-out,positioning
+Bartosz Zelazowski,GK,R,21,POL,6,false,false,false,penalty-saving,positioning
+Georgi Kitanov,GK,R,31,BUL,4,true,false,false,reflexes,penalty-saving
+Plamen Pepelyashev,GK,R,23,BUL,5,false,false,false,rushing-out,positioning
 José Cabarcas,CB,R,25,COL,3,true,false,false,tackling,heading
-Kyriakos Antoniou,CB,R,26,CYP,5,true,false,false,passing,marking
+Kyriakos Antoniou,CB,R,25,CYP,5,true,false,false,passing,marking
 Stanislav Yovkov,CB,R,19,BUL,5,false,false,false,marking,stamina
 Stoyan Predev,CB,R,33,BUL,3,false,false,false,heading,passing
 André Alves,CB,R,26,POR,7,false,false,false,tackling,pace
-Bozhidar Chorbadzhiyski,CB,R,24,BUL,4,false,false,false,tackling,heading
+Bozhidar Chorbadzhiyski,CB,R,31,BUL,4,false,false,false,tackling,heading
 Ilker Budinov,FB,L,26,BUL,5,true,false,false,crossing,pace
 Dimitar Todorov,FB,L,23,BUL,6,false,false,false,tackling,pace
 Mario Dilchovski,FB,R,25,BUL,3,true,false,false,crossing,passing
 Kristiyan Boychev,MF,R,24,BUL,8,false,false,false,marking,passing
-Radoslav Apostolov,MF,R,30,BUL,7,true,false,false,dribbling,passing
+Radoslav Apostolov,MF,R,29,BUL,7,true,false,false,dribbling,passing
 William Fonkeu,MF,R,24,BEL,5,false,false,false,marking,passing
 Stefan Stefanov,MF,R,20,BUL,7,false,false,false,dribbling,pace
-Stefan Gavrilov,MF,R,27,BUL,3,true,false,false,playmaking,finishing
+Stefan Gavrilov,MF,R,26,BUL,3,true,false,false,playmaking,finishing
 Charles Yaw Appiah,MF,L,21,GHA,7,false,false,false,pace,dribbling
-Vladan Vidakovic,MF,R,28,SRB,6,true,false,false,dribbling,passing
+Vladan Vidakovic,MF,R,27,SRB,6,true,false,false,dribbling,passing
 Aleksandar Simeonov,MF,L,18,BUL,5,false,false,false,pace,dribbling
 Elisee Sou,MF,R,27,BFA,5,true,false,false,dribbling,pace
 Bilal Bakkali,FW,R,24,ESP,9,false,false,false,heading,pace
 Alex Valiño,FW,R,29,ESP,5,false,false,false,finishing,dribbling
 Denislav Minchev,FW,R,27,BUL,1,true,false,false,pace,finishing
-Ibrahim Keita,FW,R,31,FRA,6,false,false,false,heading,stamina
+Ibrahim Keita,FW,R,30,FRA,6,false,false,false,heading,stamina
 Jordan Saint-Louis,FW,L,27,USA,2,true,false,false,pace,finishing

@@ -1,11 +1,11 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Pedro Victor,GK,L,26,BRA,3,true,false,false,rushing-out,positioning
 Plamen Iliev,GK,L,35,BUL,6,false,false,false,positioning,rushing-out
-Valentin Dimitrov,GK,R,24,BUL,7,false,false,false,positioning,rushing-out
+Valentin Dimitrov,GK,R,20,BUL,7,false,false,false,positioning,rushing-out
 Mateo Juric-Petrasilo,CB,R,22,CRO,5,true,false,false,heading,tackling
-Dimo Krastev,CB,R,24,BUL,6,false,false,false,stamina,heading
+Dimo Krastev,CB,R,23,BUL,6,false,false,false,stamina,heading
 Joey Tshitoku,CB,R,25,NED,6,false,false,false,stamina,heading
-Vasco Oliveira,CB,R,27,POR,3,true,false,false,heading,marking
+Vasco Oliveira,CB,R,26,POR,3,true,false,false,heading,marking
 Deyan Lozev,FB,L,33,BUL,7,false,false,false,passing,crossing
 David Valverde,FB,L,27,ESP,1,true,false,false,marking,pace
 Boris Ivanov,FB,R,25,BUL,7,true,false,false,passing,crossing
@@ -13,12 +13,12 @@ Zakaria Tindano,FB,R,20,CIV,4,false,false,false,dribbling,pace
 Ricardo Sousa,MF,R,26,POR,2,true,false,false,stamina,tackling
 Buá,MF,L,27,BRA,7,true,false,false,stamina,tackling
 Jota Lopes,MF,R,26,POR,3,true,false,false,playmaking,finishing
-Edson Silva,MF,R,26,GNB,5,false,false,false,tackling,marking
+Edson Silva,MF,R,25,GNB,5,false,false,false,tackling,marking
 Tsvetoslav Marinov,MF,R,21,BUL,5,false,false,false,dribbling,passing
-Sámuel Major,MF,R,25,HUN,6,true,false,false,dribbling,pace
+Sámuel Major,MF,R,24,HUN,6,true,false,false,dribbling,pace
 Anton Ivanov,MF,R,22,BUL,7,false,false,false,heading,stamina
 Tomás Silva,MF,R,27,POR,6,false,false,false,finishing,pace
-Boubacar Hanne,FW,L,28,POR,7,false,false,false,dribbling,finishing
-Ahmed Ahmedov,FW,R,32,BUL,5,true,false,false,finishing,dribbling
+Boubacar Hanne,FW,L,27,POR,7,false,false,false,dribbling,finishing
+Ahmed Ahmedov,FW,R,31,BUL,5,true,false,false,finishing,dribbling
 Ángel Gomes,FW,L,26,POR,8,true,false,false,dribbling,pace
 Chidera Okoh,FW,R,24,NGA,6,false,false,false,playmaking,finishing

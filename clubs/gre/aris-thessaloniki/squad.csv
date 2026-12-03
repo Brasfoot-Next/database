@@ -1,33 +1,33 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Sokratis Dioudis,GK,R,34,GRE,4,false,false,false,reflexes,penalty-saving
+Sokratis Dioudis,GK,R,33,GRE,4,false,false,false,reflexes,penalty-saving
 Lovro Majkic,GK,R,27,CRO,7,true,false,false,positioning,penalty-saving
 Apostolos Barbopoulos,GK,R,24,GRE,4,false,false,false,positioning,reflexes
-Ricardo Velho,GK,R,24,POR,6,false,false,false,positioning,reflexes
+Ricardo Velho,GK,R,28,POR,6,false,false,false,positioning,reflexes
 Fabiano,CB,R,35,BRA,6,true,false,false,marking,passing
 Christos Kamtsis,CB,R,19,GRE,7,true,false,false,passing,marking
-Bosko Sutalo,CB,R,27,CRO,5,false,false,false,tackling,marking
+Bosko Sutalo,CB,R,26,CRO,5,false,false,false,tackling,marking
 Matar Thiam,CB,R,24,SEN,7,false,false,false,tackling,marking
-Omar Richards,FB,L,29,ENG,5,false,false,false,dribbling,tackling
+Omar Richards,FB,L,28,ENG,5,false,false,false,dribbling,tackling
 Noah Fadiga,FB,L,27,SEN,6,true,false,false,tackling,pace
-Jeremy Petris,FB,R,29,FRA,1,true,false,false,stamina,pace
-Manu García,MF,R,29,ESP,7,false,false,false,dribbling,passing
+Jeremy Petris,FB,R,28,FRA,1,true,false,false,stamina,pace
+Manu García,MF,R,28,ESP,7,false,false,false,dribbling,passing
 Konstantinos Galanopoulos,MF,L,29,GRE,5,true,false,false,tackling,passing
-Benjamín Garré,MF,L,27,ARG,7,true,false,false,heading,finishing
-Uros Racic,MF,R,29,SRB,7,true,false,false,pace,dribbling
+Benjamín Garré,MF,L,26,ARG,7,true,false,false,heading,finishing
+Uros Racic,MF,R,28,SRB,7,true,false,false,pace,dribbling
 Diallo Sanoussi,MF,L,21,CIV,5,false,false,false,finishing,passing
-Martin Hongla,MF,R,29,CMR,8,true,false,false,stamina,dribbling
-Tom Dele-Bashiru,MF,R,24,NGA,5,false,false,false,tackling,heading
+Martin Hongla,MF,R,28,CMR,8,true,false,false,stamina,dribbling
+Tom Dele-Bashiru,MF,R,27,NGA,5,false,false,false,tackling,heading
 Michalis Voriazidis,MF,L,22,GRE,9,false,false,false,playmaking,finishing
 Mamadou Gning,MF,R,20,SEN,7,false,false,false,dribbling,passing
 Sarafianos Papasarafianos,MF,R,18,GRE,6,false,false,false,marking,passing
-Sebastián Palacios,MF,R,24,ARG,4,false,false,false,marking,passing
+Sebastián Palacios,MF,R,34,ARG,4,false,false,false,marking,passing
 Konstantinos Charoupas,MF,R,19,GRE,4,false,false,false,stamina,tackling
-Othmane Boussaid,MF,R,27,BEL,6,false,false,false,heading,pace
-Giannis Gianniotas,MF,L,34,GRE,5,false,false,false,finishing,pace
+Othmane Boussaid,MF,R,26,BEL,6,false,false,false,heading,pace
+Giannis Gianniotas,MF,L,33,GRE,5,false,false,false,finishing,pace
 Fredrik Jensen,MF,R,29,FIN,6,false,false,false,pace,stamina
 Christian Kouamé,FW,L,29,CIV,6,true,false,false,crossing,pace
-Tino Kadewere,FW,L,31,ZIM,7,false,false,false,finishing,pace
-Rafa Mir,FW,R,30,ESP,7,false,false,false,heading,pace
+Tino Kadewere,FW,L,30,ZIM,7,false,false,false,finishing,pace
+Rafa Mir,FW,R,29,ESP,7,false,false,false,heading,pace
 Migouel Alfarela,FW,L,29,FRA,10,false,false,false,dribbling,pace
-Bruma,FW,R,24,POR,6,false,false,false,pace,finishing
+Bruma,FW,R,32,POR,6,false,false,false,pace,finishing
 Loren Morón,FW,R,33,ESP,6,true,false,false,pace,crossing

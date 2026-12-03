@@ -1,21 +1,20 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Lee Seung-bin,GK,R,24,KOR,4,true,false,false,positioning,reflexes
+Lee Seung-bin,GK,R,36,KOR,4,true,false,false,positioning,reflexes
 Kim Do-dam,GK,R,24,KOR,8,false,false,false,rushing-out,penalty-saving
-Kim Min Jae,GK,R,30,KOR,6,false,false,false,tackling,heading
 Kang Dong-hyun,CB,R,24,KOR,4,true,false,false,tackling,heading
-Yeon Jei-min,CB,R,24,KOR,8,false,false,false,tackling,marking
+Yeon Jei-min,CB,R,33,KOR,8,false,false,false,tackling,marking
 Milan Obradovic,CB,L,27,SRB,4,true,false,false,tackling,marking
 Song Beom,CB,R,24,KOR,6,false,false,false,tackling,finishing
 Kim Jun-hyeong,FB,L,24,KOR,5,true,false,false,tackling,heading
 Tim Hartzell,FB,R,25,SWE,5,true,false,false,marking,passing
 Lee Hyo-jun,FB,R,24,KOR,8,false,false,false,tackling,marking
 Lee Gyu-bin,FB,R,24,KOR,6,false,false,false,tackling,heading
-Jang Hyun-soo,MF,R,24,KOR,4,true,false,false,passing,finishing
+Jang Hyun-soo,MF,R,33,KOR,4,true,false,false,passing,finishing
 Yeon Eung-bin,MF,R,24,KOR,4,true,false,false,passing,finishing
 Park Kyu Min,MF,R,26,KOR,2,true,false,false,pace,dribbling
-Ryu Seung-woo,MF,R,24,KOR,3,true,false,false,playmaking,passing
-Jeong Hyun-woo,MF,R,24,KOR,7,false,false,false,dribbling,passing
-Cho Ji-hun,MF,R,24,KOR,5,false,false,false,playmaking,dribbling
+Ryu Seung-woo,MF,R,33,KOR,3,false,false,false,playmaking,passing
+Jeong Hyun-woo,MF,R,26,KOR,7,true,false,false,dribbling,passing
+Cho Ji-hun,MF,R,36,KOR,5,false,false,false,playmaking,dribbling
 Rim Ji-min,MF,R,24,KOR,7,false,false,false,dribbling,passing
 Kim Jeong-hyeon,MF,R,24,KOR,7,false,false,false,marking,stamina
 Kim Seung-hyun,MF,R,24,KOR,9,false,false,false,tackling,heading

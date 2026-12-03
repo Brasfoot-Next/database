@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Lucas Wingert,GK,R,27,BRA,8,true,false,false,positioning,reflexes
+Saulo,GK,R,31,BRA,7,false,false,false,positioning,rushing-out
+Wesley,GK,R,24,BRA,9,false,false,false,reflexes,positioning
+Guilherme Dal Pian,CB,R,24,BRA,5,true,false,false,tackling,finishing
+Thassio,CB,R,24,BRA,8,false,false,false,tackling,heading
+Lucas Mota,CB,R,24,BRA,3,false,false,false,tackling,pace
+Lucas Dias,FB,R,24,BRA,5,true,false,false,tackling,finishing
+Matheus Mancini,FB,R,32,BRA,5,true,false,false,tackling,marking
+Léo Coltro,FB,R,24,BRA,4,false,false,false,tackling,marking
+Leandro Sergipe,FB,R,24,BRA,8,false,false,false,tackling,finishing
+Guilherme Xavier,MF,R,24,BRA,9,true,false,false,tackling,finishing
+Marthã,MF,R,29,BRA,6,true,false,false,tackling,pace
+Nelsinho,MF,R,24,BRA,7,true,false,false,dribbling,passing
+Fernando Canesin,MF,R,34,BRA,6,false,false,false,tackling,pace
+Lucas Stefanello,MF,R,24,BRA,3,false,false,false,passing,finishing
+Victor Silva,MF,R,24,BRA,5,false,false,false,playmaking,passing
+Felipe Muranga,MF,R,24,BRA,6,false,false,false,playmaking,passing
+Léo Passos,FW,R,27,BRA,8,true,false,false,finishing,passing
+Neto Berola,FW,R,39,BRA,7,true,false,false,heading,pace
+Bruno Alves,FW,R,34,BRA,5,false,false,false,finishing,stamina
+Marlinho,FW,R,24,BRA,6,false,false,false,finishing,passing
+Alason Carioca,FW,R,24,BRA,6,false,false,false,finishing,dribbling
+Bruno Mezenga,FW,R,40,BRA,8,false,false,false,dribbling,passing
+Gabriel Razera,FW,R,24,BRA,4,false,false,false,finishing,dribbling
+Luan,FW,R,24,BRA,5,false,false,false,finishing,passing

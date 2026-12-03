@@ -1,24 +1,24 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Anatoli Gospodinov,GK,L,33,BUL,5,true,false,false,rushing-out,reflexes
+Anatoli Gospodinov,GK,L,32,BUL,5,true,false,false,rushing-out,reflexes
 Yanko Georgiev,GK,R,38,BUL,6,false,false,false,positioning,penalty-saving
-Derick,CB,L,25,BRA,7,true,false,false,heading,stamina
+Derick,CB,L,24,BRA,7,true,false,false,heading,stamina
 Viktor Lyubenov,CB,R,20,BUL,6,false,false,false,passing,marking
-Vyacheslav Velyev,CB,R,24,UKR,5,false,false,false,tackling,marking
+Vyacheslav Velyev,CB,R,26,UKR,5,false,false,false,tackling,marking
 Martin Paskalev,CB,R,25,BUL,3,true,false,false,marking,stamina
 Simeon Vasilev,FB,L,21,BUL,5,false,false,false,passing,pace
-Dimitar Velkovski,FB,L,32,BUL,3,true,false,false,tackling,stamina
+Dimitar Velkovski,FB,L,31,BUL,3,true,false,false,tackling,stamina
 Adama Traore,FB,L,37,CIV,3,false,false,false,stamina,pace
-Viktor Popov,FB,R,27,BUL,6,true,false,false,stamina,pace
+Viktor Popov,FB,R,26,BUL,6,true,false,false,stamina,pace
 David Idowu,MF,R,27,NGA,3,true,false,false,dribbling,pace
 Dominik Yankov,MF,R,26,BUL,7,false,false,false,passing,stamina
-Svetoslav Kovachev,MF,R,29,BUL,7,true,false,false,dribbling,playmaking
-Serkan Yusein,MF,R,31,BUL,5,true,false,false,playmaking,passing
+Svetoslav Kovachev,MF,R,28,BUL,7,true,false,false,dribbling,playmaking
+Serkan Yusein,MF,R,30,BUL,5,true,false,false,playmaking,passing
 Burak Akıncı,MF,R,24,TUR,8,false,false,false,tackling,pace
-Antonio Vutov,MF,R,31,BUL,6,true,false,false,finishing,passing
-Lachezar Kotev,MF,R,29,BUL,7,false,false,false,passing,tackling
+Antonio Vutov,MF,R,30,BUL,6,true,false,false,finishing,passing
+Lachezar Kotev,MF,R,28,BUL,7,false,false,false,passing,tackling
 Birsent Karagaren,MF,R,34,BUL,5,false,false,false,pace,crossing
-Georgi Nikolov,FW,L,25,BUL,7,true,false,false,heading,stamina
-Atanas Kabov,FW,L,28,BUL,3,true,false,false,pace,dribbling
-Preslav Bachev,FW,L,21,BUL,3,false,false,false,finishing,dribbling
+Georgi Nikolov,FW,L,24,BUL,7,true,false,false,heading,stamina
+Atanas Kabov,FW,L,27,BUL,3,true,false,false,pace,dribbling
+Preslav Bachev,FW,L,20,BUL,3,false,false,false,finishing,dribbling
 Nabil Makni,FW,L,25,TUN,7,false,false,false,dribbling,pace
-Stanislav Ivanov,FW,R,28,BUL,5,false,false,false,pace,dribbling
+Stanislav Ivanov,FW,R,27,BUL,5,false,false,false,pace,dribbling

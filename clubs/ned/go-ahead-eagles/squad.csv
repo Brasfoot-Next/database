@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Kjetil Haug,GK,R,29,NOR,4,true,false,false,reflexes,penalty-saving
-Nick Marsman,GK,R,24,NED,8,false,false,false,penalty-saving,reflexes
+Kjetil Haug,GK,R,28,NOR,4,true,false,false,reflexes,penalty-saving
+Nick Marsman,GK,R,36,NED,8,false,false,false,penalty-saving,reflexes
 Thomas Hulleman,GK,R,24,NED,8,false,false,false,rushing-out,penalty-saving
 Nando Verdoni,GK,R,24,NED,6,false,false,false,reflexes,penalty-saving
-Gerrit Nauber,CB,R,35,GER,5,false,false,false,tackling,marking
-Joris Kramer,CB,L,31,NED,4,true,false,false,marking,pace
+Gerrit Nauber,CB,R,34,GER,5,false,false,false,tackling,marking
+Joris Kramer,CB,L,30,NED,4,true,false,false,marking,pace
 ,CB,R,24,CRO,8,false,false,false,tackling,heading
 ,CB,R,24,NED,8,false,false,false,tackling,heading
-Giovanni Van Zwam,CB,R,23,NED,5,true,false,false,pace,tackling
-Tomas Galvez,CB,R,24,FIN,4,false,false,false,tackling,heading
+Giovanni Van Zwam,CB,R,22,NED,5,true,false,false,pace,tackling
+Tomas Galvez,CB,R,21,FIN,4,false,false,false,tackling,heading
 Pim Saathof,CB,R,23,NED,2,false,false,false,tackling,dribbling
 Dani Tijman,CB,R,24,NED,9,false,false,false,tackling,pace
 Terence Lantveld,CB,R,24,NED,6,false,false,false,tackling,pace
-Dean James,FB,L,27,IDN,7,true,false,false,pace,stamina
-Julius Dirksen,FB,L,24,NED,2,false,false,false,pace,tackling
-Alfons Sampsted,FB,R,29,ISL,7,true,false,false,stamina,pace
-Evert Linthorst,MF,L,27,NED,5,true,false,false,stamina,passing
+Dean James,FB,L,26,IDN,7,true,false,false,pace,stamina
+Julius Dirksen,FB,L,23,NED,2,false,false,false,pace,tackling
+Alfons Sampsted,FB,R,28,ISL,7,true,false,false,stamina,pace
+Evert Linthorst,MF,L,26,NED,5,true,false,false,stamina,passing
 Robbin Weijenberg,MF,R,22,NED,5,true,false,false,pace,passing
-Mathis Suray,MF,L,26,BEL,6,true,false,false,stamina,passing
-Melle Meulensteen,MF,R,28,NED,5,true,false,false,stamina,heading
+Mathis Suray,MF,L,25,BEL,6,true,false,false,stamina,passing
+Melle Meulensteen,MF,R,27,NED,5,true,false,false,stamina,heading
 ,MF,R,24,NED,8,false,false,false,playmaking,passing
-Stefán Ingi Sigurðarson,FW,R,24,ISL,4,true,false,false,finishing,heading
-Søren Tengstedt,FW,R,24,DEN,5,true,false,false,finishing,heading
-Oskar Sivertsen,FW,L,23,NOR,6,false,false,false,pace,crossing
-Victor Edvardsen,FW,R,31,SWE,6,false,false,false,pace,stamina
-Richonell Margaret,FW,R,27,SUR,3,false,false,false,pace,stamina
-Thibo Baeten,FW,L,25,BEL,7,false,false,false,pace,stamina
+Stefán Ingi Sigurðarson,FW,R,25,ISL,4,true,false,false,finishing,heading
+Søren Tengstedt,FW,R,26,DEN,5,true,false,false,finishing,heading
+Oskar Sivertsen,FW,L,22,NOR,6,false,false,false,pace,crossing
+Victor Edvardsen,FW,R,30,SWE,6,false,false,false,pace,stamina
+Richonell Margaret,FW,R,26,SUR,3,false,false,false,pace,stamina
+Thibo Baeten,FW,L,24,BEL,7,false,false,false,pace,stamina
 Erik Flataker,FW,R,22,NOR,6,false,false,false,pace,finishing
 ,FW,R,24,GHA,8,false,false,false,finishing,dribbling

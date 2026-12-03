@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-David Volk,GK,R,26,RUS,2,true,false,false,reflexes,rushing-out
-Nikita Karabashev,GK,R,25,RUS,6,false,false,false,reflexes,positioning
+David Volk,GK,R,25,RUS,2,true,false,false,reflexes,rushing-out
+Nikita Karabashev,GK,R,24,RUS,6,false,false,false,reflexes,positioning
 Timur Magomedov,GK,L,25,RUS,5,false,false,false,reflexes,positioning
-Idar Shumakhov,CB,L,28,RUS,7,true,false,false,tackling,heading
-Kirill Zinovich,CB,R,24,BLR,7,false,false,false,passing,playmaking
-Makhmud Makhamadzhonov,CB,R,24,UZB,6,false,false,false,tackling,pace
-Andrés Alarcón,CB,L,26,COL,2,true,false,false,marking,heading
-Ilyas Akhmedov,FB,L,20,RUS,5,false,false,false,heading,marking
-Aleksandr Sandrachuk,FB,L,25,RUS,7,true,false,false,tackling,marking
-Mutalip Alibekov,FB,L,30,RUS,6,false,false,false,heading,passing
+Idar Shumakhov,CB,L,27,RUS,7,true,false,false,tackling,heading
+Kirill Zinovich,CB,R,23,BLR,7,false,false,false,passing,playmaking
+Makhmud Makhamadzhonov,CB,R,23,UZB,6,false,false,false,tackling,pace
+Andrés Alarcón,CB,L,25,COL,2,true,false,false,marking,heading
+Ilyas Akhmedov,FB,L,19,RUS,5,false,false,false,heading,marking
+Aleksandr Sandrachuk,FB,L,24,RUS,7,true,false,false,tackling,marking
+Mutalip Alibekov,FB,L,29,RUS,6,false,false,false,heading,passing
 Soslan Kagermazov,FB,R,30,RUS,6,true,false,false,stamina,pace
-Marat Apshatsev,MF,R,26,RUS,6,false,false,false,playmaking,dribbling
-Vladimir Khubulov,MF,L,26,RUS,7,false,false,false,finishing,heading
-Mohammad Javad Hosseinnejad,MF,R,24,IRN,4,false,false,false,playmaking,dribbling
-Daler Kuzyayev,MF,R,24,RUS,8,false,false,false,marking,stamina
-Houssem Mrezigue,MF,R,27,ALG,3,true,false,false,tackling,passing
+Marat Apshatsev,MF,R,25,RUS,6,false,false,false,playmaking,dribbling
+Vladimir Khubulov,MF,L,25,RUS,7,false,false,false,finishing,heading
+Mohammad Javad Hosseinnejad,MF,R,23,IRN,4,false,false,false,playmaking,dribbling
+Daler Kuzyayev,MF,R,33,RUS,8,false,false,false,marking,stamina
+Houssem Mrezigue,MF,R,26,ALG,3,true,false,false,tackling,passing
 Abdulpasha Dzhabrailov,MF,R,22,RUS,5,false,false,false,passing,tackling
-Dmitri Aleksandrov,MF,R,24,RUS,5,false,false,false,playmaking,finishing
-Nikita Glushkov,MF,L,28,RUS,6,true,false,false,tackling,passing
-Yegor Smelov,MF,R,24,RUS,3,false,false,false,playmaking,pace
+Dmitri Aleksandrov,MF,R,20,RUS,5,false,false,false,playmaking,finishing
+Nikita Glushkov,MF,L,27,RUS,6,true,false,false,tackling,passing
+Yegor Smelov,MF,R,21,RUS,3,false,false,false,playmaking,pace
 Temirkan Sundukov,MF,L,25,RUS,7,true,false,false,passing,crossing
-Daniil Lesovoy,MF,R,29,RUS,6,true,false,false,finishing,heading
+Daniil Lesovoy,MF,R,28,RUS,6,true,false,false,finishing,heading
 Razhab Magomedov,FW,R,26,RUS,5,true,false,false,passing,stamina
-Miro,FW,R,24,ANG,7,false,false,false,finishing,pace
-Gamid Agalarov,FW,R,27,RUS,5,true,false,false,dribbling,playmaking
-Serder Serderov,FW,R,33,RUS,7,false,false,false,finishing,stamina
+Miro,FW,R,23,ANG,7,false,false,false,finishing,pace
+Gamid Agalarov,FW,R,26,RUS,5,true,false,false,dribbling,playmaking
+Serder Serderov,FW,R,32,RUS,7,false,false,false,finishing,stamina

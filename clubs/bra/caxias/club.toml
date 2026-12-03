@@ -1,0 +1,14 @@
+name = "Caxias"
+country = "BRA"
+state = "RS"
+level = 9
+reputation = 1
+colors = ["#800020", "#FFFFFF"]
+
+[stadium]
+name = "Centenário"
+capacity = 22132
+
+[coach]
+name = "William de Mattia"
+country = "BRA"

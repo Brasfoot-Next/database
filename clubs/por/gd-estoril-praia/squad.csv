@@ -1,32 +1,32 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Joel Robles,GK,R,37,ESP,4,true,false,false,reflexes,penalty-saving
-Martin Turk,GK,L,24,SVN,7,false,false,false,reflexes,penalty-saving
+Joel Robles,GK,R,36,ESP,4,true,false,false,reflexes,penalty-saving
+Martin Turk,GK,L,23,SVN,7,false,false,false,reflexes,penalty-saving
 Diogo Dias,GK,R,24,POR,3,false,false,false,rushing-out,reflexes
-Fletcher Smythe-Lowe,GK,R,24,RSA,5,false,false,false,positioning,reflexes
-Ricard Sánchez,CB,R,24,ESP,8,true,false,false,tackling,pace
-Fernando Medrano,CB,R,24,ESP,7,true,false,false,tackling,finishing
-Ferro,CB,R,30,POR,5,false,false,false,heading,tackling
+Fletcher Smythe-Lowe,GK,R,19,RSA,5,false,false,false,positioning,reflexes
+Ricard Sánchez,CB,R,26,ESP,8,true,false,false,tackling,pace
+Fernando Medrano,CB,R,26,ESP,7,true,false,false,tackling,finishing
+Ferro,CB,R,29,POR,5,false,false,false,heading,tackling
 Antef Tsoungui,CB,R,24,BEL,5,false,false,false,pace,tackling
-Xavi Sintes,CB,R,26,ESP,5,false,false,false,tackling,marking
-Ismael Sierra,CB,R,24,ESP,3,false,false,false,tackling,marking
-Tiago Parente,CB,L,23,POR,7,false,false,false,tackling,pace
-Pedro Carvalho,CB,R,24,POR,6,false,false,false,stamina,pace
-Stelios Andreou,CB,R,25,CYP,4,false,false,false,stamina,pace
-Samuel Amissah,FB,L,24,ENG,4,true,false,false,marking,pace
-Fabrício Garcia,FB,L,26,CPV,7,false,false,false,finishing,pace
+Xavi Sintes,CB,R,25,ESP,5,false,false,false,tackling,marking
+Ismael Sierra,CB,R,23,ESP,3,false,false,false,tackling,marking
+Tiago Parente,CB,L,22,POR,7,false,false,false,tackling,pace
+Pedro Carvalho,CB,R,23,POR,6,false,false,false,stamina,pace
+Stelios Andreou,CB,R,24,CYP,4,false,false,false,stamina,pace
+Fabrício Garcia,FB,L,25,CPV,7,true,false,false,finishing,pace
 Roko Jurisic,FB,R,25,CRO,3,true,false,false,crossing,pace
-Jordan Arnolin,FB,R,24,POR,5,false,false,false,tackling,marking
+Samuel Amissah,FB,R,19,ENG,4,false,false,false,marking,pace
+Jordan Arnolin,FB,R,18,POR,5,false,false,false,tackling,marking
 Xeka,MF,R,32,POR,2,true,false,false,playmaking,passing
 Jordan Holsgrove,MF,L,27,SCO,6,true,false,false,passing,stamina
-João Carvalho,MF,L,30,POR,6,true,false,false,dribbling,passing
+João Carvalho,MF,L,29,POR,6,true,false,false,dribbling,passing
 Milan Robin,MF,R,27,FRA,7,true,false,false,stamina,pace
 Luís Gomes,MF,R,23,POR,5,false,false,false,dribbling,pace
-Tiago Brito,MF,R,23,POR,6,false,false,false,pace,tackling
-André Lacximicant,FW,L,26,POR,4,false,false,false,heading,finishing
-Axel Camblan,FW,R,24,FRA,5,false,false,false,pace,passing
+Tiago Brito,MF,R,22,POR,6,false,false,false,pace,tackling
+André Lacximicant,FW,L,25,POR,4,false,false,false,heading,finishing
+Axel Camblan,FW,R,23,FRA,5,false,false,false,pace,passing
 Nail Omerović,FW,R,24,BIH,7,false,false,false,finishing,passing
-Yanis Begraoui,FW,R,26,MAR,5,true,false,false,stamina,dribbling
+Yanis Begraoui,FW,R,25,MAR,5,true,false,false,stamina,dribbling
 Peixinho,FW,L,23,POR,5,false,false,false,pace,dribbling
-Israel Salazar,FW,R,24,ESP,7,false,false,false,dribbling,passing
-Rafik Guitane,FW,L,28,ALG,5,true,false,false,pace,dribbling
+Israel Salazar,FW,R,23,ESP,7,false,false,false,dribbling,passing
+Rafik Guitane,FW,L,27,ALG,5,true,false,false,pace,dribbling
 Khayon Edwards,FW,R,23,ENG,4,false,false,false,pace,finishing

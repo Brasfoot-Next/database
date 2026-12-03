@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Thiago Coelho,GK,R,31,BRA,4,true,false,false,positioning,rushing-out
+Rokenedy,GK,R,24,BRA,7,false,false,false,reflexes,positioning
+Thiago Ennes,CB,R,30,BRA,8,true,false,false,tackling,heading
+Eurico,CB,R,32,BRA,4,true,false,false,tackling,pace
+William Alves,CB,R,39,BRA,5,false,false,false,tackling,stamina
+Alex Ruan,FB,R,33,BRA,4,true,false,false,tackling,heading
+Matheus Vinícius,FB,R,24,BRA,3,true,false,false,tackling,pace
+Zé Mário,FB,R,34,BRA,5,false,false,false,marking,pace
+Rodrigues,FB,R,24,BRA,5,false,false,false,tackling,marking
+Pedro Favela,MF,R,24,BRA,9,true,false,false,playmaking,pace
+Fabinho,MF,R,40,BRA,8,true,false,false,dribbling,passing
+Arilson,MF,R,33,BRA,5,true,false,false,tackling,pace
+Matheus Melo,MF,R,24,BRA,3,true,false,false,tackling,passing
+Andrey,MF,R,28,BRA,6,false,false,false,dribbling,passing
+Willian Júnior,MF,R,24,BRA,4,false,false,false,playmaking,finishing
+Patrick Allan,MF,R,24,BRA,7,false,false,false,finishing,passing
+Silva,MF,R,31,BRA,8,false,false,false,passing,finishing
+João Pedro,MF,R,24,BRA,7,false,false,false,playmaking,finishing
+Matheus Cadorini,FW,R,24,BRA,6,true,false,false,finishing,dribbling
+Cassiano Bouzon,FW,R,24,BRA,9,true,false,false,finishing,heading
+Renato,FW,R,36,BRA,6,false,false,false,dribbling,passing
+Tiago Marques,FW,R,38,BRA,7,false,false,false,heading,pace
+Eron,FW,R,28,BRA,9,false,false,false,finishing,dribbling
+Alex Sandro,FW,R,31,BRA,6,false,false,false,finishing,heading
+Everaldo,FW,R,32,BRA,7,false,false,false,pace,finishing

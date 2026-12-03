@@ -1,0 +1,14 @@
+name = "Nacional"
+country = "BRA"
+state = "AM"
+level = 9
+reputation = 1
+colors = ["#0000FF", "#FFFFFF"]
+
+[stadium]
+name = "Arena da Amazônia"
+capacity = 44000
+
+[coach]
+name = "Kenji Santana"
+country = "BRA"

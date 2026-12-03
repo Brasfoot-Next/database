@@ -1,31 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 David Grilo,GK,R,31,POR,5,true,false,false,positioning,reflexes
-Léo Linck,GK,L,26,BRA,5,false,false,false,reflexes,rushing-out
-Diogo Pinto,GK,R,23,POR,7,false,false,false,penalty-saving,reflexes
-Bernardo Schappo,CB,L,29,BRA,6,false,false,false,stamina,heading
-Stefan Lekovic,CB,R,23,SRB,6,true,false,false,heading,passing
-Luan Patrick,CB,R,25,BRA,7,true,false,false,tackling,marking
-Atanas Chernev,CB,L,25,BUL,7,false,false,false,tackling,marking
-Lucas Mincarelli,FB,L,23,FRA,7,false,false,false,tackling,marking
-Max Scholze,FB,L,22,GER,6,true,false,false,tackling,marking
-Rafa Soares,FB,L,32,POR,6,false,false,false,pace,stamina
-Jefferson Encada,FB,R,29,GNB,5,true,false,false,pace,dribbling
+Léo Linck,GK,L,25,BRA,5,false,false,false,reflexes,rushing-out
+Diogo Pinto,GK,R,22,POR,7,false,false,false,penalty-saving,reflexes
+Bernardo Schappo,CB,L,27,BRA,6,false,false,false,stamina,heading
+Stefan Lekovic,CB,R,22,SRB,6,true,false,false,heading,passing
+Luan Patrick,CB,R,24,BRA,7,true,false,false,tackling,marking
+Atanas Chernev,CB,L,24,BUL,7,false,false,false,tackling,marking
+Lucas Mincarelli,FB,L,22,FRA,7,false,false,false,tackling,marking
+Max Scholze,FB,L,21,GER,6,true,false,false,tackling,marking
+Rafa Soares,FB,L,31,POR,6,false,false,false,pace,stamina
+Jefferson Encada,FB,R,28,GNB,5,true,false,false,pace,dribbling
 Kevin Höög Jansson,MF,L,26,SWE,7,true,false,false,passing,stamina
-Robinho,MF,R,25,BRA,5,true,false,false,stamina,passing
-Lovro Zvonarek,MF,R,22,CRO,7,true,false,false,pace,passing
+Robinho,MF,R,24,BRA,5,true,false,false,stamina,passing
+Lovro Zvonarek,MF,R,21,CRO,7,true,false,false,pace,passing
 Vuk Pavićević,MF,R,24,MNE,9,false,false,false,marking,pace
-Joan Jordán,MF,R,33,ESP,6,false,false,false,playmaking,passing
-Tom Moustier,MF,R,25,FRA,6,true,false,false,stamina,dribbling
+Joan Jordán,MF,R,32,ESP,6,false,false,false,playmaking,passing
+Tom Moustier,MF,R,24,FRA,6,true,false,false,stamina,dribbling
 Eddy Doué,MF,R,21,CIV,3,false,false,false,playmaking,dribbling
 Emerson Vanga,MF,R,24,FRA,6,false,false,false,dribbling,passing
-Santiago Serra,MF,R,24,POR,5,false,false,false,finishing,passing
+Santiago Serra,MF,R,19,POR,5,false,false,false,finishing,passing
 Ianis Stoica,FW,L,24,ROU,4,true,false,false,pace,stamina
 Rodrigo Dudok,FW,R,19,URU,5,false,false,false,finishing,heading
-Jeremy Arévalo,FW,R,24,ECU,7,false,false,false,finishing,dribbling
-Leandro Antonetti,FW,R,24,PUR,7,false,false,false,dribbling,playmaking
+Jeremy Arévalo,FW,R,21,ECU,7,false,false,false,finishing,dribbling
+Leandro Antonetti,FW,R,23,PUR,7,false,false,false,dribbling,playmaking
 Yang Si-Woo,FW,R,24,KOR,7,false,false,false,finishing,heading
-René Mitongo,FW,R,24,BEL,4,false,false,false,dribbling,passing
+René Mitongo,FW,R,18,BEL,4,false,false,false,dribbling,passing
 Henrique Poniewas,FW,R,24,BRA,6,false,false,false,finishing,dribbling
 Alisson Souza,FW,L,22,BRA,2,false,false,false,heading,stamina
 Bénito,FW,R,23,FRA,5,false,false,false,pace,dribbling
-Abraham Marcus,FW,L,27,NGA,6,true,false,false,pace,stamina
+Abraham Marcus,FW,L,26,NGA,6,true,false,false,pace,stamina

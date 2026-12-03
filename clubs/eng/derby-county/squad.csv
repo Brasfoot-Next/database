@@ -1,34 +1,34 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Jacob Widell Zetterstrom,GK,R,29,SWE,5,true,false,false,penalty-saving,reflexes
-Richard O'Donnell,GK,R,24,ENG,8,false,false,false,positioning,reflexes
+Jacob Widell Zetterstrom,GK,R,28,SWE,5,true,false,false,penalty-saving,reflexes
+Richard O'Donnell,GK,R,38,ENG,8,false,false,false,positioning,reflexes
 Josh Vickers,GK,R,31,ENG,9,false,false,false,rushing-out,reflexes
-Nicholas Bilokapic,GK,R,25,AUS,5,false,false,false,penalty-saving,positioning
-Derry Murkin,CB,R,24,ENG,7,false,false,false,marking,pace
+Nicholas Bilokapic,GK,R,24,AUS,5,false,false,false,penalty-saving,positioning
+Derry Murkin,CB,R,27,ENG,7,false,false,false,marking,pace
 Matt Clarke,CB,L,30,ENG,6,false,false,false,marking,tackling
-Sondre Langas,CB,R,26,NOR,7,true,false,false,pace,stamina
-Jack Robinson,CB,L,34,ENG,7,false,false,false,marking,tackling
+Sondre Langas,CB,R,25,NOR,7,true,false,false,pace,stamina
+Jack Robinson,CB,L,33,ENG,7,false,false,false,marking,tackling
 Ryan Nyambe,CB,R,29,NAM,7,false,false,false,pace,stamina
-Shane Duffy,CB,R,35,IRL,4,false,false,false,heading,tackling
+Shane Duffy,CB,R,34,IRL,4,false,false,false,heading,tackling
 Dion Sanderson,CB,R,27,ENG,8,true,false,false,tackling,stamina
 Isaac Gordon,CB,R,24,ENG,6,false,false,false,marking,pace
 Eiran Cashin,CB,L,25,IRL,1,false,false,false,heading,tackling
-Craig Forsyth,FB,L,38,SCO,6,true,false,false,heading,tackling
+Craig Forsyth,FB,L,37,SCO,6,true,false,false,heading,tackling
 Charlie Taylor,FB,L,33,ENG,6,false,false,false,tackling,crossing
 Max Johnston,FB,R,23,SCO,5,true,false,false,stamina,pace
-David Ozoh,MF,R,22,ENG,5,true,false,false,passing,stamina
-Bobby Clark,MF,R,22,ENG,5,true,false,false,playmaking,dribbling
+David Ozoh,MF,R,21,ENG,5,true,false,false,passing,stamina
+Bobby Clark,MF,R,21,ENG,5,true,false,false,playmaking,dribbling
 Sammie Szmodics,MF,R,31,IRL,1,true,false,false,stamina,finishing
-Filip Bilbija,MF,R,27,GER,6,false,false,false,stamina,dribbling
-Alex Mowatt,MF,L,32,ENG,5,false,false,false,stamina,passing
-Joe Ward,MF,R,32,ENG,9,false,false,false,stamina,pace
-Ryan Hedges,MF,L,32,WAL,6,false,false,false,pace,stamina
+Filip Bilbija,MF,R,26,GER,6,false,false,false,stamina,dribbling
+Alex Mowatt,MF,L,31,ENG,5,false,false,false,stamina,passing
+Joe Ward,MF,R,31,ENG,9,false,false,false,stamina,pace
+Ryan Hedges,MF,L,31,WAL,6,false,false,false,pace,stamina
 Lewis Travis,MF,R,29,ENG,5,true,false,false,stamina,tackling
-Oscar Fraulo,MF,R,24,DEN,4,false,false,false,passing,pace
+Oscar Fraulo,MF,R,23,DEN,4,false,false,false,passing,pace
 Charlie Smith,MF,R,24,ENG,5,false,false,false,playmaking,dribbling
 Patrick Agyemang,FW,R,26,USA,4,true,false,false,finishing,stamina
 Carlton Morris,FW,R,31,ENG,4,true,false,false,heading,finishing
-Rhian Brewster,FW,L,27,ENG,6,false,false,false,pace,dribbling
-Lars-Jørgen Salvesen,FW,R,24,NOR,8,false,false,false,dribbling,passing
-Mohammed Fuseini,FW,R,25,GHA,5,false,false,false,pace,finishing
+Rhian Brewster,FW,L,26,ENG,6,false,false,false,pace,dribbling
+Lars-Jørgen Salvesen,FW,R,30,NOR,8,false,false,false,dribbling,passing
+Mohammed Fuseini,FW,R,24,GHA,5,false,false,false,pace,finishing
 Henrik Meister,FW,R,23,DEN,5,false,false,false,pace,finishing
 Corey Blackett Taylor,FW,L,29,ENG,4,false,false,false,pace,dribbling

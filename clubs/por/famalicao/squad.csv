@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Ivan Zlobin,GK,R,30,RUS,5,false,false,false,reflexes,positioning
+Ivan Zlobin,GK,R,29,RUS,5,false,false,false,reflexes,positioning
 Gabriel Cabral,GK,R,24,BRA,6,false,false,false,penalty-saving,positioning
-Lazar Carevic,GK,R,28,MNE,6,true,false,false,reflexes,positioning
-Leonardo Realpe,CB,R,26,ECU,7,true,false,false,passing,tackling
-Finn Van Breemen,CB,L,24,NED,7,true,false,false,stamina,passing
+Lazar Carevic,GK,R,27,MNE,6,true,false,false,reflexes,positioning
+Leonardo Realpe,CB,R,25,ECU,7,true,false,false,passing,tackling
+Finn Van Breemen,CB,L,23,NED,7,true,false,false,stamina,passing
 Víctor Rofino,CB,R,24,GNB,5,false,false,false,heading,stamina
-Vojin Serafimović,CB,R,24,SRB,4,false,false,false,heading,stamina
+Vojin Serafimović,CB,R,21,SRB,4,false,false,false,heading,stamina
 Matheus Mattara,CB,R,24,BRA,9,false,false,false,tackling,marking
-Leny Meyer,FB,L,23,SUI,3,false,false,false,stamina,marking
+Leny Meyer,FB,L,22,SUI,3,false,false,false,stamina,marking
 Pedro Bondo,FB,L,22,ANG,6,true,false,false,pace,stamina
-Gustavo Garcia,FB,R,25,BRA,7,false,false,false,stamina,pace
-Rodrigo Pinheiro,FB,R,25,POR,8,true,false,false,pace,crossing
-Tom Van De Looi,MF,R,28,NED,5,true,false,false,stamina,passing
-Marcos Peña,MF,R,22,ESP,5,true,false,false,passing,playmaking
-Pedro Santos,MF,L,24,POR,6,true,false,false,pace,dribbling
+Gustavo Garcia,FB,R,24,BRA,7,false,false,false,stamina,pace
+Rodrigo Pinheiro,FB,R,24,POR,8,true,false,false,pace,crossing
+Tom Van De Looi,MF,R,27,NED,5,true,false,false,stamina,passing
+Marcos Peña,MF,R,21,ESP,5,true,false,false,passing,playmaking
+Pedro Santos,MF,L,23,POR,6,true,false,false,pace,dribbling
 Mathias De Amorim,MF,L,22,POR,5,true,false,false,dribbling,passing
-Paulo Moreira,MF,R,24,POR,4,false,false,false,passing,pace
-Tamás Szűcs,MF,R,24,HUN,4,false,false,false,finishing,playmaking
-Mathis Jangéal,MF,R,24,FRA,7,false,false,false,tackling,passing
-Sorriso,FW,L,26,BRA,5,true,false,false,pace,dribbling
-Umar Abubakar,FW,R,21,NGA,5,false,false,false,pace,heading
-Óscar Aranda,FW,L,25,ESP,2,true,false,false,dribbling,pace
-Romeo Beney,FW,R,22,SUI,4,false,false,false,finishing,pace
+Paulo Moreira,MF,R,26,POR,4,false,false,false,passing,pace
+Tamás Szűcs,MF,R,21,HUN,4,false,false,false,finishing,playmaking
+Mathis Jangéal,MF,R,18,FRA,7,false,false,false,tackling,passing
+Sorriso,FW,L,25,BRA,5,true,false,false,pace,dribbling
+Umar Abubakar,FW,R,20,NGA,5,false,false,false,pace,heading
+Óscar Aranda,FW,L,24,ESP,2,true,false,false,dribbling,pace
+Romeo Beney,FW,R,21,SUI,4,false,false,false,finishing,pace
 Gil Dias,FW,L,30,POR,7,false,false,false,dribbling,stamina
-Patricio Salas,FW,R,24,MEX,8,false,false,false,finishing,heading
-Georgios Koutsias,FW,R,23,GRE,4,false,false,false,pace,finishing
+Patricio Salas,FW,R,22,MEX,8,false,false,false,finishing,heading
+Georgios Koutsias,FW,R,22,GRE,4,false,false,false,pace,finishing

@@ -1,0 +1,14 @@
+name = "Santa Cruz"
+country = "BRA"
+state = "PE"
+level = 11
+reputation = 2
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Arruda"
+capacity = 60044
+
+[coach]
+name = "Cristian de Souza"
+country = "BRA"

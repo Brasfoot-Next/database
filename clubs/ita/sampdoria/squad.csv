@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Peter Vindahl,GK,R,29,DEN,6,true,false,false,reflexes,penalty-saving
+Peter Vindahl,GK,R,28,DEN,6,true,false,false,reflexes,penalty-saving
 Andrey Krastev,GK,R,24,BUL,4,false,false,false,penalty-saving,reflexes
-Samuele Massolo,GK,R,24,ITA,6,false,false,false,positioning,reflexes
-Mattia Viti,CB,L,25,ITA,9,true,false,false,heading,tackling
-Stefan Gartenmann,CB,R,24,SUI,6,true,false,false,tackling,heading
-Luca Ravanelli,CB,R,30,ITA,5,false,false,false,tackling,marking
-Filippo Delli Carri,CB,L,28,ITA,3,false,false,false,marking,tackling
-Alex Ferrari,CB,R,33,ITA,6,false,false,false,stamina,marking
-Alessandro Di Pardo,CB,R,28,ITA,5,false,false,false,pace,stamina
+Samuele Massolo,GK,R,30,ITA,6,false,false,false,positioning,reflexes
+Mattia Viti,CB,L,24,ITA,9,true,false,false,heading,tackling
+Stefan Gartenmann,CB,R,29,SUI,6,true,false,false,tackling,heading
+Luca Ravanelli,CB,R,29,ITA,5,false,false,false,tackling,marking
+Filippo Delli Carri,CB,L,27,ITA,3,false,false,false,marking,tackling
+Alex Ferrari,CB,R,32,ITA,6,false,false,false,stamina,marking
+Alessandro Di Pardo,CB,R,27,ITA,5,false,false,false,pace,stamina
 Karim Diop,CB,R,24,ITA,8,false,false,false,tackling,heading
-Bjorn Meijer,FB,L,24,NED,7,true,false,false,stamina,crossing
-Fabio Depaoli,FB,R,30,ITA,6,true,false,false,stamina,dribbling
-Kevin Mbabu,FB,R,32,SUI,4,false,false,false,pace,stamina
-Liam Henderson,MF,R,31,SCO,2,true,false,false,stamina,pace
-Manuel Cicconi,MF,L,30,ITA,5,true,false,false,stamina,passing
-Yari Verschaeren,MF,R,26,BEL,6,true,false,false,dribbling,passing
-Nikola Sekulov,MF,R,25,ITA,5,false,false,false,dribbling,passing
-Danel Sinani,MF,R,24,LUX,8,false,false,false,finishing,passing
-Oliver Abildgaard,MF,L,31,DEN,7,true,false,false,heading,passing
+Bjorn Meijer,FB,L,23,NED,7,true,false,false,stamina,crossing
+Fabio Depaoli,FB,R,29,ITA,6,true,false,false,stamina,dribbling
+Kevin Mbabu,FB,R,31,SUI,4,false,false,false,pace,stamina
+Liam Henderson,MF,R,30,SCO,2,true,false,false,stamina,pace
+Manuel Cicconi,MF,L,29,ITA,5,true,false,false,stamina,passing
+Yari Verschaeren,MF,R,25,BEL,6,true,false,false,dribbling,passing
+Nikola Sekulov,MF,R,24,ITA,5,false,false,false,dribbling,passing
+Danel Sinani,MF,R,29,LUX,8,false,false,false,finishing,passing
+Oliver Abildgaard,MF,L,30,DEN,7,true,false,false,heading,passing
 Francesco Conti,MF,R,22,ITA,2,false,false,false,pace,dribbling
-Antoine Makoumbou,MF,R,29,CGO,5,false,false,false,stamina,dribbling
+Antoine Makoumbou,MF,R,28,CGO,5,false,false,false,stamina,dribbling
 Salvatore Esposito,MF,R,26,ITA,3,false,false,false,stamina,playmaking
-Tobias Lauritsen,FW,R,30,NOR,7,true,false,false,heading,finishing
-Lorenzo Insigne,FW,R,24,ITA,5,true,false,false,dribbling,passing
-Tjas Begic,FW,R,24,SVN,5,false,false,false,pace,dribbling
-Yann Karamoh,FW,R,24,FRA,5,false,false,false,finishing,heading
-Lorenzo Mezzotero,FW,R,24,AZE,4,false,false,false,finishing,heading
-Gennaro Tutino,FW,R,31,ITA,5,false,false,false,pace,finishing
+Tobias Lauritsen,FW,R,29,NOR,7,true,false,false,heading,finishing
+Lorenzo Insigne,FW,R,35,ITA,5,false,false,false,dribbling,passing
+Tjas Begic,FW,R,23,SVN,5,true,false,false,pace,dribbling
+Yann Karamoh,FW,R,28,FRA,5,false,false,false,finishing,heading
+Lorenzo Mezzotero,FW,R,18,AZE,4,false,false,false,finishing,heading
+Gennaro Tutino,FW,R,30,ITA,5,false,false,false,pace,finishing

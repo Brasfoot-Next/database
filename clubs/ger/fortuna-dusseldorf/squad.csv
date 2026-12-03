@@ -1,31 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Lasse Rieß,GK,R,24,GER,6,true,false,false,penalty-saving,reflexes
+Lasse Rieß,GK,R,25,GER,6,true,false,false,penalty-saving,reflexes
 Louis Lord,GK,R,23,GER,4,false,false,false,penalty-saving,reflexes
 Milán Czakó,GK,R,24,HUN,5,false,false,false,reflexes,positioning
-Steven van der Sloot,CB,R,24,NED,9,true,false,false,tackling,heading
-Dominique Heintz,CB,L,34,GER,10,false,false,false,marking,tackling
+Dominique Heintz,CB,L,33,GER,10,true,false,false,marking,tackling
 Lukas Bornschein,CB,R,24,GER,5,true,false,false,heading,stamina
-Tim Oberdorf,CB,R,31,GER,6,false,false,false,marking,stamina
+Tim Oberdorf,CB,R,30,GER,6,false,false,false,marking,stamina
 Felix Meiser,CB,R,20,GER,6,false,false,false,tackling,heading
 Noah Egouli,CB,R,24,GER,4,false,false,false,tackling,pace
 Elias Egouli,CB,R,25,GER,6,false,false,false,tackling,heading
-Erik Wekesser,FB,L,30,GER,7,true,false,false,pace,stamina
-Matthias Zimmermann,FB,R,35,GER,5,false,false,false,stamina,marking
-Sascha Risch,FB,R,27,GER,7,true,false,false,stamina,pace
+Erik Wekesser,FB,L,29,GER,7,true,false,false,pace,stamina
+Sascha Risch,FB,L,26,GER,7,false,false,false,stamina,pace
+Steven van der Sloot,FB,R,24,NED,9,true,false,false,crossing,passing
+Matthias Zimmermann,FB,R,34,GER,5,false,false,false,stamina,marking
 Kaden Amaniampong,FB,R,23,GER,5,false,false,false,pace,passing
 Yassine Bouchama,MF,R,30,GER,6,true,false,false,dribbling,passing
-Andreas Muller,MF,R,27,GER,6,true,false,false,stamina,passing
-Jorrit Hendrix,MF,L,32,NED,7,true,false,false,stamina,tackling
-Philipp Forster,MF,L,32,GER,5,true,false,false,stamina,passing
-Jomaine Consbruch,MF,R,25,GER,3,false,false,false,stamina,dribbling
-Marcel Benger,MF,R,29,GER,3,false,false,false,stamina,marking
+Andreas Muller,MF,R,26,GER,6,true,false,false,stamina,passing
+Jorrit Hendrix,MF,L,31,NED,7,true,false,false,stamina,tackling
+Philipp Forster,MF,L,31,GER,5,true,false,false,stamina,passing
+Jomaine Consbruch,MF,R,24,GER,3,false,false,false,stamina,dribbling
+Marcel Benger,MF,R,28,GER,3,false,false,false,stamina,marking
 Miguel Fernandes Gonçalves,MF,R,24,LUX,8,false,false,false,passing,finishing
 Anas Slimani,MF,R,24,MAR,4,false,false,false,marking,pace
 Elias Arden,MF,R,24,GER,6,false,false,false,passing,pace
-Hamza Anhari,MF,R,24,MAR,3,false,false,false,marking,pace
-Eric Hottmann,FW,R,27,GER,7,true,false,false,pace,heading
+Hamza Anhari,MF,R,22,MAR,3,false,false,false,marking,pace
+Eric Hottmann,FW,R,26,GER,7,true,false,false,pace,heading
 Lukas Eixler,FW,R,24,GER,5,true,false,false,heading,pace
-Filimon Gerezgiher,FW,R,24,ERI,6,false,false,false,finishing,heading
+Filimon Gerezgiher,FW,R,26,ERI,6,false,false,false,finishing,heading
 Fabian Schleusener,FW,R,35,GER,3,false,false,false,pace,stamina
-Jordi Paulina,FW,R,24,CUW,6,false,false,false,dribbling,finishing
+Jordi Paulina,FW,R,22,CUW,6,false,false,false,dribbling,finishing
 Kilian Sauck,FW,R,24,GER,7,false,false,false,finishing,stamina

@@ -1,34 +1,34 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Ioannis Gelios,GK,R,24,GRE,4,false,false,false,reflexes,positioning
-Panagiotis Ginis,GK,L,28,GRE,7,false,false,false,reflexes,rushing-out
-Nikola Vasiljevic,GK,R,31,SRB,6,true,false,false,positioning,reflexes
+Ioannis Gelios,GK,R,34,GRE,4,false,false,false,reflexes,positioning
+Panagiotis Ginis,GK,L,27,GRE,7,false,false,false,reflexes,rushing-out
+Nikola Vasiljevic,GK,R,30,SRB,6,true,false,false,positioning,reflexes
 Pavlos Varelas,GK,L,19,GRE,6,false,false,false,rushing-out,positioning
-Álex Pérez,CB,L,21,ESP,9,false,false,false,heading,tackling
+Álex Pérez,CB,L,20,ESP,9,false,false,false,heading,tackling
 Stefanos Stroungis,CB,R,29,GRE,4,true,false,false,heading,stamina
-Ilias Chatzitheodoridis,CB,R,24,GRE,9,false,false,false,marking,pace
-Panagiotis Panagiotou,CB,L,25,GRE,5,false,false,false,marking,stamina
-Messemo Bakayoko,CB,R,24,FRA,9,false,false,false,heading,stamina
+Panagiotis Panagiotou,CB,L,24,GRE,5,false,false,false,marking,stamina
+Messemo Bakayoko,CB,R,32,FRA,9,false,false,false,heading,stamina
 Dimitrios Naoumis,CB,R,24,GRE,5,false,false,false,tackling,pace
 Axel Guessand,CB,L,22,FRA,6,false,false,false,tackling,pace
 Rodrigues,CB,R,29,BRA,8,true,false,false,tackling,stamina
 Julio Alonso,FB,L,28,ESP,4,true,false,false,pace,stamina
-Petros Kaloutsikidis,FB,L,26,GRE,6,false,false,false,dribbling,pace
+Petros Kaloutsikidis,FB,L,25,GRE,6,false,false,false,dribbling,pace
+Ilias Chatzitheodoridis,FB,R,29,GRE,9,false,false,false,crossing,passing
 Uros Ignjatovic,FB,R,26,SRB,5,true,false,false,tackling,stamina
 Aarón Martín,MF,R,20,ESP,3,false,false,false,stamina,pace
-Djibril Diarra,MF,R,23,SEN,6,false,false,false,passing,finishing
+Djibril Diarra,MF,R,22,SEN,6,false,false,false,passing,finishing
 Juan Cataldi,MF,R,28,ARG,5,true,false,false,passing,playmaking
-Argyris Liatsikouras,MF,R,24,GRE,8,false,false,false,passing,finishing
-Arnór Sigurðsson,MF,R,24,ISL,5,false,false,false,playmaking,dribbling
+Argyris Liatsikouras,MF,R,20,GRE,8,false,false,false,passing,finishing
+Arnór Sigurðsson,MF,R,27,ISL,5,false,false,false,playmaking,dribbling
 Josete Miranda,MF,R,28,EQG,3,false,false,false,finishing,heading
 Ben Zidane,MF,R,24,CIV,4,false,false,false,playmaking,pace
 Eugene Frimpong,MF,R,24,GHA,7,true,false,false,dribbling,playmaking
-Ahmad Mendes Moreira,MF,R,32,GUI,5,false,false,false,heading,stamina
+Ahmad Mendes Moreira,MF,R,31,GUI,5,false,false,false,heading,stamina
 Marcelino Carreazo,MF,R,27,COL,7,true,false,false,finishing,playmaking
 Gonzalo Piñeiro,MF,R,26,ARG,1,true,false,false,stamina,passing
 Erik Hamza,MF,R,19,GRE,1,false,false,false,dribbling,passing
 Julián Bonetto,MF,R,33,ARG,6,false,false,false,finishing,heading
-Kenneth Vargas,MF,L,25,CRC,6,false,false,false,heading,stamina
+Kenneth Vargas,MF,L,24,CRC,6,false,false,false,heading,stamina
 Jovanny Bolívar,FW,R,25,VEN,7,true,false,false,crossing,pace
 Savvas Mouzakis,FW,R,22,GRE,4,true,false,false,heading,finishing
-Dawid Kurminowski,FW,R,28,POL,6,false,false,false,pace,stamina
+Dawid Kurminowski,FW,R,27,POL,6,false,false,false,pace,stamina
 Stavros Angelis,FW,R,24,GRE,8,false,false,false,finishing,heading

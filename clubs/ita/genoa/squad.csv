@@ -1,29 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Justin Bijlow,GK,R,29,NED,6,true,false,false,penalty-saving,reflexes
-Daniele Sommariva,GK,R,30,ITA,7,false,false,false,reflexes,penalty-saving
-Franz Stolz,GK,R,26,AUT,6,false,false,false,reflexes,penalty-saving
-Kingsley Ehizibue,CB,R,24,NED,5,false,false,false,tackling,heading
-Leo Østigård,CB,R,24,NOR,4,false,false,false,marking,pace
+Justin Bijlow,GK,R,28,NED,6,true,false,false,penalty-saving,reflexes
+Daniele Sommariva,GK,R,29,ITA,7,false,false,false,reflexes,penalty-saving
+Franz Stolz,GK,R,25,AUT,6,false,false,false,reflexes,penalty-saving
+Leo Østigård,CB,R,27,NOR,4,false,false,false,marking,pace
 Johan Vasquez,CB,L,28,MEX,5,true,false,false,stamina,heading
-Alessandro Marcandalli,CB,R,25,ITA,2,true,false,false,pace,marking
-David Puczka,CB,R,24,AUT,9,false,false,false,tackling,heading
-Sebastian Otoa,CB,R,23,DEN,5,false,false,false,tackling,pace
-Mario Mitaj,FB,L,24,ALB,2,true,false,false,pace,stamina
-Cody Drameh,FB,R,25,ENG,5,true,false,false,pace,stamina
-Stefano Sabelli,FB,R,34,ITA,6,false,false,false,stamina,pace
-Alex Amorim,MF,R,22,BRA,2,true,false,false,dribbling,passing
-Tommaso Baldanzi,MF,L,24,ITA,7,true,false,false,playmaking,dribbling
-Ethan Meichtry,MF,L,22,SUI,1,true,false,false,dribbling,pace
-Hamed Traorè,MF,R,24,CIV,5,false,false,false,playmaking,pace
-Morten Frendrup,MF,L,26,DEN,8,true,false,false,stamina,tackling
-Samuel Wiafe,MF,R,24,ITA,8,false,false,false,tackling,passing
-Mikael Egill Ellertsson,MF,L,25,ISL,7,false,false,false,stamina,dribbling
-Djibril Sow,MF,R,30,SUI,4,false,false,false,stamina,pace
-Vitinha,FW,R,27,POR,6,true,false,false,dribbling,finishing
-Junior Messias,FW,L,36,BRA,5,false,false,false,dribbling,pace
-Elias Havel,FW,L,24,AUT,4,false,false,false,pace,finishing
-Milutin Osmajic,FW,L,28,MNE,7,false,false,false,pace,finishing
-Joi Nuredini,FW,R,24,ALB,7,false,false,false,finishing,dribbling
-Lorenzo Colombo,FW,L,25,ITA,9,true,false,false,finishing,heading
-Lorenzo Venturino,FW,R,21,ITA,6,false,false,false,pace,passing
+Alessandro Marcandalli,CB,R,24,ITA,2,true,false,false,pace,marking
+Sebastian Otoa,CB,R,22,DEN,5,false,false,false,tackling,pace
+Mario Mitaj,FB,L,23,ALB,2,true,false,false,pace,stamina
+Kingsley Ehizibue,FB,R,31,NED,5,true,false,false,crossing,passing
+Cody Drameh,FB,R,25,ENG,5,false,false,false,pace,stamina
+Stefano Sabelli,FB,R,33,ITA,6,false,false,false,stamina,pace
+David Puczka,FB,R,21,AUT,9,false,false,false,crossing,passing
+Alex Amorim,MF,R,21,BRA,2,true,false,false,dribbling,passing
+Tommaso Baldanzi,MF,L,23,ITA,7,true,false,false,playmaking,dribbling
+Ethan Meichtry,MF,L,21,SUI,1,true,false,false,dribbling,pace
+Hamed Traorè,MF,R,26,CIV,5,false,false,false,playmaking,pace
+Morten Frendrup,MF,L,25,DEN,8,true,false,false,stamina,tackling
+Samuel Wiafe,MF,R,18,ITA,8,false,false,false,tackling,passing
+Mikael Egill Ellertsson,MF,L,24,ISL,7,false,false,false,stamina,dribbling
+Djibril Sow,MF,R,29,SUI,4,false,false,false,stamina,pace
+Junior Messias,FW,L,35,BRA,5,false,false,false,dribbling,pace
+Elias Havel,FW,L,23,AUT,4,false,false,false,pace,finishing
+Milutin Osmajic,FW,L,27,MNE,7,false,false,false,pace,finishing
+Joi Nuredini,FW,R,19,ALB,7,false,false,false,finishing,dribbling
+Lorenzo Colombo,FW,L,24,ITA,9,true,false,false,finishing,heading
+Lorenzo Venturino,FW,R,20,ITA,6,false,false,false,pace,passing
 Stephan El Shaarawy,FW,L,34,ITA,6,false,false,false,dribbling,playmaking

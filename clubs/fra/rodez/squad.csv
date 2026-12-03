@@ -1,26 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Quentin Braat,GK,R,30,FRA,7,true,false,false,reflexes,penalty-saving
+Quentin Braat,GK,R,29,FRA,7,true,false,false,reflexes,penalty-saving
 Lucas Margueron,GK,R,26,FRA,10,false,false,false,reflexes,penalty-saving
 Enzo Crombez,GK,R,24,FRA,5,false,false,false,rushing-out,reflexes
-Raphael Lipinski,CB,L,25,FRA,7,true,false,false,stamina,pace
+Raphael Lipinski,CB,L,24,FRA,7,true,false,false,stamina,pace
 Mathis Magnin,CB,R,25,SUI,8,false,false,false,tackling,heading
 Mohamed Sylla,CB,R,24,FRA,8,false,false,false,tackling,pace
 Dylan Vangi,CB,R,22,FRA,5,false,false,false,heading,pace
-Ryan Ponti,CB,L,29,MAD,6,true,false,false,pace,dribbling
+Ryan Ponti,CB,L,28,MAD,6,true,false,false,pace,dribbling
 Jean Lambert Evans,FB,L,28,FRA,2,true,false,false,dribbling,crossing
 Cheick Doumbia,FB,R,24,MLI,6,false,false,false,tackling,stamina
 Loni Laurent,FB,R,26,FRA,5,true,false,false,tackling,marking
 Steven Luyambula,FB,R,24,FRA,5,false,false,false,tackling,pace
-Jordan Mendes,MF,R,23,CPV,6,true,false,false,pace,passing
-Damjan Pavlović,MF,R,24,SRB,5,true,false,false,playmaking,dribbling
+Jordan Mendes,MF,R,22,CPV,6,true,false,false,pace,passing
+Damjan Pavlović,MF,R,25,SRB,5,true,false,false,playmaking,dribbling
 Mathis Saka,MF,R,20,FRA,7,true,false,false,dribbling,passing
 Octave Joly,MF,L,24,FRA,5,true,false,false,tackling,stamina
-Antonin Cartillier,MF,R,24,FRA,4,false,false,false,playmaking,pace
+Antonin Cartillier,MF,R,22,FRA,4,false,false,false,playmaking,pace
 Yanis Dahalani,MF,L,22,FRA,7,false,false,false,pace,tackling
-Kenny Nagera,FW,R,25,FRA,2,true,false,false,pace,dribbling
-Nachon Nsingi,FW,L,26,BEL,7,true,false,false,pace,dribbling
+Kenny Nagera,FW,R,24,FRA,2,true,false,false,pace,dribbling
+Nachon Nsingi,FW,L,25,BEL,7,true,false,false,pace,dribbling
 Mathis Touho,FW,L,22,FRA,6,false,false,false,pace,dribbling
 Corentin Issanchou,FW,L,22,FRA,2,false,false,false,stamina,pace
-Hermann Tebily,FW,R,25,FRA,6,false,false,false,pace,stamina
-Kelian Nsona,FW,L,25,FRA,6,false,false,false,dribbling,pace
-Marco Essimi,FW,L,28,FRA,6,false,false,false,pace,finishing
+Hermann Tebily,FW,R,24,FRA,6,false,false,false,pace,stamina
+Kelian Nsona,FW,L,24,FRA,6,false,false,false,dribbling,pace
+Marco Essimi,FW,L,27,FRA,6,false,false,false,pace,finishing

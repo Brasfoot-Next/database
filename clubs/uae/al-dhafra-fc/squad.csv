@@ -1,36 +1,34 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Mazen Saleh,GK,R,24,UAE,9,false,false,false,penalty-saving,reflexes
 Eisa Hooti,GK,R,24,UAE,6,false,false,false,rushing-out,penalty-saving
-Abdullah Sultan,GK,R,24,UAE,4,false,false,false,positioning,rushing-out
+Abdullah Sultan,GK,R,40,UAE,4,false,false,false,positioning,rushing-out
 Amjad Al-Sayed,GK,L,37,SYR,6,false,false,false,rushing-out,positioning
 Sultan Al-Zaabi,GK,L,28,UAE,5,false,false,false,dribbling,pace
 Dominique Mendy,GK,R,27,SEN,1,true,false,false,playmaking,dribbling
 Dramane Koumare,CB,R,22,UAE,9,true,false,false,pace,tackling
 Vinicius Serafim,CB,R,24,BRA,7,false,false,false,tackling,stamina
-Yousef Ayman,CB,R,28,UAE,6,true,false,false,stamina,tackling
+Yousef Ayman,CB,R,27,UAE,6,true,false,false,stamina,tackling
 Leonard Amesimeku,CB,R,23,UAE,6,false,false,false,heading,passing
 Yousef Al-Marzouqi,CB,R,24,UAE,5,false,false,false,marking,pace
-Samir,CB,R,24,BRA,4,false,false,false,tackling,pace
+Samir,CB,R,32,BRA,4,false,false,false,tackling,pace
 Ezeckiel Noumonvi,FB,L,24,TOG,7,true,false,false,stamina,crossing
 Zé Welinton,FB,L,23,BRA,1,false,false,false,tackling,pace
 Abdullah Al-Karbi,FB,R,28,UAE,6,true,false,false,crossing,passing
 Ibrahim Al-Hosani,FB,R,24,UAE,5,false,false,false,stamina,pace
 Mansor Al-Harbi,MF,R,28,UAE,5,true,false,false,playmaking,finishing
 Zackariah Mohammed,MF,R,26,GHA,6,true,false,false,passing,stamina
-Regi Lushkja,MF,R,31,ALB,5,true,false,false,passing,playmaking
+Regi Lushkja,MF,R,30,ALB,5,true,false,false,passing,playmaking
 Abdullah Fadaq,MF,R,24,UAE,7,false,false,false,pace,dribbling
-Khaled Ba Wazir,MF,R,24,UAE,5,false,false,false,marking,passing
+Khaled Ba Wazir,MF,R,31,UAE,5,false,false,false,marking,passing
 Rostand Djooh,MF,R,25,UAE,1,false,false,false,stamina,passing
 Rayan Yaslam,MF,R,32,UAE,4,false,false,false,playmaking,passing
 Vittor Richardh,MF,R,24,BRA,5,false,false,false,playmaking,finishing
 Adem Ben Fajria,MF,R,24,TUN,3,false,false,false,tackling,heading
-Rodriguinho,MF,R,23,BRA,5,true,false,false,playmaking,dribbling
-Branham Kabala,MF,R,24,UAE,8,false,false,false,playmaking,passing
-Sory Kaba,FW,R,32,GUI,7,true,false,false,stamina,finishing
+Branham Kabala,MF,R,22,UAE,8,false,false,false,playmaking,passing
+Sory Kaba,FW,R,31,GUI,7,true,false,false,stamina,finishing
 Mohamed El Khaloui,FW,R,29,MAR,6,true,false,false,pace,crossing
 Mohammed Al-Hammadi,FW,R,24,UAE,7,false,false,false,dribbling,passing
 Abdullah Batal,FW,R,24,SYR,7,false,false,false,pace,dribbling
 Muhamed Suwareh,FW,R,24,GAM,8,false,false,false,finishing,pace
-Marcelinho,FW,R,24,BRA,6,false,false,false,dribbling,playmaking
 Arielson,FW,R,22,BRA,4,false,false,false,dribbling,finishing
-Zayed Al-Ameri,FW,R,30,UAE,4,false,false,false,pace,finishing
+Zayed Al-Ameri,FW,R,29,UAE,4,false,false,false,pace,finishing

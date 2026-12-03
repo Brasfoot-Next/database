@@ -1,41 +1,41 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-John Victor,GK,R,31,BRA,9,true,false,false,reflexes,penalty-saving
-Matz Sels,GK,R,35,BEL,6,false,false,false,positioning,reflexes
+John Victor,GK,R,30,BRA,9,true,false,false,reflexes,penalty-saving
+Matz Sels,GK,R,34,BEL,6,false,false,false,positioning,reflexes
 Steven Benda,GK,R,28,GER,6,false,false,false,reflexes,penalty-saving
 Aaron Bott,GK,R,24,ENG,9,false,false,false,positioning,rushing-out
 Luke Campbell,GK,R,24,ENG,8,false,false,false,positioning,rushing-out
 George Murray-Jones,GK,R,24,ENG,5,false,false,false,reflexes,positioning
 Keehan Willows,GK,R,24,ENG,5,false,false,false,positioning,rushing-out
 Ousmane Diomande,CB,R,23,CIV,6,false,false,false,tackling,pace
-Murillo,CB,L,25,BRA,6,true,false,false,tackling,marking
-Jair Cunha,CB,R,22,BRA,5,false,false,false,heading,tackling
+Murillo,CB,L,24,BRA,6,true,false,false,tackling,marking
+Jair Cunha,CB,R,21,BRA,5,false,false,false,heading,tackling
 Nikola Milenkovic,CB,R,29,SRB,6,true,false,false,tackling,heading
 Ethan Broomes,CB,R,24,ENG,6,false,false,false,tackling,pace
 David Modupe,CB,R,24,ENG,5,false,false,false,tackling,marking
 Jamie Newton,CB,R,24,SCO,8,false,false,false,tackling,pace
-Matthew Orr,CB,R,24,NIR,8,false,false,false,tackling,marking
+Matthew Orr,CB,R,19,NIR,8,false,false,false,tackling,marking
 Buba Sanneh,CB,R,24,ENG,3,false,false,false,tackling,stamina
-Jimmy Sinclair,CB,R,24,ENG,4,false,false,false,tackling,marking
-Neco Williams,FB,L,26,WAL,7,true,false,false,tackling,crossing
-Luca Netz,FB,L,24,GER,6,false,false,false,crossing,dribbling
-Daniel Munoz,FB,R,31,COL,9,false,false,false,stamina,tackling
+Jimmy Sinclair,CB,R,20,ENG,4,false,false,false,tackling,marking
+Neco Williams,FB,L,25,WAL,7,true,false,false,tackling,crossing
+Luca Netz,FB,L,23,GER,6,false,false,false,crossing,dribbling
+Daniel Munoz,FB,R,30,COL,9,false,false,false,stamina,tackling
 Ola Aina,FB,R,30,NGA,6,true,false,false,pace,tackling
-Nicolo Savona,FB,R,24,ITA,6,false,false,false,marking,tackling
+Nicolo Savona,FB,R,23,ITA,6,false,false,false,marking,tackling
 Ibrahim Sangare,MF,R,29,CIV,7,true,false,false,tackling,marking
-Nicolas Dominguez,MF,R,29,ARG,9,true,false,false,stamina,tackling
-Morgan Gibbs White,MF,R,27,ENG,8,true,false,false,playmaking,passing
+Nicolas Dominguez,MF,R,28,ARG,9,true,false,false,stamina,tackling
+Morgan Gibbs White,MF,R,26,ENG,8,true,false,false,playmaking,passing
 Xaver Schlager,MF,L,29,AUT,6,true,false,false,passing,playmaking
 Ryan Yates,MF,R,29,ENG,6,false,false,false,stamina,tackling
 James Mcatee,MF,L,24,ENG,7,false,false,false,dribbling,passing
 Kristian Clarke,MF,R,24,ZIM,5,false,false,false,marking,pace
 Blaine McClure,MF,R,24,NIR,7,false,false,false,playmaking,pace
-Grady McDonnell,MF,R,24,IRL,4,false,false,false,playmaking,passing
+Grady McDonnell,MF,R,18,IRL,4,false,false,false,playmaking,passing
 Chinaza Nwosu,MF,R,24,ENG,7,false,false,false,dribbling,passing
 Fuad Smith,MF,R,24,ENG,7,false,false,false,marking,pace
 Archie Whitehall,MF,R,24,ENG,8,false,false,false,playmaking,dribbling
 Callum Hudson Odoi,FW,L,26,ENG,5,true,false,false,dribbling,pace
 Chris Wood,FW,R,35,NZL,5,false,false,false,heading,finishing
-Igor Jesus,FW,R,26,BRA,5,false,false,false,heading,finishing
+Igor Jesus,FW,R,25,BRA,5,false,false,false,heading,finishing
 Dan Ndoye,FW,R,26,SUI,7,true,false,false,pace,dribbling
-Arnaud Kalimuendo,FW,R,25,FRA,7,false,false,false,finishing,dribbling
-Liam Delap,FW,R,24,ENG,6,false,false,false,pace,finishing
+Arnaud Kalimuendo,FW,R,24,FRA,7,false,false,false,finishing,dribbling
+Liam Delap,FW,R,23,ENG,6,false,false,false,pace,finishing

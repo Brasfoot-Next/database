@@ -1,6 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Teddy Bartouche,GK,R,24,GLP,7,true,false,false,positioning,rushing-out
-Adrián Ortolá,GK,L,34,ESP,5,false,false,false,reflexes,penalty-saving
+Teddy Bartouche,GK,R,29,GLP,7,true,false,false,positioning,rushing-out
+Adrián Ortolá,GK,L,33,ESP,5,false,false,false,reflexes,penalty-saving
 Noah Marec,GK,L,23,FRA,6,false,false,false,reflexes,penalty-saving
 Donatien Gomis,CB,R,32,SEN,7,true,false,false,heading,pace
 Jeovanni Dianganga,CB,R,24,BEL,6,false,false,false,tackling,marking
@@ -8,20 +8,20 @@ Ibrahima Diakité,CB,R,24,FRA,7,false,false,false,marking,pace
 Nathan Fondja,CB,R,24,FRA,6,false,false,false,heading,stamina
 Albin Demouchy,CB,L,25,FRA,8,true,false,false,heading,tackling
 Vimoj Muntu Wa Mungu,CB,R,24,FRA,6,false,false,false,tackling,heading
-Tuomas Ollila,FB,L,27,FIN,6,true,false,false,pace,passing
-Erwin Koffi,FB,R,32,FRA,7,true,false,false,stamina,pace
+Tuomas Ollila,FB,L,26,FIN,6,true,false,false,pace,passing
+Erwin Koffi,FB,R,31,FRA,7,true,false,false,stamina,pace
 Jeremie Matumona,FB,R,21,FRA,6,false,false,false,stamina,tackling
-Dylan Louiserre,MF,L,32,FRA,5,true,false,false,stamina,passing
-Darly Nlandu,MF,L,27,FRA,7,true,false,false,pace,dribbling
+Dylan Louiserre,MF,L,31,FRA,5,true,false,false,stamina,passing
+Darly Nlandu,MF,L,26,FRA,7,true,false,false,pace,dribbling
 Florent Sanchez Da Silva,MF,R,24,FRA,8,false,false,false,marking,pace
-Amine Hemia,MF,L,29,FRA,6,true,false,false,stamina,pace
+Amine Hemia,MF,L,28,FRA,6,true,false,false,stamina,pace
 Samir Ben Brahim,MF,R,24,FRA,8,false,false,false,tackling,pace
 Tanguy Ahile,MF,R,23,FRA,7,true,false,false,passing,stamina
 Jasser Chamakh,MF,R,24,FRA,4,false,false,false,playmaking,pace
-Tom Ducrocq,MF,R,28,FRA,3,false,false,false,stamina,pace
+Tom Ducrocq,MF,R,27,FRA,3,false,false,false,stamina,pace
 Joël Matondo,MF,R,24,FRA,6,false,false,false,playmaking,passing
-Teddy Averlant,FW,R,24,GAB,5,true,false,false,heading,pace
-Amadou Samoura,FW,R,24,FRA,3,true,false,false,finishing,heading
+Teddy Averlant,FW,R,27,GAB,5,true,false,false,heading,pace
+Amadou Samoura,FW,R,23,FRA,3,true,false,false,finishing,heading
 Stanislas Kielt,FW,R,25,FRA,4,false,false,false,pace,finishing
 Brandon Bokangu,FW,R,24,COD,3,false,false,false,finishing,dribbling
-Gautier Ott,FW,L,25,FRA,5,false,false,false,pace,dribbling
+Gautier Ott,FW,L,24,FRA,5,false,false,false,pace,dribbling

@@ -1,10 +1,10 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Patricio Álvarez,GK,R,33,PER,2,false,false,false,penalty-saving,positioning
+Patricio Álvarez,GK,R,32,PER,2,false,false,false,penalty-saving,positioning
 Aarom Fuentes,GK,R,25,PER,5,false,false,false,rushing-out,penalty-saving
 Breyner Vilela,GK,R,19,PER,7,false,false,false,reflexes,penalty-saving
-Aamet Calderón,GK,R,29,PER,6,true,false,false,penalty-saving,reflexes
+Aamet Calderón,GK,R,28,PER,6,true,false,false,penalty-saving,reflexes
 Lucas Acevedo,CB,R,35,ARG,7,false,false,false,marking,heading
-Ignacio Tapia,CB,R,28,CHI,3,true,false,false,heading,stamina
+Ignacio Tapia,CB,R,27,CHI,3,true,false,false,heading,stamina
 José Ataupillco,CB,L,26,PER,6,true,false,false,marking,heading
 Rodrigo Tapia,CB,R,32,ARG,5,false,false,false,stamina,pace
 Christian Vásquez,FB,L,27,PER,5,true,false,false,crossing,pace
@@ -12,15 +12,15 @@ Arnold Flores,FB,L,23,PER,5,false,false,false,pace,stamina
 Diego Rodríguez,FB,R,25,PER,6,true,false,false,stamina,pace
 Gabriel Alfaro,FB,R,24,PER,5,false,false,false,tackling,pace
 Rafael Guarderas,MF,L,33,PER,7,true,false,false,stamina,marking
-Elsar Rodas,MF,L,33,PER,3,false,false,false,pace,passing
-Diego Barreto,MF,R,34,PAR,5,false,false,false,passing,tackling
+Elsar Rodas,MF,L,32,PER,3,false,false,false,pace,passing
+Diego Barreto,MF,R,33,PAR,5,false,false,false,passing,tackling
 Paulo de la Cruz,MF,R,27,PER,5,false,false,false,dribbling,crossing
 Freddy Oncoy,MF,R,26,PER,2,true,false,false,passing,finishing
-Pablo Lavandeira,MF,R,37,URU,2,false,false,false,playmaking,passing
+Pablo Lavandeira,MF,R,36,URU,2,false,false,false,playmaking,passing
 Aldair Vásquez,MF,R,24,PER,7,true,false,false,playmaking,pace
 Eslyn Correa,MF,L,22,PER,6,false,false,false,playmaking,dribbling
 Adrián de la Cruz,MF,R,23,PER,5,true,false,false,tackling,passing
-Luis Benites,MF,L,31,PER,7,false,false,false,pace,finishing
+Luis Benites,MF,L,30,PER,7,false,false,false,pace,finishing
 Raúl Ruidíaz,FW,R,36,PER,4,false,false,false,dribbling,finishing
 Nicolás Delgadillo,FW,L,29,ARG,1,false,false,false,dribbling,finishing
 Henri Espinoza,FW,R,20,PER,8,false,false,false,heading,finishing

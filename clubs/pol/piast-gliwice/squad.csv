@@ -1,26 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Marcel Mendes Dudzinski,GK,R,22,POL,7,false,false,false,reflexes,positioning
-Frantisek Plach,GK,L,35,SVK,6,true,false,false,positioning,rushing-out
+Marcel Mendes Dudzinski,GK,R,21,POL,7,false,false,false,reflexes,positioning
+Frantisek Plach,GK,L,34,SVK,6,true,false,false,positioning,rushing-out
 Jakub Grelich,GK,R,24,POL,7,false,false,false,positioning,rushing-out
-Domen Gril,GK,R,24,SVN,5,false,false,false,positioning,penalty-saving
-Elton Fikaj,CB,R,24,ALB,3,false,false,false,tackling,finishing
-Jakub Czerwinski,CB,R,36,POL,6,false,false,false,stamina,tackling
-Juande,CB,R,24,ESP,7,false,false,false,tackling,marking
+Domen Gril,GK,R,25,SVN,5,false,false,false,positioning,penalty-saving
+Elton Fikaj,CB,R,21,ALB,3,false,false,false,tackling,finishing
+Jakub Czerwinski,CB,R,35,POL,6,false,false,false,stamina,tackling
+Juande,CB,R,27,ESP,7,false,false,false,tackling,marking
 Levis Pitan,CB,R,22,POL,5,true,false,false,pace,tackling
-Francisco Sierralta,CB,R,30,CHI,4,false,false,false,marking,tackling
+Francisco Sierralta,CB,R,29,CHI,4,false,false,false,marking,tackling
 Oskar Lesniak,CB,R,22,POL,3,true,false,false,pace,dribbling
 Jakub Lewicki,FB,L,21,POL,7,true,false,false,pace,stamina
 Filip Borowski,FB,R,23,POL,5,true,false,false,pace,stamina
-Ema Twumasi,FB,R,30,GHA,3,false,false,false,pace,dribbling
-Jorge Félix,MF,L,36,ESP,6,true,false,false,playmaking,passing
-Leandro Sanca,MF,L,27,POR,2,true,false,false,pace,dribbling
-Quentin Boisgard,MF,R,30,FRA,5,true,false,false,passing,dribbling
+Ema Twumasi,FB,R,29,GHA,3,false,false,false,pace,dribbling
+Jorge Félix,MF,L,35,ESP,6,true,false,false,playmaking,passing
+Leandro Sanca,MF,L,26,POR,2,true,false,false,pace,dribbling
+Quentin Boisgard,MF,R,29,FRA,5,true,false,false,passing,dribbling
 Oliwier Maziarz,MF,R,24,POL,6,true,false,false,tackling,finishing
-Jakub Łabojko,MF,R,24,POL,9,false,false,false,tackling,heading
+Jakub Łabojko,MF,R,29,POL,9,false,false,false,tackling,heading
 Szczepan Mucha,MF,R,23,POL,1,false,false,false,pace,dribbling
-Hugo Vallejo,MF,L,27,ESP,6,false,false,false,dribbling,crossing
-Ivan Lima,MF,R,24,POR,7,false,false,false,finishing,playmaking
+Hugo Vallejo,MF,L,26,ESP,6,false,false,false,dribbling,crossing
+Ivan Lima,MF,R,21,POR,7,false,false,false,finishing,playmaking
 Jason Lokilo,MF,L,28,COD,10,false,false,false,pace,dribbling
-Andreas Katsantonis,FW,R,27,CYP,5,true,false,false,passing,dribbling
-Samuel Ntamack,FW,R,26,FRA,9,true,false,false,pace,finishing
+Andreas Katsantonis,FW,R,26,CYP,5,true,false,false,passing,dribbling
+Samuel Ntamack,FW,R,25,FRA,9,true,false,false,pace,finishing
 Maciej Kucharski,FW,R,24,POL,9,false,false,false,finishing,heading

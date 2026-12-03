@@ -1,31 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Fábio,GK,R,21,BRA,6,false,false,false,rushing-out,reflexes
+Fábio,GK,R,33,BRA,6,false,false,false,rushing-out,reflexes
 Marcelo Pitaluga,GK,L,24,BRA,5,false,false,false,positioning,reflexes
 Vitor Eudes,GK,L,28,BRA,9,true,false,false,reflexes,penalty-saving
-Thiago Silva,CB,R,22,BRA,9,false,false,false,marking,tackling
+Thiago Silva,CB,R,42,BRA,9,false,false,false,marking,tackling
 Ignácio,CB,R,30,BRA,6,false,false,false,marking,stamina
-Igor Rabello,CB,L,32,BRA,7,false,false,false,heading,tackling
-Juan Pablo Freytes,CB,R,27,ARG,7,true,false,false,tackling,pace
-Julián Millán,CB,L,29,COL,9,true,false,false,tackling,pace
-Jemmes,CB,R,27,BRA,5,false,false,false,passing,marking
+Igor Rabello,CB,L,31,BRA,7,false,false,false,heading,tackling
+Juan Pablo Freytes,CB,R,26,ARG,7,true,false,false,tackling,pace
+Julián Millán,CB,L,28,COL,9,true,false,false,tackling,pace
+Jemmes,CB,R,26,BRA,5,false,false,false,passing,marking
 Guga,FB,L,28,BRA,1,true,false,false,tackling,marking
 Julio Fidelis,FB,L,20,BRA,5,false,false,false,tackling,marking
-Samuel Xavier,FB,R,37,BRA,6,false,false,false,pace,crossing
+Samuel Xavier,FB,R,36,BRA,6,false,false,false,pace,crossing
 Renê,FB,R,34,BRA,7,false,false,false,tackling,pace
-Guilherme Arana,FB,R,30,BRA,6,true,false,false,pace,crossing
-Matheus Martinelli,MF,R,24,BRA,7,true,false,false,tackling,passing
+Guilherme Arana,FB,R,29,BRA,6,true,false,false,pace,crossing
+Matheus Martinelli,MF,R,25,BRA,7,true,false,false,tackling,passing
 Ganso,MF,L,37,BRA,5,false,false,false,passing,finishing
 Jefferson Savarino,MF,R,30,VEN,6,true,false,false,passing,tackling
-Nonato,MF,L,29,BRA,7,false,false,false,stamina,passing
-Alisson,MF,R,34,BRA,9,false,false,false,playmaking,finishing
-Luciano Acosta,MF,R,33,ARG,7,true,false,false,marking,passing
+Nonato,MF,L,28,BRA,7,false,false,false,stamina,passing
+Alisson,MF,R,33,BRA,9,false,false,false,playmaking,finishing
+Luciano Acosta,MF,R,32,ARG,7,true,false,false,marking,passing
 Hércules,MF,R,26,BRA,6,true,false,false,finishing,playmaking
-Otávio,MF,R,33,BRA,5,false,false,false,dribbling,pace
-Hulk,FW,R,32,BRA,6,false,false,false,crossing,pace
-John Kennedy,FW,L,25,BRA,8,true,false,false,pace,finishing
-Germán Cano,FW,R,39,ARG,8,false,false,false,heading,pace
+Otávio,MF,R,32,BRA,5,false,false,false,dribbling,pace
+Hulk,FW,R,40,BRA,6,false,false,false,crossing,pace
+John Kennedy,FW,L,24,BRA,8,true,false,false,pace,finishing
+Germán Cano,FW,R,38,ARG,8,false,false,false,heading,pace
 Agustín Canobbio,FW,R,28,URU,5,true,false,false,pace,finishing
 Rodrigo Castillo,FW,R,28,ARG,6,false,false,false,pace,finishing
-Riquelme,FW,R,20,BRA,6,false,false,false,pace,dribbling
-Yeferson Soteldo,FW,R,30,VEN,6,false,false,false,heading,finishing
+Riquelme,FW,R,19,BRA,6,false,false,false,pace,dribbling
+Yeferson Soteldo,FW,R,29,VEN,6,false,false,false,heading,finishing
 Kevin Serna,FW,R,29,COL,7,false,false,false,dribbling,pace

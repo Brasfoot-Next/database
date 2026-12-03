@@ -1,0 +1,14 @@
+name = "Uberlândia"
+country = "BRA"
+state = "MG"
+level = 9
+reputation = 1
+colors = ["#006215", "#FFFFFF"]
+
+[stadium]
+name = "Estádio Parque do Sabiá"
+capacity = 53350
+
+[coach]
+name = "Rogério Henrique"
+country = "BRA"

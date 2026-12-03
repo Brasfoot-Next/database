@@ -1,33 +1,33 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Gabriel Delfim,GK,R,25,BRA,2,false,false,false,positioning,rushing-out
+Gabriel Delfim,GK,R,24,BRA,2,false,false,false,positioning,rushing-out
 Everson,GK,L,36,BRA,6,false,false,false,reflexes,rushing-out
 Robert,GK,L,22,BRA,6,true,false,false,reflexes,penalty-saving
 Pedro Cobra,GK,L,21,BRA,7,false,false,false,rushing-out,reflexes
-Léo Duarte,CB,R,31,BRA,4,false,false,false,tackling,marking
-Ruan Tressoldi,CB,R,24,BRA,9,false,false,false,tackling,pace
-Lyanco,CB,R,30,BRA,6,true,false,false,marking,heading
-Vitor Hugo,CB,R,36,BRA,6,false,false,false,marking,passing
-Vitão,CB,R,19,BRA,5,true,false,false,heading,passing
-Natanael,FB,L,25,BRA,8,true,false,false,marking,crossing
-Kauã Pascini,FB,L,19,BRA,7,false,false,false,tackling,pace
-Renan Lodi,FB,R,29,BRA,6,true,false,false,crossing,stamina
-Angelo Preciado,FB,R,29,ECU,5,false,false,false,pace,stamina
+Léo Duarte,CB,R,30,BRA,4,false,false,false,tackling,marking
+Ruan Tressoldi,CB,R,27,BRA,9,false,false,false,tackling,pace
+Lyanco,CB,R,29,BRA,6,true,false,false,marking,heading
+Vitor Hugo,CB,R,35,BRA,6,false,false,false,marking,passing
+Vitão,CB,R,18,BRA,5,true,false,false,heading,passing
+Natanael,FB,L,24,BRA,8,true,false,false,marking,crossing
+Kauã Pascini,FB,L,18,BRA,7,false,false,false,tackling,pace
+Renan Lodi,FB,R,28,BRA,6,true,false,false,crossing,stamina
+Angelo Preciado,FB,R,28,ECU,5,false,false,false,pace,stamina
 Alexsander,MF,R,23,BRA,6,true,false,false,marking,passing
-Fred,MF,R,24,BRA,4,false,false,false,tackling,passing
-Maycon,MF,L,30,BRA,2,false,false,false,playmaking,finishing
-Gustavo Scarpa,MF,R,33,BRA,8,true,false,false,passing,tackling
+Fred,MF,R,33,BRA,4,false,false,false,tackling,passing
+Maycon,MF,L,29,BRA,2,false,false,false,playmaking,finishing
+Gustavo Scarpa,MF,R,32,BRA,8,true,false,false,passing,tackling
 Bernard,MF,R,34,BRA,4,false,false,false,heading,pace
 Kevin Castano,MF,L,26,COL,6,false,false,false,passing,playmaking
 Igor Gomes,MF,R,28,BRA,4,false,false,false,passing,tackling
-Reinier,MF,R,25,BRA,6,false,false,false,stamina,tackling
+Reinier,MF,R,24,BRA,6,false,false,false,stamina,tackling
 Alan Franco,MF,L,28,ECU,6,true,false,false,passing,finishing
-Tomás Pérez,MF,R,22,ARG,7,false,false,false,tackling,pace
+Tomás Pérez,MF,R,21,ARG,7,false,false,false,tackling,pace
 Victor Hugo,MF,R,22,BRA,5,true,false,false,pace,dribbling
 Índio,MF,L,19,BRA,6,false,false,false,dribbling,passing
-Mamady Cissé,MF,R,20,GUI,6,false,false,false,dribbling,playmaking
-Mateo Cassierra,FW,L,30,COL,5,true,false,false,finishing,pace
-Thiago Borbas,FW,R,25,URU,6,false,false,false,finishing,heading
-Alan Minda,FW,L,24,ECU,6,false,false,false,pace,dribbling
-Tomás Cuello,FW,R,27,ARG,6,true,false,false,dribbling,pace
+Mamady Cissé,MF,R,19,GUI,6,false,false,false,dribbling,playmaking
+Mateo Cassierra,FW,L,29,COL,5,true,false,false,finishing,pace
+Thiago Borbas,FW,R,24,URU,6,false,false,false,finishing,heading
+Alan Minda,FW,L,23,ECU,6,false,false,false,pace,dribbling
+Tomás Cuello,FW,R,26,ARG,6,true,false,false,dribbling,pace
 Cauã Soares,FW,R,19,BRA,9,false,false,false,finishing,dribbling
-Dudu,FW,R,35,BRA,8,false,false,false,pace,crossing
+Dudu,FW,R,34,BRA,8,false,false,false,pace,crossing

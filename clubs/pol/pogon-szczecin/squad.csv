@@ -1,32 +1,32 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Nikolaos Botis,GK,R,23,GRE,7,false,false,false,penalty-saving,reflexes
+Nikolaos Botis,GK,R,22,GRE,7,false,false,false,penalty-saving,reflexes
 Valentin Cojocaru,GK,R,31,ROU,6,true,false,false,penalty-saving,reflexes
 Antoni Fojut,GK,R,24,POL,9,false,false,false,reflexes,positioning
-Kevin Dąbrowski,GK,R,24,POL,5,false,false,false,positioning,rushing-out
+Kevin Dąbrowski,GK,R,28,POL,5,false,false,false,positioning,rushing-out
 Hubert Renka,GK,R,24,POL,5,false,false,false,positioning,reflexes
 Alessandro Pio Riccio,CB,R,24,ITA,3,false,false,false,tackling,finishing
-Dimitrios Keramitsis,CB,R,23,GRE,6,true,false,false,tackling,heading
+Dimitrios Keramitsis,CB,R,22,GRE,6,true,false,false,tackling,heading
 Isaiah Eichie,CB,R,24,GER,8,false,false,false,tackling,heading
 Lukas Willen,CB,L,24,BEL,6,false,false,false,pace,tackling
-Attila Szalai,CB,L,29,HUN,7,true,false,false,pace,stamina
+Attila Szalai,CB,L,28,HUN,7,true,false,false,pace,stamina
 Andrzej Ossowski,CB,R,18,POL,4,false,false,false,marking,stamina
-Hussein Ali,FB,L,25,IRQ,4,true,false,false,marking,crossing
-Benjamin Mendy,FB,L,33,FRA,6,false,false,false,tackling,stamina
+Hussein Ali,FB,L,24,IRQ,4,true,false,false,marking,crossing
+Benjamin Mendy,FB,L,32,FRA,6,false,false,false,tackling,stamina
 Linus Wahlqvist,FB,R,30,SWE,7,true,false,false,pace,stamina
-Kellyn Acosta,MF,R,32,USA,5,true,false,false,stamina,passing
+Kellyn Acosta,MF,R,31,USA,5,true,false,false,stamina,passing
 Jan Biegański,MF,L,24,POL,7,true,false,false,stamina,marking
-Kamil Grosicki,MF,L,39,POL,4,false,false,false,pace,stamina
-Patryk Dziczek,MF,R,29,POL,6,true,false,false,passing,playmaking
+Kamil Grosicki,MF,L,38,POL,4,false,false,false,pace,stamina
+Patryk Dziczek,MF,R,28,POL,6,true,false,false,passing,playmaking
 Mor Ndiaye,MF,R,26,SEN,3,false,false,false,pace,tackling
-Darko Churlinov,MF,R,24,MKD,8,false,false,false,playmaking,passing
+Darko Churlinov,MF,R,26,MKD,8,false,false,false,playmaking,passing
 Maciej Wojciechowski,MF,R,20,POL,5,false,false,false,pace,passing
 Natan Ława,MF,R,18,POL,7,true,false,false,stamina,tackling
-José Ángel Pozo,MF,R,24,ESP,6,false,false,false,marking,stamina
+José Ángel Pozo,MF,R,30,ESP,6,false,false,false,marking,stamina
 Musa Juwara,FW,L,25,GAM,1,true,false,false,pace,dribbling
-Rajmund Molnár,FW,R,25,HUN,5,false,false,false,pace,finishing
-Filip Cuic,FW,L,24,BIH,6,false,false,false,finishing,pace
-Jean-Pierre Nsame,FW,R,34,CMR,2,false,false,false,heading,finishing
-Paul Mukairu,FW,R,27,NGA,6,true,false,false,pace,dribbling
-Jordi Sánchez,FW,R,24,ESP,3,false,false,false,finishing,stamina
+Rajmund Molnár,FW,R,24,HUN,5,false,false,false,pace,finishing
+Filip Cuic,FW,L,23,BIH,6,false,false,false,finishing,pace
+Jean-Pierre Nsame,FW,R,33,CMR,2,false,false,false,heading,finishing
+Paul Mukairu,FW,R,26,NGA,6,true,false,false,pace,dribbling
+Jordi Sánchez,FW,R,32,ESP,3,false,false,false,finishing,stamina
 Jacek Czapliński,FW,R,20,POL,5,false,false,false,heading,stamina
-Patryk Paryzek,FW,R,21,POL,5,false,false,false,heading,pace
+Patryk Paryzek,FW,R,20,POL,5,false,false,false,heading,pace

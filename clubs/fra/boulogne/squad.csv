@@ -2,27 +2,27 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Xavier Lenogue,GK,R,30,MTQ,7,true,false,false,penalty-saving,reflexes
 Ibrahim Kone,GK,R,37,GUI,6,false,false,false,positioning,reflexes
 Azamat Uriev,GK,R,23,FRA,4,false,false,false,positioning,reflexes
-Blondy Nna Noukeu,GK,R,26,CMR,8,false,false,false,reflexes,penalty-saving
+Blondy Nna Noukeu,GK,R,25,CMR,8,false,false,false,reflexes,penalty-saving
 Jonathan Kapenga,CB,R,23,FRA,6,true,false,false,pace,tackling
-Adrien Pinot,CB,R,26,FRA,7,true,false,false,stamina,tackling
+Adrien Pinot,CB,R,25,FRA,7,true,false,false,stamina,tackling
 Demba Thiam,CB,R,37,FRA,5,false,false,false,pace,tackling
 Théo Brusco,CB,R,23,FRA,4,false,false,false,tackling,marking
 Antoine Kerriou,CB,R,24,FRA,5,false,false,false,heading,stamina
 Oscar Lenne,CB,R,24,FRA,8,false,false,false,tackling,heading
-Zoran Moco,CB,R,24,GLP,8,false,false,false,tackling,heading
-Julien Boyer,FB,L,29,FRA,5,true,false,false,pace,stamina
+Zoran Moco,CB,R,23,GLP,8,false,false,false,tackling,heading
+Julien Boyer,FB,L,28,FRA,5,true,false,false,pace,stamina
 Mathieu Mion,FB,L,27,FRA,4,false,false,false,tackling,pace
 Aurelien Platret,FB,R,24,FRA,6,false,false,false,stamina,pace
 Sonny Duflos,FB,R,32,FRA,1,false,false,false,pace,tackling
 Louis Siliadin,FB,R,25,FRA,5,true,false,false,pace,tackling
-Jonas Martin,MF,R,24,FRA,8,true,false,false,passing,pace
+Jonas Martin,MF,R,36,FRA,8,true,false,false,passing,pace
 Abdel Hbouch,MF,R,28,FRA,5,true,false,false,passing,playmaking
 Joffrey Bultel,MF,L,27,FRA,7,true,false,false,passing,stamina
 Nolan Binet,MF,R,23,FRA,5,true,false,false,stamina,tackling
 Sohan Paillard,MF,R,23,FRA,6,false,false,false,pace,dribbling
 Aymane Nassiri,FW,R,24,FRA,6,true,false,false,finishing,dribbling
 Martin Lecolier,FW,R,24,FRA,5,true,false,false,finishing,pace
-Noah Fatar,FW,L,25,FRA,1,false,false,false,pace,finishing
-Ludéric Etonde,FW,R,24,FRA,6,false,false,false,dribbling,finishing
+Noah Fatar,FW,L,24,FRA,1,false,false,false,pace,finishing
+Ludéric Etonde,FW,R,26,FRA,6,false,false,false,dribbling,finishing
 Benjamin Bešić,FW,R,24,BIH,6,false,false,false,finishing,pace
 Theo Epailly,FW,L,28,FRA,1,false,false,false,finishing,pace

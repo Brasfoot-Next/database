@@ -1,36 +1,36 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Abdulrahman Al Sanbi,GK,R,26,KSA,5,false,false,false,reflexes,positioning
-Edouard Mendy,GK,R,35,SEN,10,true,false,false,reflexes,positioning
+Abdulrahman Al Sanbi,GK,R,25,KSA,5,false,false,false,reflexes,positioning
+Edouard Mendy,GK,R,34,SEN,10,true,false,false,reflexes,positioning
 Abdullah Abdoh,GK,R,24,KSA,5,false,false,false,positioning,penalty-saving
 Salman Al-Jadani,GK,R,24,KSA,3,false,false,false,penalty-saving,reflexes
-Roger Ibañez,CB,R,24,BRA,4,true,false,false,tackling,pace
-Saeed Baattiah,CB,R,24,KSA,8,false,false,false,tackling,marking
+Roger Ibañez,CB,R,28,BRA,4,true,false,false,tackling,pace
+Saeed Baattiah,CB,R,26,KSA,8,false,false,false,tackling,marking
 Abubacarr Sedi Kinteh,CB,L,20,GAM,6,false,false,false,pace,tackling
-Merih Demiral,CB,R,29,TUR,6,true,false,false,tackling,pace
-Rayan Hamed,CB,R,25,KSA,7,false,false,false,pace,tackling
-Zakaria Hawsawi,FB,L,26,KSA,6,true,false,false,pace,dribbling
-Saad Balobaid,FB,L,27,KSA,6,false,false,false,pace,stamina
-Mohammed Sulaiman,FB,R,23,KSA,9,false,false,false,pace,tackling
+Merih Demiral,CB,R,28,TUR,6,true,false,false,tackling,pace
+Rayan Hamed,CB,R,24,KSA,7,false,false,false,pace,tackling
+Zakaria Hawsawi,FB,L,25,KSA,6,true,false,false,pace,dribbling
+Saad Balobaid,FB,L,26,KSA,6,false,false,false,pace,stamina
+Mohammed Sulaiman,FB,R,22,KSA,9,false,false,false,pace,tackling
 Ali Majrashi,FB,R,27,KSA,5,true,false,false,pace,stamina
-Mohammed Abdulrahman,FB,R,24,KSA,5,false,false,false,pace,stamina
-Ibrahima Diaby,MF,R,24,GUI,7,true,false,false,finishing,passing
-Valentin Atangana,MF,R,22,FRA,5,true,false,false,passing,tackling
-Eduard Spertsyan,MF,R,24,ARM,4,true,false,false,tackling,heading
-Meshal Al-Mutairi,MF,R,24,KSA,4,false,false,false,marking,stamina
-Artem Bondarenko,MF,L,27,UKR,5,false,false,false,passing,dribbling
-Matheus Gonçalves,MF,L,22,BRA,7,false,false,false,dribbling,pace
+Mohammed Abdulrahman,FB,R,23,KSA,5,false,false,false,pace,stamina
+Ibrahima Diaby,MF,R,19,GUI,7,false,false,false,finishing,passing
+Valentin Atangana,MF,R,21,FRA,5,true,false,false,passing,tackling
+Eduard Spertsyan,MF,R,26,ARM,4,true,false,false,tackling,heading
+Meshal Al-Mutairi,MF,R,27,KSA,4,true,false,false,marking,stamina
+Artem Bondarenko,MF,L,26,UKR,5,false,false,false,passing,dribbling
+Matheus Gonçalves,MF,L,21,BRA,7,false,false,false,dribbling,pace
 Ibrahim Azzam,MF,R,24,KSA,8,false,false,false,dribbling,passing
 Faisal Fallatah,MF,R,24,KSA,7,false,false,false,tackling,finishing
 Ziyad Al Johani,MF,L,25,KSA,6,true,false,false,passing,stamina
 Wael Al-Johani,MF,R,24,KSA,3,false,false,false,playmaking,pace
 Ziyad Mallah,MF,R,24,KSA,7,false,false,false,passing,pace
-Saleh Abu Al Shamat,MF,R,25,KSA,6,false,false,false,pace,stamina
-Naif Masoud,MF,R,26,KSA,6,false,false,false,tackling,passing
+Saleh Abu Al Shamat,MF,R,24,KSA,6,false,false,false,pace,stamina
+Naif Masoud,MF,R,25,KSA,6,false,false,false,tackling,passing
 Ramez Al-Attar,MF,R,24,KSA,7,false,false,false,marking,passing
-Francisco Trincão,FW,R,24,POR,4,false,false,false,finishing,heading
-Firas Al-Buraikan,FW,R,24,KSA,6,false,false,false,pace,finishing
+Francisco Trincão,FW,R,27,POR,4,false,false,false,finishing,heading
+Firas Al-Buraikan,FW,R,26,KSA,6,false,false,false,pace,finishing
 Galeno,FW,L,29,BRA,7,true,false,false,pace,dribbling
-Ivan Toney,FW,R,31,ENG,6,true,false,false,finishing,heading
-Abdullah Radif,FW,R,24,KSA,6,false,false,false,pace,stamina
+Ivan Toney,FW,R,30,ENG,6,true,false,false,finishing,heading
+Abdullah Radif,FW,R,23,KSA,6,false,false,false,pace,stamina
 Osama Al-Daghmah,FW,R,24,KSA,8,false,false,false,finishing,heading
 Salem Abdullah,FW,R,24,KSA,8,false,false,false,finishing,heading

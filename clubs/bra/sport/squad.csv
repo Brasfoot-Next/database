@@ -1,13 +1,12 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Denis,GK,L,31,BRA,5,false,false,false,reflexes,penalty-saving
-Brenno,GK,R,24,BRA,8,false,false,false,positioning,reflexes
-Thiago Couto,GK,R,28,BRA,2,false,false,false,rushing-out,positioning
+Denis,GK,L,39,BRA,5,false,false,false,reflexes,penalty-saving
+Brenno,GK,R,27,BRA,8,false,false,false,positioning,reflexes
+Thiago Couto,GK,R,27,BRA,2,false,false,false,rushing-out,positioning
 Adriano,GK,R,24,BRA,6,true,false,false,reflexes,rushing-out
 Marcelo Ajul,CB,R,24,BRA,7,true,false,false,marking,tackling
-Marcelo Benevenuto,CB,R,31,BRA,4,false,false,false,heading,passing
-Habraão,CB,R,26,BRA,6,true,false,false,heading,passing
-Kayky Almeida,CB,R,22,BRA,5,false,false,false,tackling,pace
-Patrick,CB,R,22,BRA,4,false,false,false,marking,stamina
+Marcelo Benevenuto,CB,R,30,BRA,4,false,false,false,heading,passing
+Habraão,CB,R,25,BRA,6,true,false,false,heading,passing
+Kayky Almeida,CB,R,21,BRA,5,false,false,false,tackling,pace
 Rafinha,CB,R,24,BRA,5,false,false,false,tackling,pace
 Augusto Pucci,CB,R,24,BRA,9,false,false,false,tackling,pace
 Raí Lopes,CB,R,24,BRA,4,false,false,false,tackling,marking
@@ -15,15 +14,14 @@ Felipinho,FB,L,30,BRA,4,true,false,false,passing,crossing
 Edson Lucas,FB,L,26,BRA,5,false,false,false,crossing,passing
 Claudinho,FB,R,26,BRA,6,true,false,false,marking,pace
 Biel,MF,R,24,BRA,3,true,false,false,tackling,passing
-Patrick de Paula,MF,L,28,BRA,5,true,false,false,stamina,passing
+Patrick de Paula,MF,L,27,BRA,5,true,false,false,stamina,passing
 Juan Alano,MF,R,30,BRA,5,true,false,false,pace,crossing
-Murilo Rhikman,MF,R,21,BRA,6,true,false,false,passing,tackling
-Willian Oliveira,MF,R,34,BRA,6,false,false,false,passing,playmaking
+Murilo Rhikman,MF,R,20,BRA,6,true,false,false,passing,tackling
+Willian Oliveira,MF,R,33,BRA,6,false,false,false,passing,playmaking
 Fábio Matheus,MF,R,24,BRA,6,false,false,false,playmaking,finishing
 Adriel,MF,R,24,BRA,6,false,false,false,tackling,passing
-Kervin Andrade,MF,R,24,VEN,6,false,false,false,passing,finishing
+Kervin Andrade,MF,R,21,VEN,6,false,false,false,passing,finishing
 Fernando Sobral,MF,R,32,BRA,9,false,false,false,tackling,passing
-Neto Pessoa,FW,R,33,BRA,6,true,false,false,crossing,pace
-Diego Hernández,FW,R,27,URU,5,true,false,false,pace,dribbling
-Chrystian Barletta,FW,R,26,BRA,6,false,false,false,pace,dribbling
-Marlon,FW,R,32,BRA,5,false,false,false,heading,tackling
+Neto Pessoa,FW,R,32,BRA,6,true,false,false,crossing,pace
+Diego Hernández,FW,R,26,URU,5,true,false,false,pace,dribbling
+Chrystian Barletta,FW,R,25,BRA,6,false,false,false,pace,dribbling

@@ -1,25 +1,25 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Brad Young,GK,R,25,ENG,10,true,false,false,reflexes,penalty-saving
+Brad Young,GK,R,24,ENG,10,true,false,false,reflexes,penalty-saving
 Charlie Binns,GK,R,24,ENG,7,false,false,false,positioning,penalty-saving
-Kofi Balmer,CB,R,22,NIR,10,true,false,false,tackling,heading
-Alfie Kilgour,CB,L,29,ENG,5,true,false,false,heading,stamina
-Ciaran Kelly,CB,L,29,IRL,7,false,false,false,stamina,heading
+Kofi Balmer,CB,R,26,NIR,10,true,false,false,tackling,heading
+Alfie Kilgour,CB,L,28,ENG,5,true,false,false,heading,stamina
+Ciaran Kelly,CB,L,28,IRL,7,false,false,false,stamina,heading
 Riley Harbottle,CB,R,26,ENG,6,false,false,false,stamina,pace
 Jack Sparkes,FB,L,26,ENG,6,true,false,false,stamina,pace
-Ben Purrington,FB,L,31,ENG,6,false,false,false,pace,stamina
-Tom James,FB,R,31,WAL,7,true,false,false,stamina,playmaking
-Macauley Southam Hales,FB,R,31,WAL,5,false,false,false,pace,crossing
-Clinton Mola,MF,L,26,ENG,6,true,false,false,pace,tackling
-Reiss-Alexander Russell-Denny,MF,R,24,ENG,4,true,false,false,passing,pace
-Bobby Kamwa,MF,L,27,CMR,5,true,false,false,pace,stamina
-Richard Smallwood,MF,R,36,ENG,6,false,false,false,stamina,passing
-Keenan Gough,MF,R,24,ENG,4,true,false,false,marking,pace
-Tommy Leigh,MF,L,27,ENG,5,false,false,false,stamina,pace
-Arvin Appiah,MF,L,26,ENG,5,false,false,false,pace,stamina
+Ben Purrington,FB,L,30,ENG,6,false,false,false,pace,stamina
+Tom James,FB,R,30,WAL,7,true,false,false,stamina,playmaking
+Macauley Southam Hales,FB,R,30,WAL,5,false,false,false,pace,crossing
+Clinton Mola,MF,L,25,ENG,6,true,false,false,pace,tackling
+Reiss-Alexander Russell-Denny,MF,R,20,ENG,4,true,false,false,passing,pace
+Bobby Kamwa,MF,L,26,CMR,5,true,false,false,pace,stamina
+Richard Smallwood,MF,R,36,ENG,6,true,false,false,stamina,passing
+Keenan Gough,MF,R,20,ENG,4,false,false,false,marking,pace
+Tommy Leigh,MF,L,26,ENG,5,false,false,false,stamina,pace
+Arvin Appiah,MF,L,25,ENG,5,false,false,false,pace,stamina
 Ryan De Havilland,MF,R,26,ENG,6,false,false,false,stamina,passing
-Shaq Forde,FW,R,24,ENG,9,true,false,false,dribbling,finishing
+Shaq Forde,FW,R,22,ENG,9,true,false,false,dribbling,finishing
 Joe Quigley,FW,R,30,IRL,3,true,false,false,heading,pace
-Jack Aitchison,FW,R,27,SCO,6,false,false,false,pace,dribbling
-Ellis Harrison,FW,R,33,WAL,3,false,false,false,pace,stamina
+Jack Aitchison,FW,R,26,SCO,6,false,false,false,pace,dribbling
+Ellis Harrison,FW,R,32,WAL,3,false,false,false,pace,stamina
 Philip Sanyaolu,FW,R,24,ENG,4,false,false,false,pace,dribbling
 Fabrizio Cavegn,FW,R,25,SUI,7,false,false,false,pace,dribbling

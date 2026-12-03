@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Zacharie Boucher,GK,R,35,FRA,5,true,false,false,reflexes,penalty-saving
-Patrick Beach,GK,L,24,AUS,5,false,false,false,reflexes,penalty-saving
+Zacharie Boucher,GK,R,34,FRA,5,true,false,false,reflexes,penalty-saving
+Patrick Beach,GK,L,23,AUS,5,false,false,false,reflexes,penalty-saving
 Hillel Konate,GK,R,32,BFA,6,false,false,false,reflexes,penalty-saving
-Junior Diaz,CB,R,24,CIV,7,true,false,false,pace,tackling
-Paolo Gozzi,CB,L,26,ITA,5,true,false,false,pace,stamina
+Junior Diaz,CB,R,23,CIV,7,true,false,false,pace,tackling
+Paolo Gozzi,CB,L,25,ITA,5,true,false,false,pace,stamina
 Adrien Monfray,CB,R,36,FRA,6,false,false,false,stamina,tackling
 Noah Donkor,CB,R,24,FRA,7,false,false,false,tackling,heading
 Enisio Carneiro,CB,R,24,FRA,6,false,false,false,tackling,stamina
 Anis Ouzenadji,FB,L,20,FRA,6,false,false,false,pace,tackling
-Ismael Boura,FB,L,27,COM,7,true,false,false,pace,stamina
-Lucas Maronnier,FB,R,27,FRA,4,true,false,false,stamina,pace
-Yvann Titi,FB,R,21,FRA,5,false,false,false,marking,tackling
+Ismael Boura,FB,L,26,COM,7,true,false,false,pace,stamina
+Lucas Maronnier,FB,R,26,FRA,4,true,false,false,stamina,pace
+Yvann Titi,FB,R,20,FRA,5,false,false,false,marking,tackling
 Mouhamed Diop,MF,R,26,SEN,7,true,false,false,stamina,pace
 Merwan Ifnaoui,MF,L,28,FRA,8,true,false,false,stamina,playmaking
-Iron Gomis,MF,R,24,FRA,4,false,false,false,finishing,passing
-Antoine Mille,MF,L,30,FRA,7,true,false,false,stamina,playmaking
-Hugo Picard,MF,L,24,FRA,7,false,false,false,stamina,pace
-Alexandre Phliponeau,MF,R,27,FRA,8,true,false,false,stamina,playmaking
-Dermane Karim,MF,R,24,TOG,4,false,false,false,tackling,pace
+Iron Gomis,MF,R,27,FRA,4,false,false,false,finishing,passing
+Antoine Mille,MF,L,29,FRA,7,true,false,false,stamina,playmaking
+Hugo Picard,MF,L,23,FRA,7,false,false,false,stamina,pace
+Alexandre Phliponeau,MF,R,26,FRA,8,true,false,false,stamina,playmaking
+Dermane Karim,MF,R,23,TOG,4,false,false,false,tackling,pace
 Roman Murcy,MF,R,21,FRA,6,false,false,false,passing,playmaking
 Idrissa Soukouna,MF,R,24,FRA,6,false,false,false,passing,pace
-Kandet Diawara,FW,R,27,GUI,5,true,false,false,pace,stamina
-Jeremy Le Douaron,FW,L,29,FRA,3,true,false,false,heading,dribbling
-Renaud Ripart,FW,R,24,FRA,3,false,false,false,dribbling,finishing
-Timothe Nkada,FW,R,28,FRA,6,false,false,false,stamina,pace
+Kandet Diawara,FW,R,26,GUI,5,true,false,false,pace,stamina
+Jeremy Le Douaron,FW,L,28,FRA,3,true,false,false,heading,dribbling
+Renaud Ripart,FW,R,33,FRA,3,false,false,false,dribbling,finishing
+Timothe Nkada,FW,R,27,FRA,6,false,false,false,stamina,pace
 Ibrahim Traore,FW,L,21,FRA,3,false,false,false,pace,dribbling
 Christ Batola,FW,R,24,FRA,8,false,false,false,heading,pace
 Yacouba Koné,FW,R,24,CIV,8,false,false,false,heading,pace

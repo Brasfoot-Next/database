@@ -1,19 +1,19 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Tom Ritzy Hülsmann,GK,R,24,GER,4,true,false,false,positioning,penalty-saving
+Tom Ritzy Hülsmann,GK,R,22,GER,4,true,false,false,positioning,penalty-saving
 Edin Omeragić,GK,R,24,SUI,5,false,false,false,positioning,penalty-saving
 Alexis Sauvage,GK,R,35,FRA,6,false,false,false,penalty-saving,rushing-out
-Soumaila Sylla,GK,R,23,GUI,6,false,false,false,penalty-saving,reflexes
-Joseph Okumu,CB,R,30,KEN,7,true,false,false,pace,heading
-Sergio Akieme,CB,R,24,ESP,5,true,false,false,tackling,pace
-Jean-Tryfose Mambuku,CB,R,24,ITA,6,false,false,false,tackling,marking
-Samuel Kotto,CB,L,24,CMR,7,false,false,false,pace,stamina
+Soumaila Sylla,GK,R,22,GUI,6,false,false,false,penalty-saving,reflexes
+Joseph Okumu,CB,R,29,KEN,7,true,false,false,pace,heading
+Jean-Tryfose Mambuku,CB,R,18,ITA,6,false,false,false,tackling,marking
+Samuel Kotto,CB,L,23,CMR,7,true,false,false,pace,stamina
+Maël Debondt,CB,R,24,BEL,3,false,false,false,tackling,finishing
 Daouda Guindo,FB,L,24,MLI,6,true,false,false,pace,stamina
-Maël Debondt,FB,R,24,BEL,3,true,false,false,tackling,finishing
-Elie N'Tamon,FB,R,24,CIV,5,false,false,false,tackling,stamina
-Armel Zohouri,FB,R,24,CIV,6,false,false,false,tackling,stamina
+Sergio Akieme,FB,R,29,ESP,5,true,false,false,crossing,pace
+Elie N'Tamon,FB,R,22,CIV,5,false,false,false,tackling,stamina
+Armel Zohouri,FB,R,25,CIV,6,false,false,false,tackling,stamina
 John Otomewo,MF,R,24,NGA,5,true,false,false,tackling,finishing
-Theo Leoni,MF,L,27,BEL,4,true,false,false,passing,stamina
-Yaya Fofana,MF,R,23,CIV,6,false,false,false,dribbling,passing
+Theo Leoni,MF,L,26,BEL,4,true,false,false,passing,stamina
+Yaya Fofana,MF,R,22,CIV,6,false,false,false,dribbling,passing
 Mory Gbane,MF,L,26,CIV,6,true,false,false,stamina,tackling
 Lenny Sylla,MF,R,24,FRA,7,false,false,false,playmaking,pace
 John Patrick,MF,R,23,IRL,7,true,false,false,stamina,pace
@@ -21,11 +21,11 @@ Seydou Dembélé,MF,R,24,MLI,3,false,false,false,playmaking,pace
 Chamsedin Kouranfal,MF,R,24,MAR,3,false,false,false,playmaking,dribbling
 Ange Martial Tia,MF,R,20,MLI,5,false,false,false,pace,passing
 Tidiane Diarrassouba,FW,R,24,FRA,4,true,false,false,finishing,stamina
-Mohamed Daramy,FW,R,25,DEN,5,true,false,false,pace,dribbling
+Mohamed Daramy,FW,R,24,DEN,5,true,false,false,pace,dribbling
 Youssef El Kachati,FW,R,27,MAR,4,false,false,false,pace,finishing
-Amine Salama,FW,R,27,FRA,3,false,false,false,pace,dribbling
+Amine Salama,FW,R,26,FRA,3,false,false,false,pace,dribbling
 Hafiz Umar Ibrahim,FW,L,21,NGA,4,false,false,false,pace,heading
 Arone Gadou,FW,R,24,FRA,6,false,false,false,pace,finishing
-Ike Orazi,FW,R,24,IRL,6,false,false,false,finishing,heading
+Ike Orazi,FW,R,19,IRL,6,false,false,false,finishing,heading
 Quentin Paris,FW,L,20,FRA,1,false,false,false,pace,dribbling
-Sambou Soumano,FW,R,26,SEN,1,false,false,false,dribbling,finishing
+Sambou Soumano,FW,R,25,SEN,1,false,false,false,dribbling,finishing

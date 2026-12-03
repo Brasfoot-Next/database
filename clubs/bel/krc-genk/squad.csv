@@ -1,31 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Tobe Leysen,GK,L,25,BEL,2,false,false,false,reflexes,positioning
-Tobias Lawal,GK,R,27,AUT,6,false,false,false,penalty-saving,reflexes
-Lucca Brughmans,GK,R,19,BEL,6,true,false,false,penalty-saving,positioning
+Tobe Leysen,GK,L,24,BEL,2,false,false,false,reflexes,positioning
+Tobias Lawal,GK,R,26,AUT,6,false,false,false,penalty-saving,reflexes
+Lucca Brughmans,GK,R,18,BEL,6,true,false,false,penalty-saving,positioning
 Kenan Haroun,GK,R,24,BEL,7,false,false,false,penalty-saving,reflexes
 Emile Doucouré,GK,R,24,MLI,6,false,false,false,positioning,penalty-saving
-Christiaan Ravych,CB,R,25,BEL,8,false,false,false,tackling,heading
-Matte Smets,CB,L,23,BEL,5,true,false,false,passing,tackling
-Ken Nkuba,CB,R,25,BEL,5,false,false,false,pace,stamina
-Adrian Palacios,CB,L,23,VEN,6,false,false,false,tackling,pace
-Josue Kongolo,CB,R,21,BEL,7,true,false,false,pace,heading
+Christiaan Ravych,CB,R,24,BEL,8,false,false,false,tackling,heading
+Matte Smets,CB,L,22,BEL,5,true,false,false,passing,tackling
+Ken Nkuba,CB,R,24,BEL,5,false,false,false,pace,stamina
+Adrian Palacios,CB,L,22,VEN,6,false,false,false,tackling,pace
+Josue Kongolo,CB,R,20,BEL,7,true,false,false,pace,heading
 Christian Akpan,CB,R,24,NGA,4,false,false,false,tackling,heading
-Elie Mbavu,CB,R,24,BEL,6,false,false,false,tackling,pace
+Elie Mbavu,CB,R,17,BEL,6,false,false,false,tackling,pace
 Emmanuel Sarfo,CB,R,24,BEL,6,false,false,false,tackling,marking
-Joris Kayembe,FB,L,33,COD,5,false,false,false,pace,stamina
 Yaimar Medina,FB,L,22,ECU,7,true,false,false,pace,stamina
-Kevin Amaro,FB,R,23,URU,5,true,false,false,passing,crossing
+Joris Kayembe,FB,R,32,COD,5,true,false,false,pace,stamina
+Kevin Amaro,FB,R,22,URU,5,false,false,false,passing,crossing
 Milan Roganovic,FB,R,21,MNE,4,false,false,false,pace,crossing
-Benjamin Tahirovic,MF,L,24,BIH,7,true,false,false,stamina,passing
-Bryan Heynen,MF,L,30,BEL,4,true,false,false,stamina,passing
-Jeppe Erenbjerg,MF,L,27,DEN,6,false,false,false,dribbling,playmaking
-Ibrahima Sory Bangoura,MF,R,23,GUI,7,true,false,false,stamina,tackling
-Nikolas Sattlberger,MF,R,23,AUT,9,false,false,false,passing,tackling
-Daan Heymans,MF,R,28,BEL,6,true,false,false,finishing,stamina
-August De Wannemacker,MF,R,24,BEL,7,false,false,false,finishing,playmaking
-Junya Ito,FW,R,34,JPN,6,true,false,false,stamina,pace
-Rafiu Durosinmi,FW,R,24,NGA,5,false,false,false,finishing,stamina
-Aaron Bibout,FW,R,23,CMR,7,false,false,false,finishing,heading
-Ayumu Yokoyama,FW,L,24,JPN,5,false,false,false,pace,dribbling
-Noah Adedeji Sternberg,FW,L,22,BEL,6,true,false,false,pace,dribbling
-Jerry Afriyie,FW,L,20,GHA,5,false,false,false,pace,dribbling
+Benjamin Tahirovic,MF,L,23,BIH,7,true,false,false,stamina,passing
+Bryan Heynen,MF,L,29,BEL,4,true,false,false,stamina,passing
+Jeppe Erenbjerg,MF,L,26,DEN,6,false,false,false,dribbling,playmaking
+Ibrahima Sory Bangoura,MF,R,22,GUI,7,true,false,false,stamina,tackling
+Nikolas Sattlberger,MF,R,22,AUT,9,false,false,false,passing,tackling
+Daan Heymans,MF,R,27,BEL,6,true,false,false,finishing,stamina
+August De Wannemacker,MF,R,18,BEL,7,false,false,false,finishing,playmaking
+Junya Ito,FW,R,33,JPN,6,true,false,false,stamina,pace
+Rafiu Durosinmi,FW,R,23,NGA,5,false,false,false,finishing,stamina
+Aaron Bibout,FW,R,22,CMR,7,false,false,false,finishing,heading
+Ayumu Yokoyama,FW,L,23,JPN,5,false,false,false,pace,dribbling
+Noah Adedeji Sternberg,FW,L,21,BEL,6,true,false,false,pace,dribbling
+Jerry Afriyie,FW,L,21,GHA,5,false,false,false,pace,dribbling

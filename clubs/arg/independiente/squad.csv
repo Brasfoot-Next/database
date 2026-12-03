@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Joaquin Blazquez,GK,R,26,ARG,9,false,false,false,positioning,reflexes
-Rodrigo Rey,GK,R,36,ARG,5,true,false,false,reflexes,positioning
-Santiago Mele,GK,R,27,URU,7,false,false,false,rushing-out,reflexes
-Franco Calderón,CB,R,24,ARG,6,true,false,false,tackling,pace
-Santiago Arias,CB,R,24,COL,9,false,false,false,tackling,heading
-Juan Fedorco,CB,R,24,ARG,6,false,false,false,tackling,pace
+Joaquin Blazquez,GK,R,25,ARG,9,false,false,false,positioning,reflexes
+Rodrigo Rey,GK,R,35,ARG,5,true,false,false,reflexes,positioning
+Santiago Mele,GK,R,29,URU,7,false,false,false,rushing-out,reflexes
+Franco Calderón,CB,R,28,ARG,6,true,false,false,tackling,pace
+Juan Fedorco,CB,R,26,ARG,6,false,false,false,tackling,pace
 Juan Miguel Arrayago,CB,R,24,ARG,8,false,false,false,tackling,heading
 Sebastian Valdez,CB,R,31,ARG,7,true,false,false,tackling,marking
 Jonathan De Irastorza,FB,L,22,ARG,5,false,false,false,stamina,pace
 Nahuel Banegas,FB,L,30,ARG,7,false,false,false,stamina,pace
-Facundo Zabala,FB,L,28,ARG,10,true,false,false,pace,stamina
-Leonardo Godoy,FB,R,32,ARG,7,true,false,false,pace,stamina
-Luciano Cabral,MF,R,32,CHI,2,true,false,false,pace,passing
-Lautaro Millan,MF,R,22,CHI,7,true,false,false,passing,playmaking
+Facundo Zabala,FB,L,27,ARG,10,true,false,false,pace,stamina
+Santiago Arias,FB,R,34,COL,9,false,false,false,marking,passing
+Leonardo Godoy,FB,R,31,ARG,7,true,false,false,pace,stamina
+Luciano Cabral,MF,R,31,CHI,2,true,false,false,pace,passing
+Lautaro Millan,MF,R,21,CHI,7,true,false,false,passing,playmaking
 Mateo Pérez Curci,MF,R,24,ARG,7,true,false,false,tackling,passing
-Ivan Marcone,MF,L,37,ARG,5,true,false,false,stamina,passing
+Ivan Marcone,MF,L,36,ARG,5,true,false,false,stamina,passing
 Josías Palais,MF,R,24,ARG,9,false,false,false,passing,finishing
 David Martínez,MF,R,24,ARG,6,false,false,false,passing,pace
 Joel Medina,MF,R,24,ARG,8,false,false,false,tackling,passing
-Ignacio Malcorra,MF,R,24,ARG,6,false,false,false,playmaking,finishing
-Chimy Ávila,FW,R,33,ARG,5,false,false,false,pace,heading
+Ignacio Malcorra,MF,R,39,ARG,6,false,false,false,playmaking,finishing
+Chimy Ávila,FW,R,32,ARG,5,false,false,false,pace,heading
 Santiago Montiel,FW,L,26,ARG,7,true,false,false,pace,stamina
 Maximiliano Meza,FW,R,34,ARG,7,false,false,false,dribbling,passing
-Ivan Morales,FW,R,28,CHI,6,false,false,false,stamina,finishing
-Imanol Machuca,FW,R,27,ARG,5,false,false,false,pace,dribbling
-Matias Abaldo,FW,L,23,URU,6,true,false,false,pace,dribbling
+Ivan Morales,FW,R,27,CHI,6,false,false,false,stamina,finishing
+Imanol Machuca,FW,R,26,ARG,5,false,false,false,pace,dribbling
+Matias Abaldo,FW,L,22,URU,6,true,false,false,pace,dribbling
 Rodrigo Marquez,FW,L,25,ARG,5,false,false,false,pace,dribbling
 Felipe Tempone,FW,R,24,ARG,4,false,false,false,dribbling,finishing

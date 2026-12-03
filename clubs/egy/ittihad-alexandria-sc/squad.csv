@@ -1,6 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Sobhi Soliman,GK,R,30,EGY,6,true,false,false,reflexes,penalty-saving
-Ahmed El Arabi,GK,R,34,EGY,7,false,false,false,positioning,penalty-saving
 Ali El Gabry,GK,L,26,EGY,7,false,false,false,reflexes,positioning
 Mostafa Ibrahim,CB,R,27,EGY,6,true,false,false,heading,stamina
 Mido Mostafa,CB,R,33,EGY,7,false,false,false,tackling,pace
@@ -11,14 +10,12 @@ Khaled Mosaad,FB,L,26,EGY,8,true,false,false,marking,crossing
 Moamen Sherif,FB,R,21,EGY,6,false,false,false,stamina,pace
 Momen Awad,FB,R,26,EGY,4,true,false,false,pace,tackling
 Mohamed Tony,MF,R,30,EGY,4,false,false,false,playmaking,finishing
-Mohamed Fakhri,MF,L,28,EGY,8,true,false,false,playmaking,passing
+Mohamed Fakhri,MF,L,27,EGY,8,true,false,false,playmaking,passing
 Ahmed El Sayed,MF,L,27,EGY,6,false,false,false,tackling,passing
-Ahmed Hamdi,MF,R,29,EGY,6,true,false,false,finishing,playmaking
+Ahmed Hamdi,MF,R,28,EGY,6,true,false,false,finishing,playmaking
 Saviour Isaac,MF,L,25,NGA,4,true,false,false,dribbling,pace
-Ahmed Atef,MF,R,22,EGY,4,false,false,false,passing,tackling
 Kenneth Semakula,MF,R,24,UGA,5,false,false,false,playmaking,passing
 Ahmed Eid,MF,L,27,EGY,8,true,false,false,heading,pace
 Anas Wael,MF,R,24,EGY,7,false,false,false,tackling,passing
-Hossam Hassan,FW,R,33,EGY,8,true,false,false,heading,pace
 John Ebuka,FW,R,30,NGA,4,true,false,false,pace,dribbling
 Joseph Arumala,FW,R,24,EGY,7,false,false,false,finishing,heading

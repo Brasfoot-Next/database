@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Ron Thorben Hoffmann,GK,R,28,GER,3,true,false,false,reflexes,positioning
-Benjamin Uphoff,GK,R,34,GER,6,false,false,false,rushing-out,positioning
+Ron Thorben Hoffmann,GK,R,27,GER,3,true,false,false,reflexes,positioning
+Benjamin Uphoff,GK,R,33,GER,6,false,false,false,rushing-out,positioning
 Nick Bodon,GK,R,24,GER,6,false,false,false,positioning,penalty-saving
-Andi Hoti,CB,R,24,KVX,3,true,false,false,tackling,marking
-Frederik Jakel,CB,R,26,GER,6,true,false,false,pace,heading
-Kevin Ehlers,CB,R,26,GER,5,false,false,false,tackling,marking
+Andi Hoti,CB,R,23,KVX,3,true,false,false,tackling,marking
+Frederik Jakel,CB,R,25,GER,6,true,false,false,pace,heading
+Kevin Ehlers,CB,R,25,GER,5,false,false,false,tackling,marking
 Fabio Di Michele Sanchez,CB,L,24,GER,5,false,false,false,pace,crossing
-Isidoros Koutsidis,CB,R,24,GRE,8,false,false,false,tackling,pace
-Lukas Frenkert,CB,R,27,GER,2,false,false,false,heading,pace
-Noah Katterbach,FB,L,26,GER,10,true,false,false,dribbling,tackling
-Sanoussy Ba,FB,R,23,GER,7,true,false,false,pace,dribbling
+Isidoros Koutsidis,CB,R,22,GRE,8,false,false,false,tackling,pace
+Lukas Frenkert,CB,R,26,GER,2,false,false,false,heading,pace
+Noah Katterbach,FB,L,25,GER,10,true,false,false,dribbling,tackling
+Sanoussy Ba,FB,R,22,GER,7,true,false,false,pace,dribbling
 Damjan Kovacevic,FB,R,23,AUT,3,false,false,false,pace,tackling
-Florian Flick,MF,R,27,GER,6,true,false,false,passing,stamina
+Florian Flick,MF,R,26,GER,6,true,false,false,passing,stamina
 Mehmet Aydın,MF,R,24,TUR,7,true,false,false,tackling,passing
-Samuele Di Benedetto,MF,L,22,GER,8,true,false,false,pace,passing
+Samuele Di Benedetto,MF,L,21,GER,8,true,false,false,pace,passing
 Max Marie,MF,R,22,GER,4,false,false,false,pace,dribbling
-Aaron Opoku,MF,R,28,GER,5,false,false,false,pace,dribbling
-Lino Tempelmann,MF,R,28,GER,5,true,false,false,stamina,dribbling
+Aaron Opoku,MF,R,27,GER,5,false,false,false,pace,dribbling
+Lino Tempelmann,MF,R,27,GER,5,true,false,false,stamina,dribbling
 Tristan Wagner,MF,R,24,GER,4,false,false,false,tackling,heading
-Robin Heußer,MF,R,24,GER,5,false,false,false,finishing,playmaking
-Sidney Raebiger,MF,R,22,GER,6,false,false,false,passing,playmaking
+Robin Heußer,MF,R,28,GER,5,false,false,false,finishing,playmaking
+Sidney Raebiger,MF,R,21,GER,6,false,false,false,passing,playmaking
 Yann Sturm,FW,L,22,GER,6,true,false,false,pace,finishing
-Maximilian Entrup,FW,R,30,AUT,3,true,false,false,finishing,stamina
-Jovan Mijatovic,FW,L,22,SRB,7,false,false,false,finishing,stamina
-Arlet Junior Zé,FW,R,24,SUI,4,false,false,false,pace,dribbling
-Sidi Sane,FW,R,24,GER,7,false,false,false,pace,dribbling
-Jan Urbich,FW,R,24,GER,6,false,false,false,finishing,passing
+Maximilian Entrup,FW,R,29,AUT,3,true,false,false,finishing,stamina
+Jovan Mijatovic,FW,L,21,SRB,7,false,false,false,finishing,stamina
+Arlet Junior Zé,FW,R,20,SUI,4,false,false,false,pace,dribbling
+Sidi Sane,FW,R,23,GER,7,false,false,false,pace,dribbling
+Jan Urbich,FW,R,22,GER,6,false,false,false,finishing,passing

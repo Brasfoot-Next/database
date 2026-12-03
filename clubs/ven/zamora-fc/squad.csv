@@ -1,5 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Luis Corredor,GK,R,24,VEN,6,false,false,false,positioning,rushing-out
+Luis Corredor,GK,R,29,VEN,6,false,false,false,positioning,rushing-out
 Jorge Graterol,GK,R,24,VEN,7,false,false,false,positioning,penalty-saving
 Moisés Gallo,GK,R,24,VEN,5,false,false,false,positioning,reflexes
 Italo Sulbarán,GK,R,22,VEN,4,true,false,false,positioning,reflexes
@@ -12,18 +12,17 @@ Gabriel Benítez,FB,L,33,VEN,5,true,false,false,stamina,pace
 Isai Valladares,FB,L,22,VEN,6,false,false,false,tackling,marking
 Armando Rivas,FB,L,24,VEN,4,false,false,false,marking,pace
 Jean Madera,FB,R,28,VEN,8,true,false,false,pace,tackling
-Eric Barrios,MF,R,24,ARG,8,true,false,false,playmaking,dribbling
-Arles Flores,MF,R,36,VEN,5,false,false,false,passing,finishing
+Eric Barrios,MF,R,28,ARG,8,true,false,false,playmaking,dribbling
+Arles Flores,MF,R,35,VEN,5,false,false,false,passing,finishing
 Sergio Sulbarán,MF,L,29,VEN,4,true,false,false,tackling,marking
 Raul Spallone,MF,R,24,VEN,4,false,false,false,passing,pace
 Junior Cedeño,MF,R,36,VEN,3,false,false,false,passing,stamina
 Cristian Díaz,MF,R,26,COL,7,true,false,false,dribbling,pace
-Helzon Pomozy,MF,R,18,VEN,5,false,false,false,passing,tackling
 Carlos Rueda,MF,R,30,VEN,7,true,false,false,marking,passing
 Néstor Jiménez,MF,L,24,VEN,2,false,false,false,finishing,dribbling
 Erickson Gallardo,FW,L,30,VEN,7,true,false,false,dribbling,finishing
 Mario Álvarez,FW,R,33,COL,3,false,false,false,finishing,pace
-Richard Celis,FW,R,31,VEN,6,false,false,false,heading,pace
+Richard Celis,FW,R,30,VEN,6,false,false,false,heading,pace
 José Sequera,FW,R,23,VEN,6,false,false,false,finishing,dribbling
 Ronald Acuña,FW,R,24,PAR,4,false,false,false,finishing,stamina
 Raudy Guerrero,FW,R,24,VEN,9,false,false,false,pace,finishing

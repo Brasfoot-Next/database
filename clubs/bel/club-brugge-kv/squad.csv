@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Yann Sommer,GK,R,38,SUI,8,false,true,false,reflexes,positioning
-Nordin Jackers,GK,R,30,BEL,7,true,false,false,reflexes,positioning
+Nordin Jackers,GK,R,29,BEL,7,true,false,false,reflexes,positioning
 Argus Vanden Driessche,GK,R,24,BEL,4,false,false,false,penalty-saving,reflexes
-Lee Han Beom,CB,R,25,KOR,6,false,false,false,heading,marking
-Joel Ordonez,CB,R,23,ECU,7,true,false,false,pace,tackling
-Hugo Siquet,CB,R,25,BEL,5,false,false,false,crossing,pace
-Brandon Mechele,CB,L,34,BEL,6,true,false,false,tackling,marking
+Lee Han Beom,CB,R,24,KOR,6,false,false,false,heading,marking
+Joel Ordonez,CB,R,22,ECU,7,true,false,false,pace,tackling
+Hugo Siquet,CB,R,24,BEL,5,false,false,false,crossing,pace
+Brandon Mechele,CB,L,33,BEL,6,true,false,false,tackling,marking
 Samba Coulibaly,CB,R,24,FRA,8,false,false,false,tackling,finishing
-Matteo Dams,FB,L,23,BEL,2,false,false,false,pace,stamina
-Joaquin Seys,FB,L,22,BEL,6,true,false,false,pace,passing
-Jorne Spileers,FB,R,22,BEL,7,false,false,false,pace,stamina
-Kyriani Sabbe,FB,R,22,BEL,2,true,false,false,stamina,crossing
+Matteo Dams,FB,L,22,BEL,2,false,false,false,pace,stamina
+Joaquin Seys,FB,L,21,BEL,6,true,false,false,pace,passing
+Jorne Spileers,FB,R,21,BEL,7,false,false,false,pace,stamina
+Kyriani Sabbe,FB,R,21,BEL,2,true,false,false,stamina,crossing
 Freddie Potts,MF,R,23,ENG,6,true,false,false,stamina,passing
-Hugo Vetlesen,MF,R,27,NOR,6,true,false,false,stamina,pace
+Hugo Vetlesen,MF,R,26,NOR,6,true,false,false,stamina,pace
 Cheveyo Tsawa,MF,R,20,SUI,6,true,false,false,passing,stamina
-Hans Vanaken,MF,L,35,BEL,4,true,false,false,stamina,playmaking
+Hans Vanaken,MF,L,34,BEL,4,true,false,false,stamina,playmaking
 Lynnt Audoor,MF,R,23,BEL,7,false,false,false,passing,stamina
-Alejandro Granados,MF,L,21,ESP,7,false,false,false,passing,playmaking
-Felix Lemarechal,MF,R,24,FRA,7,false,false,false,dribbling,passing
-Tian Nai Koren,MF,R,24,BEL,5,false,false,false,finishing,playmaking
-Gianluca Okon,MF,R,24,ITA,3,false,false,false,playmaking,passing
-Nicolo Tresoldi,FW,R,23,GER,10,true,false,false,stamina,pace
-Carlos Forbs,FW,L,23,POR,6,true,false,false,pace,finishing
-Jan Virgili,FW,L,21,ESP,8,false,false,false,pace,dribbling
-Romeo Vermant,FW,R,23,BEL,6,false,false,false,pace,finishing
-Wisdom Mike,FW,R,24,GER,4,false,false,false,pace,dribbling
+Alejandro Granados,MF,L,20,ESP,7,false,false,false,passing,playmaking
+Felix Lemarechal,MF,R,23,FRA,7,false,false,false,dribbling,passing
+Tian Nai Koren,MF,R,17,BEL,5,false,false,false,finishing,playmaking
+Gianluca Okon,MF,R,17,ITA,3,false,false,false,playmaking,passing
+Nicolo Tresoldi,FW,R,22,GER,10,true,false,false,stamina,pace
+Carlos Forbs,FW,L,22,POR,6,true,false,false,pace,finishing
+Jan Virgili,FW,L,20,ESP,8,false,false,false,pace,dribbling
+Romeo Vermant,FW,R,22,BEL,6,false,false,false,pace,finishing
+Wisdom Mike,FW,R,18,GER,4,false,false,false,pace,dribbling
 Mamadou Diakhon,FW,R,21,SEN,5,false,false,false,pace,dribbling
 Andrej Vasovic,FW,R,19,SUI,6,false,false,false,finishing,heading

@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Rok Vadjunec,GK,R,24,ITA,4,true,false,false,positioning,rushing-out
-Alessandro Plizzari,GK,R,27,ITA,4,false,false,false,reflexes,rushing-out
-Davide Veroli,CB,L,24,ITA,5,true,false,false,pace,heading
-Riccardo Stivanello,CB,R,24,ITA,9,true,false,false,tackling,pace
-Marco Varnier,CB,R,29,ITA,7,false,false,false,marking,heading
-Giacomo Stabile,CB,L,22,ITA,3,false,false,false,heading,tackling
+Alessandro Plizzari,GK,R,26,ITA,4,false,false,false,reflexes,rushing-out
+Davide Veroli,CB,L,23,ITA,5,true,false,false,pace,heading
+Riccardo Stivanello,CB,R,22,ITA,9,true,false,false,tackling,pace
+Marco Varnier,CB,R,28,ITA,7,false,false,false,marking,heading
+Giacomo Stabile,CB,L,21,ITA,3,false,false,false,heading,tackling
 Andrea Giorgini,CB,R,25,ITA,3,false,false,false,stamina,pace
 Simone Davi,FB,L,27,ITA,7,true,false,false,pace,stamina
 Federico Davi,FB,R,25,ITA,3,true,false,false,marking,tackling
-Hamza El Kaouakibi,FB,R,29,MAR,7,false,false,false,pace,stamina
+Hamza El Kaouakibi,FB,R,28,MAR,7,false,false,false,pace,stamina
 Simone Tronchin,MF,R,24,ITA,4,true,false,false,passing,stamina
 Niklas Pyyhtia,MF,L,23,FIN,5,true,false,false,passing,stamina
 Fabio Rispoli,MF,R,20,ITA,5,true,false,false,pace,passing
-Aljosa Vasic,MF,R,25,SRB,2,true,false,false,pace,heading
-Kevin Zeroli,MF,R,22,ITA,7,false,false,false,dribbling,passing
+Aljosa Vasic,MF,R,24,SRB,2,true,false,false,pace,heading
+Kevin Zeroli,MF,R,21,ITA,7,false,false,false,dribbling,passing
 Mattia Pellini,MF,R,24,ITA,6,false,false,false,finishing,passing
-Bjarki Steinn Bjarkason,MF,L,27,ISL,6,false,false,false,dribbling,passing
-Fabian Tait,MF,R,34,ITA,5,false,false,false,stamina,passing
+Bjarki Steinn Bjarkason,MF,L,26,ISL,6,false,false,false,dribbling,passing
+Fabian Tait,MF,R,33,ITA,5,false,false,false,stamina,passing
 Dhirar Brik,MF,R,19,TUN,4,false,false,false,passing,stamina
-Salvatore Molina,MF,R,35,ITA,7,false,false,false,stamina,pace
+Salvatore Molina,MF,R,34,ITA,7,false,false,false,stamina,pace
 Elias Schrott,MF,R,24,ITA,4,false,false,false,tackling,finishing
-Rares Burnete,FW,R,23,ROU,2,true,false,false,finishing,dribbling
-Vasco Lopes,FW,L,28,CPV,7,true,false,false,pace,dribbling
-Lorenzo Anghelè,FW,R,24,ITA,6,false,false,false,dribbling,finishing
-Kenny Mixtur,FW,R,24,GLP,7,false,false,false,finishing,heading
-Alvin Okoro,FW,R,24,ITA,6,false,false,false,pace,dribbling
+Rares Burnete,FW,R,22,ROU,2,true,false,false,finishing,dribbling
+Vasco Lopes,FW,L,27,CPV,7,true,false,false,pace,dribbling
+Lorenzo Anghelè,FW,R,21,ITA,6,false,false,false,dribbling,finishing
+Kenny Mixtur,FW,R,23,GLP,7,false,false,false,finishing,heading
+Alvin Okoro,FW,R,21,ITA,6,false,false,false,pace,dribbling

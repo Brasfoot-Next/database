@@ -2,33 +2,32 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Javier Burrai,GK,R,36,ECU,2,true,false,false,penalty-saving,positioning
 James Aguirre,GK,R,35,COL,6,false,false,false,reflexes,penalty-saving
 Jhostin Díaz,GK,R,24,COL,6,false,false,false,rushing-out,penalty-saving
-Jaine Barreiro,CB,R,24,COL,4,true,false,false,tackling,marking
+Jaine Barreiro,CB,R,32,COL,4,true,false,false,tackling,marking
 Darwin Cortés,CB,R,24,COL,5,false,false,false,tackling,stamina
 Sergio Mosquera,CB,R,30,COL,4,false,false,false,heading,stamina
-Jorge Arias,CB,R,32,COL,7,false,false,false,heading,stamina
-Andrés Llinás,CB,R,27,COL,5,true,false,false,marking,passing
+Jorge Arias,CB,R,34,COL,7,false,false,false,heading,stamina
+Andrés Llinás,CB,R,29,COL,5,true,false,false,marking,passing
 Alex Moreno,CB,L,22,COL,2,false,false,false,tackling,pace
 Cristian Uparela,CB,R,22,COL,6,false,false,false,passing,marking
 Samuel Martín,FB,L,18,COL,6,true,false,false,passing,crossing
 Carlos Sarabia,FB,R,19,COL,5,true,false,false,tackling,pace
-Danovis Banguero,FB,R,35,COL,7,false,false,false,tackling,pace
+Danovis Banguero,FB,R,37,COL,7,false,false,false,tackling,pace
 Sebastián Valencia,FB,R,28,COL,2,false,false,false,marking,crossing
 Jhomier Guerrero,FB,R,23,COL,5,false,false,false,crossing,pace
-Juan Cuadrado,MF,R,39,COL,7,false,false,false,dribbling,tackling
+Juan Cuadrado,MF,R,38,COL,7,false,false,false,dribbling,tackling
 Dewar Victoria,MF,L,23,COL,1,true,false,false,dribbling,passing
-Daniel Ruiz,MF,R,23,COL,9,true,false,false,dribbling,finishing
+Daniel Ruiz,MF,R,25,COL,9,true,false,false,dribbling,finishing
 Francisco Chaverra,MF,R,24,COL,2,false,false,false,heading,stamina
-David Silva,MF,R,38,COL,2,false,false,false,finishing,playmaking
-Rodrigo Ureña,MF,R,24,CHI,7,false,false,false,playmaking,finishing
+David Silva,MF,R,40,COL,2,false,false,false,finishing,playmaking
+Rodrigo Ureña,MF,R,33,CHI,7,false,false,false,playmaking,finishing
 Mateo García,MF,R,29,COL,3,false,false,false,pace,playmaking
 Juan Carlos Pereira,MF,R,31,COL,6,false,false,false,finishing,playmaking
 Julián Angulo,MF,L,22,COL,6,false,false,false,crossing,pace
-Darwin Quintero,MF,R,37,COL,6,false,false,false,passing,stamina
-Stiven Vega,MF,R,26,COL,9,true,false,false,tackling,passing
-Sebastián Viveros,MF,R,20,COL,5,true,false,false,passing,stamina
-Leonai,MF,R,24,BRA,5,false,false,false,playmaking,passing
+Darwin Quintero,MF,R,39,COL,6,false,false,false,passing,stamina
+Stiven Vega,MF,R,28,COL,9,true,false,false,tackling,passing
+Leonai,MF,R,31,BRA,5,false,false,false,playmaking,passing
 Andrey Estupiñán,FW,R,30,COL,7,true,false,false,pace,crossing
-Leonardo Castro,FW,R,32,COL,5,true,false,false,playmaking,finishing
-Rodrigo Contreras,FW,R,24,ARG,4,false,false,false,finishing,heading
-Santiago Giordana,FW,R,29,ARG,6,false,false,false,finishing,dribbling
+Leonardo Castro,FW,R,34,COL,5,true,false,false,playmaking,finishing
+Rodrigo Contreras,FW,R,31,ARG,4,false,false,false,finishing,heading
+Santiago Giordana,FW,R,31,ARG,6,false,false,false,finishing,dribbling
 Sebastián Mosquera,FW,R,18,COL,8,false,false,false,pace,finishing

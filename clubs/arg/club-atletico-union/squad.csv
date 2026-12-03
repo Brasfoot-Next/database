@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Matias Mansilla,GK,R,31,ARG,4,true,false,false,positioning,rushing-out
-Federico Gomes Gerth,GK,R,24,ARG,5,false,false,false,penalty-saving,reflexes
+Federico Gomes Gerth,GK,R,22,ARG,5,false,false,false,penalty-saving,reflexes
 Lucas Meuli,GK,L,26,ARG,7,false,false,false,penalty-saving,reflexes
 Maizon Rodriguez,CB,R,24,URU,6,true,false,false,tackling,pace
-Claudio Corvalan,CB,L,38,ARG,3,false,false,false,stamina,passing
+Claudio Corvalan,CB,L,37,ARG,3,false,false,false,stamina,passing
 Valentin Fascendini,CB,L,24,ARG,5,true,false,false,tackling,heading
 Juan Pablo Ludueña,CB,R,24,ARG,7,false,false,false,tackling,pace
 Nicolas Paz,CB,R,24,ARG,5,false,false,false,stamina,pace
 Mateo Del Blanco,FB,L,23,ARG,7,true,false,false,stamina,pace
-Bruno Pitton,FB,L,34,ARG,5,false,false,false,stamina,crossing
-Emiliano Alvarez,FB,R,26,URU,4,false,false,false,tackling,stamina
-Lautaro Vargas,FB,R,22,ARG,10,true,false,false,stamina,pace
-Lucas Menossi,MF,R,35,ARG,7,true,false,false,stamina,passing
+Bruno Pitton,FB,L,33,ARG,5,false,false,false,stamina,crossing
+Emiliano Alvarez,FB,R,33,URU,4,false,false,false,tackling,stamina
+Lautaro Vargas,FB,R,21,ARG,10,true,false,false,stamina,pace
+Lucas Menossi,MF,R,34,ARG,7,true,false,false,stamina,passing
 Nicolas Palavecino,MF,L,24,ARG,6,true,false,false,passing,dribbling
-Julian Palacios,MF,R,28,ARG,5,true,false,false,pace,stamina
+Julian Palacios,MF,R,27,ARG,5,true,false,false,pace,stamina
 Brahian Cuello,MF,R,24,ARG,7,false,false,false,tackling,passing
-Augusto Solari,MF,R,35,ARG,6,false,false,false,pace,dribbling
+Augusto Solari,MF,R,34,ARG,6,false,false,false,pace,dribbling
 Enzo Roldan,MF,R,26,ARG,5,false,false,false,passing,pace
-Mauro Pitton,MF,R,33,ARG,3,true,false,false,stamina,pace
+Mauro Pitton,MF,R,32,ARG,3,true,false,false,stamina,pace
 Emilio Giaccone,MF,R,24,ARG,4,false,false,false,playmaking,dribbling
 Santiago Grella,MF,R,24,ARG,6,false,false,false,marking,passing
-Franco Fragapane,FW,L,34,ARG,5,false,false,false,pace,dribbling
+Franco Fragapane,FW,L,33,ARG,5,false,false,false,pace,dribbling
 Agustin Colazo,FW,R,26,ARG,6,true,false,false,heading,finishing
 Tomás González,FW,R,24,ARG,5,false,false,false,pace,dribbling
 Marcelo Estigarribia,FW,R,32,ARG,7,true,false,false,stamina,finishing
-Cristian Tarragona,FW,R,36,ARG,7,false,false,false,pace,stamina
+Cristian Tarragona,FW,R,35,ARG,7,false,false,false,pace,stamina
 Diego Diaz,FW,R,25,ARG,3,false,false,false,heading,finishing
 Misael Aguirre,FW,R,24,ARG,4,false,false,false,finishing,heading

@@ -1,0 +1,37 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+João Lopes,GK,R,24,BRA,5,true,false,false,positioning,penalty-saving
+Renan,GK,R,37,BRA,5,false,false,false,reflexes,positioning
+Victor Lube,GK,R,24,BRA,4,false,false,false,rushing-out,penalty-saving
+Axel Lopes,GK,R,34,BRA,6,false,false,false,positioning,reflexes
+Bryan,CB,R,24,BRA,5,true,false,false,tackling,heading
+Rafael Furlan,CB,R,32,BRA,4,true,false,false,tackling,finishing
+Ítalo Silva,CB,R,24,BRA,6,false,false,false,tackling,marking
+Alyson,CB,R,30,BRA,7,false,false,false,heading,stamina
+Kauan Vitor,CB,R,24,BRA,5,false,false,false,tackling,marking
+Cicinho,CB,R,38,BRA,5,false,false,false,tackling,marking
+Iury,CB,R,24,BRA,6,false,false,false,heading,stamina
+Raylison,CB,R,24,BRA,4,false,false,false,tackling,stamina
+Iverton,CB,R,24,BRA,3,false,false,false,tackling,heading
+Joílson,FB,R,35,BRA,8,true,false,false,tackling,heading
+Bruno Ramires,FB,R,32,BRA,6,true,false,false,tackling,pace
+Marcondes,FB,R,33,BRA,4,false,false,false,tackling,heading
+Diego Ivo,FB,R,37,BRA,3,false,false,false,tackling,marking
+Jhonny Lucas,MF,R,26,BRA,9,true,false,false,playmaking,dribbling
+Phillipe Guimarães,MF,R,35,BRA,5,true,false,false,marking,passing
+Riquelme,MF,R,24,BRA,8,true,false,false,finishing,passing
+Pablo,MF,R,24,BRA,7,false,false,false,playmaking,pace
+Cauê Araújo,MF,R,24,BRA,4,false,false,false,tackling,passing
+Tonhão,MF,R,24,BRA,6,false,false,false,marking,passing
+Yaider Mena,MF,R,24,COL,3,false,false,false,tackling,finishing
+Felipe Pelles,MF,R,24,BRA,7,false,false,false,tackling,heading
+Júlio Simas,MF,R,24,BRA,8,false,false,false,playmaking,pace
+Guga,MF,R,24,BRA,3,false,false,false,tackling,pace
+Guilherme Brito,MF,R,24,BRA,8,false,false,false,finishing,playmaking
+Adrien Graffin,FW,R,24,USA,8,true,false,false,dribbling,finishing
+Ronan,FW,R,24,BRA,8,true,false,false,finishing,heading
+Kauê Fernandes,FW,R,24,BRA,6,false,false,false,finishing,heading
+Geuvânio,FW,R,34,BRA,4,false,false,false,finishing,dribbling
+Vinícius Leite,FW,R,33,BRA,7,false,false,false,dribbling,finishing
+Ronaldo,FW,R,35,BRA,6,false,false,false,dribbling,finishing
+Bernardo Daciolo,FW,R,24,BRA,3,false,false,false,dribbling,passing
+Ezequiel,FW,R,24,BRA,5,false,false,false,pace,dribbling

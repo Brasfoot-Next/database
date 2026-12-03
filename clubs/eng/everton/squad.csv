@@ -1,22 +1,22 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Jordan Pickford,GK,L,33,ENG,6,true,false,false,reflexes,penalty-saving
-Mark Travers,GK,R,28,IRL,7,false,false,false,reflexes,penalty-saving
-Tom King,GK,R,32,WAL,9,false,false,false,reflexes,penalty-saving
-Jarrad Branthwaite,CB,L,25,ENG,9,true,false,false,tackling,marking
-Michael Keane,CB,L,34,ENG,5,false,false,false,heading,tackling
+Jordan Pickford,GK,L,32,ENG,6,true,false,false,reflexes,penalty-saving
+Mark Travers,GK,R,27,IRL,7,false,false,false,reflexes,penalty-saving
+Tom King,GK,R,31,WAL,9,false,false,false,reflexes,penalty-saving
+Jarrad Branthwaite,CB,L,24,ENG,9,true,false,false,tackling,marking
+Michael Keane,CB,L,33,ENG,5,false,false,false,heading,tackling
 James Tarkowski,CB,R,34,ENG,8,true,false,false,tackling,heading
-Jake O'Brien,CB,R,24,IRL,8,false,false,false,tackling,marking
-Vitaliy Mykolenko,FB,L,28,UKR,5,true,false,false,tackling,stamina
-Ainsley Maitland Niles,FB,R,30,ENG,7,true,false,false,pace,stamina
-Kiernan Dewsbury Hall,MF,L,29,ENG,7,true,false,false,passing,dribbling
+Jake O'Brien,CB,R,25,IRL,8,false,false,false,tackling,marking
+Vitaliy Mykolenko,FB,L,27,UKR,5,true,false,false,tackling,stamina
+Ainsley Maitland Niles,FB,R,29,ENG,7,true,false,false,pace,stamina
+Kiernan Dewsbury Hall,MF,L,28,ENG,7,true,false,false,passing,dribbling
 Jack Grealish,MF,L,31,ENG,9,true,false,false,dribbling,passing
-Christian Nørgaard,MF,R,24,DEN,3,false,false,false,tackling,finishing
+Christian Nørgaard,MF,R,32,DEN,3,false,false,false,tackling,finishing
 Charly Alcaraz,MF,R,24,ARG,6,false,false,false,tackling,finishing
-Hayden Hackney,MF,R,25,ENG,5,false,false,false,stamina,passing
-Merlin Rohl,MF,R,25,GER,8,true,false,false,pace,stamina
-James Garner,MF,R,26,ENG,6,true,false,false,passing,playmaking
-Harrison Armstrong,MF,R,20,ENG,8,false,false,false,stamina,passing
+Hayden Hackney,MF,R,24,ENG,5,false,false,false,stamina,passing
+Merlin Rohl,MF,R,24,GER,8,true,false,false,pace,stamina
+James Garner,MF,R,25,ENG,6,true,false,false,passing,playmaking
+Harrison Armstrong,MF,R,19,ENG,8,false,false,false,stamina,passing
 Thierno Barry,FW,R,24,FRA,7,true,false,false,pace,finishing
-Tyrique George,FW,L,21,ENG,6,false,false,false,pace,dribbling
-Tyler Dibling,FW,L,21,ENG,6,false,false,false,dribbling,pace
-Brennan Johnson,FW,L,26,WAL,6,true,false,false,pace,finishing
+Tyrique George,FW,L,20,ENG,6,false,false,false,pace,dribbling
+Tyler Dibling,FW,L,20,ENG,6,false,false,false,dribbling,pace
+Brennan Johnson,FW,L,25,WAL,6,true,false,false,pace,finishing

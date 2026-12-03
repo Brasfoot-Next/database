@@ -1,36 +1,36 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Park Il-gyu,GK,R,24,JPN,8,false,false,false,rushing-out,penalty-saving
+Park Il-gyu,GK,R,37,JPN,8,false,false,false,rushing-out,penalty-saving
 Yuya Tsuboi,GK,L,27,JPN,6,false,false,false,reflexes,rushing-out
-Hiroki Iikura,GK,R,26,JPN,7,false,false,false,positioning,rushing-out
-Rubén Blanco,GK,R,32,ESP,1,true,false,false,penalty-saving,reflexes
+Hiroki Iikura,GK,R,40,JPN,7,false,false,false,positioning,rushing-out
+Rubén Blanco,GK,R,31,ESP,1,true,false,false,penalty-saving,reflexes
 Ryosei Kawai Type 2,GK,R,24,JPN,5,false,false,false,penalty-saving,reflexes
 Taisei Inoue,CB,R,24,JPN,5,true,false,false,tackling,pace
 Jeison Quiñónes,CB,R,29,COL,2,true,false,false,heading,marking
-Ryotaro Tsunoda,CB,R,28,JPN,6,false,false,false,marking,heading
+Ryotaro Tsunoda,CB,R,27,JPN,6,false,false,false,marking,heading
 Kosei Suwama,CB,R,24,JPN,4,false,false,false,heading,passing
-Thomas Deng,CB,R,30,AUS,10,false,false,false,marking,heading
+Thomas Deng,CB,R,29,AUS,10,false,false,false,marking,heading
 Shota Fujii Type 2,CB,R,24,JPN,7,false,false,false,tackling,marking
 Kanata Hirano Type 2,CB,R,24,JPN,6,false,false,false,heading,stamina
-Ken Matsubara,FB,L,34,JPN,6,true,false,false,passing,pace
+Ken Matsubara,FB,L,33,JPN,6,true,false,false,passing,pace
 Kanta Sekitomi,FB,L,21,JPN,5,false,false,false,tackling,stamina
-Taiki Watanabe,FB,R,28,JPN,5,true,false,false,pace,tackling
+Taiki Watanabe,FB,R,27,JPN,5,true,false,false,pace,tackling
 Takuya Kida,MF,L,32,JPN,3,true,false,false,tackling,marking
-Kei Chinen,MF,R,32,JPN,7,true,false,false,stamina,passing
-Toichi Suzuki,MF,L,27,JPN,5,true,false,false,pace,crossing
+Kei Chinen,MF,R,31,JPN,7,true,false,false,stamina,passing
+Toichi Suzuki,MF,L,26,JPN,5,true,false,false,pace,crossing
 Riku Yamane,MF,R,23,JPN,7,true,false,false,passing,tackling
 Yuta Tanaka,MF,R,24,JPN,6,false,false,false,passing,tackling
 Takuto Kimura,MF,R,27,JPN,5,false,false,false,passing,stamina
 Jun Amano,MF,L,35,JPN,5,false,false,false,finishing,playmaking
 Kosuke Matsumura,MF,R,23,JPN,7,false,false,false,playmaking,passing
-Shin Miidera,MF,R,23,JPN,1,false,false,false,pace,dribbling
-Daiya Tono,FW,R,28,JPN,6,false,false,false,finishing,dribbling
-Kaina Tanimura,FW,R,29,JPN,4,true,false,false,pace,crossing
-Jordy Croux,FW,R,33,BEL,6,false,false,false,pace,crossing
+Shin Miidera,MF,R,16,JPN,1,false,false,false,pace,dribbling
+Daiya Tono,FW,R,27,JPN,6,false,false,false,finishing,dribbling
+Kaina Tanimura,FW,R,28,JPN,4,true,false,false,pace,crossing
+Jordy Croux,FW,R,32,BEL,6,false,false,false,pace,crossing
 George Onaiwu,FW,R,26,JPN,6,false,false,false,pace,crossing
-Tevis,FW,R,21,BRA,5,false,false,false,dribbling,finishing
+Tevis,FW,R,20,BRA,5,false,false,false,dribbling,finishing
 Ryo Miyaichi,FW,R,34,JPN,5,false,false,false,heading,finishing
-Tomoki Kondo,FW,R,26,JPN,5,true,false,false,pace,crossing
-Dean David,FW,R,31,ISR,5,false,false,false,heading,finishing
-Yuri Araújo,FW,R,31,BRA,7,false,false,false,pace,crossing
+Tomoki Kondo,FW,R,25,JPN,5,true,false,false,pace,crossing
+Dean David,FW,R,30,ISR,5,false,false,false,heading,finishing
+Yuri Araújo,FW,R,30,BRA,7,false,false,false,pace,crossing
 Hikaru Takahashi,FW,R,23,JPN,7,false,false,false,finishing,heading
-Rio Nitta,FW,R,24,JPN,6,false,false,false,dribbling,pace
+Rio Nitta,FW,R,23,JPN,6,false,false,false,dribbling,pace

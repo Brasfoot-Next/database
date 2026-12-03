@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Timon Wellenreuther,GK,R,31,GER,9,true,false,false,penalty-saving,reflexes
 Pavao Pervan,GK,R,39,AUT,6,false,false,false,rushing-out,reflexes
-Jakub Zielinski,GK,R,19,POL,6,false,false,false,reflexes,penalty-saving
-Hauke Wahl,CB,L,33,GER,8,true,false,false,stamina,marking
+Jakub Zielinski,GK,R,18,POL,6,false,false,false,reflexes,penalty-saving
+Hauke Wahl,CB,L,32,GER,8,true,false,false,stamina,marking
 Jonas Adjetey,CB,L,23,GHA,5,true,false,false,stamina,marking
-Joakim Mæhle,CB,R,24,DEN,3,false,false,false,tackling,stamina
-Mathys Angely,CB,L,20,FRA,6,false,false,false,tackling,passing
+Mathys Angely,CB,L,19,FRA,6,false,false,false,tackling,passing
 Aaron Zehnter,CB,L,22,GER,5,false,false,false,stamina,crossing
-Cleiton,CB,R,24,BRA,7,false,false,false,tackling,marking
+Cleiton,CB,R,23,BRA,7,false,false,false,tackling,marking
 Kilian Fischer,FB,L,26,GER,7,true,false,false,stamina,pace
-Rogério,FB,L,29,BRA,8,false,false,false,dribbling,crossing
-Sael Kumbedi,FB,R,22,FRA,6,true,false,false,pace,dribbling
-Vinicius Souza,MF,R,28,BRA,4,true,false,false,tackling,stamina
-Bence Dardai,MF,R,21,HUN,9,true,false,false,passing,dribbling
+Rogério,FB,L,28,BRA,8,false,false,false,dribbling,crossing
+Joakim Mæhle,FB,R,29,DEN,3,false,false,false,marking,crossing
+Sael Kumbedi,FB,R,21,FRA,6,true,false,false,pace,dribbling
+Vinicius Souza,MF,R,27,BRA,4,true,false,false,tackling,stamina
+Bence Dardai,MF,R,20,HUN,9,true,false,false,passing,dribbling
 Pharell Hensel,MF,R,24,GER,9,true,false,false,playmaking,passing
-Muhammed Damar,MF,R,23,GER,7,false,false,false,dribbling,passing
-Maximilian Arnold,MF,L,33,GER,6,false,false,false,passing,playmaking
-Yannick Gerhardt,MF,L,33,GER,5,false,false,false,playmaking,dribbling
-Mattias Svanberg,MF,R,28,SWE,6,true,false,false,passing,playmaking
+Muhammed Damar,MF,R,22,GER,7,false,false,false,dribbling,passing
+Maximilian Arnold,MF,L,32,GER,6,false,false,false,passing,playmaking
+Yannick Gerhardt,MF,L,32,GER,5,false,false,false,playmaking,dribbling
+Mattias Svanberg,MF,R,27,SWE,6,true,false,false,passing,playmaking
 Aster Vranckx,MF,R,24,BEL,6,false,false,false,stamina,dribbling
-Elvis Rexhbeçaj,MF,R,24,KVX,5,false,false,false,tackling,passing
-Kento Shiogai,FW,R,22,JPN,4,true,false,false,pace,dribbling
+Elvis Rexhbeçaj,MF,R,29,KVX,5,false,false,false,tackling,passing
+Kento Shiogai,FW,R,21,JPN,4,false,false,false,pace,dribbling
 Fraser Hornby,FW,L,27,SCO,4,true,false,false,heading,pace
-Fabian Reese,FW,L,29,GER,6,false,false,false,stamina,pace
-Alexander Bernhardsson,FW,L,29,SWE,4,false,false,false,dribbling,pace
-Robert Glatzel,FW,R,33,GER,5,false,false,false,heading,finishing
-Alessio Besio,FW,L,23,SUI,5,false,false,false,pace,finishing
+Fabian Reese,FW,L,29,GER,6,true,false,false,stamina,pace
+Alexander Bernhardsson,FW,L,28,SWE,4,false,false,false,dribbling,pace
+Robert Glatzel,FW,R,32,GER,5,false,false,false,heading,finishing
+Alessio Besio,FW,L,22,SUI,5,false,false,false,pace,finishing
 Bruno Katz,FW,R,24,FIN,6,false,false,false,dribbling,passing
 Trevor Benedict,FW,R,24,GER,8,false,false,false,heading,pace

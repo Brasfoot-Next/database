@@ -3,11 +3,11 @@ Mohamed Medjadji,GK,R,25,ALG,5,true,false,false,penalty-saving,reflexes
 Kheireddine Boussouf,GK,R,39,ALG,4,false,false,false,reflexes,penalty-saving
 Amayas Boudedja,GK,L,22,ALG,7,false,false,false,positioning,rushing-out
 Abdelkader Tamimi,CB,R,26,ALG,1,true,false,false,stamina,heading
-M'Hamed Merouani,CB,R,24,ALG,5,true,false,false,tackling,heading
+M'Hamed Merouani,CB,R,29,ALG,5,true,false,false,tackling,heading
 Hamza Oukali,CB,R,24,ALG,3,false,false,false,heading,stamina
 Fateh Talah,CB,R,34,ALG,6,false,false,false,heading,passing
 Aymene Boualleg,CB,R,24,ALG,7,false,false,false,tackling,stamina
-Abderahmane Hachoud,CB,R,24,ALG,3,false,false,false,tackling,pace
+Abderahmane Hachoud,CB,R,38,ALG,3,false,false,false,tackling,pace
 Mohamed Sari,CB,R,24,ALG,5,false,false,false,tackling,finishing
 Aymen Chaaraoui,FB,L,29,ALG,3,true,false,false,crossing,pace
 Billal Boukarroum,FB,L,33,ALG,5,false,false,false,marking,crossing
@@ -15,14 +15,14 @@ Rafik Brahimi,FB,R,28,ALG,7,true,false,false,passing,crossing
 Mohamed Benchaira,MF,L,35,ALG,3,true,false,false,stamina,passing
 Rayan Allam,MF,R,24,ALG,4,true,false,false,marking,stamina
 Aziz Benabdi,MF,R,33,ALG,5,true,false,false,stamina,passing
-Housseyn Selmi,MF,R,34,ALG,6,true,false,false,passing,stamina
-Akram Djahnit,MF,R,36,ALG,2,false,false,false,finishing,passing
+Housseyn Selmi,MF,R,33,ALG,6,true,false,false,passing,stamina
+Akram Djahnit,MF,R,35,ALG,2,false,false,false,finishing,passing
 Adil Djabout,FW,R,34,ALG,6,false,false,false,pace,dribbling
 Abdeljalil Saâd,FW,R,35,ALG,5,false,false,false,finishing,heading
-Youcef Bechou,FW,R,30,ALG,3,true,false,false,pace,dribbling
+Youcef Bechou,FW,R,29,ALG,3,true,false,false,pace,dribbling
 Ahmed Zaouche,FW,R,24,ALG,8,true,false,false,finishing,heading
 Rayane Gacem,FW,R,24,ALG,9,false,false,false,pace,dribbling
-Diaa Eddine Mechid,FW,R,21,ALG,2,false,false,false,dribbling,playmaking
+Diaa Eddine Mechid,FW,R,20,ALG,2,false,false,false,dribbling,playmaking
 Lounes Adjout,FW,R,24,ALG,6,false,false,false,dribbling,finishing
 Mohamed Sylla,FW,R,25,CIV,7,false,false,false,finishing,heading
 Aymen Baameur,FW,R,24,ALG,9,false,false,false,dribbling,finishing

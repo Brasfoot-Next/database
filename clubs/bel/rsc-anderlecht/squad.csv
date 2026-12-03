@@ -1,34 +1,34 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Colin Coosemans,GK,R,35,BEL,6,true,false,false,reflexes,penalty-saving
+Colin Coosemans,GK,R,34,BEL,6,true,false,false,reflexes,penalty-saving
 Justin Heekeren,GK,R,26,GER,2,false,false,false,reflexes,positioning
 Mattis Seghers,GK,R,24,BEL,8,false,false,false,penalty-saving,reflexes
 Michiel Haentjens,GK,R,24,BEL,8,false,false,false,positioning,reflexes
 Zoumana Keita,CB,R,21,GER,5,false,false,false,tackling,heading
-Lucas Hey,CB,R,24,DEN,6,true,false,false,passing,stamina
+Lucas Hey,CB,R,23,DEN,6,true,false,false,passing,stamina
 SKOUPIDI,CB,R,24,FRA,4,true,false,false,tackling,heading
-Oleg Reabciuk,CB,R,24,MDA,9,false,false,false,tackling,stamina
-Andrew Omobamidele,CB,R,25,IRL,7,false,false,false,tackling,heading
+Oleg Reabciuk,CB,R,28,MDA,9,false,false,false,tackling,stamina
+Andrew Omobamidele,CB,R,24,IRL,7,false,false,false,tackling,heading
 Kaïs Barry,CB,R,24,BEL,4,false,false,false,tackling,stamina
-Ilay Camara,FB,L,24,SEN,6,true,false,false,stamina,dribbling
-Leo Petrot,FB,L,30,FRA,5,false,false,false,stamina,tackling
-Ludwig Augustinsson,FB,R,33,SWE,5,true,false,false,stamina,crossing
-Killian Sardella,FB,R,25,BEL,7,false,false,false,stamina,crossing
-Ali Maamar,FB,R,22,MAR,7,false,false,false,stamina,tackling
-Romeo Amane,MF,L,24,CIV,6,true,false,false,stamina,pace
-Lukas Ambros,MF,L,23,CZE,7,true,false,false,pace,dribbling
-Thelo Aasgaard,MF,R,25,NOR,10,false,false,false,passing,stamina
-Enric Llansana,MF,R,24,NED,8,false,false,false,finishing,passing
+Ilay Camara,FB,L,23,SEN,6,true,false,false,stamina,dribbling
+Leo Petrot,FB,L,29,FRA,5,false,false,false,stamina,tackling
+Ludwig Augustinsson,FB,R,32,SWE,5,true,false,false,stamina,crossing
+Killian Sardella,FB,R,24,BEL,7,false,false,false,stamina,crossing
+Ali Maamar,FB,R,21,MAR,7,false,false,false,stamina,tackling
+Romeo Amane,MF,L,23,CIV,6,true,false,false,stamina,pace
+Lukas Ambros,MF,L,22,CZE,7,true,false,false,pace,dribbling
+Thelo Aasgaard,MF,R,24,NOR,10,false,false,false,passing,stamina
+Enric Llansana,MF,R,25,NED,8,false,false,false,finishing,passing
 Mario Stroeykens,MF,R,22,COD,7,true,false,false,passing,dribbling
-Ilias Koutsoupias,MF,L,26,GRE,5,false,false,false,stamina,passing
-Marco Kana,MF,L,25,BEL,6,true,false,false,passing,pace
-Noah Kalonji,MF,R,24,BEL,5,false,false,false,finishing,playmaking
-Mihajlo Cvetkovic,FW,R,20,SRB,7,true,false,false,passing,pace
+Ilias Koutsoupias,MF,L,25,GRE,5,false,false,false,stamina,passing
+Marco Kana,MF,L,24,BEL,6,true,false,false,passing,pace
+Noah Kalonji,MF,R,17,BEL,5,false,false,false,finishing,playmaking
+Mihajlo Cvetkovic,FW,R,19,SRB,7,true,false,false,passing,pace
 Marten Winkler,FW,L,24,GER,1,true,false,false,pace,dribbling
-Oliver Antman,FW,R,26,FIN,4,false,false,false,pace,stamina
-Danylo Sikan,FW,R,26,UKR,7,false,false,false,pace,heading
-Tawfik Bentayeb,FW,L,25,MAR,5,false,false,false,pace,finishing
-Jayden Onia Seke,FW,R,24,BEL,7,false,false,false,finishing,heading
-Noa Ojea,FW,R,24,BEL,4,false,false,false,finishing,stamina
-Joshua Nga Kana,FW,R,24,BEL,3,false,false,false,pace,finishing
-Tristan Degreef,FW,R,22,BEL,9,false,false,false,dribbling,passing
-Adriano Bertaccini,FW,R,27,BEL,7,false,false,false,pace,dribbling
+Oliver Antman,FW,R,25,FIN,4,false,false,false,pace,stamina
+Danylo Sikan,FW,R,25,UKR,7,false,false,false,pace,heading
+Tawfik Bentayeb,FW,L,24,MAR,5,false,false,false,pace,finishing
+Jayden Onia Seke,FW,R,17,BEL,7,false,false,false,finishing,heading
+Noa Ojea,FW,R,17,BEL,4,false,false,false,finishing,stamina
+Joshua Nga Kana,FW,R,17,BEL,3,false,false,false,pace,finishing
+Tristan Degreef,FW,R,21,BEL,9,false,false,false,dribbling,passing
+Adriano Bertaccini,FW,R,26,BEL,7,false,false,false,pace,dribbling

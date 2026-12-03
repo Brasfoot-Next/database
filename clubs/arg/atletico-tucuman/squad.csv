@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Luis Ingolotti,GK,R,27,ARG,4,true,false,false,reflexes,penalty-saving
+Luis Ingolotti,GK,R,26,ARG,4,true,false,false,reflexes,penalty-saving
 Patricio Albornoz,GK,R,27,ARG,6,false,false,false,reflexes,penalty-saving
 Enrique Maza,GK,R,24,ARG,3,false,false,false,positioning,reflexes
 Tomas Durso,GK,R,28,ARG,1,false,false,false,positioning,reflexes
 Ramiro Paunero,CB,R,24,ARG,5,true,false,false,tackling,heading
-Gianluca Ferrari,CB,R,30,ARG,2,true,false,false,stamina,passing
-Gaston Suso,CB,L,36,ARG,6,false,false,false,stamina,tackling
-Leonel Di Plácido,CB,R,24,ARG,4,false,false,false,tackling,heading
+Gianluca Ferrari,CB,R,29,ARG,2,true,false,false,stamina,passing
+Gaston Suso,CB,L,35,ARG,6,false,false,false,stamina,tackling
+Leonel Di Plácido,CB,R,32,ARG,4,false,false,false,tackling,heading
 Ramiro González,CB,R,24,ARG,3,false,false,false,tackling,finishing
 Luciano Vallejo,CB,R,23,ARG,6,false,false,false,tackling,stamina
 Juan Posse,CB,R,24,ARG,4,false,false,false,tackling,stamina
-Juan Infante,FB,L,31,ARG,7,true,false,false,passing,pace
-Maximiliano Villa,FB,R,30,URU,5,true,false,false,marking,stamina
+Juan Infante,FB,L,30,ARG,7,true,false,false,passing,pace
+Maximiliano Villa,FB,R,29,URU,5,true,false,false,marking,stamina
 Moises Brandan,FB,R,27,ARG,4,false,false,false,pace,dribbling
-Ezequiel Ham,MF,R,24,SYR,6,true,false,false,passing,pace
-Renzo Tesuri,MF,R,31,ARG,4,true,false,false,pace,dribbling
-Ramiro Ruiz Rodriguez,MF,R,27,ARG,8,true,false,false,pace,stamina
+Ezequiel Ham,MF,R,32,SYR,6,true,false,false,passing,pace
+Renzo Tesuri,MF,R,30,ARG,4,true,false,false,pace,dribbling
+Ramiro Ruiz Rodriguez,MF,R,26,ARG,8,true,false,false,pace,stamina
 Leonel Vega,MF,R,24,ARG,7,false,false,false,tackling,marking
 Facundo Pimienta,MF,R,24,ARG,8,false,false,false,playmaking,dribbling
 Nicolas Lamendola,MF,L,28,ARG,2,false,false,false,passing,pace
-Gabriel Compagnucci,MF,R,36,ARG,6,false,false,false,pace,stamina
+Gabriel Compagnucci,MF,R,35,ARG,6,false,false,false,pace,stamina
 Lautaro Godoy,MF,R,24,ARG,5,true,false,false,pace,passing
 Ezequiel Godoy,MF,R,24,ARG,7,false,false,false,playmaking,passing
-Martín Benítez,FW,R,24,ARG,4,true,false,false,finishing,stamina
-Leandro Diaz,FW,L,35,ARG,6,true,false,false,heading,finishing
-Alexis Canelo,FW,L,35,ARG,7,false,false,false,pace,dribbling
+Martín Benítez,FW,R,32,ARG,4,true,false,false,finishing,stamina
+Leandro Diaz,FW,L,34,ARG,6,true,false,false,heading,finishing
+Alexis Canelo,FW,L,34,ARG,7,false,false,false,pace,dribbling
 Rodrigo Granillo,FW,R,24,ARG,4,false,false,false,dribbling,passing
 Martin Ortega,FW,R,28,ARG,7,false,false,false,stamina,pace
 Gabriel Abeldaño,FW,R,24,ARG,4,false,false,false,dribbling,passing

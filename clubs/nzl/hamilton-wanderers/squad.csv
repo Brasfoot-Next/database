@@ -1,6 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Matt Oliver,GK,L,28,NZL,6,true,false,false,reflexes,positioning
-David Douglas,GK,L,48,NZL,6,false,false,false,positioning,penalty-saving
+David Douglas,GK,L,33,NZL,6,false,false,false,positioning,penalty-saving
 Cory Townsend,GK,R,21,NZL,6,false,false,false,positioning,penalty-saving
 Joe Harris,FB,R,29,NZL,8,true,false,false,finishing,pace
 Brock Messenger,FB,L,26,NZL,1,true,false,false,marking,passing

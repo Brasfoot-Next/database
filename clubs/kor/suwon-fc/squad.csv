@@ -1,40 +1,37 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Lee Yun Oh,GK,R,28,KOR,1,true,false,false,reflexes,positioning
-Jeong Min-ki,GK,R,24,KOR,3,false,false,false,reflexes,positioning
-Yang Han-been,GK,R,24,KOR,7,false,false,false,positioning,rushing-out
+Jeong Min-ki,GK,R,30,KOR,3,false,false,false,reflexes,positioning
+Yang Han-been,GK,R,35,KOR,7,false,false,false,positioning,rushing-out
 Moon Jung-woo,GK,R,24,KOR,7,false,false,false,positioning,rushing-out
 Choi Jun-young,GK,R,24,KOR,4,false,false,false,penalty-saving,reflexes
 Kim Jeong-wan,CB,R,24,KOR,6,true,false,false,tackling,heading
-Derlan,CB,R,24,BRA,8,false,false,false,heading,stamina
+Derlan,CB,R,30,BRA,8,false,false,false,heading,stamina
 Lee Hyun Yong,CB,R,23,KOR,5,false,false,false,heading,tackling
-Kim Ji Hoon,CB,L,22,KOR,2,false,false,false,stamina,marking
-Hong Joon-ho,CB,R,24,KOR,3,false,false,false,tackling,pace
+Hong Joon-ho,CB,R,33,KOR,3,false,false,false,tackling,pace
 Jo Jin Woo,CB,R,27,KOR,2,false,false,false,heading,tackling
 Min Jun-yeong,CB,R,24,KOR,4,false,false,false,tackling,pace
-Lee Ji Sol,CB,R,28,KOR,2,true,false,false,stamina,marking
+Lee Ji Sol,CB,R,27,KOR,2,true,false,false,stamina,marking
 Kang Yun-koo,CB,R,24,KOR,8,false,false,false,tackling,marking
 Jang Young-woo,CB,R,24,KOR,7,false,false,false,tackling,stamina
 Baek Seung-hwan,CB,R,24,KOR,3,false,false,false,marking,pace
 Park Cheol-woo,FB,L,24,KOR,8,true,false,false,tackling,stamina
-Lee Si Young,FB,R,30,KOR,6,true,false,false,stamina,pace
+Lee Si Young,FB,R,29,KOR,6,true,false,false,stamina,pace
 Jang Yeon-woo,FB,R,24,KOR,8,false,false,false,tackling,heading
 Park Jae-hoon,FB,R,24,KOR,6,false,false,false,tackling,stamina
-Lee Jae Won,MF,L,30,KOR,6,true,false,false,stamina,tackling
-Han Chan Hee,MF,R,30,KOR,7,true,false,false,stamina,playmaking
-Matheus Frizzo,MF,R,24,BRA,6,true,false,false,playmaking,passing
-Goo Bon-cheul,MF,R,24,KOR,5,false,false,false,tackling,passing
-Koki Tsukagawa,MF,R,24,JPN,4,false,false,false,finishing,playmaking
-Seo Jae Min,MF,L,29,KOR,5,true,false,false,pace,stamina
-Kim Min Ho,MF,R,24,KOR,7,false,false,false,stamina,pace
+Lee Jae Won,MF,L,29,KOR,6,true,false,false,stamina,tackling
+Han Chan Hee,MF,R,29,KOR,7,true,false,false,stamina,playmaking
+Matheus Frizzo,MF,R,28,BRA,6,true,false,false,playmaking,passing
+Goo Bon-cheul,MF,R,27,KOR,5,false,false,false,tackling,passing
+Koki Tsukagawa,MF,R,32,JPN,4,false,false,false,finishing,playmaking
 Choi Ryun-seong,MF,R,24,KOR,7,false,false,false,finishing,passing
-Lee Gwang-hyeok,MF,R,24,KOR,4,false,false,false,finishing,passing
+Lee Gwang-hyeok,MF,R,31,KOR,4,false,false,false,finishing,passing
 Kim Do-yoon,MF,R,24,KOR,7,false,false,false,playmaking,finishing
-Matheus Babi,FW,R,24,BRA,8,true,false,false,finishing,pace
-Kim Jeong-hwan,FW,R,24,KOR,6,true,false,false,pace,finishing
+Matheus Babi,FW,R,29,BRA,8,true,false,false,finishing,pace
+Kim Jeong-hwan,FW,R,29,KOR,6,true,false,false,pace,finishing
 Kim Gyeong Min,FW,R,30,KOR,7,false,false,false,pace,stamina
 Yeom Do-hyun,FW,R,24,KOR,9,false,false,false,finishing,pace
 Ahn Jun-kyu,FW,R,24,KOR,5,false,false,false,finishing,heading
 Choi Gi-yun,FW,R,24,KOR,8,false,false,false,heading,pace
-Jung Seung-bae,FW,R,24,KOR,8,false,false,false,pace,finishing
+Jung Seung-bae,FW,R,23,KOR,8,false,false,false,pace,finishing
 Baek Kyung,FW,R,24,KOR,8,false,false,false,finishing,heading
 Ha Jeong-woo,FW,R,24,KOR,6,false,false,false,finishing,heading

@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Viljami Sinisalo,GK,R,25,FIN,7,true,false,false,reflexes,penalty-saving
-Sam Johnstone,GK,R,34,ENG,8,false,false,false,reflexes,penalty-saving
-Ross Doohan,GK,R,29,SCO,6,false,false,false,reflexes,penalty-saving
-Liam Scales,CB,L,29,IRL,6,true,false,false,stamina,heading
-Auston Trusty,CB,L,29,USA,6,false,false,false,stamina,pace
+Sam Johnstone,GK,R,33,ENG,8,false,false,false,reflexes,penalty-saving
+Ross Doohan,GK,R,28,SCO,6,false,false,false,reflexes,penalty-saving
+Liam Scales,CB,L,28,IRL,6,true,false,false,stamina,heading
+Auston Trusty,CB,L,28,USA,6,false,false,false,stamina,pace
 Cameron Carter Vickers,CB,R,29,USA,6,true,false,false,tackling,marking
-Dane Murray,CB,R,24,SCO,6,false,false,false,heading,passing
-Kieran Tierney,FB,L,30,SCO,8,true,false,false,crossing,passing
+Dane Murray,CB,R,23,SCO,6,false,false,false,heading,passing
+Kieran Tierney,FB,L,29,SCO,8,true,false,false,crossing,passing
 Alistair Johnston,FB,R,28,CAN,7,true,false,false,pace,stamina
 Jordan Lotomba,FB,R,28,SUI,6,false,false,false,stamina,pace
-Colby Donovan,FB,R,21,SCO,7,false,false,false,pace,stamina
+Colby Donovan,FB,R,20,SCO,7,false,false,false,pace,stamina
 Anthony Ralston,FB,R,28,SCO,8,false,false,false,stamina,pace
-Benjamin Nygren,MF,L,26,SWE,6,true,false,false,stamina,playmaking
-Landon Emenalo,MF,R,24,ENG,6,true,false,false,finishing,passing
+Benjamin Nygren,MF,L,25,SWE,6,true,false,false,stamina,playmaking
+Landon Emenalo,MF,R,18,ENG,6,false,false,false,finishing,passing
 Luke Mccowan,MF,L,29,SCO,5,true,false,false,stamina,playmaking
-Oliver Sørensen,MF,R,24,DEN,9,false,false,false,tackling,finishing
-Alex Oxlade-Chamberlain,MF,R,24,ENG,4,false,false,false,tackling,pace
-Mika Baur,MF,R,23,GER,6,false,false,false,passing,dribbling
-Joel Van Den Berg,MF,R,20,NED,6,false,false,false,pace,passing
-Callum Mcgregor,MF,L,34,SCO,6,true,false,false,stamina,passing
-Jota,FW,L,28,POR,4,true,false,false,pace,dribbling
-Kasper Høgh,FW,R,24,DEN,6,true,false,false,finishing,stamina
+Oliver Sørensen,MF,R,24,DEN,9,true,false,false,tackling,finishing
+Alex Oxlade-Chamberlain,MF,R,33,ENG,4,false,false,false,tackling,pace
+Mika Baur,MF,R,22,GER,6,false,false,false,passing,dribbling
+Joel Van Den Berg,MF,R,19,NED,6,false,false,false,pace,passing
+Callum Mcgregor,MF,L,33,SCO,6,true,false,false,stamina,passing
+Jota,FW,L,27,POR,4,true,false,false,pace,dribbling
+Kasper Høgh,FW,R,26,DEN,6,true,false,false,finishing,stamina
 Camilo Durán,FW,R,24,COL,6,false,false,false,finishing,pace
-Yang Hyun Jun,FW,R,25,KOR,8,false,false,false,pace,stamina
-Sebastian Tounekti,FW,L,25,TUN,6,false,false,false,pace,stamina
+Yang Hyun Jun,FW,R,24,KOR,8,false,false,false,pace,stamina
+Sebastian Tounekti,FW,L,24,TUN,6,false,false,false,pace,stamina
 Callum Osmand,FW,R,21,ENG,1,false,false,false,pace,stamina
 Haissem Hassan,FW,R,24,EGY,4,false,false,false,finishing,stamina
-Shim Mheuka,FW,R,24,ENG,6,false,false,false,finishing,heading
-James Forrest,FW,R,36,SCO,4,false,false,false,pace,passing
+Shim Mheuka,FW,R,19,ENG,6,false,false,false,finishing,heading
+James Forrest,FW,R,35,SCO,4,false,false,false,pace,passing

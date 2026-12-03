@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Vic Chambaere,GK,R,24,BEL,6,true,false,false,penalty-saving,reflexes
+Vic Chambaere,GK,R,23,BEL,6,true,false,false,penalty-saving,reflexes
 Herve Koffi,GK,R,30,BFA,5,false,false,false,reflexes,penalty-saving
 Giorgi Kavlashvili,GK,L,20,GEO,7,false,false,false,reflexes,penalty-saving
 Keo Boets,GK,R,24,BEL,7,false,false,false,penalty-saving,reflexes
 Nohim Chibani,CB,R,24,FRA,6,false,false,false,tackling,marking
 Kevin Mac Allister,CB,R,29,ARG,4,true,false,false,stamina,tackling
-Ross Sykes,CB,R,28,ENG,5,true,false,false,stamina,marking
-Louis Patris,FB,L,26,BEL,6,true,false,false,pace,dribbling
-Denzel De Roeve,FB,R,23,BEL,7,true,false,false,pace,tackling
-Massiré Sylla,FB,R,24,SEN,6,false,false,false,tackling,heading
-Nikki Havenaar,FB,R,32,JPN,7,false,false,false,stamina,tackling
-Kamiel Van De Perre,MF,L,23,BEL,7,true,false,false,passing,pace
-Adem Zorgane,MF,R,27,ALG,7,true,false,false,stamina,playmaking
-Anouar Ait El Hadj,MF,R,25,BEL,6,true,false,false,dribbling,passing
+Ross Sykes,CB,R,27,ENG,5,true,false,false,stamina,marking
+Louis Patris,FB,L,25,BEL,6,true,false,false,pace,dribbling
+Denzel De Roeve,FB,R,22,BEL,7,true,false,false,pace,tackling
+Massiré Sylla,FB,R,21,SEN,6,false,false,false,tackling,heading
+Nikki Havenaar,FB,R,31,JPN,7,false,false,false,stamina,tackling
+Kamiel Van De Perre,MF,L,22,BEL,7,true,false,false,passing,pace
+Adem Zorgane,MF,R,26,ALG,7,true,false,false,stamina,playmaking
+Anouar Ait El Hadj,MF,R,24,BEL,6,true,false,false,dribbling,passing
 Ivan Pavlic,MF,R,25,NED,7,true,false,false,dribbling,passing
-Rob Schoofs,MF,L,33,BEL,4,false,false,false,stamina,passing
+Rob Schoofs,MF,L,32,BEL,4,false,false,false,stamina,passing
 Besfort Zeneli,MF,L,24,SWE,1,false,false,false,playmaking,passing
-Darius Olaru,MF,R,29,ROU,6,false,false,false,stamina,pace
-Ondřej Kričfaluši,MF,R,24,CZE,6,false,false,false,playmaking,dribbling
+Darius Olaru,MF,R,28,ROU,6,false,false,false,stamina,pace
+Ondřej Kričfaluši,MF,R,22,CZE,6,false,false,false,playmaking,dribbling
 Mateo Biondić,FW,R,24,GER,6,true,false,false,pace,dribbling
-Guilherme Smith,FW,R,24,BRA,6,false,false,false,pace,dribbling
-Kevin Rodriguez,FW,R,27,ECU,2,true,false,false,pace,dribbling
-Dylan Aquino,FW,L,22,ARG,4,false,false,false,pace,dribbling
+Guilherme Smith,FW,R,23,BRA,6,false,false,false,pace,dribbling
+Kevin Rodriguez,FW,R,26,ECU,2,true,false,false,pace,dribbling
+Dylan Aquino,FW,L,21,ARG,4,false,false,false,pace,dribbling
 Ilan Hurtevent,FW,R,24,BEL,5,false,false,false,finishing,stamina
-Raul Florucz,FW,L,26,AUT,1,false,false,false,dribbling,playmaking
-Relebohile Mofokeng,FW,R,24,RSA,3,false,false,false,pace,dribbling
+Raul Florucz,FW,L,25,AUT,1,false,false,false,dribbling,playmaking
+Relebohile Mofokeng,FW,R,22,RSA,3,false,false,false,pace,dribbling

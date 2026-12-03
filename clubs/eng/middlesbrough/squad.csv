@@ -2,27 +2,27 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Radek Vitek,GK,R,23,CZE,2,false,false,false,reflexes,penalty-saving
 Sol Brynn,GK,R,26,ENG,4,true,false,false,reflexes,positioning
 Jon Mclaughlin,GK,R,39,SCO,6,false,false,false,rushing-out,reflexes
-Callum Brittain,CB,R,29,ENG,6,true,false,false,stamina,pace
-Ashley Phillips,CB,R,22,ENG,5,false,false,false,tackling,marking
+Callum Brittain,CB,R,28,ENG,6,true,false,false,stamina,pace
+Ashley Phillips,CB,R,21,ENG,5,false,false,false,tackling,marking
 Alfie Jones,CB,L,29,CAN,7,true,false,false,stamina,tackling
-Luke Ayling,CB,R,36,ENG,7,false,false,false,stamina,tackling
-Max Arfsten,CB,L,26,USA,5,false,false,false,pace,dribbling
+Luke Ayling,CB,R,35,ENG,7,false,false,false,stamina,tackling
+Max Arfsten,CB,L,25,USA,5,false,false,false,pace,dribbling
 Sam Byram,FB,L,33,ENG,7,true,false,false,tackling,pace
 Neto Borges,FB,L,30,BRA,5,false,false,false,stamina,dribbling
-George Edmundson,FB,R,30,ENG,8,true,false,false,stamina,tackling
+George Edmundson,FB,R,29,ENG,8,true,false,false,stamina,tackling
 Adilson Malanda,FB,R,25,FRA,5,false,false,false,stamina,heading
-Sebastian Berhalter,MF,R,26,USA,6,true,false,false,stamina,tackling
+Sebastian Berhalter,MF,R,25,USA,6,true,false,false,stamina,tackling
 Riley Mcgree,MF,L,28,AUS,3,true,false,false,stamina,pace
 Aidan Morris,MF,L,25,USA,2,true,false,false,stamina,pace
 Myles Peart Harris,MF,R,24,ENG,6,true,false,false,stamina,pace
-Jeremy Sarmiento,MF,L,25,ECU,7,false,false,false,pace,dribbling
-Connor Barron,MF,R,25,SCO,4,false,false,false,stamina,passing
-Leo Castledine,MF,R,22,ENG,5,false,false,false,stamina,pace
-Rokas Pukstas,MF,R,23,USA,7,false,false,false,stamina,heading
-Law Mccabe,MF,R,21,ENG,2,false,false,false,pace,passing
-Cruz Ibeh,MF,R,24,ENG,3,false,false,false,finishing,playmaking
-Will Lankshear,FW,R,22,ENG,5,false,false,false,pace,stamina
-Tommy Conway,FW,R,25,SCO,6,true,false,false,pace,finishing
-Amario Cozier Duberry,FW,L,22,ENG,7,false,false,false,pace,dribbling
-David Strelec,FW,L,26,SVK,2,true,false,false,finishing,heading
+Jeremy Sarmiento,MF,L,24,ECU,7,false,false,false,pace,dribbling
+Connor Barron,MF,R,24,SCO,4,false,false,false,stamina,passing
+Leo Castledine,MF,R,21,ENG,5,false,false,false,stamina,pace
+Rokas Pukstas,MF,R,22,USA,7,false,false,false,stamina,heading
+Law Mccabe,MF,R,20,ENG,2,false,false,false,pace,passing
+Cruz Ibeh,MF,R,18,ENG,3,false,false,false,finishing,playmaking
+Will Lankshear,FW,R,21,ENG,5,false,false,false,pace,stamina
+Tommy Conway,FW,R,24,SCO,6,true,false,false,pace,finishing
+Amario Cozier Duberry,FW,L,21,ENG,7,false,false,false,pace,dribbling
+David Strelec,FW,L,25,SVK,2,true,false,false,finishing,heading
 Kyle Joseph,FW,R,25,SCO,6,false,false,false,stamina,pace

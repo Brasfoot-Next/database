@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Louis Mouquet,GK,R,24,POR,7,false,false,false,positioning,penalty-saving
+Louis Mouquet,GK,R,22,POR,7,false,false,false,positioning,penalty-saving
 Simone Scaglia,GK,R,24,ITA,4,false,false,false,reflexes,positioning
-Alessandro Sorrentino,GK,R,25,ITA,6,true,false,false,reflexes,positioning
-Antonio Barreca,CB,L,32,ITA,3,true,false,false,pace,crossing
-Matteo Lovato,CB,L,27,ITA,6,true,false,false,tackling,marking
+Alessandro Sorrentino,GK,R,24,ITA,6,true,false,false,reflexes,positioning
+Antonio Barreca,CB,L,31,ITA,3,true,false,false,pace,crossing
+Matteo Lovato,CB,L,26,ITA,6,true,false,false,tackling,marking
 Enrico Silletti,CB,R,24,ITA,6,false,false,false,tackling,marking
-Lorenzo Carissoni,CB,R,30,ITA,7,false,false,false,pace,stamina
-Alessandro Dellavalle,CB,R,23,ITA,5,false,false,false,stamina,heading
-Christian Pastina,FB,L,26,ITA,8,true,false,false,marking,tackling
+Lorenzo Carissoni,CB,R,29,ITA,7,false,false,false,pace,stamina
+Alessandro Dellavalle,CB,R,22,ITA,5,false,false,false,stamina,heading
+Christian Pastina,FB,L,25,ITA,8,true,false,false,marking,tackling
 Carlo Faedo,FB,L,28,ITA,4,false,false,false,marking,tackling
 Filippo Sgarbi,FB,R,29,ITA,6,true,false,false,heading,tackling
-Matteo Cocchi,FB,R,24,ITA,9,false,false,false,tackling,marking
+Matteo Cocchi,FB,R,19,ITA,9,false,false,false,tackling,marking
 Giovanni Giunti,MF,R,24,ITA,5,true,false,false,tackling,pace
-Kevin Varas,MF,R,34,ECU,7,true,false,false,dribbling,playmaking
+Kevin Varas,MF,R,33,ECU,7,true,false,false,dribbling,playmaking
 Pietro Fusi,MF,L,29,ITA,7,true,false,false,stamina,pace
-Marco Pompetti,MF,L,27,ITA,1,false,false,false,stamina,playmaking
+Marco Pompetti,MF,L,26,ITA,1,false,false,false,stamina,playmaking
 Alessandro Capelli,MF,R,30,ITA,4,true,false,false,pace,stamina
 Emanuele Zuelli,MF,R,25,ITA,6,false,false,false,passing,stamina
-Francesco Di Mariano,MF,L,31,ITA,3,false,false,false,pace,dribbling
+Francesco Di Mariano,MF,L,30,ITA,3,false,false,false,pace,dribbling
 Nicolas Galazzi,MF,L,26,ITA,2,false,false,false,pace,dribbling
 Diego Marcolini,MF,R,24,ITA,6,false,false,false,tackling,passing
-Luca Zanimacchia,MF,R,29,ITA,6,false,false,false,stamina,pace
-Luca Moro,FW,R,26,ITA,6,true,false,false,finishing,dribbling
-Gianluca Caprari,FW,R,34,ITA,4,false,false,false,dribbling,crossing
+Luca Zanimacchia,MF,R,28,ITA,6,false,false,false,stamina,pace
+Luca Moro,FW,R,25,ITA,6,true,false,false,finishing,dribbling
+Gianluca Caprari,FW,R,33,ITA,4,false,false,false,dribbling,crossing
 Alessandro Seghetti,FW,L,23,ITA,6,true,false,false,finishing,pace
-Kevin Lasagna,FW,L,35,ITA,4,false,false,false,pace,stamina
-Mattia Bortolussi,FW,R,31,ITA,7,false,false,false,heading,finishing
-Gabriele Artistico,FW,R,25,ITA,5,false,false,false,finishing,dribbling
+Kevin Lasagna,FW,L,34,ITA,4,false,false,false,pace,stamina
+Mattia Bortolussi,FW,R,30,ITA,7,false,false,false,heading,finishing
+Gabriele Artistico,FW,R,24,ITA,5,false,false,false,finishing,dribbling
 Cristian Buonaiuto,FW,L,34,ITA,6,false,false,false,dribbling,passing

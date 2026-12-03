@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Antony Iannarilli,GK,R,36,ITA,1,true,false,false,reflexes,positioning
 Jacopo Sassi,GK,R,24,ITA,7,false,false,false,positioning,rushing-out
-Tommaso Martinelli,GK,R,21,ITA,6,false,false,false,reflexes,positioning
-Marco Sala,CB,R,24,ITA,7,true,false,false,tackling,stamina
-Armando Izzo,CB,R,35,ITA,6,false,false,false,tackling,marking
+Tommaso Martinelli,GK,R,20,ITA,6,false,false,false,reflexes,positioning
+Armando Izzo,CB,R,34,ITA,6,true,false,false,tackling,marking
 Alessandro Di Bitonto,CB,R,24,ITA,7,true,false,false,tackling,heading
-Michael Venturi,CB,R,28,ITA,5,false,false,false,marking,tackling
-Lorenco Simic,CB,R,31,CRO,6,false,false,false,heading,tackling
-Patrick Enrici,CB,L,26,ITA,1,false,false,false,marking,stamina
+Michael Venturi,CB,R,27,ITA,5,false,false,false,marking,tackling
+Lorenco Simic,CB,R,30,CRO,6,false,false,false,heading,tackling
+Patrick Enrici,CB,L,25,ITA,1,false,false,false,marking,stamina
 Matteo Di Paola,CB,R,24,ITA,6,false,false,false,tackling,finishing
-Brando Moruzzi,FB,L,23,ITA,5,true,false,false,pace,crossing
-Filippo Missori,FB,R,23,ITA,9,true,false,false,tackling,crossing
-Tommaso Cancellotti,FB,R,35,ITA,3,false,false,false,pace,dribbling
-Luca Palmiero,MF,R,31,ITA,6,true,false,false,passing,playmaking
-Luca Di Maggio,MF,R,22,ITA,5,true,false,false,pace,passing
-Giacomo Faticanti,MF,R,24,ITA,6,true,false,false,marking,pace
-Thomas Berenbruch,MF,R,24,ITA,4,true,false,false,tackling,passing
-Martin Palumbo,MF,L,25,NOR,6,false,false,false,passing,pace
-Dimitris Sounas,MF,R,24,GRE,5,false,false,false,marking,stamina
+Marco Sala,FB,L,27,ITA,7,true,false,false,crossing,pace
+Brando Moruzzi,FB,L,22,ITA,5,false,false,false,pace,crossing
+Filippo Missori,FB,R,22,ITA,9,true,false,false,tackling,crossing
+Tommaso Cancellotti,FB,R,34,ITA,3,false,false,false,pace,dribbling
+Luca Palmiero,MF,R,30,ITA,6,true,false,false,passing,playmaking
+Luca Di Maggio,MF,R,21,ITA,5,true,false,false,pace,passing
+Giacomo Faticanti,MF,R,22,ITA,6,true,false,false,marking,pace
+Thomas Berenbruch,MF,R,21,ITA,4,false,false,false,tackling,passing
+Martin Palumbo,MF,L,24,NOR,6,true,false,false,passing,pace
+Dimitris Sounas,MF,R,32,GRE,5,false,false,false,marking,stamina
 Emanuele Adamo,MF,R,29,ITA,2,false,false,false,pace,stamina
-Michele Besaggio,MF,R,25,ITA,5,false,false,false,dribbling,stamina
+Michele Besaggio,MF,R,24,ITA,5,false,false,false,dribbling,stamina
 Noah Mutanda,MF,R,24,GER,3,false,false,false,tackling,passing
-Luca Pandolfi,FW,R,29,ITA,6,false,false,false,pace,finishing
-Walid Cheddira,FW,R,29,MAR,5,false,false,false,pace,finishing
-Raffaele Russo,FW,L,28,ITA,3,true,false,false,crossing,passing
-Daniel Fila,FW,L,25,CZE,5,false,false,false,finishing,pace
+Luca Pandolfi,FW,R,28,ITA,6,false,false,false,pace,finishing
+Walid Cheddira,FW,R,28,MAR,5,false,false,false,pace,finishing
+Raffaele Russo,FW,L,27,ITA,3,true,false,false,crossing,passing
+Daniel Fila,FW,L,24,CZE,5,false,false,false,finishing,pace
 Tommaso Biasci,FW,R,32,ITA,7,false,false,false,pace,stamina
 Sebastiano Di Paolo,FW,R,24,ITA,3,false,false,false,pace,dribbling
-Andrea Favilli,FW,R,30,ITA,4,true,false,false,heading,finishing
+Andrea Favilli,FW,R,29,ITA,4,true,false,false,heading,finishing

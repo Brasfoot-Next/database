@@ -1,14 +1,14 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Zoran Popovic,GK,R,39,SRB,7,false,false,false,reflexes,penalty-saving
+Zoran Popovic,GK,R,38,SRB,7,false,false,false,reflexes,penalty-saving
 Jovan Miladinovic,GK,R,20,SRB,5,false,false,false,penalty-saving,reflexes
 Mirko Stevanovic,GK,R,22,SRB,6,true,false,false,positioning,rushing-out
-Christian Tchouante,CB,R,21,CMR,6,false,false,false,pace,heading
+Christian Tchouante,CB,R,20,CMR,6,false,false,false,pace,heading
 Billy Gee,CB,L,21,ENG,10,false,false,false,heading,tackling
 Nemanja Vidojevic,CB,R,23,SRB,3,true,false,false,marking,heading
 Mirko Milikic,CB,R,25,SRB,7,true,false,false,heading,marking
 Nikola Đuričić,CB,R,24,SRB,4,false,false,false,tackling,heading
 Stefan Obradović,CB,R,24,SRB,6,false,false,false,tackling,pace
-Uros Tegeltija,FB,L,21,SRB,6,true,false,false,marking,crossing
+Uros Tegeltija,FB,L,20,SRB,6,true,false,false,marking,crossing
 Yassin Sbai,FB,L,24,SUI,5,false,false,false,pace,dribbling
 Abdul Yusif,FB,R,25,GHA,7,true,false,false,tackling,stamina
 Marko Curic,MF,R,23,SRB,6,true,false,false,marking,passing
@@ -20,11 +20,11 @@ Mamane Sabo,MF,R,22,NIG,5,false,false,false,marking,passing
 Kristian Sekularac,MF,L,23,SUI,1,true,false,false,dribbling,pace
 Stefan Mitrovic,MF,R,21,SRB,7,false,false,false,tackling,marking
 Clément Lhernault,MF,R,24,FRA,4,true,false,false,pace,dribbling
-Luka Adžić,FW,R,24,SRB,7,true,false,false,pace,dribbling
+Luka Adžić,FW,R,28,SRB,7,true,false,false,pace,dribbling
 Simão Pedro,FW,R,20,ANG,1,false,false,false,playmaking,finishing
 Aleksa Kuljanin,FW,R,23,SRB,5,false,false,false,finishing,dribbling
-David Ankeye,FW,R,25,NGA,4,true,false,false,pace,passing
-Milos Pantovic,FW,R,25,SRB,5,false,false,false,pace,finishing
+David Ankeye,FW,R,24,NGA,4,true,false,false,pace,passing
+Milos Pantovic,FW,R,24,SRB,5,false,false,false,pace,finishing
 Léo Agostinho,FW,R,24,BRA,9,false,false,false,finishing,dribbling
 Kwaku Karikari,FW,R,24,GHA,4,false,false,false,finishing,heading
-Srđan Plavšić,FW,R,24,SRB,5,false,false,false,pace,finishing
+Srđan Plavšić,FW,R,31,SRB,5,false,false,false,pace,finishing

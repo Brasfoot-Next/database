@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-João Carlos,GK,R,39,BRA,5,true,false,false,positioning,rushing-out
-Gustavo Busatto,GK,R,24,BRA,6,false,false,false,penalty-saving,reflexes
-Marcelo Carné,GK,R,37,BRA,1,false,false,false,rushing-out,reflexes
+João Carlos,GK,R,38,BRA,5,true,false,false,positioning,rushing-out
+Gustavo Busatto,GK,R,36,BRA,6,false,false,false,penalty-saving,reflexes
+Marcelo Carné,GK,R,36,BRA,1,false,false,false,rushing-out,reflexes
 Jean Carlos,GK,L,31,BRA,4,false,false,false,pace,stamina
-Igor Inocêncio,CB,R,24,BRA,8,false,false,false,marking,pace
-Vitor Mendes,CB,R,28,BRA,7,false,false,false,tackling,marking
-João Basso,CB,R,30,BRA,4,true,false,false,tackling,pace
-Alan Empereur,CB,L,33,BRA,6,true,false,false,tackling,heading
-Raylan,CB,R,24,BRA,5,false,false,false,tackling,finishing
+Vitor Mendes,CB,R,27,BRA,7,false,false,false,tackling,marking
+João Basso,CB,R,29,BRA,4,true,false,false,tackling,pace
+Alan Empereur,CB,L,32,BRA,6,true,false,false,tackling,heading
+Raylan,CB,R,26,BRA,5,false,false,false,tackling,finishing
 Luis Soares,CB,R,22,BRA,10,false,false,false,marking,stamina
-Tarcísio,FB,L,23,BRA,3,true,false,false,crossing,pace
+Igor Inocêncio,FB,L,28,BRA,8,true,false,false,marking,passing
+Tarcísio,FB,L,23,BRA,3,false,false,false,crossing,pace
 Eric,FB,R,26,BRA,6,true,false,false,dribbling,pace
 Lorenzo,FB,R,20,BRA,7,false,false,false,stamina,crossing
 Calebe,MF,R,24,BRA,5,false,false,false,playmaking,passing
-Pepê,MF,R,29,BRA,3,true,false,false,pace,dribbling
-David Miguel,MF,R,20,BRA,7,false,false,false,finishing,passing
-Marcos Júnior,MF,R,34,BRA,1,false,false,false,playmaking,passing
-Raul,MF,R,31,BRA,6,true,false,false,playmaking,dribbling
+Pepê,MF,R,28,BRA,3,true,false,false,pace,dribbling
+David Miguel,MF,R,19,BRA,7,false,false,false,finishing,passing
+Marcos Júnior,MF,R,33,BRA,1,false,false,false,playmaking,passing
+Raul,MF,R,30,BRA,6,true,false,false,playmaking,dribbling
 Weverson,MF,R,23,BRA,5,true,false,false,dribbling,pace
-Wesley Dias,MF,R,32,BRA,6,false,false,false,passing,playmaking
-Luiz Otávio,MF,R,30,BRA,3,true,false,false,stamina,passing
+Wesley Dias,MF,R,31,BRA,6,false,false,false,passing,playmaking
+Luiz Otávio,MF,R,29,BRA,3,true,false,false,stamina,passing
 Ramon,FW,R,24,BRA,6,true,false,false,heading,pace
-Eliel,FW,R,24,BRA,5,true,false,false,finishing,pace
-Rodrigo Rodrigues,FW,R,27,BRA,3,false,false,false,dribbling,pace
+Eliel,FW,R,23,BRA,5,true,false,false,finishing,pace
+Rodrigo Rodrigues,FW,R,26,BRA,3,false,false,false,dribbling,pace
 Vinicius Peixoto,FW,R,23,BRA,4,false,false,false,heading,finishing
 Kauan Cristtyan,FW,L,21,BRA,5,false,false,false,pace,crossing
 Jean Dias,FW,R,36,BRA,7,false,false,false,dribbling,playmaking
-Fábio Gomes,FW,R,24,BRA,6,false,false,false,finishing,passing
+Fábio Gomes,FW,R,29,BRA,6,false,false,false,finishing,passing
 Pedro Henrique,FW,R,30,BRA,7,false,false,false,pace,heading

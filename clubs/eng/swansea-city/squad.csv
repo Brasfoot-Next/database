@@ -1,27 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Andy Fisher,GK,R,29,ENG,6,true,false,false,reflexes,penalty-saving
+Andy Fisher,GK,R,28,ENG,6,true,false,false,reflexes,penalty-saving
 Lawrence Vigouroux,GK,L,33,CHI,5,false,false,false,reflexes,penalty-saving
-Paul Farman,GK,R,24,ENG,8,false,false,false,positioning,reflexes
-Joshua Key,CB,R,24,ENG,6,false,false,false,heading,stamina
-Jenson Seelt,CB,R,24,NED,5,false,false,false,heading,tackling
-Ben Cabango,CB,R,27,WAL,7,true,false,false,tackling,marking
+Paul Farman,GK,R,37,ENG,8,false,false,false,positioning,reflexes
+Jenson Seelt,CB,R,23,NED,5,false,false,false,heading,tackling
+Ben Cabango,CB,R,26,WAL,7,true,false,false,tackling,marking
 Cameron Burgess,CB,L,31,AUS,7,true,false,false,tackling,marking
-Josh Tymon,FB,L,28,ENG,7,true,false,false,stamina,pace
+Josh Tymon,FB,L,27,ENG,7,true,false,false,stamina,pace
 Tiago Parente,FB,R,23,POR,7,true,false,false,tackling,pace
-Stephen Welsh,FB,R,27,SCO,6,false,false,false,heading,passing
-Filip Lissah,FB,R,24,CZE,6,false,false,false,tackling,pace
-Jay Fulton,MF,L,33,SCO,6,true,false,false,passing,tackling
-Marko Stamenic,MF,R,25,NZL,6,true,false,false,stamina,passing
-Melker Widell,MF,R,25,SWE,5,true,false,false,stamina,passing
-Elijah Just,MF,L,27,NZL,5,true,false,false,pace,dribbling
-Tom Iorpenda,MF,L,22,ENG,4,false,false,false,pace,stamina
+Stephen Welsh,FB,R,26,SCO,6,false,false,false,heading,passing
+Filip Lissah,FB,R,22,CZE,6,false,false,false,tackling,pace
+Joshua Key,MF,R,27,ENG,6,true,false,false,tackling,finishing
+Jay Fulton,MF,L,32,SCO,6,true,false,false,passing,tackling
+Marko Stamenic,MF,R,24,NZL,6,true,false,false,stamina,passing
+Melker Widell,MF,R,24,SWE,5,true,false,false,stamina,passing
+Elijah Just,MF,L,26,NZL,5,false,false,false,pace,dribbling
+Tom Iorpenda,MF,L,21,ENG,4,false,false,false,pace,stamina
 Gonçalo Franco,MF,R,26,POR,5,false,false,false,stamina,passing
 Stephen Eustaquio,MF,R,30,CAN,7,false,false,false,stamina,passing
-Moussa Yeo,MF,L,23,MLI,5,false,false,false,pace,dribbling
+Moussa Yeo,MF,L,22,MLI,5,false,false,false,pace,dribbling
 Žan Vipotnik,FW,R,24,SVN,7,true,false,false,finishing,pace
-Eom Ji Sung,FW,L,25,KOR,7,false,false,false,pace,stamina
-Jeremy Monga,FW,R,24,ENG,4,false,false,false,finishing,passing
-Joseph Opoku,FW,L,22,GHA,7,false,false,false,passing,playmaking
-Ross Stewart,FW,R,31,SCO,7,false,false,false,heading,finishing
-Adam Idah,FW,R,26,IRL,1,true,false,false,pace,heading
-Ronald,FW,R,26,BRA,4,false,false,false,pace,stamina
+Eom Ji Sung,FW,L,24,KOR,7,false,false,false,pace,stamina
+Joseph Opoku,FW,L,21,GHA,7,false,false,false,passing,playmaking
+Ross Stewart,FW,R,30,SCO,7,false,false,false,heading,finishing
+Adam Idah,FW,R,25,IRL,1,true,false,false,pace,heading
+Ronald,FW,R,25,BRA,4,false,false,false,pace,stamina

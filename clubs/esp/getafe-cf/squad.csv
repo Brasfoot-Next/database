@@ -1,25 +1,25 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Jiri Letacek,GK,R,28,CZE,6,false,false,false,reflexes,penalty-saving
-David Soria,GK,R,34,ESP,5,true,false,false,reflexes,penalty-saving
+Jiri Letacek,GK,R,27,CZE,6,false,false,false,reflexes,penalty-saving
+David Soria,GK,R,33,ESP,5,true,false,false,reflexes,penalty-saving
 Dakonam Djene,CB,L,35,TOG,8,true,false,false,tackling,marking
-Saba Sazonov,CB,R,25,GEO,6,true,false,false,heading,tackling
-Abdel Abqar,CB,R,24,MAR,8,false,false,false,tackling,pace
-Dani Carvajal,CB,R,24,ESP,4,false,false,false,heading,stamina
+Saba Sazonov,CB,R,24,GEO,6,true,false,false,heading,tackling
+Abdel Abqar,CB,R,27,MAR,8,false,false,false,tackling,pace
 Sebastian Boselli,CB,R,23,URU,6,false,false,false,pace,stamina
 Zaid Romero,CB,L,27,ARG,6,false,false,false,stamina,heading
-Jean Ives Valou,CB,R,24,CIV,8,false,false,false,tackling,pace
+Jean Ives Valou,CB,R,21,CIV,8,false,false,false,tackling,pace
 Davinchi,FB,L,19,ESP,6,true,false,false,pace,stamina
-Johan Mojica,FB,L,35,COL,9,false,false,false,pace,crossing
-Kiko Femenía,FB,R,36,ESP,6,false,false,false,passing,crossing
-Andrés García,FB,R,24,ESP,9,true,false,false,pace,dribbling
-Mario Martín,MF,R,23,ESP,6,true,false,false,passing,playmaking
+Johan Mojica,FB,L,34,COL,9,false,false,false,pace,crossing
+Dani Carvajal,FB,R,34,ESP,4,false,false,false,crossing,pace
+Kiko Femenía,FB,R,35,ESP,6,false,false,false,passing,crossing
+Andrés García,FB,R,23,ESP,9,true,false,false,pace,dribbling
+Mario Martín,MF,R,22,ESP,6,true,false,false,passing,playmaking
 Nemanja Gudelj,MF,L,35,SRB,7,true,false,false,passing,stamina
-Ramon Terrats,MF,R,24,ESP,7,true,false,false,marking,passing
+Ramon Terrats,MF,R,26,ESP,7,true,false,false,marking,passing
 Francho Serrano,MF,L,25,ESP,5,true,false,false,stamina,tackling
-Christantus Uche,MF,R,24,NGA,7,false,false,false,stamina,heading
-Orel Mangala,MF,R,29,BEL,5,false,false,false,dribbling,passing
-Juanmi,FW,R,34,ESP,5,false,false,false,heading,dribbling
-Borja Mayoral,FW,L,30,ESP,7,true,false,false,heading,finishing
-Martin Satriano,FW,R,26,URU,6,true,false,false,finishing,dribbling
-Enes Unal,FW,R,30,TUR,6,false,false,false,heading,finishing
+Christantus Uche,MF,R,23,NGA,7,false,false,false,stamina,heading
+Orel Mangala,MF,R,28,BEL,5,false,false,false,dribbling,passing
+Juanmi,FW,R,33,ESP,5,false,false,false,heading,dribbling
+Borja Mayoral,FW,L,29,ESP,7,true,false,false,heading,finishing
+Martin Satriano,FW,R,25,URU,6,true,false,false,finishing,dribbling
+Enes Unal,FW,R,29,TUR,6,false,false,false,heading,finishing
 Iván Azón,FW,R,24,ESP,7,false,false,false,heading,stamina

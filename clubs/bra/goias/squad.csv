@@ -1,31 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Thiago Rodrigues,GK,R,38,BRA,6,true,false,false,positioning,penalty-saving
-Tadeu,GK,R,35,BRA,3,false,false,false,rushing-out,positioning
+Tadeu,GK,R,34,BRA,3,false,false,false,rushing-out,positioning
 Ezequiel Ribeiro,GK,R,24,BRA,3,false,false,false,positioning,reflexes
 Luiz Felipe,CB,L,33,BRA,5,true,false,false,heading,tackling
-Ramon Menezes,CB,R,32,BRA,4,false,false,false,heading,marking
-Nicolas Vichiatto,CB,R,24,BRA,5,false,false,false,tackling,pace
-Lucas Ribeiro,CB,L,28,BRA,6,true,false,false,pace,dribbling
+Ramon Menezes,CB,R,31,BRA,4,false,false,false,heading,marking
+Nicolas Vichiatto,CB,R,29,BRA,5,false,false,false,tackling,pace
+Lucas Ribeiro,CB,L,27,BRA,6,true,false,false,pace,dribbling
 Luisão,CB,R,23,BRA,10,false,false,false,marking,heading
 Murilo Câmara,CB,R,24,BRA,8,false,false,false,tackling,heading
 Rodrigo Soares,FB,L,34,BRA,5,true,false,false,crossing,pace
-Marcos Vinícius,FB,L,30,BRA,5,false,false,false,marking,crossing
+Marcos Vinícius,FB,L,29,BRA,5,false,false,false,marking,crossing
 Djalma Silva,FB,R,32,BRA,1,true,false,false,tackling,pace
 Danilo Cunha,FB,R,20,BRA,4,false,false,false,stamina,crossing
-Filipe Machado,MF,R,31,BRA,6,true,false,false,dribbling,playmaking
+Filipe Machado,MF,R,30,BRA,6,true,false,false,dribbling,playmaking
 Juninho,MF,R,39,BRA,5,false,false,false,passing,stamina
-Lucas Lima,MF,R,37,BRA,7,true,false,false,playmaking,dribbling
-Gegê,MF,R,33,BRA,3,false,false,false,tackling,marking
+Lucas Lima,MF,R,36,BRA,7,true,false,false,playmaking,dribbling
+Gegê,MF,R,32,BRA,3,false,false,false,tackling,marking
 Lucas Rodrigues,MF,R,19,BRA,3,false,false,false,passing,playmaking
 Baldória,MF,R,22,BRA,7,false,false,false,dribbling,pace
 Brayann,MF,R,29,BRA,5,true,false,false,dribbling,passing
 Lourenço,MF,R,29,BRA,6,true,false,false,passing,playmaking
-Anselmo Ramon,FW,R,39,BRA,6,false,false,false,dribbling,playmaking
+Anselmo Ramon,FW,R,38,BRA,6,false,false,false,dribbling,playmaking
 Felipe Clemente,FW,R,24,BRA,6,false,false,false,finishing,passing
-Esli García,FW,L,27,VEN,3,true,false,false,pace,finishing
-Pedrinho,FW,L,23,BRA,6,false,false,false,dribbling,playmaking
-Cadu,FW,R,23,BRA,5,false,false,false,crossing,pace
-Jean Carlos,FW,R,22,BRA,7,true,false,false,passing,stamina
-Wellington Rato,FW,R,35,BRA,7,false,false,false,pace,finishing
+Esli García,FW,L,26,VEN,3,true,false,false,pace,finishing
+Pedrinho,FW,L,22,BRA,6,false,false,false,dribbling,playmaking
+Cadu,FW,R,22,BRA,5,false,false,false,crossing,pace
+Jean Carlos,FW,R,21,BRA,7,true,false,false,passing,stamina
+Wellington Rato,FW,R,34,BRA,7,false,false,false,pace,finishing
 Kadu Sousa,FW,R,24,BRA,4,false,false,false,heading,pace
 Halerrandrio,FW,R,21,BRA,3,false,false,false,finishing,heading

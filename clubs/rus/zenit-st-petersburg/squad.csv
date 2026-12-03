@@ -1,31 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Denis Adamov,GK,R,29,RUS,1,true,false,false,rushing-out,positioning
-Bogdan Moskvichyov,GK,R,24,RUS,5,false,false,false,rushing-out,penalty-saving
-Daniil Odoyevsky,GK,R,24,RUS,6,false,false,false,positioning,reflexes
-Vyacheslav Karavayev,CB,R,24,RUS,9,true,false,false,tackling,stamina
-Kevin Andrade,CB,R,28,COL,7,false,false,false,heading,stamina
+Denis Adamov,GK,R,28,RUS,1,true,false,false,rushing-out,positioning
+Bogdan Moskvichyov,GK,R,22,RUS,5,false,false,false,rushing-out,penalty-saving
+Daniil Odoyevsky,GK,R,23,RUS,6,false,false,false,positioning,reflexes
+Vyacheslav Karavayev,CB,R,31,RUS,9,true,false,false,tackling,stamina
+Kevin Andrade,CB,R,27,COL,7,false,false,false,heading,stamina
 Nuraly Alip,CB,R,27,KAZ,4,false,false,false,marking,stamina
-Nino,CB,R,30,BRA,2,true,false,false,heading,tackling
-Denis Terentyev,CB,R,24,RUS,5,false,false,false,tackling,stamina
+Nino,CB,R,29,BRA,2,true,false,false,heading,tackling
+Denis Terentyev,CB,R,34,RUS,5,false,false,false,tackling,stamina
 Nikita Vershinin,CB,R,24,RUS,5,false,false,false,tackling,marking
 Bogdan Levandovsky,CB,R,24,RUS,7,false,false,false,tackling,marking
-Igor Diveyev,CB,R,24,RUS,8,false,false,false,marking,pace
-Sergei Volkov,CB,R,24,RUS,6,false,false,false,tackling,pace
-Gustavo Mantuan,FB,L,26,BRA,6,true,false,false,tackling,stamina
-Douglas Santos,FB,R,33,BRA,6,true,false,false,stamina,crossing
-Román Vega,FB,R,23,ARG,7,false,false,false,marking,crossing
+Igor Diveyev,CB,R,27,RUS,8,false,false,false,marking,pace
+Gustavo Mantuan,FB,L,25,BRA,6,true,false,false,tackling,stamina
+Douglas Santos,FB,R,32,BRA,6,true,false,false,stamina,crossing
+Román Vega,FB,R,22,ARG,7,false,false,false,marking,crossing
 Wilmar Barrios,MF,R,33,COL,5,true,false,false,dribbling,pace
 Wendel,MF,R,29,BRA,7,true,false,false,playmaking,dribbling
 Jhon Jhon,MF,R,24,BRA,7,true,false,false,tackling,marking
-Aleksandr Yerokhin,MF,R,24,RUS,8,true,false,false,playmaking,finishing
-Amir Musayev,MF,R,24,RUS,4,false,false,false,tackling,pace
-Daniil Kondakov,MF,R,19,RUS,6,false,false,false,pace,dribbling
+Aleksandr Yerokhin,MF,R,37,RUS,8,true,false,false,playmaking,finishing
+Amir Musayev,MF,R,18,RUS,4,false,false,false,tackling,pace
+Daniil Kondakov,MF,R,18,RUS,6,false,false,false,pace,dribbling
 Artyom Karpukas,MF,R,24,RUS,4,false,false,false,tackling,passing
-Aleksandr Sobolev,FW,L,30,RUS,8,false,false,false,pace,dribbling
-Felipe Augusto,FW,L,23,BRA,7,false,false,false,pace,finishing
+Aleksandr Sobolev,FW,L,29,RUS,8,false,false,false,pace,dribbling
+Felipe Augusto,FW,L,22,BRA,7,false,false,false,pace,finishing
 Maksim Glushenkov,FW,R,27,RUS,6,false,false,false,finishing,dribbling
-Luiz Henrique,FW,R,26,BRA,7,true,false,false,finishing,heading
-Pedro,FW,R,21,BRA,5,true,false,false,finishing,stamina
-Vadim Shilov,FW,L,19,RUS,9,false,false,false,crossing,pace
-Dmitry Barkov,FW,R,24,RUS,8,false,false,false,finishing,heading
-Kirill Kosarev,FW,R,24,RUS,4,false,false,false,pace,finishing
+Luiz Henrique,FW,R,25,BRA,7,true,false,false,finishing,heading
+Pedro,FW,R,20,BRA,5,true,false,false,finishing,stamina
+Vadim Shilov,FW,L,18,RUS,9,false,false,false,crossing,pace
+Sergei Volkov,FW,R,24,RUS,6,false,false,false,finishing,pace
+Dmitry Barkov,FW,R,34,RUS,8,false,false,false,finishing,heading
+Kirill Kosarev,FW,R,25,RUS,4,false,false,false,pace,finishing

@@ -1,15 +1,15 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Bogdan Matijasevic,GK,R,23,SRB,6,true,false,false,rushing-out,reflexes
-Miloje Prekovic,GK,R,36,SRB,6,false,false,false,reflexes,penalty-saving
+Miloje Prekovic,GK,R,35,SRB,6,false,false,false,reflexes,penalty-saving
 Haris Alic,GK,R,18,SRB,5,false,false,false,rushing-out,positioning
-Aleksandar Miljkovic,CB,L,37,SRB,5,false,false,false,tackling,heading
+Aleksandar Miljkovic,CB,L,36,SRB,5,false,false,false,tackling,heading
 Ahmed Hadzimujovic,CB,L,19,SRB,6,true,false,false,tackling,pace
-Stefan Melentijevic,CB,R,23,MNE,1,false,false,false,marking,passing
+Stefan Melentijevic,CB,R,22,MNE,1,false,false,false,marking,passing
 Nikola Stankovic,CB,R,24,SRB,7,true,false,false,stamina,passing
 Jovan Marinkovic,CB,R,30,SRB,7,false,false,false,marking,stamina
 Hamad Sacirovic,CB,R,18,SRB,6,false,false,false,heading,tackling
 Max Bilać,CB,R,24,SRB,6,false,false,false,tackling,marking
-Tomislav Dadić,CB,R,24,CRO,6,false,false,false,marking,pace
+Tomislav Dadić,CB,R,29,CRO,6,false,false,false,marking,pace
 Veljko Mirosavic,FB,L,22,SRB,7,true,false,false,stamina,pace
 Bakir Bilalovic,FB,L,19,SRB,5,false,false,false,marking,pace
 Bojan Adzic,FB,R,23,MNE,3,true,false,false,passing,pace
@@ -18,10 +18,10 @@ Skima Togbe,MF,R,21,GHA,6,true,false,false,finishing,passing
 Dominic Sadi,MF,R,23,ENG,5,true,false,false,dribbling,finishing
 Nikola Skrobonja,MF,R,21,SRB,6,true,false,false,dribbling,pace
 Ahmed Ljajić,MF,R,24,SRB,7,false,false,false,playmaking,passing
-Matija Malekinusic,MF,R,28,CRO,6,true,false,false,crossing,pace
+Matija Malekinusic,MF,R,27,CRO,6,true,false,false,crossing,pace
 Ersan Mavric,MF,R,20,SRB,2,false,false,false,dribbling,playmaking
 Mihajlo Petrovic,MF,R,21,SRB,7,false,false,false,playmaking,passing
-Adem Ljajić,MF,R,24,SRB,5,false,false,false,tackling,finishing
+Adem Ljajić,MF,R,35,SRB,5,false,false,false,tackling,finishing
 Ivan Davidovic,MF,L,31,SRB,7,false,false,false,finishing,stamina
 Johnson Dauda,MF,L,20,NGA,10,false,false,false,heading,stamina
 Faris Redžović,MF,R,24,SRB,4,false,false,false,playmaking,finishing
@@ -29,7 +29,7 @@ Hamza Doljanac,MF,R,24,SRB,7,false,false,false,tackling,passing
 Dimitrije Jankovic,MF,R,21,SRB,2,false,false,false,stamina,tackling
 Jonny Robert,FW,R,29,BRA,6,true,false,false,pace,finishing
 Vieiri Kotzebue,FW,R,24,NED,6,true,false,false,dribbling,finishing
-Haris Kadrić,FW,R,24,SRB,4,false,false,false,finishing,pace
+Haris Kadrić,FW,R,26,SRB,4,false,false,false,finishing,pace
 Kaheim Dixon,FW,R,22,JAM,7,false,false,false,pace,finishing
 Faris Osmanović,FW,R,24,SRB,7,false,false,false,dribbling,finishing
 Fejsal Mulic,FW,R,32,SRB,5,false,false,false,heading,pace

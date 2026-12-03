@@ -1,26 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Daniil Frolkin,GK,R,26,RUS,7,true,false,false,rushing-out,reflexes
+Daniil Frolkin,GK,R,25,RUS,7,true,false,false,rushing-out,reflexes
 Vyacheslav Dorovskikh,GK,R,23,RUS,5,false,false,false,positioning,penalty-saving
-Igor Obukhov,GK,R,31,RUS,3,false,false,false,reflexes,penalty-saving
-Albert Gabarayev,CB,R,24,RUS,6,true,false,false,tackling,marking
+Igor Obukhov,GK,R,30,RUS,3,false,false,false,reflexes,penalty-saving
+Albert Gabarayev,CB,R,29,RUS,6,true,false,false,tackling,marking
 Igor Yurganov,CB,R,33,RUS,6,true,false,false,passing,marking
-Hodaifa El Mhassani,CB,R,24,MAR,6,false,false,false,heading,stamina
-Stanislav Magkeyev,CB,R,24,RUS,8,false,false,false,tackling,marking
-Clayton,FB,L,24,BRA,9,true,false,false,tackling,marking
-Yuri Zhuravlyov,FB,R,24,RUS,3,false,false,false,tackling,stamina
-Matvey Bardachyov,FB,R,24,RUS,6,false,false,false,tackling,stamina
-Darko Todorovic,FB,R,30,BIH,2,true,false,false,marking,crossing
-Abdula Bagamayev,MF,R,24,RUS,6,false,false,false,playmaking,pace
+Hodaifa El Mhassani,CB,R,27,MAR,6,false,false,false,heading,stamina
+Stanislav Magkeyev,FB,L,27,RUS,8,true,false,false,tackling,marking
+Clayton,FB,R,26,BRA,9,false,false,false,tackling,marking
+Matvey Bardachyov,FB,R,20,RUS,6,false,false,false,tackling,stamina
+Darko Todorovic,FB,R,29,BIH,2,true,false,false,marking,crossing
+Abdula Bagamayev,MF,R,22,RUS,6,false,false,false,playmaking,pace
 Ilnur Alshin,MF,R,33,RUS,4,true,false,false,finishing,pace
-Aleksei Sutormin,MF,R,24,RUS,5,false,false,false,passing,finishing
-Anton Kavalyow,MF,R,24,BLR,7,false,false,false,playmaking,pace
+Aleksei Sutormin,MF,R,32,RUS,5,false,false,false,passing,finishing
+Anton Kavalyow,MF,R,26,BLR,7,false,false,false,playmaking,pace
 Kirill Simonov,MF,R,21,RUS,7,false,false,false,passing,stamina
-Vyacheslav Yakimov,MF,R,29,RUS,5,true,false,false,pace,dribbling
-Ravil Netfullin,MF,R,34,RUS,6,true,false,false,stamina,passing
+Vyacheslav Yakimov,MF,R,28,RUS,5,true,false,false,pace,dribbling
+Yuri Zhuravlyov,MF,R,30,RUS,3,false,false,false,marking,passing
+Ravil Netfullin,MF,R,33,RUS,6,true,false,false,stamina,passing
 Butta Magomedov,MF,R,29,RUS,6,true,false,false,pace,dribbling
-Nikolai Giorgobiani,MF,R,24,RUS,8,false,false,false,tackling,pace
-Maksim Turishchev,FW,R,25,RUS,4,true,false,false,finishing,dribbling
+Nikolai Giorgobiani,MF,R,29,RUS,8,false,false,false,tackling,pace
+Maksim Turishchev,FW,R,24,RUS,4,true,false,false,finishing,dribbling
 Axel Gnapi,FW,R,25,FRA,6,false,false,false,heading,finishing
-Belajdi Pusi,FW,R,29,ALB,9,true,false,false,pace,finishing
+Belajdi Pusi,FW,R,28,ALB,9,true,false,false,pace,finishing
 Aleksandr Belyayev,FW,R,24,RUS,5,false,false,false,finishing,heading
-Aleksandr Koksharov,FW,R,24,RUS,5,false,false,false,finishing,heading
+Aleksandr Koksharov,FW,R,22,RUS,5,false,false,false,finishing,heading

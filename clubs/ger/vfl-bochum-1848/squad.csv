@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Timo Horn,GK,L,34,GER,6,true,false,false,rushing-out,penalty-saving
-Tino Casali,GK,R,24,AUT,5,false,false,false,rushing-out,penalty-saving
+Timo Horn,GK,L,33,GER,6,true,false,false,rushing-out,penalty-saving
+Tino Casali,GK,R,31,AUT,5,false,false,false,rushing-out,penalty-saving
 Hugo Rolleke,GK,R,22,GER,3,false,false,false,positioning,penalty-saving
-Sean Klaiber,CB,R,33,SUR,5,false,false,false,stamina,pace
-Philipp Strompf,CB,L,29,GER,5,true,false,false,stamina,pace
-Yigit Karademir,CB,R,23,TUR,2,true,false,false,pace,heading
-Karol Mets,CB,R,24,EST,8,false,false,false,tackling,heading
-Maximilian Wittek,FB,L,32,GER,7,true,false,false,stamina,crossing
-Oliver Olsen,FB,R,27,DEN,5,true,false,false,stamina,pace
-Michael Steinwender,FB,R,27,AUT,6,false,false,false,heading,tackling
+Sean Klaiber,CB,R,32,SUR,5,true,false,false,stamina,pace
+Philipp Strompf,CB,L,28,GER,5,true,false,false,stamina,pace
+Yigit Karademir,CB,R,23,TUR,2,false,false,false,pace,heading
+Karol Mets,CB,R,33,EST,8,false,false,false,tackling,heading
+Maximilian Wittek,FB,L,31,GER,7,true,false,false,stamina,crossing
+Oliver Olsen,FB,R,26,DEN,5,true,false,false,stamina,pace
+Michael Steinwender,FB,R,26,AUT,6,false,false,false,heading,tackling
 Leon Sawas,FB,R,24,GER,9,false,false,false,tackling,pace
-Enis Çokaj,MF,R,24,ALB,6,true,false,false,marking,passing
-Jean Manuel Mbom,MF,R,27,GER,6,true,false,false,stamina,pace
-Koji Miyoshi,MF,L,30,JPN,5,true,false,false,pace,passing
-Mats Pannewig,MF,L,23,GER,6,true,false,false,passing,stamina
+Enis Çokaj,MF,R,27,ALB,6,true,false,false,marking,passing
+Jean Manuel Mbom,MF,R,26,GER,6,true,false,false,stamina,pace
+Koji Miyoshi,MF,L,29,JPN,5,true,false,false,pace,passing
+Mats Pannewig,MF,L,22,GER,6,true,false,false,passing,stamina
 Charlie Patino,MF,L,23,ENG,6,false,false,false,stamina,passing
 Tom Meyer,MF,R,24,GER,6,false,false,false,marking,pace
 Alessandro Crimaldi,MF,L,19,ITA,4,false,false,false,pace,dribbling
 Lasse Isbruch,MF,R,24,GER,8,false,false,false,tackling,passing
-Christian Rasmussen,FW,L,24,DEN,6,true,false,false,pace,dribbling
+Christian Rasmussen,FW,L,23,DEN,6,true,false,false,pace,dribbling
 Berkan Taz,FW,R,28,GER,4,true,false,false,stamina,dribbling
-Jarne Steuckers,FW,L,25,BEL,6,false,false,false,stamina,playmaking
-Gerrit Holtmann,FW,L,32,PHI,8,false,false,false,pace,playmaking
+Jarne Steuckers,FW,L,24,BEL,6,false,false,false,stamina,playmaking
+Gerrit Holtmann,FW,L,31,PHI,8,false,false,false,pace,playmaking
 Daniel Hanslik,FW,L,30,GER,5,false,false,false,stamina,finishing
 Babis Drakas,FW,R,24,GER,8,false,false,false,dribbling,finishing
-Mansour Ouro-Tagba,FW,R,24,TOG,6,false,false,false,heading,pace
-Philipp Hofmann,FW,L,34,GER,5,false,false,false,heading,finishing
+Mansour Ouro-Tagba,FW,R,22,TOG,6,false,false,false,heading,pace
+Philipp Hofmann,FW,L,33,GER,5,false,false,false,heading,finishing
 Luis Pick,FW,R,24,GER,3,false,false,false,pace,dribbling

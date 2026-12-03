@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Leo Cavallius,GK,R,22,SWE,8,true,false,false,reflexes,rushing-out
-Davor Blazevic,GK,R,34,SWE,6,false,false,false,reflexes,penalty-saving
+Davor Blazevic,GK,R,33,SWE,6,false,false,false,reflexes,penalty-saving
 John-Oliver Lacayo,GK,R,24,SWE,5,false,false,false,positioning,reflexes
-Pavle Vagic,CB,L,27,SWE,10,true,false,false,stamina,tackling
+Pavle Vagic,CB,L,26,SWE,10,true,false,false,stamina,tackling
 Andreas Troelsen,CB,R,24,DEN,9,true,false,false,tackling,finishing
 Oskar Cotton,CB,R,21,SWE,5,false,false,false,stamina,heading
 Emir El-Kathemi,CB,R,24,SWE,7,false,false,false,tackling,stamina
 Rasmus Bergvall,CB,R,24,SWE,9,false,false,false,marking,pace
 Jordan Simpson,CB,R,24,SWE,8,false,false,false,tackling,stamina
-Kaare Barslund,CB,R,23,DEN,5,false,false,false,tackling,passing
-Oliver Zanden,FB,L,26,SWE,6,true,false,false,pace,passing
+Kaare Barslund,CB,R,22,DEN,5,false,false,false,tackling,passing
+Oliver Zanden,FB,L,25,SWE,6,true,false,false,pace,passing
 Baba Salifu Apiiga,FB,L,20,GHA,3,false,false,false,pace,dribbling
-Simon Strand,FB,R,34,SWE,5,true,false,false,stamina,pace
-Serge Junior Martinsson Ngouali,MF,R,35,GAB,1,true,false,false,stamina,marking
-Oliver Berg,MF,R,34,NOR,5,true,false,false,stamina,playmaking
+Simon Strand,FB,R,33,SWE,5,true,false,false,stamina,pace
+Serge Junior Martinsson Ngouali,MF,R,34,GAB,1,true,false,false,stamina,marking
+Oliver Berg,MF,R,33,NOR,5,true,false,false,stamina,playmaking
 Rasmus Orqvist,MF,R,28,SWE,1,true,false,false,stamina,pace
-Wilmer Odefalk,MF,R,24,SWE,9,false,false,false,finishing,playmaking
-Wael Derbali,MF,R,24,TUN,6,false,false,false,tackling,marking
-Lukas Bjorklund,MF,R,23,SWE,6,true,false,false,stamina,pace
+Wilmer Odefalk,MF,R,22,SWE,9,false,false,false,finishing,playmaking
+Wael Derbali,MF,R,23,TUN,6,false,false,false,tackling,marking
+Lukas Bjorklund,MF,R,22,SWE,6,true,false,false,stamina,pace
 Atle Wahlund,MF,R,24,SWE,4,false,false,false,tackling,passing
 Obilor Okeke,FW,R,24,NOR,5,true,false,false,finishing,stamina
-Mads Hansen,FW,L,25,DEN,7,true,false,false,pace,dribbling
+Mads Hansen,FW,L,24,DEN,7,true,false,false,pace,dribbling
 Bidemi Amole,FW,R,24,NGA,4,false,false,false,finishing,heading
 Kamilcan Sever,FW,R,21,TUR,4,false,false,false,pace,stamina
 Luka Petrović,FW,R,24,CRO,4,false,false,false,finishing,stamina
-Anton Kurochkin,FW,L,24,SWE,3,false,false,false,pace,playmaking
+Anton Kurochkin,FW,L,23,SWE,3,false,false,false,pace,playmaking
 Courage Otokwefor,FW,R,20,NGA,5,false,false,false,pace,heading
 Evans Botchway,FW,R,21,GHA,6,false,false,false,pace,dribbling
 David Isso,FW,R,20,SWE,6,false,false,false,pace,finishing

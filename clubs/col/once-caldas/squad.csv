@@ -7,25 +7,24 @@ Juan Felipe Castaño,CB,R,24,COL,7,true,false,false,tackling,pace
 Jáider Riquett,CB,R,24,COL,5,false,false,false,tackling,heading
 Juan Cuesta,CB,R,24,COL,8,false,false,false,tackling,pace
 Jhon Pájaro,CB,R,24,COL,6,false,false,false,tackling,pace
-Andrés Correa,FB,L,30,COL,6,true,false,false,tackling,stamina
-Daniel Londoño,FB,L,29,COL,7,false,false,false,pace,crossing
+Andrés Correa,FB,L,32,COL,6,true,false,false,tackling,stamina
+Daniel Londoño,FB,L,31,COL,7,false,false,false,pace,crossing
 Juan Patiño,FB,L,26,COL,6,false,false,false,tackling,stamina
 Efraín Navarro,FB,R,25,COL,4,true,false,false,pace,crossing
 Hian Rincon,FB,R,19,COL,4,false,false,false,pace,dribbling
-Juan Pablo Nieto,MF,R,31,COL,5,true,false,false,dribbling,passing
-Jaime Alvarado,MF,L,25,COL,2,true,false,false,finishing,playmaking
+Juan Pablo Nieto,MF,R,33,COL,5,true,false,false,dribbling,passing
+Jaime Alvarado,MF,L,27,COL,2,true,false,false,finishing,playmaking
 Tomás García,MF,R,21,COL,6,false,false,false,pace,tackling
-Andrés Felipe Roa,MF,R,24,COL,7,true,false,false,playmaking,passing
-Andrés Colorado,MF,L,26,COL,7,false,false,false,tackling,passing
+Andrés Felipe Roa,MF,R,33,COL,7,false,false,false,playmaking,passing
+Andrés Colorado,MF,L,28,COL,7,true,false,false,tackling,passing
 Kevin Villada,MF,R,35,COL,5,false,false,false,dribbling,passing
-Mateo Zuleta,MF,L,25,COL,2,true,false,false,pace,passing
+Mateo Zuleta,MF,L,24,COL,2,true,false,false,pace,passing
 Rafael Acuña,MF,R,24,COL,9,false,false,false,marking,stamina
-Jader Quiñónes,MF,L,24,COL,3,false,false,false,finishing,passing
-Michael Barrios,FW,R,36,COL,6,false,false,false,pace,dribbling
-Pipe Gómez,FW,R,25,COL,7,true,false,false,heading,finishing
+Jader Quiñónes,MF,L,26,COL,3,false,false,false,finishing,passing
+Michael Barrios,FW,R,35,COL,6,false,false,false,pace,dribbling
+Pipe Gómez,FW,R,27,COL,7,true,false,false,heading,finishing
 Jefry Zapata,FW,L,27,COL,5,true,false,false,dribbling,finishing
 Dayro Moreno,FW,R,41,COL,6,false,false,false,finishing,playmaking
 Helieyker Guzmán,FW,R,24,COL,9,false,false,false,finishing,pace
-Edwin Torres,FW,R,27,COL,7,false,false,false,pace,finishing
 Jorman Beltrán,FW,R,26,COL,6,false,false,false,finishing,dribbling
 John Deiby Araujo,FW,R,22,COL,6,false,false,false,dribbling,pace

@@ -1,11 +1,11 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Salah Zakaria,GK,L,28,QAT,7,true,false,false,penalty-saving,reflexes
+Salah Zakaria,GK,L,27,QAT,7,true,false,false,penalty-saving,reflexes
 Jasim Sarour,GK,R,24,QAT,5,false,false,false,penalty-saving,reflexes
 Fahad Younes,GK,R,32,QAT,5,false,false,false,positioning,reflexes
-Tuta,CB,R,28,BRA,6,true,false,false,stamina,heading
-Jean-Charles Castelletto,CB,L,32,CMR,6,true,false,false,marking,passing
+Tuta,CB,R,27,BRA,6,true,false,false,stamina,heading
+Jean-Charles Castelletto,CB,L,31,CMR,6,true,false,false,marking,passing
 Ibrahima Bamba,CB,R,24,ITA,6,false,false,false,tackling,stamina
-Sultan Al-Brake,FB,L,31,QAT,7,true,false,false,marking,pace
+Sultan Al-Brake,FB,L,30,QAT,7,true,false,false,marking,pace
 Amidou Doumbouya,FB,L,19,FRA,5,false,false,false,stamina,heading
 Bassam Al-Rawi,FB,R,29,QAT,7,true,false,false,tackling,pace
 Abdalla Mugib,FB,R,24,QAT,8,false,false,false,tackling,finishing
@@ -14,13 +14,13 @@ Mubarak Shanan,MF,R,23,QAT,5,true,false,false,heading,finishing
 Edmílson Junior,MF,R,32,QAT,5,false,false,false,heading,stamina
 Karim Boudiaf,MF,L,36,QAT,6,true,false,false,dribbling,playmaking
 Assim Madibo,MF,R,30,QAT,6,true,false,false,playmaking,dribbling
-Boubakary Soumaré,MF,L,28,FRA,4,true,false,false,passing,dribbling
+Boubakary Soumaré,MF,L,27,FRA,4,true,false,false,passing,dribbling
 Ziyad Fadi,MF,R,22,QAT,6,false,false,false,passing,stamina
 Ismael Hedider,MF,R,24,GER,5,false,false,false,marking,stamina
 Fares Said,MF,L,24,QAT,7,false,false,false,passing,stamina
-Sekou Yansané,FW,R,24,FRA,7,true,false,false,pace,finishing
-Krzysztof Piatek,FW,R,32,POL,7,true,false,false,finishing,heading
-Tahsin Jamshid,FW,R,24,QAT,7,false,false,false,finishing,stamina
+Sekou Yansané,FW,R,23,FRA,7,true,false,false,pace,finishing
+Krzysztof Piatek,FW,R,31,POL,7,true,false,false,finishing,heading
+Tahsin Jamshid,FW,R,20,QAT,7,false,false,false,finishing,stamina
 Almoez Ali,FW,R,30,QAT,2,false,false,false,pace,dribbling
 Rashid Al-Abdulla,FW,R,23,QAT,5,false,false,false,heading,finishing
 Adam Belmadi,FW,R,24,ALG,4,false,false,false,pace,dribbling

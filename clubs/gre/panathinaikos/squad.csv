@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Iñaki Peña,GK,R,28,ESP,5,true,false,false,reflexes,positioning
+Iñaki Peña,GK,R,27,ESP,5,true,false,false,reflexes,positioning
 Lucas Chaves,GK,R,31,ARG,6,false,false,false,rushing-out,positioning
-Konstantinos Kotsaris,GK,R,31,GRE,7,false,false,false,reflexes,penalty-saving
-Giorgos Katris,CB,R,24,GRE,5,true,false,false,tackling,finishing
-Anass Salah-Eddine,CB,R,24,MAR,4,false,false,false,tackling,pace
-Stefan de Vrij,CB,R,35,NED,8,true,false,false,marking,tackling
-Erik Palmer-Brown,CB,L,30,USA,8,false,false,false,tackling,heading
-Sverrir Ingi Ingason,CB,R,34,ISL,6,false,false,false,tackling,marking
+Konstantinos Kotsaris,GK,R,30,GRE,7,false,false,false,reflexes,penalty-saving
+Giorgos Katris,CB,R,21,GRE,5,false,false,false,tackling,finishing
+Anass Salah-Eddine,CB,R,24,MAR,4,true,false,false,tackling,pace
+Stefan de Vrij,CB,R,34,NED,8,true,false,false,marking,tackling
+Erik Palmer-Brown,CB,L,29,USA,8,false,false,false,tackling,heading
+Sverrir Ingi Ingason,CB,R,33,ISL,6,false,false,false,tackling,marking
 Rick Van Drongelen,CB,L,28,NED,9,false,false,false,heading,tackling
-Giorgos Kyriakopoulos,CB,R,24,GRE,5,false,false,false,marking,pace
+Giorgos Kyriakopoulos,CB,R,30,GRE,5,false,false,false,marking,pace
 Triantafyllos Tsapras,FB,L,25,GRE,6,false,false,false,crossing,passing
 Victor Kristiansen,FB,L,24,DEN,6,true,false,false,stamina,crossing
 Davide Calabria,FB,R,30,ITA,5,true,false,false,tackling,crossing
-Pedro Chirivella,MF,R,30,ESP,7,true,false,false,stamina,playmaking
+Pedro Chirivella,MF,R,29,ESP,7,true,false,false,stamina,playmaking
 Adriano Jagusic,MF,R,21,CRO,5,true,false,false,dribbling,playmaking
 Santino Andino,MF,L,21,ARG,8,true,false,false,pace,dribbling
 Pavlos Pantelidis,MF,R,24,GRE,7,false,false,false,crossing,pace
-Sotiris Kontouris,MF,R,22,GRE,7,false,false,false,passing,tackling
-Vicente Taborda,MF,R,26,ARG,6,false,false,false,stamina,pace
-Azzedine Ounahi,MF,R,27,MAR,7,false,false,false,stamina,passing
-Étienne Camara,MF,L,24,FRA,9,false,false,false,tackling,passing
-Imran Louza,MF,L,28,MAR,6,false,false,false,passing,playmaking
+Sotiris Kontouris,MF,R,21,GRE,7,false,false,false,passing,tackling
+Vicente Taborda,MF,R,25,ARG,6,false,false,false,stamina,pace
+Azzedine Ounahi,MF,R,26,MAR,7,false,false,false,stamina,passing
+Étienne Camara,MF,L,23,FRA,9,false,false,false,tackling,passing
+Imran Louza,MF,L,27,MAR,6,false,false,false,passing,playmaking
 Facundo Pellistri,MF,R,25,URU,6,true,false,false,pace,dribbling
-Giannis Bokos,MF,R,20,GRE,5,false,false,false,pace,dribbling
-Kings Kangwa,MF,R,24,ZAM,4,false,false,false,playmaking,passing
-Andrews Tetteh,FW,R,24,GRE,6,true,false,false,finishing,passing
+Giannis Bokos,MF,R,19,GRE,5,false,false,false,pace,dribbling
+Kings Kangwa,MF,R,27,ZAM,4,false,false,false,playmaking,passing
+Andrews Tetteh,FW,R,25,GRE,6,true,false,false,finishing,passing
 Cyriel Dessers,FW,R,32,NGA,10,true,false,false,pace,finishing
 Elmin Rastoder,FW,R,25,MKD,7,false,false,false,dribbling,playmaking
 Levi García,FW,R,29,TRI,4,false,false,false,dribbling,finishing

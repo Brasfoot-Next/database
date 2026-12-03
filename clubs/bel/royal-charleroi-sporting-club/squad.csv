@@ -1,26 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Martin Delavallee,GK,R,23,BEL,2,false,false,false,penalty-saving,rushing-out
+Martin Delavallee,GK,R,22,BEL,2,false,false,false,penalty-saving,rushing-out
 Arthur Cremer,GK,R,24,BEL,6,false,false,false,positioning,penalty-saving
-Mohamed Kone,GK,R,25,CIV,6,true,false,false,reflexes,rushing-out
-Aiham Ousou,CB,R,27,SYR,6,true,false,false,pace,heading
+Mohamed Kone,GK,R,24,CIV,6,true,false,false,reflexes,rushing-out
+Aiham Ousou,CB,R,26,SYR,6,true,false,false,pace,heading
 Noah Solheid,CB,R,24,BEL,9,true,false,false,tackling,marking
 Massamba Sow,CB,R,23,FRA,7,false,false,false,marking,tackling
 Naël Piron,CB,R,24,BEL,7,false,false,false,tackling,heading
 Rafaël Teugels,CB,R,24,BEL,8,false,false,false,tackling,pace
-Cheick Keita,CB,R,24,MLI,6,false,false,false,heading,stamina
+Cheick Keita,CB,R,23,MLI,6,false,false,false,heading,stamina
 Triston Rowe,FB,L,20,ENG,1,true,false,false,tackling,pace
-Mardochee Nzita,FB,L,27,BEL,7,false,false,false,crossing,dribbling
-Kevin Van Den Kerkhof,FB,R,31,ALG,7,true,false,false,stamina,pace
+Mardochee Nzita,FB,L,26,BEL,7,false,false,false,crossing,dribbling
+Kevin Van Den Kerkhof,FB,R,30,ALG,7,true,false,false,stamina,pace
 Amine Boukamir,MF,R,20,MAR,6,true,false,false,marking,tackling
-Jakob Napoleon Romsaas,MF,R,23,NOR,3,true,false,false,pace,playmaking
+Jakob Napoleon Romsaas,MF,R,22,NOR,3,true,false,false,pace,playmaking
 Patrick Pflucke,MF,L,30,GER,4,true,false,false,stamina,passing
-Yassine Khalifi,MF,R,24,MAR,9,false,false,false,playmaking,pace
+Yassine Khalifi,MF,R,21,MAR,9,false,false,false,playmaking,pace
 Isaac Cissé,MF,R,24,CIV,7,false,false,false,passing,pace
 Boubakar Dembaga,MF,R,24,FRA,5,false,false,false,tackling,marking
-Antoine Colassin,MF,R,26,BEL,2,true,false,false,pace,dribbling
+Antoine Colassin,MF,R,25,BEL,2,true,false,false,pace,dribbling
 Mory Kera,MF,R,24,BEL,5,false,false,false,tackling,heading
-Adama Bojang,FW,R,23,GAM,6,true,false,false,pace,heading
+Adama Bojang,FW,R,22,GAM,6,true,false,false,pace,heading
 Gaku Nawata,FW,R,20,JPN,6,false,false,false,finishing,dribbling
 Antoine Bernier,FW,R,29,BEL,5,false,false,false,stamina,pace
 Freddy Mbemba,FW,R,24,CGO,9,false,false,false,finishing,passing
-Aurelien Scheidler,FW,R,29,FRA,7,true,false,false,stamina,heading
+Aurelien Scheidler,FW,R,28,FRA,7,true,false,false,stamina,heading

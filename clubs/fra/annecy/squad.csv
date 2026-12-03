@@ -1,15 +1,15 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Florian Escales,GK,L,31,FRA,6,false,false,false,penalty-saving,rushing-out
-Thomas Callens,GK,L,29,FRA,7,true,false,false,penalty-saving,rushing-out
+Florian Escales,GK,L,30,FRA,6,false,false,false,penalty-saving,rushing-out
+Thomas Callens,GK,L,28,FRA,7,true,false,false,penalty-saving,rushing-out
 Mateo Gonzalez,GK,L,21,FRA,2,false,false,false,reflexes,penalty-saving
 Sacha Lima,CB,R,24,FRA,3,true,false,false,tackling,marking
-Francois Lajugie,CB,L,31,FRA,7,true,false,false,stamina,heading
+Francois Lajugie,CB,L,30,FRA,7,true,false,false,stamina,heading
 Esteban Marre,CB,R,24,FRA,7,false,false,false,tackling,stamina
 Matteo Veillon,CB,R,25,FRA,5,false,false,false,marking,tackling
-Jonathan Do Marcolino,CB,R,24,GAB,5,false,false,false,tackling,stamina
-David Oduro,FB,L,24,GHA,5,true,false,false,tackling,marking
+Jonathan Do Marcolino,CB,R,20,GAB,5,false,false,false,tackling,stamina
+Esteban Riou,FB,L,24,FRA,4,true,false,false,marking,pace
 Julien Kouadio,FB,R,27,CTA,10,true,false,false,tackling,heading
-Esteban Riou,FB,R,24,FRA,4,false,false,false,marking,pace
+David Oduro,FB,R,20,GHA,5,false,false,false,tackling,marking
 Thibault Delphis,FB,R,24,FRA,6,false,false,false,stamina,tackling
 Ahmed Kashi,MF,R,38,ALG,7,true,false,false,stamina,passing
 Alexis Casadei,MF,R,22,FRA,5,true,false,false,passing,stamina
@@ -20,10 +20,10 @@ Kilyan Jusseron Veniere,MF,L,21,FRA,3,false,false,false,pace,stamina
 Nolan Ferro,MF,R,24,FRA,8,false,false,false,tackling,pace
 Paul Venot,MF,L,25,FRA,5,true,false,false,passing,pace
 Alan Mondesir,FW,R,24,FRA,4,false,false,false,finishing,passing
-Thibault Rambaud,FW,R,30,FRA,1,true,false,false,stamina,heading
-Kadan Young,FW,R,24,ENG,4,false,false,false,finishing,heading
-Zepiqueno Redmond,FW,R,21,NED,4,false,false,false,pace,dribbling
+Thibault Rambaud,FW,R,29,FRA,1,true,false,false,stamina,heading
+Kadan Young,FW,R,20,ENG,4,false,false,false,finishing,heading
+Zepiqueno Redmond,FW,R,20,NED,4,false,false,false,pace,dribbling
 Adam Yahi,FW,R,24,FRA,8,false,false,false,finishing,heading
 Clement Billemaz,FW,L,28,FRA,5,true,false,false,pace,dribbling
 Antoine Larose,FW,L,34,FRA,5,false,false,false,pace,dribbling
-Moïse Sahi Dion,FW,R,24,CIV,8,false,false,false,finishing,heading
+Moïse Sahi Dion,FW,R,25,CIV,8,false,false,false,finishing,heading

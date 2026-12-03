@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Amrinder Singh,GK,R,34,IND,5,true,false,false,positioning,penalty-saving
+Amrinder Singh,GK,R,33,IND,5,true,false,false,positioning,penalty-saving
 Arsh Anwer Shaikh,GK,R,24,IND,5,false,false,false,rushing-out,penalty-saving
 Alsabith ST,GK,R,24,IND,8,false,false,false,positioning,rushing-out
-Hormipam Ruivah,CB,R,26,IND,7,true,false,false,stamina,marking
-Sumit Sharma,CB,R,24,IND,4,false,false,false,tackling,pace
-James Bolton,CB,R,33,ENG,2,false,false,false,stamina,pace
+Hormipam Ruivah,CB,R,25,IND,7,true,false,false,stamina,marking
+Sumit Sharma,CB,R,19,IND,4,false,false,false,tackling,pace
+James Bolton,CB,R,32,ENG,2,false,false,false,stamina,pace
 Jaganath Jayan,CB,R,24,IND,9,false,false,false,tackling,marking
-Bikash Yumnam,CB,L,24,IND,6,true,false,false,tackling,stamina
-Fallou Ndiaye,CB,R,24,SEN,8,false,false,false,marking,pace
-Naocha Singh,CB,R,24,IND,8,false,false,false,tackling,marking
-Sandeep Singh,FB,L,32,IND,5,true,false,false,stamina,tackling
-Aibanbha Dohling,FB,L,31,IND,6,false,false,false,pace,stamina
-Amey Ranawade,FB,R,29,IND,7,true,false,false,pace,stamina
-Freddy Lallawmawma,MF,L,25,IND,3,true,false,false,stamina,pace
-Vibin Mohanan,MF,R,24,IND,5,true,false,false,passing,playmaking
-Adrian Luna,MF,R,35,URU,2,true,false,false,pace,passing
-Mohammed Sanan,MF,L,23,IND,4,true,false,false,finishing,pace
+Bikash Yumnam,CB,L,23,IND,6,true,false,false,tackling,stamina
+Fallou Ndiaye,CB,R,25,SEN,8,false,false,false,marking,pace
+Naocha Singh,CB,R,27,IND,8,false,false,false,tackling,marking
+Sandeep Singh,FB,L,31,IND,5,true,false,false,stamina,tackling
+Aibanbha Dohling,FB,L,30,IND,6,false,false,false,pace,stamina
+Amey Ranawade,FB,R,28,IND,7,true,false,false,pace,stamina
+Freddy Lallawmawma,MF,L,24,IND,3,true,false,false,stamina,pace
+Vibin Mohanan,MF,R,23,IND,5,true,false,false,passing,playmaking
+Adrian Luna,MF,R,34,URU,2,true,false,false,pace,passing
+Mohammed Sanan,MF,L,22,IND,4,true,false,false,finishing,pace
 Sahil Tavora,MF,L,31,IND,6,false,false,false,pace,stamina
-Paul Ramfangzauva,MF,R,24,IND,3,false,false,false,passing,finishing
-Nebojša Kosović,MF,R,24,MNE,6,false,false,false,playmaking,finishing
+Paul Ramfangzauva,MF,R,27,IND,3,false,false,false,passing,finishing
+Nebojša Kosović,MF,R,31,MNE,6,false,false,false,playmaking,finishing
 Joel Lalramengmawia,MF,R,24,IND,7,false,false,false,marking,pace
-Mohammad Yasir,MF,R,24,IND,7,false,false,false,tackling,marking
-Ebindas Yesudasan,MF,R,24,IND,8,false,false,false,marking,passing
+Mohammad Yasir,MF,R,28,IND,7,false,false,false,tackling,marking
+Ebindas Yesudasan,MF,R,21,IND,8,false,false,false,marking,passing
 Korou Singh,FW,R,20,IND,2,true,false,false,pace,finishing
-Andre Green,FW,R,25,ENG,1,true,false,false,pace,dribbling
+Andre Green,FW,R,28,ENG,1,true,false,false,pace,dribbling
 Sreekuttan MS,FW,R,22,IND,5,false,false,false,dribbling,pace
-Ramhlunchhunga,FW,R,24,IND,6,false,false,false,finishing,stamina
-Momo Yansane,FW,R,25,GUI,3,false,false,false,dribbling,finishing
+Ramhlunchhunga,FW,R,25,IND,6,false,false,false,finishing,stamina
+Momo Yansane,FW,R,29,GUI,3,false,false,false,dribbling,finishing

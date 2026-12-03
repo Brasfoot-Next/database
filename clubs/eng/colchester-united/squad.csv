@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Tom Smith,GK,L,25,ENG,5,true,false,false,reflexes,penalty-saving
-Thimothee Lo Tutala,GK,R,24,FRA,7,false,false,false,reflexes,penalty-saving
+Tom Smith,GK,L,24,ENG,5,true,false,false,reflexes,penalty-saving
+Thimothee Lo Tutala,GK,R,23,FRA,7,false,false,false,reflexes,penalty-saving
 Jack Tucker,CB,R,27,ENG,4,true,false,false,stamina,tackling
-Sean Raggett,CB,L,33,ENG,1,true,false,false,stamina,heading
-Frankie Terry,CB,R,24,ENG,4,false,false,false,tackling,marking
+Sean Raggett,CB,L,32,ENG,1,true,false,false,stamina,heading
+Frankie Terry,CB,R,22,ENG,4,false,false,false,tackling,marking
 Max Jolliffe,CB,R,21,ENG,6,false,false,false,stamina,pace
-Sam Kuffour Jr.,CB,R,24,GHA,5,false,false,false,tackling,marking
-Rob Hunt,FB,L,32,ENG,3,false,false,false,stamina,pace
-Ellis Iandolo,FB,L,30,ENG,2,true,false,false,stamina,pace
-Jake Leake,FB,L,24,ENG,5,false,false,false,pace,stamina
-Kane Vincent Young,FB,R,31,GRN,6,true,false,false,pace,dribbling
+Sam Kuffour Jr.,CB,R,23,GHA,5,false,false,false,tackling,marking
+Rob Hunt,FB,L,31,ENG,3,false,false,false,stamina,pace
+Ellis Iandolo,FB,L,29,ENG,2,true,false,false,stamina,pace
+Jake Leake,FB,L,23,ENG,5,false,false,false,pace,stamina
+Kane Vincent Young,FB,R,30,GRN,6,true,false,false,pace,dribbling
 Ben Perry,MF,R,22,ENG,7,true,false,false,pace,passing
-Paul Digby,MF,R,32,ENG,5,true,false,false,stamina,heading
-Harry Anderson,MF,R,30,ENG,6,true,false,false,stamina,pace
-Teddy Bishop,MF,R,24,ENG,8,true,false,false,tackling,passing
+Paul Digby,MF,R,31,ENG,5,true,false,false,stamina,heading
+Harry Anderson,MF,R,29,ENG,6,true,false,false,stamina,pace
+Teddy Bishop,MF,R,30,ENG,8,true,false,false,tackling,passing
 Jack Payne,MF,L,32,ENG,7,false,false,false,stamina,passing
-Moses Sesay,MF,L,20,ENG,7,false,false,false,pace,dribbling
+Moses Sesay,MF,L,19,ENG,7,false,false,false,pace,dribbling
 Adrian Akande,MF,L,23,NGA,4,false,false,false,pace,dribbling
-Milton Oni,MF,R,21,ENG,4,false,false,false,pace,stamina
+Milton Oni,MF,R,20,ENG,4,false,false,false,pace,stamina
 Ronnie Harvey,MF,R,19,ENG,6,false,false,false,pace,passing
 Bradley Ihionvien,FW,L,23,ENG,6,true,false,false,pace,finishing
-Leon Chiwome,FW,R,24,ENG,7,true,false,false,pace,finishing
-Kylian Kouassi,FW,R,24,ENG,7,false,false,false,pace,finishing
-Beryly Lubala,FW,R,29,COD,5,false,false,false,pace,finishing
+Leon Chiwome,FW,R,20,ENG,7,true,false,false,pace,finishing
+Kylian Kouassi,FW,R,23,ENG,7,false,false,false,pace,finishing
+Beryly Lubala,FW,R,28,COD,5,false,false,false,pace,finishing
 Jaden Williams,FW,R,23,ENG,5,false,false,false,pace,finishing
-Oscar Thorn,FW,R,23,ENG,5,false,false,false,pace,stamina
+Oscar Thorn,FW,R,22,ENG,5,false,false,false,pace,stamina

@@ -4,26 +4,26 @@ Jorge Sánchez,GK,L,20,VEN,5,true,false,false,positioning,rushing-out
 Carlos Rojas,CB,L,23,VEN,6,true,false,false,passing,marking
 Carlos Rivero,CB,R,34,VEN,6,true,false,false,marking,heading
 Guillermo Ortiz,CB,R,34,ARG,7,false,false,false,tackling,pace
-Matías Orihuela,CB,R,24,ARG,9,false,false,false,tackling,heading
+Matías Orihuela,CB,R,34,ARG,9,false,false,false,tackling,heading
 Tobías Quiroz,CB,R,24,ARG,5,false,false,false,marking,pace
 Luis Casimiro Peña,FB,L,25,VEN,6,true,false,false,dribbling,pace
 Genderson Ascanio,FB,R,23,VEN,5,true,false,false,tackling,stamina
 Maike Villero,FB,R,26,VEN,5,false,false,false,passing,pace
 Nelson Hernández,FB,R,35,VEN,5,false,false,false,pace,crossing
-Carlos Faya,MF,R,25,VEN,5,true,false,false,tackling,passing
+Carlos Faya,MF,R,24,VEN,5,true,false,false,tackling,passing
 Juan Luis Perdomo,MF,R,24,VEN,3,true,false,false,playmaking,finishing
 Juan Castellano,MF,R,24,VEN,7,true,false,false,tackling,passing
-Rommell Ibarra,MF,R,27,VEN,6,true,false,false,stamina,passing
+Rommell Ibarra,MF,R,26,VEN,6,true,false,false,stamina,passing
 Cesar Da Silva,MF,R,23,VEN,1,false,false,false,dribbling,playmaking
 Miguel González,MF,R,23,VEN,5,false,false,false,passing,playmaking
 José Correa,MF,L,21,VEN,7,false,false,false,passing,finishing
 Helzon Pomozy,MF,R,18,VEN,5,false,false,false,passing,tackling
-José Meza,FW,R,24,VEN,7,true,false,false,dribbling,passing
+José Meza,FW,R,35,VEN,7,false,false,false,dribbling,passing
 Anthony Uribe,FW,R,36,VEN,5,false,false,false,finishing,stamina
-Jesus Gonzalez,FW,R,26,VEN,6,false,false,false,heading,pace
+Jesus Gonzalez,FW,R,26,VEN,6,true,false,false,heading,pace
 Manuel Sulbarán,FW,L,24,VEN,7,false,false,false,finishing,pace
 Juan Herrera,FW,R,24,COL,7,false,false,false,dribbling,finishing
 Sebastián Zeballos,FW,R,24,ARG,7,false,false,false,dribbling,passing
-Flabián Londoño,FW,R,27,COL,6,true,false,false,pace,heading
+Flabián Londoño,FW,R,26,COL,6,true,false,false,pace,heading
 Maiken González,FW,R,21,VEN,7,false,false,false,dribbling,pace
 Gabriel Vargas,FW,R,26,VEN,5,false,false,false,pace,dribbling

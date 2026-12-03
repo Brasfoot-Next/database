@@ -2,7 +2,7 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Enzo Guzmán,GK,R,18,DOM,1,false,false,false,positioning,rushing-out
 Miguel Lloyd,GK,R,39,DOM,3,true,false,false,penalty-saving,reflexes
 Edwin Frías,GK,L,16,DOM,7,false,false,false,rushing-out,penalty-saving
-Lucas Bretón,FB,R,0,DOM,6,true,false,false,finishing,passing
+Lucas Bretón,FB,R,17,DOM,6,true,false,false,finishing,passing
 Javier Roces,FB,L,16,DOM,2,true,false,false,crossing,pace
 Julio Fernández,FB,R,24,DOM,8,false,false,false,marking,passing
 Ismael Díaz,CB,L,31,DOM,6,true,false,false,tackling,stamina

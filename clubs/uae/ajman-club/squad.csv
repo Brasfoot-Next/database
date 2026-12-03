@@ -1,33 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Alioune Ndao,GK,R,24,SEN,5,true,false,false,penalty-saving,reflexes
-Yousef Ahmed Safar,GK,R,24,UAE,7,false,false,false,positioning,reflexes
-Abdullah Al-Tamimi,GK,R,24,UAE,4,false,false,false,reflexes,positioning
-Ali Al-Hosani,GK,R,39,UAE,3,false,false,false,rushing-out,positioning
+Yousef Ahmed Safar,GK,R,37,UAE,7,false,false,false,positioning,reflexes
+Abdullah Al-Tamimi,GK,R,33,UAE,4,false,false,false,reflexes,positioning
+Ali Al-Hosani,GK,R,38,UAE,3,false,false,false,rushing-out,positioning
 Abdelrahman Rakan,CB,R,24,UAE,6,true,false,false,tackling,marking
-Abdullah Al-Junaibi,CB,R,24,UAE,5,false,false,false,tackling,stamina
-Gjoko Zajkov,CB,L,32,MKD,7,true,false,false,tackling,pace
+Abdullah Al-Junaibi,CB,R,38,UAE,5,false,false,false,tackling,stamina
+Gjoko Zajkov,CB,L,31,MKD,7,true,false,false,tackling,pace
 Aleksandar Vasiljevic,CB,R,25,SRB,6,false,false,false,heading,stamina
 Vitor Vargas,CB,R,24,BRA,5,false,false,false,tackling,stamina
-Yuri Matias,CB,R,32,UAE,3,false,false,false,tackling,marking
+Yuri Matias,CB,R,31,UAE,3,false,false,false,tackling,marking
 Saad Suliman,CB,R,24,UAE,3,false,false,false,tackling,stamina
 Mohammad Nasser,FB,L,23,UAE,7,false,false,false,tackling,pace
 Ahmed Sulaiman,FB,L,31,UAE,4,true,false,false,marking,crossing
 Jay Baisley,FB,L,23,ENG,5,false,false,false,marking,pace
 Salem Suliman,FB,R,30,UAE,1,true,false,false,crossing,pace
 Fradj Ben Njima,FB,R,23,TUN,6,false,false,false,marking,crossing
-Victor Hugo,MF,R,22,BRA,5,false,false,false,pace,dribbling
 Jobson,MF,L,31,BRA,7,true,false,false,passing,stamina
-Mohammed Jumaa,MF,R,30,UAE,6,false,false,false,pace,finishing
+Mohammed Jumaa,MF,R,29,UAE,6,false,false,false,pace,finishing
 Abdulla Abdelaziz,MF,R,25,UAE,6,false,false,false,pace,finishing
 Sékou Gassama,MF,L,26,UAE,4,false,false,false,heading,stamina
 Ismail Moumen,MF,R,24,UAE,1,true,false,false,passing,finishing
-Bilal Yousif,MF,R,32,UAE,6,true,false,false,finishing,playmaking
-Carlinhos,MF,R,24,BRA,8,false,false,false,tackling,finishing
+Bilal Yousif,MF,R,31,UAE,6,true,false,false,finishing,playmaking
 Yassine Jabri,MF,R,24,MAR,3,false,false,false,tackling,pace
 Anas Mittache,MF,R,25,UAE,3,true,false,false,passing,stamina
 Obaid Al-Zaabi,MF,R,24,UAE,4,false,false,false,finishing,playmaking
-Lourency,FW,L,31,BRA,5,true,false,false,heading,stamina
-Walid Azaro,FW,R,32,MAR,8,true,false,false,heading,pace
-Lithierry Silva,FW,R,24,UAE,6,false,false,false,pace,finishing
+Lourency,FW,L,30,BRA,5,true,false,false,heading,stamina
+Walid Azaro,FW,R,31,MAR,8,true,false,false,heading,pace
+Lithierry Silva,FW,R,25,UAE,6,false,false,false,pace,finishing
 Saad Hadani,FW,R,22,MAR,4,false,false,false,pace,dribbling
 Victor Henrique,FW,L,24,UAE,7,false,false,false,dribbling,finishing

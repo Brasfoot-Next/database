@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Nick Pope,GK,R,35,ENG,6,true,false,false,reflexes,rushing-out
+Nick Pope,GK,R,34,ENG,6,true,false,false,reflexes,rushing-out
 Lukáš Horníček,GK,R,24,CZE,8,false,false,false,positioning,rushing-out
 Ewen Jaouen,GK,R,21,FRA,5,false,false,false,penalty-saving,reflexes
-Mark Gillespie,GK,R,35,ENG,2,false,false,false,reflexes,penalty-saving
+Mark Gillespie,GK,R,34,ENG,2,false,false,false,reflexes,penalty-saving
 Aidan Harris,GK,R,24,ENG,7,false,false,false,positioning,rushing-out
-Sven Botman,CB,L,27,NED,6,true,false,false,marking,tackling
+Sven Botman,CB,L,26,NED,6,true,false,false,marking,tackling
 Fabian Schar,CB,R,35,SUI,5,false,false,false,marking,tackling
-Malick Thiaw,CB,R,26,GER,6,true,false,false,passing,heading
-Dan Burn,CB,L,35,ENG,7,false,false,false,marking,tackling
+Malick Thiaw,CB,R,25,GER,6,true,false,false,passing,heading
+Dan Burn,CB,L,34,ENG,7,false,false,false,marking,tackling
 Tino Livramento,FB,L,24,ENG,6,true,false,false,pace,tackling
-Lewis Hall,FB,R,23,ENG,7,true,false,false,crossing,stamina
-Amar Dedic,FB,R,25,BIH,8,false,false,false,stamina,pace
-Nico González,MF,R,25,ESP,6,true,false,false,passing,stamina
-Aladji Bamba,MF,R,21,FRA,7,true,false,false,tackling,passing
-Sean Steur,MF,R,19,NED,2,false,false,false,pace,playmaking
-Jacob Murphy,MF,R,32,ENG,8,true,false,false,crossing,pace
-Joe Willock,MF,R,28,ENG,6,false,false,false,dribbling,playmaking
-Jacob Ramsey,MF,L,26,ENG,5,false,false,false,dribbling,stamina
-Lewis Miley,MF,R,21,ENG,8,true,false,false,playmaking,passing
-Joelinton,FW,L,31,BRA,6,true,false,false,stamina,tackling
-Yoane Wissa,FW,R,31,COD,4,true,false,false,pace,finishing
-William Osula,FW,R,24,DEN,9,false,false,false,pace,dribbling
+Lewis Hall,FB,R,22,ENG,7,true,false,false,crossing,stamina
+Amar Dedic,FB,R,24,BIH,8,false,false,false,stamina,pace
+Nico González,MF,R,24,ESP,6,true,false,false,passing,stamina
+Aladji Bamba,MF,R,20,FRA,7,true,false,false,tackling,passing
+Sean Steur,MF,R,18,NED,2,false,false,false,pace,playmaking
+Jacob Murphy,MF,R,31,ENG,8,true,false,false,crossing,pace
+Joe Willock,MF,R,27,ENG,6,false,false,false,dribbling,playmaking
+Jacob Ramsey,MF,L,25,ENG,5,false,false,false,dribbling,stamina
+Lewis Miley,MF,R,20,ENG,8,true,false,false,playmaking,passing
+Joelinton,FW,L,30,BRA,6,true,false,false,stamina,tackling
+Yoane Wissa,FW,R,30,COD,4,true,false,false,pace,finishing
+William Osula,FW,R,23,DEN,9,false,false,false,pace,dribbling
 Harvey Barnes,FW,L,29,ENG,8,false,false,false,pace,dribbling
-Bazoumana Toure,FW,L,21,CIV,1,false,false,false,pace,dribbling
-Anthony Elanga,FW,R,25,SWE,7,false,false,false,pace,dribbling
-Matias Fernandez-Pardo,FW,R,24,BEL,3,false,false,false,finishing,pace
+Bazoumana Toure,FW,L,20,CIV,1,false,false,false,pace,dribbling
+Anthony Elanga,FW,R,24,SWE,7,false,false,false,pace,dribbling
+Matias Fernandez-Pardo,FW,R,21,BEL,3,false,false,false,finishing,pace

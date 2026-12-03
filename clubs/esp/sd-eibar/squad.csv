@@ -1,26 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Luis López,GK,R,26,ESP,5,true,false,false,reflexes,penalty-saving
-Jonmi Magunagoitia,GK,R,24,ESP,7,false,false,false,rushing-out,penalty-saving
-Sergio Cubero,CB,R,24,ESP,6,true,false,false,marking,pace
-Imanol García de Albéniz,CB,R,24,ESP,6,true,false,false,tackling,heading
-Unai Elgezabal,CB,R,24,ESP,4,false,false,false,tackling,marking
-Peru Nolaskoain,CB,R,24,ESP,4,false,false,false,marking,pace
-Jair Amador,CB,L,38,POR,4,false,false,false,heading,stamina
-Markel Arana,FB,L,25,ESP,6,true,false,false,pace,dribbling
-Alvaro Rodríguez,FB,R,33,ESP,1,true,false,false,stamina,tackling
-Anaitz Arbilla,FB,R,24,ESP,7,false,false,false,tackling,marking
-Juan Bernat,FB,R,24,ESP,4,false,false,false,tackling,pace
-Sergio Álvarez,MF,R,35,ESP,7,true,false,false,stamina,tackling
+Luis López,GK,R,25,ESP,5,true,false,false,reflexes,penalty-saving
+Jonmi Magunagoitia,GK,R,26,ESP,7,false,false,false,rushing-out,penalty-saving
+Sergio Cubero,CB,R,27,ESP,6,true,false,false,marking,pace
+Unai Elgezabal,CB,R,33,ESP,4,true,false,false,tackling,marking
+Jair Amador,CB,L,37,POR,4,false,false,false,heading,stamina
+Anaitz Arbilla,CB,R,39,ESP,7,false,false,false,tackling,marking
+Imanol García de Albéniz,FB,L,26,ESP,6,true,false,false,marking,pace
+Markel Arana,FB,R,25,ESP,6,false,false,false,pace,dribbling
+Alvaro Rodríguez,FB,R,32,ESP,1,true,false,false,stamina,tackling
+Juan Bernat,FB,R,33,ESP,4,false,false,false,crossing,pace
+Peru Nolaskoain,MF,R,28,ESP,4,true,false,false,tackling,marking
+Sergio Álvarez,MF,R,34,ESP,7,true,false,false,stamina,tackling
 Ander Madariaga,MF,R,24,ESP,7,true,false,false,tackling,heading
-Lander Olaetxea,MF,R,24,ESP,9,true,false,false,finishing,playmaking
-Iván Gil,MF,R,27,ESP,4,true,false,false,passing,dribbling
-Lucas Nuñez,MF,R,21,ESP,6,false,false,false,dribbling,passing
-Aleix Garrido,MF,R,23,ESP,6,false,false,false,playmaking,dribbling
+Lander Olaetxea,MF,R,33,ESP,9,false,false,false,finishing,playmaking
+Iván Gil,MF,R,26,ESP,4,true,false,false,passing,dribbling
+Lucas Nuñez,MF,R,20,ESP,6,false,false,false,dribbling,passing
+Aleix Garrido,MF,R,22,ESP,6,false,false,false,playmaking,dribbling
 Adu Ares,FW,L,25,ESP,7,true,false,false,pace,crossing
-Jon Bautista,FW,R,32,ESP,6,false,false,false,finishing,heading
-Jon Guruzeta,FW,R,24,ESP,3,false,false,false,finishing,heading
-Jon Magunazelaia,FW,R,24,ESP,6,false,false,false,dribbling,finishing
-Pejiño,FW,R,24,ESP,5,false,false,false,finishing,pace
+Jon Bautista,FW,R,31,ESP,6,false,false,false,finishing,heading
+Jon Guruzeta,FW,R,26,ESP,3,false,false,false,finishing,heading
+Jon Magunazelaia,FW,R,25,ESP,6,false,false,false,dribbling,finishing
+Pejiño,FW,R,30,ESP,5,false,false,false,finishing,pace
 Eric Pérez,FW,R,24,ESP,4,false,false,false,finishing,heading
-Javi Martón,FW,R,28,ESP,7,true,false,false,finishing,heading
-Elijah Gift,FW,R,24,ESP,4,false,false,false,dribbling,passing
+Javi Martón,FW,R,27,ESP,7,true,false,false,finishing,heading
+Elijah Gift,FW,R,20,ESP,4,false,false,false,dribbling,passing

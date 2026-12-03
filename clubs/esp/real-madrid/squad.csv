@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Thibaut Courtois,GK,L,35,BEL,4,true,true,false,reflexes,rushing-out
-Andriy Lunin,GK,R,28,UKR,6,false,false,false,reflexes,positioning
-Raúl Asencio,CB,R,24,ESP,9,false,false,false,tackling,marking
-Éder Militão,CB,R,29,BRA,6,false,false,false,heading,tackling
-Dean Huijsen,CB,L,22,ESP,5,true,false,false,passing,heading
-Ibrahima Konate,CB,R,28,FRA,8,false,true,false,tackling,marking
-Antonio Rudiger,CB,R,34,GER,7,true,true,false,pace,tackling
-Marc Cucurella,FB,L,29,ESP,8,true,false,false,stamina,tackling
-Álvaro Carreras,FB,L,24,ESP,7,false,false,false,stamina,pace
-Ferland Mendy,FB,L,32,FRA,5,false,false,false,stamina,pace
+Thibaut Courtois,GK,L,34,BEL,4,true,true,false,reflexes,rushing-out
+Andriy Lunin,GK,R,27,UKR,6,false,false,false,reflexes,positioning
+Raúl Asencio,CB,R,23,ESP,9,false,false,false,tackling,marking
+Éder Militão,CB,R,28,BRA,6,false,false,false,heading,tackling
+Dean Huijsen,CB,L,21,ESP,5,true,false,false,passing,heading
+Ibrahima Konate,CB,R,27,FRA,8,false,true,false,tackling,marking
+Antonio Rudiger,CB,R,33,GER,7,true,true,false,pace,tackling
+Marc Cucurella,FB,L,28,ESP,8,true,false,false,stamina,tackling
+Álvaro Carreras,FB,L,23,ESP,7,false,false,false,stamina,pace
+Ferland Mendy,FB,L,31,FRA,5,false,false,false,stamina,pace
 Trent Alexander Arnold,FB,R,28,ENG,7,true,true,false,crossing,stamina
-Denzel Dumfries,FB,R,31,NED,7,false,false,false,stamina,pace
-Jude Bellingham,MF,R,24,ENG,5,true,true,true,stamina,dribbling
+Denzel Dumfries,FB,R,30,NED,7,false,false,false,stamina,pace
+Jude Bellingham,MF,R,23,ENG,5,true,true,true,stamina,dribbling
 Eduardo Camavinga,MF,L,24,FRA,6,true,false,false,passing,dribbling
-Federico Valverde,MF,R,29,URU,6,true,true,false,stamina,pace
-Aurelien Tchouameni,MF,L,27,FRA,9,true,false,false,passing,tackling
-Arda Guler,MF,L,22,TUR,9,false,false,false,playmaking,dribbling
-Bernardo Silva,MF,L,33,POR,9,false,false,false,stamina,dribbling
-Thiago Pitarch,MF,R,20,ESP,6,false,false,false,playmaking,pace
-Vinícius Júnior,FW,R,24,BRA,6,false,false,false,finishing,heading
-Endrick,FW,L,21,BRA,5,false,false,false,pace,dribbling
+Federico Valverde,MF,R,28,URU,6,true,true,false,stamina,pace
+Aurelien Tchouameni,MF,L,26,FRA,9,true,false,false,passing,tackling
+Arda Guler,MF,L,21,TUR,9,false,false,false,playmaking,dribbling
+Bernardo Silva,MF,L,32,POR,9,false,false,false,stamina,dribbling
+Thiago Pitarch,MF,R,19,ESP,6,false,false,false,playmaking,pace
+Vinícius Júnior,FW,R,26,BRA,6,false,false,false,finishing,heading
+Endrick,FW,L,20,BRA,5,false,false,false,pace,dribbling
 Kylian Mbappe,FW,R,28,FRA,5,true,true,true,pace,dribbling
-Rodrygo,FW,R,26,BRA,5,true,true,false,dribbling,pace
-Carlos Espí,FW,R,22,ESP,1,false,false,false,heading,pace
-Brahim Díaz,FW,R,24,MAR,8,false,false,false,pace,finishing
+Rodrygo,FW,R,25,BRA,5,true,true,false,dribbling,pace
+Carlos Espí,FW,R,21,ESP,1,false,false,false,heading,pace
+Brahim Díaz,FW,R,27,MAR,8,false,false,false,pace,finishing
 Yan Diomande,FW,L,20,CIV,7,false,false,false,pace,dribbling

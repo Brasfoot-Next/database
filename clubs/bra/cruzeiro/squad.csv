@@ -1,37 +1,37 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Cássio,GK,R,23,BRA,6,true,false,false,reflexes,penalty-saving
+Cássio,GK,R,39,BRA,6,true,false,false,reflexes,penalty-saving
 Marcelo Eráclito,GK,R,24,BRA,4,false,false,false,penalty-saving,reflexes
-Léo Aragão,GK,R,25,BRA,1,false,false,false,penalty-saving,reflexes
+Léo Aragão,GK,R,24,BRA,1,false,false,false,penalty-saving,reflexes
 Vitor Lamounier,GK,R,24,BRA,7,false,false,false,positioning,penalty-saving
 Otávio,GK,R,24,BRA,8,false,false,false,rushing-out,penalty-saving
-Matías Viña,CB,R,24,URU,9,false,false,false,tackling,marking
-Fabrício Bruno,CB,R,31,BRA,7,true,false,false,marking,passing
+Matías Viña,CB,R,29,URU,9,false,false,false,tackling,marking
+Fabrício Bruno,CB,R,30,BRA,7,true,false,false,marking,passing
 Lucas Villalba,CB,R,32,ARG,6,false,false,false,marking,tackling
-Jonathan Jesus,CB,R,23,BRA,8,true,false,false,passing,marking
-João Marcelo,CB,R,27,BRA,5,false,false,false,tackling,marking
-William,FB,L,32,BRA,6,false,false,false,marking,crossing
-Fagner,FB,L,38,BRA,8,false,false,false,tackling,pace
-Gabriel Rojas,FB,L,30,ARG,4,true,false,false,pace,stamina
+Jonathan Jesus,CB,R,22,BRA,8,true,false,false,passing,marking
+João Marcelo,CB,R,26,BRA,5,false,false,false,tackling,marking
+William,FB,L,31,BRA,6,false,false,false,marking,crossing
+Fagner,FB,L,37,BRA,8,false,false,false,tackling,pace
+Gabriel Rojas,FB,L,29,ARG,4,true,false,false,pace,stamina
 Kauã Moraes,FB,R,20,BRA,6,true,false,false,pace,tackling
-Zé Lucas,MF,R,19,BRA,5,false,false,false,tackling,marking
+Zé Lucas,MF,R,18,BRA,5,false,false,false,tackling,marking
 Matheus Henrique,MF,L,29,BRA,5,true,false,false,stamina,passing
-Gerson,MF,L,30,BRA,8,true,false,false,playmaking,passing
-Matheus Pereira,MF,L,31,BRA,10,true,false,false,stamina,tackling
-Lucas Silva,MF,R,34,BRA,7,false,false,false,passing,finishing
-Lucas Romero,MF,R,33,ARG,5,true,false,false,passing,stamina
+Gerson,MF,L,29,BRA,8,true,false,false,playmaking,passing
+Matheus Pereira,MF,L,30,BRA,10,true,false,false,stamina,tackling
+Lucas Silva,MF,R,33,BRA,7,false,false,false,passing,finishing
+Lucas Romero,MF,R,32,ARG,5,true,false,false,passing,stamina
 Rhuan Gabriel,MF,R,24,BRA,7,false,false,false,tackling,passing
-Bruno Rodrigues,FW,L,30,BRA,6,false,false,false,heading,pace
-Marquinhos,FW,R,24,BRA,7,false,false,false,pace,finishing
-Luis Sinisterra,FW,R,28,COL,6,true,false,false,dribbling,playmaking
-Kaio Jorge,FW,R,25,BRA,2,true,false,false,pace,crossing
-Wesley,FW,R,24,BRA,9,false,false,false,dribbling,passing
-Néiser Villarreal,FW,R,22,COL,6,false,false,false,finishing,pace
+Bruno Rodrigues,FW,L,29,BRA,6,false,false,false,heading,pace
+Marquinhos,FW,R,23,BRA,7,false,false,false,pace,finishing
+Luis Sinisterra,FW,R,27,COL,6,true,false,false,dribbling,playmaking
+Kaio Jorge,FW,R,24,BRA,2,true,false,false,pace,crossing
+Wesley,FW,L,21,BRA,9,false,false,false,dribbling,passing
+Néiser Villarreal,FW,R,21,COL,6,false,false,false,finishing,pace
 Rayan Lelis,FW,R,24,BRA,8,false,false,false,finishing,heading
-João Costa,FW,R,31,POR,6,false,false,false,reflexes,positioning
-Kaique Kenji,FW,L,21,BRA,7,false,false,false,dribbling,playmaking
-Gabriel Pec,FW,L,26,BRA,6,false,false,false,pace,stamina
+João Costa,FW,R,21,POR,6,false,false,false,reflexes,positioning
+Kaique Kenji,FW,L,20,BRA,7,false,false,false,dribbling,playmaking
+Gabriel Pec,FW,L,25,BRA,6,false,false,false,pace,stamina
 Wanderson,FW,L,32,BEL,1,false,false,false,finishing,dribbling
-Luciano Rodriguez,FW,R,24,URU,6,false,false,false,pace,dribbling
-Keny Arroyo,FW,R,21,ECU,6,false,false,false,finishing,dribbling
-Rodriguinho,FW,R,24,BRA,3,false,false,false,dribbling,finishing
-Chico da Costa,FW,R,32,BRA,5,false,false,false,pace,crossing
+Luciano Rodriguez,FW,R,23,URU,6,false,false,false,pace,dribbling
+Keny Arroyo,FW,R,20,ECU,6,false,false,false,finishing,dribbling
+Rodriguinho,FW,R,23,BRA,3,false,false,false,dribbling,finishing
+Chico da Costa,FW,R,31,BRA,5,false,false,false,pace,crossing

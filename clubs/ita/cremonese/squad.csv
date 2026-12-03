@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Andrea Fulignati,GK,R,32,ITA,3,true,false,false,positioning,reflexes
-Marco Festa,GK,R,35,ITA,7,false,false,false,positioning,reflexes
+Marco Festa,GK,R,34,ITA,7,false,false,false,positioning,reflexes
 Federico Agazzi,GK,R,24,ITA,5,false,false,false,penalty-saving,reflexes
-Sebastiano Luperto,CB,L,31,ITA,6,true,false,false,marking,tackling
+Sebastiano Luperto,CB,L,30,ITA,6,true,false,false,marking,tackling
 Federico Baschirotto,CB,R,30,ITA,6,true,false,false,stamina,marking
-Fellipe Jack,CB,L,21,ITA,6,false,false,false,pace,marking
-Matteo Bianchetti,CB,L,34,ITA,5,false,false,false,marking,heading
+Fellipe Jack,CB,L,20,ITA,6,false,false,false,pace,marking
+Matteo Bianchetti,CB,L,33,ITA,5,false,false,false,marking,heading
 Fabio Gerli,CB,R,30,ITA,6,false,false,false,stamina,passing
 Giuseppe Pezzella,FB,L,29,ITA,6,true,false,false,stamina,crossing
-Tommaso Barbieri,FB,R,25,ITA,6,true,false,false,pace,stamina
+Tommaso Barbieri,FB,R,24,ITA,6,true,false,false,pace,stamina
 Yuri Rocchetti,FB,R,24,ITA,9,false,false,false,tackling,pace
-Alessandro Vogliacco,FB,R,24,ITA,6,false,false,false,tackling,pace
-Morten Thorsby,MF,R,31,NOR,6,true,false,false,heading,stamina
+Alessandro Vogliacco,FB,R,28,ITA,6,false,false,false,tackling,pace
+Morten Thorsby,MF,R,30,NOR,6,true,false,false,heading,stamina
 Simone Lottici Tessadri,MF,R,24,ITA,5,true,false,false,tackling,passing
-Adin Ličina,MF,R,24,GER,5,false,false,false,playmaking,pace
-Tommaso Berti,MF,R,23,ITA,6,false,false,false,stamina,dribbling
+Adin Ličina,MF,R,19,GER,5,false,false,false,playmaking,pace
+Tommaso Berti,MF,R,22,ITA,6,false,false,false,stamina,dribbling
 Michele Collocolo,MF,R,27,ITA,7,true,false,false,stamina,passing
-Simone Pontisso,MF,L,30,ITA,5,false,false,false,passing,playmaking
-Dachi Lordkipanidze,MF,R,22,GEO,7,false,false,false,passing,stamina
-Jari Vandeputte,MF,L,31,BEL,6,true,false,false,pace,passing
-Alberto Grassi,MF,R,32,ITA,5,false,false,false,stamina,passing
-Salvatore Elia,MF,R,28,ITA,1,false,false,false,stamina,pace
-David Stückler,FW,R,24,DEN,8,true,false,false,pace,finishing
-Manuel De Luca,FW,R,29,ITA,2,false,false,false,heading,stamina
-Milan Đurić,FW,R,24,BIH,7,false,false,false,finishing,heading
+Simone Pontisso,MF,L,29,ITA,5,false,false,false,passing,playmaking
+Dachi Lordkipanidze,MF,R,21,GEO,7,false,false,false,passing,stamina
+Jari Vandeputte,MF,L,30,BEL,6,true,false,false,pace,passing
+Alberto Grassi,MF,R,31,ITA,5,false,false,false,stamina,passing
+Salvatore Elia,MF,R,27,ITA,1,false,false,false,stamina,pace
+David Stückler,FW,R,22,DEN,8,true,false,false,pace,finishing
+Manuel De Luca,FW,R,28,ITA,2,false,false,false,heading,stamina
+Milan Đurić,FW,R,36,BIH,7,false,false,false,finishing,heading
 Adrian Lickūnas,FW,R,24,LTU,6,false,false,false,finishing,heading
 Marco Nasti,FW,R,23,ITA,7,false,false,false,finishing,dribbling
-Federico Bonazzoli,FW,L,30,ITA,7,true,false,false,finishing,dribbling
+Federico Bonazzoli,FW,L,29,ITA,7,true,false,false,finishing,dribbling

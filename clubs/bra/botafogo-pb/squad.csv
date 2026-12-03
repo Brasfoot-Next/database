@@ -1,0 +1,33 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Leandro Nink,GK,R,22,BRA,5,true,false,false,positioning,penalty-saving
+Max Walef,GK,R,33,BRA,6,false,false,false,positioning,reflexes
+Luiz Daniel,GK,R,24,BRA,9,false,false,false,reflexes,positioning
+Edilson,GK,R,24,BRA,4,false,false,false,reflexes,positioning
+Deivid Andrade,GK,R,24,BRA,7,false,false,false,positioning,penalty-saving
+Diogo Mateus,CB,R,33,BRA,4,true,false,false,tackling,marking
+Yan Souto,CB,R,25,BRA,8,true,false,false,heading,stamina
+Saimon Tormen,CB,R,35,BRA,7,false,false,false,tackling,marking
+Patric Calmon,CB,R,32,BRA,3,false,false,false,tackling,pace
+Diego Tavares,CB,R,35,BRA,8,false,false,false,tackling,marking
+Igor Morais,CB,R,24,BRA,5,false,false,false,tackling,pace
+Bull,CB,R,24,BRA,9,false,false,false,tackling,pace
+Léo Pereira,FB,R,24,BRA,7,true,false,false,tackling,finishing
+Júlio Vaz,FB,R,29,BRA,5,true,false,false,tackling,stamina
+Dhônata,FB,R,24,BRA,6,false,false,false,tackling,marking
+Lucas Sena,FB,R,24,BRA,4,false,false,false,tackling,marking
+Jhonata Varela,MF,R,26,BRA,4,true,false,false,marking,stamina
+Igor Maduro,MF,R,24,BRA,9,true,false,false,playmaking,dribbling
+Nenê,MF,R,33,BRA,5,true,false,false,playmaking,passing
+Giovanni Piccolomo,MF,R,32,BRA,7,true,false,false,finishing,passing
+Thallyson,MF,R,24,BRA,8,false,false,false,marking,passing
+Caio Garcia,MF,R,24,BRA,4,false,false,false,passing,pace
+Lucas Cândido,MF,R,33,BRA,4,false,false,false,dribbling,passing
+Ed Carlos,MF,R,25,BRA,5,false,false,false,passing,finishing
+Riquelmo,MF,R,24,BRA,4,false,false,false,playmaking,passing
+Dudu Hatamoto,FW,R,23,BRA,8,true,false,false,finishing,pace
+Kayon,FW,R,24,BRA,8,true,false,false,finishing,heading
+Jonas Toró,FW,R,27,BRA,8,false,false,false,finishing,pace
+Gustavo Balotelli,FW,R,30,BRA,9,false,false,false,heading,pace
+Lucas Matheus,FW,R,24,BRA,7,false,false,false,finishing,heading
+Rodolfo,FW,R,34,BRA,9,false,false,false,dribbling,passing
+Felipe Azevedo,FW,R,39,BRA,8,false,false,false,pace,dribbling

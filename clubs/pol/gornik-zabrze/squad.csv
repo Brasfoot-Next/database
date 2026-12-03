@@ -2,28 +2,28 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Philipp Schulze,GK,R,24,GER,7,true,false,false,reflexes,positioning
 Wiktor Kania,GK,R,24,POL,9,false,false,false,positioning,rushing-out
 Piotr Pietryga,GK,L,24,POL,7,false,false,false,penalty-saving,rushing-out
-Tomasz Loska,GK,R,31,POL,6,false,false,false,reflexes,penalty-saving
+Tomasz Loska,GK,R,30,POL,6,false,false,false,reflexes,penalty-saving
 Patryk Warczak,CB,R,24,POL,9,true,false,false,tackling,stamina
-Paweł Bochniewicz,CB,R,24,POL,5,false,false,false,heading,stamina
-Josema,CB,L,31,ESP,4,true,false,false,tackling,marking
-Ondřej Zmrzlý,FB,L,24,CZE,7,true,false,false,heading,stamina
-Erik Janza,FB,L,34,SVN,5,false,false,false,stamina,crossing
-Rafał Janicki,FB,R,24,POL,9,false,false,false,tackling,heading
+Paweł Bochniewicz,CB,R,30,POL,5,false,false,false,heading,stamina
+Josema,CB,L,30,ESP,4,true,false,false,tackling,marking
+Rafał Janicki,CB,R,34,POL,9,false,false,false,tackling,heading
+Ondřej Zmrzlý,FB,L,27,CZE,7,true,false,false,crossing,passing
+Erik Janza,FB,L,33,SVN,5,false,false,false,stamina,crossing
 Michal Sacek,FB,R,30,CZE,4,true,false,false,stamina,pace
-Malthe Højholt,MF,R,24,DEN,9,true,false,false,marking,passing
-Paulo Bernardo,MF,R,25,POR,6,true,false,false,stamina,passing
-Jarosław Kubicki,MF,R,24,POL,6,true,false,false,playmaking,passing
+Malthe Højholt,MF,R,25,DEN,9,true,false,false,marking,passing
+Paulo Bernardo,MF,R,24,POR,6,true,false,false,stamina,passing
+Jarosław Kubicki,MF,R,31,POL,6,true,false,false,playmaking,passing
 Marcel Kalemba,MF,R,24,POL,6,false,false,false,tackling,passing
-Lukáš Sadílek,MF,R,24,CZE,8,false,false,false,passing,finishing
+Lukáš Sadílek,MF,R,30,CZE,8,false,false,false,passing,finishing
 Ksawery Semik,MF,R,24,POL,8,false,false,false,tackling,passing
-Zeidane Inoussa,MF,L,25,SWE,5,false,false,false,pace,stamina
+Zeidane Inoussa,MF,L,24,SWE,5,false,false,false,pace,stamina
 Bastien Donio,MF,R,21,FRA,6,false,false,false,stamina,pace
-Maksym Khlan,MF,L,24,UKR,3,true,false,false,pace,stamina
-Maximilian Dietz,MF,R,25,USA,5,false,false,false,stamina,marking
-Kacper Urbanski,MF,R,23,POL,8,false,false,false,dribbling,passing
-Yvan Ikia Dimi,FW,R,24,CGO,7,true,false,false,pace,finishing
+Maksym Khlan,MF,L,23,UKR,3,true,false,false,pace,stamina
+Maximilian Dietz,MF,R,24,USA,5,false,false,false,stamina,marking
+Kacper Urbanski,MF,R,22,POL,8,false,false,false,dribbling,passing
+Yvan Ikia Dimi,FW,R,22,CGO,7,true,false,false,pace,finishing
 Janis Antiste,FW,R,24,MTQ,8,false,false,false,pace,finishing
-Erik Prekop,FW,R,24,SVK,4,false,false,false,finishing,stamina
+Erik Prekop,FW,R,29,SVK,4,false,false,false,finishing,stamina
 Peter González,FW,R,24,DOM,4,false,false,false,pace,finishing
 Sondre Liseth,FW,R,29,NOR,5,true,false,false,playmaking,dribbling
-Bruno Durdov,FW,R,24,CRO,4,false,false,false,heading,pace
+Bruno Durdov,FW,R,19,CRO,4,false,false,false,heading,pace

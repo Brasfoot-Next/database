@@ -1,0 +1,14 @@
+name = "Paysandu"
+country = "BRA"
+state = "PA"
+level = 9
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Curuzu"
+capacity = 16200
+
+[coach]
+name = "Júnior Rocha"
+country = "BRA"

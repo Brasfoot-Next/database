@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Álvaro Aceves,GK,R,24,ESP,3,true,false,false,reflexes,positioning
+Álvaro Aceves,GK,R,23,ESP,3,true,false,false,reflexes,positioning
 Dani Martín,GK,R,21,ESP,6,false,false,false,reflexes,positioning
-Lucas Lavagnino,GK,R,23,ARG,6,false,false,false,reflexes,penalty-saving
-Homam Ahmed,CB,R,24,QAT,3,true,false,false,tackling,stamina
-David Torres,CB,L,24,ESP,5,true,false,false,passing,tackling
-Ramón Martínez,CB,R,24,ESP,5,false,false,false,heading,tackling
-Miguel Rubio,CB,R,29,ESP,5,false,false,false,passing,heading
-Pablo Tomeo,CB,R,27,ESP,6,false,false,false,stamina,tackling
-Carlos Clerc,CB,R,24,ESP,8,false,false,false,tackling,marking
-Trilli,FB,L,24,ESP,6,true,false,false,stamina,pace
-Iván Garriel,FB,L,22,ESP,8,false,false,false,pace,dribbling
+Lucas Lavagnino,GK,R,22,ARG,6,false,false,false,reflexes,penalty-saving
+David Torres,CB,L,23,ESP,5,true,false,false,passing,tackling
+Ramón Martínez,CB,R,24,ESP,5,true,false,false,heading,tackling
+Miguel Rubio,CB,R,28,ESP,5,false,false,false,passing,heading
+Pablo Tomeo,CB,R,26,ESP,6,false,false,false,stamina,tackling
+Trilli,FB,L,23,ESP,6,true,false,false,stamina,pace
+Iván Garriel,FB,L,21,ESP,8,false,false,false,pace,dribbling
 Guille Bueno,FB,L,24,ESP,5,false,false,false,pace,stamina
-Iván Alejo,FB,R,32,ESP,5,true,false,false,pace,dribbling
-Mathis Lachuer,MF,L,27,FRA,3,true,false,false,pace,dribbling
-Luis Chacón,MF,R,27,ESP,6,true,false,false,pace,playmaking
-Thiago Ojeda,MF,R,24,ARG,4,true,false,false,tackling,finishing
-Ryotaro Ito,MF,R,29,JPN,7,false,false,false,pace,passing
+Homam Ahmed,FB,R,27,QAT,3,false,false,false,marking,crossing
+Iván Alejo,FB,R,31,ESP,5,true,false,false,pace,dribbling
+Carlos Clerc,FB,R,34,ESP,8,false,false,false,crossing,pace
+Mathis Lachuer,MF,L,26,FRA,3,true,false,false,pace,dribbling
+Luis Chacón,MF,R,26,ESP,6,true,false,false,pace,playmaking
+Thiago Ojeda,MF,R,23,ARG,4,true,false,false,tackling,finishing
+Ryotaro Ito,MF,R,28,JPN,7,false,false,false,pace,passing
 Yeray Cabanzón,MF,R,24,ESP,9,false,false,false,tackling,finishing
-Álex Balboa,MF,R,24,EQG,6,false,false,false,playmaking,dribbling
+Álex Balboa,MF,R,25,EQG,6,false,false,false,playmaking,dribbling
 Julien Ponceau,MF,L,26,FRA,7,false,false,false,stamina,dribbling
 Kaj De Rooij,MF,L,26,NED,6,false,false,false,pace,crossing
 Tay Abed,MF,R,24,ISR,4,false,false,false,passing,pace
-Stanko Juric,MF,R,31,CRO,7,true,false,false,stamina,tackling
-Dani Pérez,MF,R,22,ESP,6,false,false,false,passing,dribbling
+Stanko Juric,MF,R,30,CRO,7,true,false,false,stamina,tackling
+Dani Pérez,MF,R,21,ESP,6,false,false,false,passing,dribbling
 Víctor Fernández,MF,L,19,ESP,5,false,false,false,dribbling,pace
-Juanmi Latasa,FW,R,24,ESP,6,true,false,false,finishing,heading
-Víctor Barberá,FW,R,24,ESP,8,true,false,false,finishing,passing
-Adrián Arnu,FW,R,24,ESP,3,false,false,false,finishing,passing
-Robin van Duiven,FW,R,24,NED,6,false,false,false,pace,dribbling
+Juanmi Latasa,FW,R,25,ESP,6,true,false,false,finishing,heading
+Víctor Barberá,FW,R,22,ESP,8,true,false,false,finishing,passing
+Adrián Arnu,FW,R,19,ESP,3,false,false,false,finishing,passing
+Robin van Duiven,FW,R,20,NED,6,false,false,false,pace,dribbling

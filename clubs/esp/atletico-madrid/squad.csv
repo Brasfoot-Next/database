@@ -1,25 +1,25 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Juan Musso,GK,R,33,ARG,7,false,false,false,reflexes,positioning
-Jan Oblak,GK,R,34,SVN,6,true,true,false,rushing-out,reflexes
-Salvi Esquivel,GK,R,24,ESP,4,false,false,false,positioning,rushing-out
+Juan Musso,GK,R,32,ARG,7,false,false,false,reflexes,positioning
+Jan Oblak,GK,R,33,SVN,6,true,true,false,rushing-out,reflexes
+Salvi Esquivel,GK,R,21,ESP,4,false,false,false,positioning,rushing-out
 David Hancko,CB,L,29,SVK,1,true,false,false,marking,heading
-Marc Pubill,CB,R,24,ESP,9,true,false,false,heading,stamina
-Cristian Romero,CB,R,29,ARG,7,false,false,false,tackling,marking
-Marcos Llorente,FB,L,32,ESP,7,true,false,false,stamina,pace
+Marc Pubill,CB,R,23,ESP,9,true,false,false,heading,stamina
+Cristian Romero,CB,R,28,ARG,7,false,false,false,tackling,marking
+Marcos Llorente,FB,L,31,ESP,7,true,false,false,stamina,pace
 Alejandro Grimaldo,FB,R,24,ESP,5,false,false,false,tackling,pace
 Robin Le Normand,FB,R,30,ESP,6,true,false,false,tackling,heading
-Dani Martínez,FB,R,24,ESP,4,false,false,false,heading,stamina
-Obed Vargas,MF,L,22,MEX,6,true,false,false,stamina,pace
+Dani Martínez,FB,R,22,ESP,4,false,false,false,heading,stamina
+Obed Vargas,MF,L,21,MEX,6,false,false,false,stamina,pace
 Rodrigo Mendoza,MF,R,24,ESP,7,true,false,false,tackling,finishing
 Johnny Cardoso,MF,R,25,USA,7,true,false,false,passing,tackling
-Koke,MF,R,35,ESP,6,false,false,false,crossing,playmaking
-Lee Kang In,MF,L,26,KOR,5,false,false,false,dribbling,crossing
-Pablo Barrios,MF,L,24,ESP,5,true,false,false,stamina,passing
-Álex Baena,MF,L,26,ESP,6,false,false,false,passing,crossing
-Arnau Ortiz,MF,R,24,ESP,9,false,false,false,playmaking,dribbling
+Koke,MF,R,34,ESP,6,false,false,false,crossing,playmaking
+Lee Kang In,MF,L,25,KOR,5,true,false,false,dribbling,crossing
+Pablo Barrios,MF,L,23,ESP,5,true,false,false,stamina,passing
+Álex Baena,MF,L,25,ESP,6,false,false,false,passing,crossing
+Arnau Ortiz,MF,R,25,ESP,9,false,false,false,playmaking,dribbling
 Giuliano Simeone,MF,R,24,ARG,5,false,false,false,pace,stamina
-Morten Hjulmand,MF,R,28,DEN,10,false,false,false,stamina,playmaking
-Alexander Sørloth,FW,R,24,NOR,4,true,false,false,finishing,passing
+Morten Hjulmand,MF,R,27,DEN,10,false,false,false,stamina,playmaking
+Alexander Sørloth,FW,R,31,NOR,4,true,false,false,finishing,passing
 Ademola Lookman,FW,R,29,NGA,5,false,false,false,dribbling,finishing
-Jonathan David,FW,R,27,CAN,8,false,false,false,stamina,finishing
-Julian Alvarez,FW,L,27,ARG,6,true,true,false,finishing,dribbling
+Jonathan David,FW,R,26,CAN,8,false,false,false,stamina,finishing
+Julian Alvarez,FW,L,26,ARG,6,true,true,false,finishing,dribbling

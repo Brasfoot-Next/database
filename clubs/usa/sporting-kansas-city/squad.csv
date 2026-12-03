@@ -1,6 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Tim Leibold,FB,L,32,GER,6,false,false,false,stamina,crossing
-Manu García,MF,R,28,ESP,7,true,false,false,dribbling,passing
 Erik Thommy,MF,R,32,GER,3,true,false,false,pace,passing
 Daniel Salloi,FW,L,30,HUN,5,true,false,false,stamina,pace
 Nemanja Radoja,MF,R,33,SRB,6,true,false,false,passing,tackling
@@ -11,7 +10,6 @@ Magomed Shapi Suleymanov,FW,L,26,RUS,6,false,false,false,dribbling,pace
 Joaquín,CB,L,30,ESP,7,false,false,false,heading,tackling
 Andrew Brody,FB,R,31,USA,1,false,false,false,stamina,pace
 Jake Davis,MF,R,24,USA,5,true,false,false,pace,tackling
-Logan Ndenbe,FB,L,26,BEL,6,true,false,false,pace,stamina
 Zorhan Bassong,FB,L,27,CAN,8,true,false,false,pace,dribbling
 Santiago Munoz,FW,R,24,MEX,4,false,false,false,pace,dribbling
 Mason Toye,FW,L,27,USA,5,false,false,false,pace,finishing

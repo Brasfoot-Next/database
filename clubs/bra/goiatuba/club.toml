@@ -1,0 +1,14 @@
+name = "Goiatuba"
+country = "BRA"
+state = "GO"
+level = 9
+reputation = 1
+colors = ["#0000EE", "#FFFFFF"]
+
+[stadium]
+name = "Divinão"
+capacity = 15000
+
+[coach]
+name = "Wagner Lopes"
+country = "BRA"

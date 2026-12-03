@@ -1,35 +1,35 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Mohamed Sobhy,GK,R,24,EGY,9,true,false,false,positioning,reflexes
-El Mahdy Soliman,GK,R,24,EGY,5,false,false,false,rushing-out,penalty-saving
-Omar AbdulAziz,GK,R,24,EGY,9,false,false,false,positioning,reflexes
+Mohamed Sobhy,GK,R,27,EGY,9,true,false,false,positioning,reflexes
+El Mahdy Soliman,GK,R,40,EGY,5,false,false,false,rushing-out,penalty-saving
+Omar AbdulAziz,GK,R,18,EGY,9,false,false,false,positioning,reflexes
 Mahmoud Ashraf,GK,R,24,EGY,5,false,false,false,penalty-saving,reflexes
-Mohamed Awad,GK,R,35,EGY,5,false,false,false,penalty-saving,reflexes
+Mohamed Awad,GK,R,34,EGY,5,false,false,false,penalty-saving,reflexes
 Ahmad Hossam,CB,R,24,EGY,6,true,false,false,heading,stamina
 Ahmed Abou El Fotouh,CB,R,24,EGY,8,false,false,false,tackling,stamina
-Mostafa El Zenary,CB,R,28,EGY,7,false,false,false,tackling,marking
+Mostafa El Zenary,CB,R,27,EGY,7,false,false,false,tackling,marking
 Mohamed Ismail,CB,R,27,EGY,5,true,false,false,heading,tackling
-Mahmoud Hamdy,CB,L,33,EGY,4,false,false,false,reflexes,rushing-out
+Mahmoud Hamdy,CB,L,31,EGY,4,false,false,false,reflexes,rushing-out
 Alsayed Osama,CB,R,24,EGY,8,false,false,false,tackling,stamina
 Mohamed Ebrahim,CB,R,24,EGY,9,false,false,false,tackling,pace
-Omar Gaber,FB,L,35,EGY,4,true,false,false,marking,crossing
+Omar Gaber,FB,L,34,EGY,4,true,false,false,marking,crossing
 Mahmoud Bentayg,FB,R,27,MAR,5,true,false,false,tackling,pace
 Mohamed Faraj,FB,R,24,EGY,9,false,false,false,heading,stamina
 Ahmed Alkhoudary,FB,R,24,EGY,6,false,false,false,heading,stamina
 Mahmoud Gehad,MF,R,25,EGY,3,true,false,false,dribbling,pace
 Ahmed Rabie,MF,R,26,EGY,3,true,false,false,stamina,passing
 Seif Gaafar,MF,R,27,EGY,5,true,false,false,playmaking,passing
-Mohamed Shehata,MF,R,26,EGY,6,true,false,false,playmaking,passing
-Adam Kaied,MF,R,25,PLE,3,false,false,false,passing,stamina
-Abdallah El Said,MF,L,32,EGY,6,false,false,false,finishing,passing
+Mohamed Shehata,MF,R,25,EGY,6,true,false,false,playmaking,passing
+Adam Kaied,MF,R,24,PLE,3,false,false,false,passing,stamina
+Abdallah El Said,MF,L,41,EGY,6,false,false,false,finishing,passing
 Mohamed El Sayed,MF,R,21,EGY,7,false,false,false,tackling,marking
 Youssef Wael,MF,R,22,EGY,5,false,false,false,tackling,marking
 Muhammad Hamad,MF,R,24,EGY,4,false,false,false,tackling,heading
 Ahmad Safwat,MF,R,24,EGY,5,false,false,false,playmaking,finishing
-Hossam Ashraf,FW,L,26,EGY,3,true,false,false,heading,finishing
-Nasser Mansi,FW,R,24,EGY,4,false,false,false,finishing,dribbling
-Ahmed Abdel Rahim,FW,R,24,EGY,8,false,false,false,finishing,heading
+Hossam Ashraf,FW,L,24,EGY,3,true,false,false,heading,finishing
+Nasser Mansi,FW,R,29,EGY,4,false,false,false,finishing,dribbling
+Ahmed Abdel Rahim,FW,R,23,EGY,8,false,false,false,finishing,heading
 Ahmed Jafeli,FW,R,23,TUN,7,false,false,false,finishing,stamina
-Ahmed Sherif,FW,L,24,EGY,6,false,false,false,heading,stamina
+Ahmed Sherif,FW,L,23,EGY,6,false,false,false,heading,stamina
 Adham Hasseib,FW,R,24,EGY,8,false,false,false,finishing,dribbling
 Chico Banza,FW,R,28,ANG,4,false,false,false,pace,dribbling
 Amr Nasser,FW,R,28,EGY,6,false,false,false,pace,finishing

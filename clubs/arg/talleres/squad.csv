@@ -1,31 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Santino Barbi,GK,R,24,ARG,7,true,false,false,reflexes,positioning
-Ezequiel Unsain,GK,R,24,ARG,6,false,false,false,positioning,penalty-saving
+Santino Barbi,GK,R,21,ARG,7,true,false,false,reflexes,positioning
+Ezequiel Unsain,GK,R,31,ARG,6,false,false,false,positioning,penalty-saving
 Timoteo Chamorro,CB,R,24,ARG,7,true,false,false,tackling,pace
-Alexandro Maidana,CB,R,24,PAR,3,false,false,false,heading,stamina
-Matias Catalan,CB,R,35,CHI,6,false,false,false,pace,marking
+Matias Catalan,CB,R,34,CHI,6,false,false,false,pace,marking
 Román Riquelme,CB,R,24,ARG,9,false,false,false,tackling,heading
-Valentin Fascendini,CB,L,24,ARG,5,false,false,false,tackling,heading
 Thiago Baroni,CB,R,24,ARG,6,false,false,false,tackling,pace
 Gonzalo Nuccio,CB,R,24,ARG,7,false,false,false,tackling,finishing
-Santiago Fernandez,CB,R,22,ARG,5,true,false,false,tackling,stamina
-Gabriel Baez,FB,L,32,ARG,10,true,false,false,stamina,crossing
-Augusto Schott,FB,R,27,ARG,5,true,false,false,pace,stamina
+Santiago Fernandez,CB,R,21,ARG,5,true,false,false,tackling,stamina
+Alexandro Maidana,FB,L,21,PAR,3,true,false,false,marking,finishing
+Gabriel Baez,FB,L,31,ARG,10,false,false,false,stamina,crossing
+Augusto Schott,FB,R,26,ARG,5,true,false,false,pace,stamina
 Tomas Olmos,FB,R,22,ARG,7,false,false,false,stamina,tackling
-Matias Galarza,MF,R,25,ARG,2,true,false,false,passing,tackling
-Federico Fattori,MF,L,35,ARG,2,true,false,false,stamina,passing
-Giovanni Baroni,MF,R,24,ARG,5,true,false,false,tackling,passing
+Matias Galarza,MF,R,24,ARG,2,true,false,false,passing,tackling
+Federico Fattori,MF,L,34,ARG,2,true,false,false,stamina,passing
+Giovanni Baroni,MF,R,17,ARG,5,true,false,false,tackling,passing
 Juan Sforza,MF,R,24,ARG,4,true,false,false,playmaking,finishing
-Franco Cristaldo,MF,R,24,ARG,7,false,false,false,playmaking,passing
+Franco Cristaldo,MF,R,30,ARG,7,false,false,false,playmaking,passing
 Matias Gomez,MF,R,21,ARG,6,false,false,false,passing,pace
 Mateo Caceres,MF,R,24,ARG,5,false,false,false,passing,stamina
 Bruno Trey,MF,R,24,ARG,8,false,false,false,marking,pace
 Lautaro Ortiz,MF,R,24,ARG,8,false,false,false,finishing,playmaking
 Jeremías Gallard,MF,R,24,ARG,8,false,false,false,finishing,passing
-Diego Valoyes,FW,R,24,COL,3,true,false,false,pace,finishing
+Diego Valoyes,FW,R,30,COL,3,true,false,false,pace,finishing
 Valentin Depietri,FW,R,26,ARG,7,false,false,false,pace,dribbling
-Agustín Álvarez,FW,R,26,URU,7,false,false,false,stamina,heading
+Agustín Álvarez,FW,R,25,URU,7,false,false,false,stamina,heading
 Ignacio Alastra,FW,R,19,ARG,6,false,false,false,pace,stamina
 Emiliano Chiavassa,FW,R,24,ARG,7,false,false,false,finishing,heading
-Rick,FW,L,28,BRA,2,true,false,false,dribbling,finishing
+Rick,FW,L,27,BRA,2,true,false,false,dribbling,finishing
 Valentín Dávila,FW,R,24,ARG,8,false,false,false,dribbling,finishing

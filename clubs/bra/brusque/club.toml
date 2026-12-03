@@ -1,0 +1,14 @@
+name = "Brusque"
+country = "BRA"
+state = "SC"
+level = 9
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Augusto Bauer"
+capacity = 5000
+
+[coach]
+name = "Higo Magalhães"
+country = "BRA"

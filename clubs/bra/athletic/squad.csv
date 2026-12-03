@@ -1,0 +1,33 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Eduardo Freire,GK,R,24,BRA,7,true,false,false,reflexes,positioning
+Glauco,GK,R,24,BRA,4,false,false,false,positioning,rushing-out
+Luan Polli,GK,R,33,BRA,5,false,false,false,positioning,rushing-out
+Tony Batista,GK,R,34,BRA,7,false,false,false,penalty-saving,reflexes
+Philipe Sampaio,CB,R,32,BRA,6,true,false,false,tackling,stamina
+Sidimar,CB,R,34,BRA,8,true,false,false,tackling,pace
+Diogo Batista,CB,R,23,BRA,4,false,false,false,tackling,marking
+Douglas Pelé,CB,R,27,BRA,6,false,false,false,tackling,stamina
+Enzo Santos,CB,R,24,BRA,7,false,false,false,tackling,heading
+Felipe Vieira,CB,R,24,BRA,4,false,false,false,tackling,pace
+Marcelo Henrique,CB,R,24,BRA,7,false,false,false,tackling,marking
+Jhonatan Silva,FB,R,24,BRA,5,true,false,false,tackling,marking
+Jhan Pool Torres,FB,R,25,COL,5,true,false,false,tackling,marking
+Lucas Belezi,FB,R,23,BRA,8,false,false,false,tackling,marking
+Zeca,FB,R,32,BRA,4,false,false,false,crossing,passing
+Alexandre Pena,MF,R,24,BRA,7,true,false,false,finishing,playmaking
+Felipe Negrucci,MF,R,22,BRA,8,true,false,false,passing,pace
+Fabrício Isidoro,MF,R,34,BRA,9,true,false,false,tackling,pace
+Yago Santos,MF,R,23,BRA,8,true,false,false,playmaking,finishing
+Assis,MF,R,24,BRA,9,false,false,false,marking,pace
+Gian Cabezas,MF,R,24,COL,5,false,false,false,playmaking,dribbling
+Gustavinho,MF,R,25,BRA,9,false,false,false,tackling,marking
+João Miguel,MF,R,24,BRA,6,false,false,false,passing,pace
+Kauan Lindes,MF,R,23,BRA,5,false,false,false,dribbling,passing
+Pedro Oliveira,MF,R,28,BRA,7,false,false,false,dribbling,passing
+Yarlen,FW,R,20,BRA,8,true,false,false,finishing,pace
+Dixon Vera,FW,R,24,ECU,3,false,false,false,pace,dribbling
+Carlinhos,FW,R,29,BRA,8,false,false,false,heading,pace
+Max,FW,R,24,BRA,4,false,false,false,pace,dribbling
+Wilinton Aponzá,FW,R,26,COL,4,false,false,false,pace,dribbling
+Ronaldo Tavares,FW,R,29,POR,5,false,false,false,finishing,dribbling
+Gustavão,FW,R,24,BRA,6,false,false,false,finishing,heading

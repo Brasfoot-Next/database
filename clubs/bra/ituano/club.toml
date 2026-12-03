@@ -1,0 +1,14 @@
+name = "Ituano"
+country = "BRA"
+state = "SP"
+level = 9
+reputation = 1
+colors = ["#FF0000", "#000000"]
+
+[stadium]
+name = "Novelli Júnior"
+capacity = 18560
+
+[coach]
+name = "Mazola Júnior"
+country = "BRA"

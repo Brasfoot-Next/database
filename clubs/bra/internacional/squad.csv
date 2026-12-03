@@ -1,28 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Sergio Rochet,GK,R,34,URU,5,false,false,false,positioning,rushing-out
+Sergio Rochet,GK,R,33,URU,5,false,false,false,positioning,rushing-out
 Anthoni,GK,R,25,BRA,8,true,false,false,penalty-saving,reflexes
 Kauan Jesus,GK,R,24,BRA,8,false,false,false,positioning,penalty-saving
-Matheus Cunha,GK,L,28,BRA,7,false,false,false,dribbling,finishing
+Matheus Cunha,GK,L,25,BRA,7,false,false,false,dribbling,finishing
 Diego Esser,GK,R,22,BRA,8,false,false,false,reflexes,rushing-out
-Guillermo Maripán,CB,L,33,CHI,6,true,false,false,heading,tackling
-Félix Torres,CB,L,30,ECU,7,false,false,false,tackling,stamina
-Juninho,CB,R,32,BRA,5,false,false,false,stamina,heading
-Gabriel Mercado,CB,L,24,ARG,6,false,false,false,heading,tackling
-Victor Gabriel,CB,R,23,BRA,5,true,false,false,tackling,marking
-Bruno Gomes,FB,L,26,BRA,5,true,false,false,tackling,pace
+Guillermo Maripán,CB,L,32,CHI,6,true,false,false,heading,tackling
+Félix Torres,CB,L,29,ECU,7,false,false,false,tackling,stamina
+Juninho,CB,R,31,BRA,5,false,false,false,stamina,heading
+Gabriel Mercado,CB,L,39,ARG,6,false,false,false,heading,tackling
+Victor Gabriel,CB,R,22,BRA,5,true,false,false,tackling,marking
+Bruno Gomes,FB,L,25,BRA,5,true,false,false,tackling,pace
 Braian Aguirre,FB,L,26,ARG,6,false,false,false,passing,pace
 Matheus Bahia,FB,R,27,BRA,8,false,false,false,crossing,pace
 Alexandro Bernabei,FB,R,26,ARG,7,true,false,false,crossing,passing
-Rodrigo Villagra,MF,R,26,ARG,7,true,false,false,passing,playmaking
+Rodrigo Villagra,MF,R,25,ARG,7,true,false,false,passing,playmaking
 Bruno Henrique,MF,R,37,BRA,7,true,false,false,pace,dribbling
-Alan Patrick,MF,R,36,BRA,5,true,false,false,passing,finishing
-Ronaldo,MF,R,30,BRA,5,false,false,false,stamina,tackling
-Paulinho,MF,R,24,BRA,9,false,false,false,passing,finishing
-Thiago Maia,MF,R,30,BRA,9,true,false,false,passing,playmaking
-Calebe,MF,R,24,BRA,5,false,false,false,playmaking,passing
+Alan Patrick,MF,R,35,BRA,5,true,false,false,passing,finishing
+Paulinho,MF,R,29,BRA,9,false,false,false,passing,finishing
+Thiago Maia,MF,R,29,BRA,9,true,false,false,passing,playmaking
+Calebe,MF,R,26,BRA,5,false,false,false,playmaking,passing
 Johan Carbonero,FW,R,27,COL,5,true,false,false,finishing,stamina
-Alerrandro,FW,L,27,BRA,5,false,false,false,dribbling,finishing
-Kayky,FW,R,24,BRA,6,false,false,false,crossing,pace
+Alerrandro,FW,L,26,BRA,5,false,false,false,dribbling,finishing
+Kayky,FW,R,23,BRA,6,false,false,false,crossing,pace
 Niclas Eliasson,FW,L,31,SWE,7,false,false,false,pace,crossing
-Antonio Sanabria,FW,R,31,PAR,6,false,false,false,dribbling,finishing
-Vitinho,FW,R,28,BRA,6,true,false,false,finishing,pace
+Antonio Sanabria,FW,R,30,PAR,6,false,false,false,dribbling,finishing

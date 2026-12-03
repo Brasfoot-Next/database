@@ -1,0 +1,35 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Fábio Rampi,GK,R,37,BRA,4,true,false,false,positioning,rushing-out
+Igor,GK,R,24,BRA,3,false,false,false,penalty-saving,reflexes
+Denis Júnior,GK,R,28,BRA,6,false,false,false,positioning,penalty-saving
+Gustavo Jundi,GK,R,24,BRA,8,false,false,false,penalty-saving,reflexes
+Lucas Rodrigues,CB,R,24,BRA,7,true,false,false,tackling,stamina
+Erik,CB,R,24,BRA,5,true,false,false,tackling,marking
+Guilherme Ferreira,CB,R,24,BRA,5,false,false,false,heading,stamina
+Rhuan,CB,R,24,BRA,9,false,false,false,tackling,pace
+Gustavo Medina,CB,R,24,BRA,5,false,false,false,tackling,marking
+Felipe Rodrigues,CB,R,31,BRA,3,false,false,false,tackling,finishing
+Vinicius Kauê,CB,R,23,BRA,5,false,false,false,tackling,marking
+Eduardo Oliveira,FB,R,24,BRA,9,true,false,false,tackling,marking
+Gadu,FB,R,24,BRA,6,true,false,false,tackling,pace
+Zé Vitor,FB,R,24,BRA,7,false,false,false,tackling,heading
+Carlão,FB,R,24,BRA,5,false,false,false,tackling,pace
+Ricardinho,MF,R,37,BRA,7,true,false,false,finishing,passing
+Alencar,MF,R,24,BRA,6,true,false,false,playmaking,dribbling
+Albano,MF,R,29,BRA,7,true,false,false,tackling,passing
+Jhonatan Garcia,MF,R,24,BRA,4,true,false,false,playmaking,passing
+Fernandinho,MF,R,24,BRA,3,false,false,false,playmaking,pace
+Vinícius Meireles,MF,R,24,BRA,4,false,false,false,tackling,passing
+Rafael Carrilho,MF,R,24,BRA,8,false,false,false,passing,pace
+David Souza,MF,R,24,BRA,4,false,false,false,dribbling,passing
+Alan Stence,MF,R,24,BRA,6,false,false,false,dribbling,passing
+Arthur Schilling,MF,R,24,BRA,5,false,false,false,tackling,marking
+Raoni,MF,R,24,BRA,8,false,false,false,tackling,pace
+Fábio Soares,FW,R,24,BRA,7,true,false,false,finishing,passing
+Denilson Silva,FW,R,28,BRA,7,true,false,false,finishing,heading
+Vitor Barreto,FW,R,24,BRA,8,false,false,false,dribbling,finishing
+Thiago,FW,R,24,BRA,7,false,false,false,finishing,dribbling
+Denilson Chaves,FW,R,24,BRA,7,false,false,false,heading,pace
+Pedro Estevam,FW,R,24,BRA,6,false,false,false,heading,pace
+Douglas Skilo,FW,R,24,BRA,7,false,false,false,finishing,heading
+Maranhão,FW,R,30,BRA,8,false,false,false,finishing,dribbling

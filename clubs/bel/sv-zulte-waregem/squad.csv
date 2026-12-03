@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Louis Bostyn,GK,R,33,BEL,2,false,false,false,positioning,penalty-saving
-Brent Gabriel,GK,R,28,BEL,6,true,false,false,reflexes,penalty-saving
+Brent Gabriel,GK,R,27,BEL,6,true,false,false,reflexes,penalty-saving
 Florian Van Bever,GK,R,24,BEL,5,false,false,false,positioning,reflexes
 Arnaud Dobbels,GK,R,22,BEL,5,false,false,false,reflexes,penalty-saving
-Laurent Lemoine,CB,L,29,BEL,2,true,false,false,heading,stamina
-Jakob Kiilerich,CB,L,27,DEN,5,true,false,false,heading,tackling
-Salim Diakite,CB,R,27,MLI,8,false,false,false,pace,stamina
+Laurent Lemoine,CB,L,28,BEL,2,true,false,false,heading,stamina
+Jakob Kiilerich,CB,L,26,DEN,5,true,false,false,heading,tackling
+Salim Diakite,CB,R,26,MLI,8,false,false,false,pace,stamina
 Mouhamadou Sall,CB,R,24,SEN,8,false,false,false,tackling,heading
 Franz Tangala,CB,R,24,BEL,5,false,false,false,tackling,stamina
 Kewan Vemba,CB,R,24,NED,5,false,false,false,tackling,marking
-Youssoupha Mbodji,FB,L,23,SEN,5,true,false,false,stamina,crossing
+Youssoupha Mbodji,FB,L,22,SEN,5,true,false,false,stamina,crossing
 Benoit De Jaegere,FB,L,23,BEL,6,false,false,false,pace,tackling
 Yannick Cappelle,FB,L,24,BEL,3,false,false,false,stamina,crossing
-Wilguens Paugain,FB,R,26,HAI,6,true,false,false,stamina,marking
+Wilguens Paugain,FB,R,25,HAI,6,true,false,false,stamina,marking
 Enrique Lofolomo,MF,R,27,GER,5,true,false,false,stamina,dribbling
 Thomas Claes,MF,L,23,BEL,5,true,false,false,passing,stamina
 Niko Horvat,MF,R,24,CRO,6,true,false,false,playmaking,passing
-Zalán Átrok,MF,R,24,HUN,6,true,false,false,finishing,playmaking
-Tristan Panduro,MF,R,24,DEN,7,false,false,false,tackling,heading
-Serxho Ujka,MF,R,29,ALB,7,false,false,false,passing,playmaking
+Zalán Átrok,MF,R,21,HUN,6,true,false,false,finishing,playmaking
+Tristan Panduro,MF,R,18,DEN,7,false,false,false,tackling,heading
+Serxho Ujka,MF,R,28,ALB,7,false,false,false,passing,playmaking
 Dirk Asare,MF,R,24,BEL,7,false,false,false,finishing,passing
-Nikola Mituljikic,FW,L,24,SRB,7,true,false,false,pace,dribbling
-Malick Mbaye,FW,R,23,SEN,4,false,false,false,pace,finishing
-Marley Ake,FW,L,26,FRA,3,true,false,false,pace,dribbling
-Anosike Ementa,FW,R,25,DEN,6,false,false,false,pace,heading
-Tobias Hedl,FW,R,24,AUT,7,false,false,false,finishing,heading
+Nikola Mituljikic,FW,L,23,SRB,7,true,false,false,pace,dribbling
+Malick Mbaye,FW,R,22,SEN,4,false,false,false,pace,finishing
+Marley Ake,FW,L,25,FRA,3,true,false,false,pace,dribbling
+Anosike Ementa,FW,R,24,DEN,6,false,false,false,pace,heading
+Tobias Hedl,FW,R,23,AUT,7,false,false,false,finishing,heading
 Ousseynou Niang,FW,L,25,SEN,7,false,false,false,pace,stamina
 Hemsley Akpa-Chukwu,FW,R,24,BEL,7,false,false,false,dribbling,finishing

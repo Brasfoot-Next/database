@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Agustín Rossi,GK,R,31,ARG,6,true,false,false,positioning,reflexes
 Andrew,GK,R,26,BRA,7,false,false,false,reflexes,penalty-saving
-Dyogo Alves,GK,R,23,BRA,10,false,false,false,rushing-out,reflexes
-Léo Ortiz,CB,L,31,BRA,6,true,false,false,tackling,marking
-Léo Pereira,CB,L,31,BRA,6,true,false,false,tackling,heading
-Danilo,CB,R,36,BRA,1,false,false,false,tackling,heading
-Vitão,CB,R,27,BRA,7,false,false,false,marking,tackling
-Emerson Royal,FB,L,28,BRA,6,true,false,false,pace,tackling
-Guillermo Varela,FB,R,34,URU,7,false,false,false,pace,crossing
-Ayrton Lucas,FB,R,30,BRA,7,true,false,false,marking,crossing
-Alex Sandro,FB,R,36,BRA,9,false,false,false,stamina,crossing
-João Victor,FB,R,28,BRA,6,false,false,false,pace,dribbling
-Erick Pulgar,MF,L,33,CHI,5,false,false,false,finishing,playmaking
+Dyogo Alves,GK,R,22,BRA,10,false,false,false,rushing-out,reflexes
+Léo Ortiz,CB,L,30,BRA,6,true,false,false,tackling,marking
+Léo Pereira,CB,L,30,BRA,6,true,false,false,tackling,heading
+Danilo,CB,R,35,BRA,1,false,false,false,tackling,heading
+Vitão,CB,R,26,BRA,7,false,false,false,marking,tackling
+Emerson Royal,FB,L,27,BRA,6,true,false,false,pace,tackling
+Guillermo Varela,FB,R,33,URU,7,false,false,false,pace,crossing
+Ayrton Lucas,FB,R,29,BRA,7,true,false,false,marking,crossing
+Alex Sandro,FB,R,35,BRA,9,false,false,false,stamina,crossing
+João Victor,FB,R,19,BRA,6,false,false,false,pace,dribbling
+Erick Pulgar,MF,L,32,CHI,5,false,false,false,finishing,playmaking
 Saúl Ñíguez,MF,L,32,ESP,9,false,false,false,playmaking,dribbling
-Giorgian de Arrascaeta,MF,R,33,URU,6,true,false,false,stamina,passing
-Lucas Paquetá,MF,L,30,BRA,5,true,false,false,dribbling,playmaking
-Jorge Carrascal,MF,L,29,COL,7,true,false,false,finishing,playmaking
-Nicolás de la Cruz,MF,R,30,URU,7,false,false,false,dribbling,passing
+Giorgian de Arrascaeta,MF,R,32,URU,6,true,false,false,stamina,passing
+Lucas Paquetá,MF,L,29,BRA,5,true,false,false,dribbling,playmaking
+Jorge Carrascal,MF,L,28,COL,7,true,false,false,finishing,playmaking
+Nicolás de la Cruz,MF,R,29,URU,7,false,false,false,dribbling,passing
 Jorginho,MF,L,35,ITA,6,false,false,false,finishing,playmaking
-Evertton Araújo,MF,R,24,BRA,9,true,false,false,passing,playmaking
-Luiz Araújo,FW,L,31,BRA,6,false,false,false,finishing,dribbling
+Evertton Araújo,MF,R,23,BRA,9,true,false,false,passing,playmaking
+Luiz Araújo,FW,L,30,BRA,6,false,false,false,finishing,dribbling
 Pedro,FW,R,29,BRA,7,true,false,false,finishing,heading
-Anthony Valencia,FW,L,24,ECU,7,false,false,false,pace,dribbling
+Anthony Valencia,FW,L,23,ECU,7,false,false,false,pace,dribbling
 Samuel Lino,FW,R,27,BRA,6,true,false,false,pace,crossing
 Gonzalo Plata,FW,L,26,ECU,5,false,false,false,pace,finishing
 Bruno Henrique,FW,R,36,BRA,5,false,false,false,heading,finishing
-Joaquín Freitas,FW,R,24,ARG,8,false,false,false,finishing,dribbling
+Joaquín Freitas,FW,R,20,ARG,8,false,false,false,finishing,dribbling

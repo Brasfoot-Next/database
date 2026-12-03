@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Patrik Vizek,GK,R,34,CZE,5,false,false,false,positioning,rushing-out
 Adam Zadrazil,GK,L,26,CZE,8,true,false,false,rushing-out,reflexes
-Matyas Vagner,GK,R,24,CZE,4,false,false,false,positioning,reflexes
+Matyas Vagner,GK,R,23,CZE,4,false,false,false,positioning,reflexes
 Filip Mielke,CB,R,24,SVK,5,false,false,false,tackling,finishing
-Tomas Petrasek,CB,R,35,CZE,5,false,false,false,heading,stamina
+Tomas Petrasek,CB,R,34,CZE,5,false,false,false,heading,stamina
 Filip Cihak,CB,L,28,CZE,6,true,false,false,tackling,heading
-Jakub Uhrincat,CB,L,26,SVK,9,true,false,false,marking,passing
-Viktor Zentrich,CB,R,24,CZE,7,false,false,false,playmaking,finishing
-Tomas Wiesner,CB,R,30,CZE,6,false,false,false,pace,crossing
-Frantisek Cech,CB,R,29,CZE,4,false,false,false,marking,tackling
+Jakub Uhrincat,CB,L,25,SVK,9,true,false,false,marking,passing
+Viktor Zentrich,CB,R,23,CZE,7,false,false,false,playmaking,finishing
+Tomas Wiesner,CB,R,29,CZE,6,false,false,false,pace,crossing
+Frantisek Cech,CB,R,28,CZE,4,false,false,false,marking,tackling
 Daniel Horak,FB,L,27,CZE,7,true,false,false,crossing,pace
-Ro Abajas,FB,L,24,ESP,6,false,false,false,pace,marking
+Ro Abajas,FB,L,23,ESP,6,false,false,false,pace,marking
 David Ludvicek,FB,R,25,CZE,1,true,false,false,pace,crossing
 Elione Fernandes Neto,MF,R,21,ANG,2,false,false,false,playmaking,finishing
-Matej Valenta,MF,R,27,CZE,5,false,false,false,stamina,passing
-Samuel Dancak,MF,L,29,SVK,7,false,false,false,passing,finishing
+Matej Valenta,MF,R,26,CZE,5,false,false,false,stamina,passing
+Samuel Dancak,MF,L,28,SVK,7,false,false,false,passing,finishing
 Vladimír Darida,MF,R,36,CZE,6,true,false,false,finishing,passing
 Tom Sloncik,MF,R,22,CZE,2,true,false,false,stamina,tackling
-Daniel Trubac,MF,R,30,CZE,6,true,false,false,tackling,marking
-Jakub Kucera,MF,R,30,CZE,5,true,false,false,dribbling,pace
-Juraj Chvatal,MF,L,31,SVK,6,false,false,false,pace,crossing
+Daniel Trubac,MF,R,29,CZE,6,true,false,false,tackling,marking
+Jakub Kucera,MF,R,29,CZE,5,true,false,false,dribbling,pace
+Juraj Chvatal,MF,L,30,SVK,6,false,false,false,pace,crossing
 Adam Vlkanova,MF,R,32,CZE,7,false,false,false,stamina,tackling
 Mick van Buren,FW,R,34,NED,6,true,false,false,crossing,pace
-Ondrej Mihalik,FW,R,30,CZE,1,true,false,false,dribbling,playmaking
+Ondrej Mihalik,FW,R,29,CZE,1,true,false,false,dribbling,playmaking
 Abdullahi Umar,FW,R,24,NGA,7,false,false,false,finishing,pace
-Tomas Cvancara,FW,R,27,CZE,3,false,false,false,pace,heading
+Tomas Cvancara,FW,R,26,CZE,3,false,false,false,pace,heading

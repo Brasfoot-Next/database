@@ -20,12 +20,10 @@ Piris da Motta,MF,L,32,PAR,7,false,false,false,stamina,tackling
 Gastón Giménez,MF,L,35,PAR,9,false,false,false,stamina,dribbling
 Agustín Almendra,MF,L,26,ARG,5,true,false,false,playmaking,passing
 Cristhian Paredes,MF,R,28,PAR,7,true,false,false,stamina,playmaking
-Wílder Viera,MF,L,24,PAR,8,false,false,false,stamina,passing
 Cesar Bobadilla,MF,R,19,PAR,5,false,false,false,playmaking,finishing
 Amín Cristaldo,MF,R,19,PAR,6,false,false,false,passing,finishing
 Mateo Klimowicz,MF,R,26,GER,7,true,false,false,finishing,passing
 Carlos Franco,MF,R,18,PAR,8,false,false,false,playmaking,finishing
-Alan Soñora,MF,L,28,USA,10,false,false,false,passing,stamina
 Ignacio Aliseda,FW,L,26,ARG,5,true,false,false,pace,dribbling
 Derlis Rodríguez,FW,L,28,PAR,6,true,false,false,stamina,pace
 Santiago Mosquera,FW,R,31,COL,7,false,false,false,pace,finishing
@@ -33,6 +31,5 @@ Gabriel Aguayo,FW,R,21,PAR,5,false,false,false,pace,dribbling
 Cecilio Domínguez,FW,R,32,PAR,6,false,false,false,pace,dribbling
 Juan Iturbe,FW,L,33,PAR,7,false,false,false,pace,dribbling
 Jonatan Torres,FW,R,29,ARG,9,false,false,false,heading,finishing
-Luis Amarilla,FW,R,31,PAR,5,false,false,false,pace,heading
 Pablo Vegetti,FW,R,37,ARG,6,false,false,false,dribbling,pace
 Sergio Araujo,FW,R,34,ARG,7,false,false,false,stamina,finishing

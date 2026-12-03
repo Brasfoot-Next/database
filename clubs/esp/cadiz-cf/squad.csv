@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-David Gil,GK,L,33,ESP,5,true,false,false,reflexes,penalty-saving
-Jokin Ezkieta,GK,R,24,ESP,6,false,false,false,positioning,rushing-out
+David Gil,GK,L,32,ESP,5,true,false,false,reflexes,penalty-saving
+Jokin Ezkieta,GK,R,30,ESP,6,false,false,false,positioning,rushing-out
 Rubén Domínguez,GK,R,24,ESP,8,false,false,false,rushing-out,penalty-saving
-Beñat de Jesús,CB,R,24,ESP,4,true,false,false,tackling,marking
-Sergio Arribas,CB,L,24,ESP,4,false,false,false,pace,tackling
+Sergio Arribas,CB,L,23,ESP,4,true,false,false,pace,tackling
 Javi Castro,CB,R,26,ESP,1,false,false,false,stamina,tackling
-Manu Fernández,CB,R,26,ESP,7,false,false,false,tackling,heading
-Bojan Kovacevic,CB,R,23,SRB,6,true,false,false,heading,tackling
-Kenan Toibibou,FB,L,24,COM,9,true,false,false,tackling,heading
+Manu Fernández,CB,R,25,ESP,7,false,false,false,tackling,heading
+Bojan Kovacevic,CB,R,22,SRB,6,true,false,false,heading,tackling
+Kenan Toibibou,CB,R,22,COM,9,false,false,false,tackling,heading
+Juan Díaz,CB,R,24,ESP,5,false,false,false,heading,stamina
+Giorgi Gocholeishvili,FB,L,25,GEO,6,true,false,false,pace,stamina
 Cristian Gutiérrez,FB,L,26,ESP,7,false,false,false,pace,crossing
-Giorgi Gocholeishvili,FB,R,26,GEO,6,true,false,false,pace,stamina
-Juan Díaz,FB,R,24,ESP,5,false,false,false,heading,stamina
+Beñat de Jesús,FB,R,24,ESP,4,true,false,false,marking,pace
 Marc Olivier Doue,MF,R,26,FRA,7,true,false,false,playmaking,tackling
-José Antonio de la Rosa,MF,R,24,ESP,5,true,false,false,tackling,pace
-Antonio Cordero,MF,R,24,ESP,8,true,false,false,passing,finishing
-Aimen Moueffek,MF,L,26,MAR,7,true,false,false,dribbling,playmaking
-Jandro Orellana,MF,R,27,ESP,5,false,false,false,passing,tackling
-Damián Rodríguez,MF,L,24,ESP,5,false,false,false,passing,playmaking
-Ibon Sánchez,MF,R,24,ESP,4,false,false,false,playmaking,pace
-Dilan Zárate,MF,R,24,ESP,5,false,false,false,tackling,finishing
+José Antonio de la Rosa,MF,R,22,ESP,5,true,false,false,tackling,pace
+Antonio Cordero,MF,R,20,ESP,8,false,false,false,passing,finishing
+Aimen Moueffek,MF,L,25,MAR,7,true,false,false,dribbling,playmaking
+Jandro Orellana,MF,R,26,ESP,5,true,false,false,passing,tackling
+Damián Rodríguez,MF,L,23,ESP,5,false,false,false,passing,playmaking
+Ibon Sánchez,MF,R,22,ESP,4,false,false,false,playmaking,pace
+Dilan Zárate,MF,R,19,ESP,5,false,false,false,tackling,finishing
 Iuri Tabatadze,FW,L,27,GEO,6,true,false,false,pace,dribbling
-Efe Aghama,FW,R,24,NGA,7,true,false,false,dribbling,finishing
+Efe Aghama,FW,R,22,NGA,7,true,false,false,dribbling,finishing
 Álvaro García Pascual,FW,R,24,ESP,6,false,false,false,finishing,heading
-Javi Ontiveros,FW,R,24,ESP,7,false,false,false,pace,finishing
-Urko Izeta,FW,R,24,ESP,9,false,false,false,finishing,heading
-Borja Vázquez,FW,R,24,ESP,4,false,false,false,dribbling,finishing
-Vladys Kopotun,FW,R,24,UKR,7,false,false,false,finishing,passing
+Javi Ontiveros,FW,R,29,ESP,7,false,false,false,pace,finishing
+Urko Izeta,FW,R,27,ESP,9,false,false,false,finishing,heading
+Borja Vázquez,FW,R,21,ESP,4,false,false,false,dribbling,finishing
+Vladys Kopotun,FW,R,26,UKR,7,false,false,false,finishing,passing
 Gonzalo Petit,FW,R,20,URU,5,false,false,false,heading,playmaking

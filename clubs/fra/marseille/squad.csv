@@ -1,25 +1,25 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Jeffrey De Lange,GK,R,29,NED,8,true,false,false,positioning,reflexes
-Jelle Van Neck,GK,R,23,BEL,6,false,false,false,reflexes,penalty-saving
+Jeffrey De Lange,GK,R,28,NED,8,true,false,false,positioning,reflexes
+Jelle Van Neck,GK,R,22,BEL,6,false,false,false,reflexes,penalty-saving
 Theo Vermot,GK,R,30,FRA,7,false,false,false,reflexes,penalty-saving
-Cj Egan Riley,CB,R,24,ENG,7,true,false,false,pace,stamina
+Cj Egan Riley,CB,R,23,ENG,7,true,false,false,pace,stamina
 Derek Cornelius,CB,L,29,CAN,5,true,false,false,heading,tackling
 Bamo Meite,CB,R,25,CIV,5,false,false,false,tackling,marking
-Nayef Aguerd,FB,L,31,MAR,8,true,false,false,tackling,marking
-Ulisses Garcia,FB,R,31,SUI,6,true,false,false,stamina,pace
-Emerson Palmieri,FB,R,24,ITA,5,false,false,false,heading,stamina
-Kelyann Bezahaf,FB,R,24,ALG,5,false,false,false,tackling,heading
-Tochukwu Nnadi,MF,R,24,NGA,6,true,false,false,stamina,crossing
-Angel Gomes,MF,R,27,ENG,5,true,false,false,passing,playmaking
+Nayef Aguerd,FB,L,30,MAR,8,true,false,false,tackling,marking
+Ulisses Garcia,FB,R,30,SUI,6,true,false,false,stamina,pace
+Emerson Palmieri,FB,R,32,ITA,5,false,false,false,heading,stamina
+Kelyann Bezahaf,FB,R,20,ALG,5,false,false,false,tackling,heading
+Tochukwu Nnadi,MF,R,23,NGA,6,true,false,false,stamina,crossing
+Angel Gomes,MF,R,26,ENG,5,true,false,false,passing,playmaking
 Himad Abdelli,MF,R,27,ALG,4,true,false,false,dribbling,stamina
-Geoffrey Kondogbia,MF,L,34,CTA,4,false,false,false,marking,tackling
-Pierre-Emile Højbjerg,MF,R,24,DEN,9,true,false,false,playmaking,dribbling
-Tadjidine Mmadi,MF,R,24,FRA,6,false,false,false,tackling,heading
-Keyliane Abdallah,MF,L,21,FRA,2,false,false,false,pace,dribbling
-Nouhoum Kamissoko,MF,R,24,MLI,5,false,false,false,playmaking,passing
-Amine Harit,MF,R,24,MAR,3,false,false,false,playmaking,passing
-Amine Gouiri,FW,R,27,ALG,6,true,false,false,finishing,dribbling
-Neal Maupay,FW,R,31,FRA,2,false,false,false,finishing,heading
-Igor Paixão,FW,L,27,BRA,8,true,false,false,pace,dribbling
-Timothy Weah,FW,R,27,USA,6,false,false,false,pace,dribbling
-Faris Moumbagna,FW,R,24,CMR,8,false,false,false,pace,dribbling
+Geoffrey Kondogbia,MF,L,33,CTA,4,false,false,false,marking,tackling
+Pierre-Emile Højbjerg,MF,R,31,DEN,9,true,false,false,playmaking,dribbling
+Tadjidine Mmadi,MF,R,19,FRA,6,false,false,false,tackling,heading
+Keyliane Abdallah,MF,L,20,FRA,2,false,false,false,pace,dribbling
+Nouhoum Kamissoko,MF,R,22,MLI,5,false,false,false,playmaking,passing
+Amine Harit,MF,R,29,MAR,3,false,false,false,playmaking,passing
+Amine Gouiri,FW,R,26,ALG,6,true,false,false,finishing,dribbling
+Neal Maupay,FW,R,30,FRA,2,false,false,false,finishing,heading
+Igor Paixão,FW,L,26,BRA,8,true,false,false,pace,dribbling
+Timothy Weah,FW,R,26,USA,6,false,false,false,pace,dribbling
+Faris Moumbagna,FW,R,26,CMR,8,false,false,false,pace,dribbling

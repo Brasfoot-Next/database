@@ -1,0 +1,14 @@
+name = "ABC"
+country = "BRA"
+state = "RN"
+level = 9
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Frasqueirão"
+capacity = 18000
+
+[coach]
+name = "Rian Jobim"
+country = "BRA"

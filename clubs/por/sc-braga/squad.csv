@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Tiago Sá,GK,R,32,POR,6,true,false,false,positioning,rushing-out
+Tiago Sá,GK,R,31,POR,6,true,false,false,positioning,rushing-out
 Bernardo,GK,R,24,BRA,8,false,false,false,reflexes,rushing-out
-João Carvalho,GK,R,23,POR,5,false,false,false,penalty-saving,reflexes
-Sikou Niakaté,CB,L,28,MLI,5,false,false,false,stamina,heading
-Gustaf Lagerbielke,CB,L,27,SWE,7,true,false,false,heading,tackling
+João Carvalho,GK,R,22,POR,5,false,false,false,penalty-saving,reflexes
+Sikou Niakaté,CB,L,27,MLI,5,false,false,false,stamina,heading
+Gustaf Lagerbielke,CB,L,26,SWE,7,true,false,false,heading,tackling
 Sergio Barcia,CB,L,26,ESP,9,false,false,false,marking,heading
-Bright Arrey-Mbi,CB,L,24,GER,8,true,false,false,pace,stamina
-Diogo Travassos,FB,L,23,POR,7,true,false,false,pace,stamina
-Víctor Gómez,FB,R,27,ESP,6,true,false,false,stamina,pace
-Adrian-Leon Barišić,FB,R,24,BIH,3,false,false,false,tackling,finishing
-Adrian Bajrami,FB,R,25,SUI,7,false,false,false,tackling,pace
-Vítor Carvalho,MF,R,30,BRA,6,false,false,false,stamina,marking
-João Moutinho,MF,L,41,POR,5,false,false,false,passing,crossing
-Tommy Marqués,MF,R,24,ESP,7,false,false,false,tackling,marking
+Bright Arrey-Mbi,CB,L,23,GER,8,true,false,false,pace,stamina
+Diogo Travassos,FB,L,22,POR,7,true,false,false,pace,stamina
+Víctor Gómez,FB,R,26,ESP,6,true,false,false,stamina,pace
+Adrian-Leon Barišić,FB,R,25,BIH,3,false,false,false,tackling,finishing
+Adrian Bajrami,FB,R,24,SUI,7,false,false,false,tackling,pace
+Vítor Carvalho,MF,R,29,BRA,6,false,false,false,stamina,marking
+João Moutinho,MF,L,40,POR,5,false,false,false,passing,crossing
+Tommy Marqués,MF,R,20,ESP,7,false,false,false,tackling,marking
 Mario Dorgeles,MF,R,22,CIV,6,true,false,false,pace,crossing
 Ricardo Horta,MF,R,32,POR,8,true,false,false,playmaking,stamina
-Denis Huseinbasic,MF,R,26,BIH,1,false,false,false,passing,finishing
+Denis Huseinbasic,MF,R,25,BIH,1,false,false,false,passing,finishing
 Jean-Baptiste Gorby,MF,R,24,FRA,6,false,false,false,marking,pace
-Demir Ege Tıknaz,MF,R,23,TUR,9,true,false,false,stamina,playmaking
-Diego Rodrigues,MF,R,22,POR,7,true,false,false,passing,dribbling
-Fran Navarro,FW,R,29,ESP,5,true,false,false,stamina,pace
+Demir Ege Tıknaz,MF,R,22,TUR,9,true,false,false,stamina,playmaking
+Diego Rodrigues,MF,R,21,POR,7,true,false,false,passing,dribbling
+Fran Navarro,FW,R,28,ESP,5,true,false,false,stamina,pace
 Pau Víctor,FW,R,25,ESP,7,true,false,false,finishing,pace
-Gabriel Silva,FW,L,25,BRA,5,false,false,false,pace,dribbling
-Jovan Milošević,FW,R,24,SRB,9,false,false,false,pace,dribbling
-Jonas Wind,FW,R,28,DEN,8,false,false,false,finishing,heading
-João Aragão,FW,R,19,POR,6,false,false,false,playmaking,finishing
-Gabri Martínez,FW,R,24,ESP,6,false,false,false,pace,stamina
+Gabriel Silva,FW,L,24,BRA,5,false,false,false,pace,dribbling
+Jovan Milošević,FW,R,21,SRB,9,false,false,false,pace,dribbling
+Jonas Wind,FW,R,27,DEN,8,false,false,false,finishing,heading
+João Aragão,FW,R,18,POR,6,false,false,false,playmaking,finishing
+Gabri Martínez,FW,R,23,ESP,6,false,false,false,pace,stamina

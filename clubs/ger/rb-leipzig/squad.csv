@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Ørjan Nyland,GK,R,24,NOR,7,true,false,false,positioning,reflexes
-Leopold Zingerle,GK,R,33,GER,6,false,false,false,reflexes,penalty-saving
-Maarten Vandevoordt,GK,R,25,BEL,5,false,false,false,penalty-saving,reflexes
-Maxime Esteve,CB,L,25,FRA,7,true,false,false,marking,tackling
+Ørjan Nyland,GK,R,36,NOR,7,true,false,false,positioning,reflexes
+Leopold Zingerle,GK,R,32,GER,6,false,false,false,reflexes,penalty-saving
+Maarten Vandevoordt,GK,R,24,BEL,5,false,false,false,penalty-saving,reflexes
+Maxime Esteve,CB,L,24,FRA,7,true,false,false,marking,tackling
 Willi Orban,CB,R,34,HUN,7,false,false,false,tackling,marking
-Lukas Klostermann,CB,R,31,GER,9,false,false,false,pace,marking
+Lukas Klostermann,CB,R,30,GER,9,false,false,false,pace,marking
 Castello Lukeba,CB,L,24,FRA,7,true,false,false,tackling,heading
-David Raum,FB,L,29,GER,5,true,false,false,stamina,crossing
-Max Finkgrafe,FB,L,23,GER,6,false,false,false,dribbling,pace
-Abdoul Kone,FB,R,22,FRA,6,false,false,false,tackling,heading
-Ridle Baku,FB,R,29,GER,6,true,false,false,dribbling,pace
-Benjamin Henrichs,FB,R,30,GER,8,false,false,false,tackling,passing
-Ezechiel Banzuzi,MF,R,22,COD,9,true,false,false,passing,stamina
-Assan Ouedraogo,MF,R,21,GER,6,true,false,false,dribbling,pace
-Brajan Gruda,MF,L,23,GER,9,false,false,false,dribbling,playmaking
-Nicolas Seiwald,MF,R,26,AUT,6,true,false,false,stamina,tackling
-Christoph Baumgartner,MF,L,28,AUT,8,true,false,false,dribbling,playmaking
-Rocco Reitz,MF,R,25,GER,5,false,false,false,stamina,passing
-Neil El Aynaoui,MF,R,26,MAR,6,false,false,false,stamina,passing
-Andrija Maksimovic,MF,L,20,SRB,5,false,false,false,passing,crossing
+David Raum,FB,L,28,GER,5,true,false,false,stamina,crossing
+Max Finkgrafe,FB,L,22,GER,6,false,false,false,dribbling,pace
+Abdoul Kone,FB,R,21,FRA,6,false,false,false,tackling,heading
+Ridle Baku,FB,R,28,GER,6,true,false,false,dribbling,pace
+Benjamin Henrichs,FB,R,29,GER,8,false,false,false,tackling,passing
+Ezechiel Banzuzi,MF,R,21,COD,9,true,false,false,passing,stamina
+Assan Ouedraogo,MF,R,20,GER,6,true,false,false,dribbling,pace
+Brajan Gruda,MF,L,22,GER,9,false,false,false,dribbling,playmaking
+Nicolas Seiwald,MF,R,25,AUT,6,true,false,false,stamina,tackling
+Christoph Baumgartner,MF,L,27,AUT,8,true,false,false,dribbling,playmaking
+Rocco Reitz,MF,R,24,GER,5,false,false,false,stamina,passing
+Neil El Aynaoui,MF,R,25,MAR,6,false,false,false,stamina,passing
+Andrija Maksimovic,MF,L,19,SRB,5,false,false,false,passing,crossing
 Benno Kaltefleiter,MF,R,24,GER,5,false,false,false,passing,finishing
 Viggo Gebel,MF,R,19,GER,8,false,false,false,pace,dribbling
-Antonio Nusa,FW,L,22,NOR,6,true,false,false,pace,dribbling
-Marc Guiu,FW,R,21,ESP,8,false,false,false,pace,finishing
-Johan Bakayoko,FW,L,24,BEL,5,true,false,false,dribbling,pace
-Tidiam Gomis,FW,L,21,FRA,6,false,false,false,pace,dribbling
+Antonio Nusa,FW,L,21,NOR,6,true,false,false,pace,dribbling
+Marc Guiu,FW,R,20,ESP,8,false,false,false,pace,finishing
+Johan Bakayoko,FW,L,23,BEL,5,true,false,false,dribbling,pace
+Tidiam Gomis,FW,L,20,FRA,6,false,false,false,pace,dribbling
 Christopher Nkunku,FW,R,29,FRA,6,false,false,false,dribbling,passing
-Rômulo,FW,R,25,BRA,6,false,false,false,pace,heading
-Samba Konaté,FW,R,24,FRA,7,false,false,false,heading,pace
+Rômulo,FW,R,24,BRA,6,false,false,false,pace,heading
+Samba Konaté,FW,R,17,FRA,7,false,false,false,heading,pace

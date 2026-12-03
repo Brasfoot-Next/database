@@ -1,25 +1,25 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Anthony Lopes,GK,L,36,POR,4,true,false,false,reflexes,penalty-saving
-Melvin Zinga,GK,L,25,CGO,6,false,false,false,reflexes,rushing-out
-Oumar Pona,GK,R,21,MLI,7,false,false,false,rushing-out,reflexes
-Ousmane Camara,CB,R,24,MLI,5,true,false,false,heading,tackling
-Jordan Lefort,CB,L,34,MTN,6,false,false,false,stamina,tackling
-Emmanuel Biumla,CB,R,22,FRA,6,true,false,false,tackling,heading
-Maël Gernigon,CB,R,24,FRA,6,false,false,false,tackling,stamina
-Carlens Arcus,FB,L,31,HAI,6,true,false,false,stamina,pace
+Melvin Zinga,GK,L,24,CGO,6,false,false,false,reflexes,rushing-out
+Oumar Pona,GK,R,20,MLI,7,false,false,false,rushing-out,reflexes
+Ousmane Camara,CB,R,23,MLI,5,true,false,false,heading,tackling
+Jordan Lefort,CB,L,33,MTN,6,false,false,false,stamina,tackling
+Emmanuel Biumla,CB,R,21,FRA,6,true,false,false,tackling,heading
+Maël Gernigon,CB,R,17,FRA,6,false,false,false,tackling,stamina
+Carlens Arcus,FB,L,30,HAI,6,true,false,false,stamina,pace
 Joseph Kalulu,FB,L,22,FRA,2,false,false,false,pace,stamina
-Marius Louer,FB,R,20,FRA,3,false,false,false,pace,tackling
-Lilian Raolisoa,FB,R,27,FRA,5,true,false,false,tackling,dribbling
-Louis Mouton,MF,R,25,FRA,4,true,false,false,stamina,passing
-Branco Van Den Boomen,MF,R,32,NED,5,true,false,false,crossing,passing
-Yassin Belkhdim,MF,R,25,MAR,5,true,false,false,passing,stamina
+Marius Louer,FB,R,19,FRA,3,false,false,false,pace,tackling
+Lilian Raolisoa,FB,R,26,FRA,5,true,false,false,tackling,dribbling
+Louis Mouton,MF,R,24,FRA,4,true,false,false,stamina,passing
+Branco Van Den Boomen,MF,R,31,NED,5,true,false,false,crossing,passing
+Yassin Belkhdim,MF,R,24,MAR,5,true,false,false,passing,stamina
 Bané Diatta,MF,R,24,FRA,7,true,false,false,passing,finishing
 Jules Bouffandeau,MF,R,24,FRA,9,false,false,false,marking,passing
-Haris Belkebla,MF,L,33,ALG,7,false,false,false,stamina,passing
-Usman Simbakoli,FW,R,24,CTA,7,true,false,false,pace,finishing
-Prosper Peter,FW,R,20,FRA,6,true,false,false,heading,finishing
+Haris Belkebla,MF,L,32,ALG,7,false,false,false,stamina,passing
+Usman Simbakoli,FW,R,25,CTA,7,true,false,false,pace,finishing
+Prosper Peter,FW,R,19,FRA,6,true,false,false,heading,finishing
 Amine Sbai,FW,L,26,MAR,4,false,false,false,pace,dribbling
-Harouna Djibirin,FW,R,24,CMR,8,false,false,false,pace,dribbling
-Jim Allevinah,FW,R,32,GAB,7,false,false,false,pace,crossing
-Amine El Ouazzani,FW,L,26,MAR,6,false,false,false,stamina,finishing
-Anthony Bermont,FW,L,22,FRA,6,false,false,false,stamina,pace
+Harouna Djibirin,FW,R,20,CMR,8,false,false,false,pace,dribbling
+Jim Allevinah,FW,R,31,GAB,7,false,false,false,pace,crossing
+Amine El Ouazzani,FW,L,25,MAR,6,false,false,false,stamina,finishing
+Anthony Bermont,FW,L,21,FRA,6,false,false,false,stamina,pace

@@ -1,33 +1,33 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Markus Schubert,GK,R,29,GER,4,true,false,false,reflexes,penalty-saving
-Nahuel Noll,GK,R,24,GER,5,false,false,false,reflexes,positioning
+Markus Schubert,GK,R,28,GER,4,true,false,false,reflexes,penalty-saving
+Nahuel Noll,GK,R,23,GER,5,false,false,false,reflexes,positioning
 Florian Pruhs,GK,R,21,GER,5,false,false,false,rushing-out,penalty-saving
-Ruben Muller,CB,R,22,GER,9,true,false,false,pace,dribbling
-Nyamekye Awortwie Grant,CB,L,27,GER,7,false,false,false,pace,tackling
+Ruben Muller,CB,R,21,GER,9,false,false,false,pace,dribbling
+Nyamekye Awortwie Grant,CB,L,26,GER,7,true,false,false,pace,tackling
 Laurin Curda,CB,R,25,GER,8,false,false,false,pace,stamina
-Felix Gotze,CB,R,29,GER,6,true,false,false,marking,stamina
-Niklas Mohr,CB,R,24,GER,7,false,false,false,tackling,marking
-Tjark Scheller,CB,R,25,GER,7,false,false,false,tackling,marking
+Felix Gotze,CB,R,28,GER,6,true,false,false,marking,stamina
+Niklas Mohr,CB,R,22,GER,7,false,false,false,tackling,marking
+Tjark Scheller,CB,R,24,GER,7,false,false,false,tackling,marking
 Clemens Lippmann,CB,R,24,GER,5,false,false,false,heading,stamina
-Jonah Sticker,FB,L,23,GER,7,true,false,false,pace,dribbling
+Jonah Sticker,FB,L,22,GER,7,true,false,false,pace,dribbling
 Tristan Zobel,FB,L,23,GER,5,false,false,false,tackling,stamina
-Jano Ter Horst,FB,R,25,GER,2,false,false,false,pace,stamina
-Marcel Hoffmeier,FB,R,28,GER,5,true,false,false,stamina,pace
+Jano Ter Horst,FB,R,24,GER,2,false,false,false,pace,stamina
+Marcel Hoffmeier,FB,R,27,GER,5,true,false,false,stamina,pace
 Santiago Castaneda,MF,R,22,USA,4,true,false,false,stamina,marking
-Tom Baack,MF,R,28,GER,4,true,false,false,stamina,passing
-Oliver Batista Meier,MF,R,26,GER,3,false,false,false,dribbling,stamina
-Luka Đurić,MF,R,24,BIH,6,false,false,false,marking,passing
-Mattes Hansen,MF,R,23,GER,3,false,false,false,passing,tackling
-Raphael Obermair,MF,L,31,PHI,4,true,false,false,stamina,pace
-Sebastian Klaas,MF,R,29,GER,5,true,false,false,stamina,playmaking
-Laurin Ulrich,MF,R,22,GER,6,false,false,false,passing,dribbling
+Tom Baack,MF,R,27,GER,4,true,false,false,stamina,passing
+Oliver Batista Meier,MF,R,25,GER,3,false,false,false,dribbling,stamina
+Luka Đurić,MF,R,23,BIH,6,false,false,false,marking,passing
+Mattes Hansen,MF,R,22,GER,3,false,false,false,passing,tackling
+Raphael Obermair,MF,L,30,PHI,4,true,false,false,stamina,pace
+Sebastian Klaas,MF,R,28,GER,5,true,false,false,stamina,playmaking
+Laurin Ulrich,MF,R,21,GER,6,false,false,false,passing,dribbling
 Timur Gayret,MF,L,29,GER,4,false,false,false,stamina,dribbling
 Rayan Philippe,FW,L,26,FRA,5,true,false,false,pace,stamina
-Sven Michel,FW,L,37,GER,7,false,false,false,dribbling,finishing
+Sven Michel,FW,L,36,GER,7,false,false,false,dribbling,finishing
 Marvin Pieringer,FW,R,27,GER,6,false,false,false,heading,stamina
-Albert Millgramm,FW,R,24,GER,5,false,false,false,finishing,heading
-Steffen Tigges,FW,L,29,GER,7,true,false,false,heading,stamina
-Stefano Marino,FW,R,23,GER,5,false,false,false,stamina,pace
+Albert Millgramm,FW,R,22,GER,5,false,false,false,finishing,heading
+Steffen Tigges,FW,L,28,GER,7,true,false,false,heading,stamina
+Stefano Marino,FW,R,22,GER,5,false,false,false,stamina,pace
 Lasse Eickel,FW,R,24,GER,9,false,false,false,dribbling,finishing
 Deniz Zeitler,FW,R,20,GER,6,false,false,false,pace,finishing
 Gabriel Vidovic,FW,L,23,CRO,4,false,false,false,dribbling,finishing

@@ -3,32 +3,31 @@ Choi Ju-ho,GK,R,24,KOR,7,false,false,false,reflexes,positioning
 Ryu Seong Min,GK,R,23,KOR,5,false,false,false,penalty-saving,reflexes
 Jo Hyeon Woo,GK,R,35,KOR,6,false,false,false,penalty-saving,reflexes
 Moon Jung In,GK,R,29,KOR,7,true,false,false,reflexes,positioning
-Hwang Byeong-geun,GK,R,24,KOR,8,false,false,false,reflexes,positioning
+Hwang Byeong-geun,GK,R,32,KOR,8,false,false,false,reflexes,positioning
 Moon Hyun-ho,GK,R,24,KOR,8,false,false,false,positioning,rushing-out
 Jung Seong-bin,CB,R,24,KOR,7,true,false,false,tackling,finishing
-Jung Seung-hyun,CB,R,24,KOR,6,false,false,false,tackling,marking
-Kim Young Gwon,CB,L,37,KOR,5,false,false,false,passing,heading
-Lee Jae Ik,CB,L,28,KOR,7,true,false,false,stamina,heading
-Thomas Oude Kotte,CB,L,31,NED,7,false,false,false,marking,tackling
-Miłosz Trojak,CB,R,24,POL,5,false,false,false,tackling,stamina
+Jung Seung-hyun,CB,R,32,KOR,6,false,false,false,tackling,marking
+Kim Young Gwon,CB,L,36,KOR,5,false,false,false,passing,heading
+Lee Jae Ik,CB,L,27,KOR,7,true,false,false,stamina,heading
+Thomas Oude Kotte,CB,L,30,NED,7,false,false,false,marking,tackling
+Miłosz Trojak,CB,R,32,POL,5,false,false,false,tackling,stamina
 Kang Sang Woo,FB,L,33,KOR,2,true,false,false,stamina,pace
-Cho Hyun Taek,FB,L,26,KOR,6,false,false,false,pace,stamina
-Sim Sang Min,FB,L,34,KOR,6,false,false,false,pace,stamina
-Yoon Jong Gyu,FB,R,29,KOR,8,true,false,false,pace,stamina
-Choi Seok Hyun,FB,R,24,KOR,3,false,false,false,pace,stamina
+Cho Hyun Taek,FB,L,25,KOR,6,false,false,false,pace,stamina
+Sim Sang Min,FB,L,33,KOR,6,false,false,false,pace,stamina
+Yoon Jong Gyu,FB,R,28,KOR,8,true,false,false,pace,stamina
+Choi Seok Hyun,FB,R,23,KOR,3,false,false,false,pace,stamina
 Darijan Bojanic,MF,L,32,SWE,7,true,false,false,stamina,passing
 Lee Hee-gyun,MF,R,24,KOR,6,true,false,false,passing,finishing
-Lee Dong-gyeong,MF,R,24,KOR,9,true,false,false,tackling,passing
-Lee Jin Hyun,MF,L,30,KOR,2,true,false,false,stamina,pace
+Lee Dong-gyeong,MF,R,29,KOR,9,true,false,false,tackling,passing
+Lee Jin Hyun,MF,L,29,KOR,2,true,false,false,stamina,pace
 Park Woo-jin,MF,R,24,KOR,6,false,false,false,playmaking,passing
-Lee Kyu-seong,MF,R,24,KOR,5,false,false,false,marking,pace
-Pedrinho,MF,R,24,BRA,5,false,false,false,passing,pace
+Lee Kyu-seong,MF,R,32,KOR,5,false,false,false,marking,pace
 Jang Si-young,MF,R,24,KOR,6,false,false,false,playmaking,dribbling
-Park Yong-woo,MF,R,24,KOR,9,false,false,false,tackling,marking
+Park Yong-woo,MF,R,33,KOR,9,false,false,false,tackling,marking
 Jo Min-seo,MF,R,24,KOR,8,false,false,false,tackling,passing
 Baek In Woo,MF,R,20,KOR,5,false,false,false,pace,passing
-Benji Michel,MF,R,24,USA,7,false,false,false,playmaking,passing
-Marcão,FW,L,33,BRA,6,true,false,false,heading,finishing
-Erick Farias,FW,R,30,BRA,4,true,false,false,pace,finishing
+Benji Michel,MF,R,29,USA,7,false,false,false,playmaking,passing
+Marcão,FW,L,32,BRA,6,true,false,false,heading,finishing
+Erick Farias,FW,R,29,BRA,4,true,false,false,pace,finishing
 Jeong Jae-sang,FW,R,24,KOR,5,false,false,false,finishing,passing
-Yago Cariello,FW,L,28,BRA,2,false,false,false,stamina,heading
+Yago Cariello,FW,L,27,BRA,2,false,false,false,stamina,heading

@@ -1,32 +1,32 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Marvin Hübel,GK,R,24,SUI,6,false,false,false,reflexes,positioning
 Justin Hammel,GK,R,26,SUI,7,true,false,false,reflexes,penalty-saving
-Luka Mikulić,CB,R,24,BIH,3,true,false,false,tackling,marking
-Abdoulaye Diaby,CB,R,27,MLI,7,true,false,false,stamina,pace
-John Hilton,CB,R,24,USA,4,false,false,false,tackling,stamina
-Simone Stroscio,CB,L,24,SUI,6,false,false,false,passing,tackling
+Luka Mikulić,CB,R,21,BIH,3,true,false,false,tackling,marking
+Abdoulaye Diaby,CB,R,26,MLI,7,true,false,false,stamina,pace
+John Hilton,CB,R,25,USA,4,false,false,false,tackling,stamina
+Simone Stroscio,CB,L,23,SUI,6,false,false,false,passing,tackling
 Allan Arigoni,CB,R,28,SUI,5,false,false,false,pace,tackling
-Bujar Pllana,CB,R,24,ALB,6,false,false,false,tackling,pace
+Bujar Pllana,CB,R,25,ALB,6,false,false,false,tackling,pace
 Dorian Paloschi,FB,L,21,ITA,6,true,false,false,heading,tackling
-Pantaleo Creti,FB,R,19,ITA,6,true,false,false,stamina,dribbling
+Pantaleo Creti,FB,R,18,ITA,6,true,false,false,stamina,dribbling
 Nico Rissi,FB,R,24,SUI,5,false,false,false,tackling,pace
 Yannick Bettkober,FB,R,22,GER,4,false,false,false,pace,marking
-Imourane Hassane,MF,L,24,BEN,5,true,false,false,stamina,tackling
-Amir Abrashi,MF,R,37,ALB,6,false,false,false,stamina,marking
+Imourane Hassane,MF,L,23,BEN,5,true,false,false,stamina,tackling
+Amir Abrashi,MF,R,36,ALB,6,false,false,false,stamina,marking
 Tim Meyer,MF,R,23,SUI,5,true,false,false,stamina,tackling
-Óscar Clemente,MF,L,28,ESP,6,true,false,false,passing,pace
-Giotto Morandi,MF,L,28,SUI,6,false,false,false,pace,passing
+Óscar Clemente,MF,L,27,ESP,6,true,false,false,passing,pace
+Giotto Morandi,MF,L,27,SUI,6,false,false,false,pace,passing
 Matteo Mantini,MF,R,20,ITA,3,false,false,false,passing,pace
 Samuel Krasniqi,MF,R,24,SUI,4,false,false,false,tackling,finishing
 Samuel Marques,MF,R,22,SUI,2,true,false,false,passing,pace
 Kenzo Goudmijn,MF,R,25,NED,3,false,false,false,pace,passing
-Maximilian Ullmann,MF,R,24,AUT,8,false,false,false,marking,pace
+Maximilian Ullmann,MF,R,30,AUT,8,false,false,false,marking,pace
 Dominik Papic,MF,R,24,SUI,4,false,false,false,playmaking,finishing
 Denis Sahin,MF,R,24,SUI,5,false,false,false,tackling,passing
 Manex Guibelalde,MF,R,24,ESP,8,false,false,false,playmaking,passing
 Luke Plange,FW,R,24,ENG,3,true,false,false,pace,dribbling
-Nikolas Muci,FW,R,24,SUI,7,true,false,false,finishing,pace
-Lee Young Jun,FW,R,24,KOR,7,false,false,false,heading,finishing
+Nikolas Muci,FW,R,23,SUI,7,true,false,false,finishing,pace
+Lee Young Jun,FW,R,23,KOR,7,false,false,false,heading,finishing
 Diego Ferrazza,FW,R,24,ITA,6,false,false,false,finishing,heading
 Samuele Bengondo,FW,R,24,SUI,5,false,false,false,finishing,heading
-Julian Von Moos,FW,L,26,SUI,3,false,false,false,pace,dribbling
+Julian Von Moos,FW,L,25,SUI,3,false,false,false,pace,dribbling

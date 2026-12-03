@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Elías Ólafsson,GK,R,24,ISL,4,false,false,false,rushing-out,penalty-saving
+Elías Ólafsson,GK,R,26,ISL,4,false,false,false,rushing-out,penalty-saving
 Nordin Bakker,GK,R,29,NED,6,false,false,false,positioning,rushing-out
-Ovie Ejeheri,GK,R,24,ENG,5,true,false,false,positioning,reflexes
+Ovie Ejeheri,GK,R,23,ENG,5,true,false,false,positioning,reflexes
 Mark Ugboh,GK,R,24,NGA,8,false,false,false,positioning,penalty-saving
-Andreas Maxsø,CB,R,24,DEN,7,false,false,false,tackling,marking
+Andreas Maxsø,CB,R,32,DEN,7,false,false,false,tackling,marking
 Magnus Jensen,CB,R,30,DEN,5,false,false,false,stamina,heading
-Ousmane Diao,CB,R,23,SEN,8,true,false,false,stamina,pace
-Martin Erlic,CB,R,29,CRO,6,true,false,false,tackling,heading
+Ousmane Diao,CB,R,22,SEN,8,true,false,false,stamina,pace
+Martin Erlic,CB,R,28,CRO,6,true,false,false,tackling,heading
 Djé Beni,CB,R,24,CIV,6,false,false,false,tackling,marking
 Victor Bak,FB,L,23,DEN,8,true,false,false,pace,stamina
-Rasmus Kristensen,FB,R,30,DEN,10,true,false,false,stamina,marking
-Mads Bech Sørensen,FB,R,24,DEN,3,false,false,false,tackling,finishing
+Rasmus Kristensen,FB,R,29,DEN,10,true,false,false,stamina,marking
+Mads Bech Sørensen,FB,R,27,DEN,3,false,false,false,tackling,finishing
 Abdou Aziz Ndiaye,FB,R,24,SEN,4,false,false,false,tackling,heading
-Philip Billing,MF,L,31,DEN,7,true,false,false,passing,heading
+Philip Billing,MF,L,30,DEN,7,true,false,false,passing,heading
 Pedro Bravo,MF,L,22,COL,7,true,false,false,pace,stamina
-Hong Hyun-seok,MF,R,24,KOR,8,true,false,false,passing,pace
-Denil Castillo,MF,R,23,ECU,4,true,false,false,passing,stamina
-Sofus Johannesen,MF,R,20,DEN,5,false,false,false,pace,passing
-Kjell Watjen,MF,L,21,GER,4,false,false,false,passing,playmaking
+Hong Hyun-seok,MF,R,27,KOR,8,true,false,false,passing,pace
+Denil Castillo,MF,R,22,ECU,4,true,false,false,passing,stamina
+Sofus Johannesen,MF,R,19,DEN,5,false,false,false,pace,passing
+Kjell Watjen,MF,L,20,GER,4,false,false,false,passing,playmaking
 Alamara Djabi,MF,R,24,GNB,3,false,false,false,playmaking,passing
-Mileta Rajovic,FW,R,28,DEN,1,true,false,false,pace,heading
-Cho Gue Sung,FW,R,29,KOR,5,true,false,false,pace,stamina
+Mileta Rajovic,FW,R,27,DEN,1,true,false,false,pace,heading
+Cho Gue Sung,FW,R,28,KOR,5,true,false,false,pace,stamina
 Mikael Uhre,FW,L,32,DEN,5,false,false,false,pace,stamina
 Stanley Iheanacho,FW,R,24,NGA,5,false,false,false,finishing,stamina
-Julius Emefile,FW,R,24,DEN,7,false,false,false,finishing,dribbling
+Julius Emefile,FW,R,19,DEN,7,false,false,false,finishing,dribbling
 Mikel Gogorza,FW,L,20,DEN,5,false,false,false,pace,dribbling
-Júnior Brumado,FW,L,28,BRA,6,false,false,false,dribbling,stamina
-Friday Etim,FW,R,25,NGA,6,false,false,false,finishing,heading
-David Martinez,FW,L,21,VEN,6,false,false,false,dribbling,finishing
+Júnior Brumado,FW,L,27,BRA,6,false,false,false,dribbling,stamina
+Friday Etim,FW,R,24,NGA,6,false,false,false,finishing,heading
+David Martinez,FW,L,20,VEN,6,false,false,false,dribbling,finishing

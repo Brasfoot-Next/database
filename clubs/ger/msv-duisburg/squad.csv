@@ -1,26 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Maximilian Braune,GK,R,24,GER,7,true,false,false,reflexes,penalty-saving
+Maximilian Braune,GK,R,23,GER,7,true,false,false,reflexes,penalty-saving
 Laurenz Jennissen,GK,R,24,GER,5,false,false,false,rushing-out,penalty-saving
 Toni Stahl,GK,R,27,GER,7,false,false,false,reflexes,penalty-saving
 Frederik Ørsøe Christensen,CB,R,24,DEN,8,true,false,false,tackling,finishing
 Martin Ens,CB,L,25,GER,5,false,false,false,stamina,pace
-Tobias Fleckstein,CB,R,28,GER,6,true,false,false,stamina,tackling
+Tobias Fleckstein,CB,R,27,GER,6,true,false,false,stamina,tackling
 Ben Schlicke,CB,L,21,GER,7,false,false,false,pace,tackling
-Can Coskun,FB,L,29,TUR,7,true,false,false,stamina,pace
-Niklas Jessen,FB,R,24,GER,6,true,false,false,tackling,dribbling
-Joshua Bitter,FB,R,30,GER,5,false,false,false,stamina,heading
-Rasim Bulic,MF,R,26,GER,5,true,false,false,stamina,tackling
-Jakob Bookjans,MF,R,27,GER,5,true,false,false,stamina,dribbling
+Can Coskun,FB,L,28,TUR,7,true,false,false,stamina,pace
+Niklas Jessen,FB,R,23,GER,6,true,false,false,tackling,dribbling
+Joshua Bitter,FB,R,29,GER,5,false,false,false,stamina,heading
+Rasim Bulic,MF,R,28,GER,5,true,false,false,stamina,tackling
+Jakob Bookjans,MF,R,26,GER,5,true,false,false,stamina,dribbling
 Aljaz Casar,MF,R,26,SVN,5,true,false,false,stamina,passing
-Christian Viet,MF,R,28,GER,5,true,false,false,stamina,pace
-Conor Noß,MF,R,24,IRL,6,false,false,false,tackling,pace
-Max Besuschkow,MF,R,30,GER,3,false,false,false,stamina,playmaking
-Jan Simon Symalla,MF,R,22,GER,7,false,false,false,pace,dribbling
-Dennis Borkowski,MF,R,25,GER,4,false,false,false,pace,stamina
+Christian Viet,MF,R,27,GER,5,true,false,false,stamina,pace
+Conor Noß,MF,R,25,IRL,6,false,false,false,tackling,pace
+Max Besuschkow,MF,R,29,GER,3,false,false,false,stamina,playmaking
+Jan Simon Symalla,MF,R,21,GER,7,false,false,false,pace,dribbling
+Dennis Borkowski,MF,R,24,GER,4,false,false,false,pace,stamina
 Jannik Zahmel,MF,R,24,GER,8,false,false,false,playmaking,pace
-Patrick Sussek,MF,L,27,GER,7,false,false,false,pace,dribbling
-Lex Tyger Lobinger,FW,R,28,GER,5,true,false,false,pace,heading
-Dominik Kother,FW,L,27,GER,5,false,false,false,stamina,pace
+Patrick Sussek,MF,L,26,GER,7,false,false,false,pace,dribbling
+Lex Tyger Lobinger,FW,R,27,GER,5,true,false,false,pace,heading
+Dominik Kother,FW,L,26,GER,5,false,false,false,stamina,pace
 Ramien Safi,FW,L,27,NED,7,false,false,false,stamina,pace
-Florian Kruger,FW,R,28,GER,6,true,false,false,pace,stamina
-Peter Remmert,FW,R,22,GER,5,false,false,false,heading,pace
+Florian Kruger,FW,R,27,GER,6,true,false,false,pace,stamina
+Peter Remmert,FW,R,21,GER,5,false,false,false,heading,pace

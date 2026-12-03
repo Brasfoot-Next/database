@@ -1,7 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Thomas Muller,MF,R,36,GER,3,true,false,false,playmaking,crossing
 Ryan Gauld,FW,L,30,SCO,5,true,false,false,stamina,pace
-Sebastian Berhalter,MF,R,25,USA,6,true,false,false,stamina,tackling
 Andres Cubas,MF,L,30,PAR,7,true,false,false,stamina,tackling
 Ali Ahmed,MF,R,25,CAN,3,false,false,false,pace,stamina
 Brian White,FW,R,30,USA,5,true,false,false,finishing,stamina

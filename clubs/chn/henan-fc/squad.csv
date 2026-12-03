@@ -1,32 +1,32 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Wang Jinshuai,GK,R,24,CHN,8,false,false,false,positioning,reflexes
-Wang Guoming,GK,R,37,CHN,8,false,false,false,reflexes,positioning
-Xu Jiamin,GK,R,33,CHN,5,false,false,false,reflexes,penalty-saving
-Shi Chenglong,GK,L,28,CHN,3,true,false,false,positioning,reflexes
+Wang Jinshuai,GK,R,25,CHN,8,false,false,false,positioning,reflexes
+Wang Guoming,GK,R,36,CHN,8,false,false,false,reflexes,positioning
+Xu Jiamin,GK,R,32,CHN,5,false,false,false,reflexes,penalty-saving
+Shi Chenglong,GK,L,27,CHN,3,true,false,false,positioning,reflexes
 Zhai Mingwang,GK,R,24,CHN,4,false,false,false,positioning,rushing-out
 Wang Chaohui,GK,R,24,CHN,6,false,false,false,positioning,penalty-saving
-Iago Maidana,CB,L,31,BRA,7,true,false,false,stamina,pace
+Iago Maidana,CB,L,30,BRA,7,true,false,false,stamina,pace
 Oliver Gerbig,CB,R,28,HKG,7,true,false,false,heading,marking
-Wang Shangyuan,CB,R,34,CHN,7,false,false,false,stamina,pace
-Nebijan Muhmet,FB,L,24,CHN,5,true,false,false,tackling,heading
-Lucas Maia,FB,L,34,BRA,7,false,false,false,stamina,pace
-Liu Yixin,FB,L,26,CHN,5,false,false,false,pace,stamina
-Yeljan Shinar,FB,R,28,CHN,4,true,false,false,pace,stamina
-Liu Jiahui,MF,R,24,CHN,5,true,false,false,playmaking,dribbling
-Zhong Yihao,MF,L,31,CHN,5,false,false,false,pace,stamina
-Bruno Nazario,MF,L,32,BRA,2,false,false,false,stamina,pace
-Abdurasul Abudulam,MF,R,24,CHN,6,false,false,false,tackling,marking
-Ablahan Haliq,MF,R,26,CHN,5,false,false,false,pace,stamina
-Yang Kuo,MF,R,34,CHN,1,false,false,false,dribbling,pace
-He Chao,MF,R,32,CHN,6,true,false,false,stamina,pace
+Wang Shangyuan,CB,R,33,CHN,7,false,false,false,stamina,pace
+Nebijan Muhmet,FB,L,25,CHN,5,true,false,false,tackling,heading
+Lucas Maia,FB,L,33,BRA,7,false,false,false,stamina,pace
+Liu Yixin,FB,L,25,CHN,5,false,false,false,pace,stamina
+Yeljan Shinar,FB,R,27,CHN,4,true,false,false,pace,stamina
+Liu Jiahui,MF,R,25,CHN,5,true,false,false,playmaking,dribbling
+Zhong Yihao,MF,L,30,CHN,5,false,false,false,pace,stamina
+Bruno Nazario,MF,L,31,BRA,2,false,false,false,stamina,pace
+Abdurasul Abudulam,MF,R,25,CHN,6,false,false,false,tackling,marking
+Ablahan Haliq,MF,R,25,CHN,5,false,false,false,pace,stamina
+Yang Kuo,MF,R,33,CHN,1,false,false,false,dribbling,pace
+He Chao,MF,R,31,CHN,6,true,false,false,stamina,pace
 Huang Ruifeng,MF,L,27,CHN,4,true,false,false,stamina,pace
-Yin Congyao,MF,R,30,CHN,7,false,false,false,pace,stamina
-Yang Yilin,MF,L,28,CHN,5,true,false,false,stamina,dribbling
-Du Changjie,MF,R,24,CHN,6,false,false,false,finishing,playmaking
-Zheng Dalun,MF,R,33,CHN,6,false,false,false,pace,stamina
+Yin Congyao,MF,R,29,CHN,7,false,false,false,pace,stamina
+Yang Yilin,MF,L,27,CHN,5,true,false,false,stamina,dribbling
+Du Changjie,MF,R,29,CHN,6,false,false,false,finishing,playmaking
+Zheng Dalun,MF,R,32,CHN,6,false,false,false,pace,stamina
 Fan Xulin,MF,R,24,CHN,9,false,false,false,finishing,playmaking
 Ekber Osman,MF,R,24,CHN,7,false,false,false,tackling,passing
 Chen Hanyang,MF,R,24,CHN,9,false,false,false,marking,passing
 Maranhão,FW,R,24,BRA,8,true,false,false,finishing,dribbling
-Gustavo,FW,R,24,BRA,8,true,false,false,finishing,heading
+Gustavo,FW,R,32,BRA,8,true,false,false,finishing,heading
 Ren Minghao,FW,R,24,CHN,8,false,false,false,finishing,heading

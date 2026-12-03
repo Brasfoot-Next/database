@@ -1,0 +1,14 @@
+name = "Figueirense"
+country = "BRA"
+state = "SC"
+level = 9
+reputation = 2
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Orlando Scarpelli"
+capacity = 19584
+
+[coach]
+name = "Raul Cabral"
+country = "BRA"

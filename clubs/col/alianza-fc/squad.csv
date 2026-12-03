@@ -1,10 +1,10 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Johan Wallens,GK,R,32,COL,6,false,false,false,penalty-saving,reflexes
+Johan Wallens,GK,R,34,COL,6,false,false,false,penalty-saving,reflexes
 Juan Camilo Chaverra,GK,R,32,COL,5,true,false,false,penalty-saving,reflexes
 Eduar Esteban,GK,R,24,COL,5,false,false,false,rushing-out,reflexes
-Kevin Moreno,CB,R,24,COL,3,true,false,false,passing,marking
+Kevin Moreno,CB,R,26,COL,3,true,false,false,passing,marking
 Joseb Mosquera,CB,R,24,COL,5,false,false,false,tackling,pace
-Pedro Franco,CB,R,33,COL,6,false,false,false,passing,marking
+Pedro Franco,CB,R,35,COL,6,false,false,false,passing,marking
 Fabián Cantillo,CB,L,27,COL,4,false,false,false,finishing,playmaking
 Jesús Figueroa,CB,R,28,COL,5,true,false,false,heading,tackling
 Jean Rojas,CB,R,24,COL,3,false,false,false,marking,pace
@@ -15,14 +15,14 @@ Eduard Banguero,FB,R,23,COL,7,false,false,false,tackling,pace
 Jhildrey Lasso,FB,R,22,COL,4,false,false,false,pace,crossing
 Ever Meza,MF,R,24,COL,7,true,false,false,tackling,heading
 Jhair Castillo,MF,R,24,COL,8,true,false,false,passing,finishing
-Déinner Quiñones,MF,L,32,COL,5,true,false,false,pace,dribbling
+Déinner Quiñones,MF,L,31,COL,5,true,false,false,pace,dribbling
 Sergio Aponzá,MF,R,19,COL,6,false,false,false,finishing,dribbling
 Charly Villegas,MF,R,19,COL,6,false,false,false,passing,stamina
 Carlos Esparragoza,MF,R,25,COL,6,false,false,false,passing,playmaking
-Felipe Pardo,MF,R,34,COL,4,false,false,false,pace,finishing
+Felipe Pardo,MF,R,36,COL,4,false,false,false,pace,finishing
 Yeiner Londoño,MF,R,24,COL,5,false,false,false,playmaking,passing
 Jeison Osorio,MF,R,24,COL,5,false,false,false,playmaking,pace
-Wiston Fernández,MF,R,26,URU,5,true,false,false,marking,passing
+Wiston Fernández,MF,R,28,URU,5,true,false,false,marking,passing
 Jesús Muñoz,FW,R,22,COL,8,true,false,false,dribbling,finishing
 Cristian Vergara,FW,R,25,COL,6,true,false,false,heading,stamina
 Francesco Fiorelli,FW,R,24,URU,4,false,false,false,finishing,pace

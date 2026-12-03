@@ -1,0 +1,32 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Saulo,GK,R,41,BRA,7,true,false,false,positioning,rushing-out
+Pedro Nagel,GK,R,24,BRA,3,false,false,false,positioning,rushing-out
+Emerson Junior,GK,R,24,BRA,6,false,false,false,positioning,reflexes
+Renan,GK,R,29,BRA,5,false,false,false,reflexes,positioning
+Yan Silva,CB,R,24,BRA,7,true,false,false,tackling,pace
+Lucas Santos,CB,R,24,BRA,6,true,false,false,tackling,marking
+Nassom,CB,R,24,BRA,8,false,false,false,tackling,marking
+Gabriel Dias,CB,R,32,BRA,7,false,false,false,tackling,marking
+Juan Tavares,CB,R,24,BRA,3,false,false,false,tackling,marking
+Heitor Roca,CB,R,24,BRA,4,false,false,false,tackling,heading
+Robson,CB,R,33,BRA,6,false,false,false,tackling,stamina
+Cristiano Vidal,FB,R,30,BRA,4,true,false,false,marking,crossing
+Léo Paraíso,FB,R,24,BRA,9,true,false,false,tackling,stamina
+Alemão,FB,R,36,BRA,6,false,false,false,marking,crossing
+César Morais,FB,R,24,BRA,6,false,false,false,tackling,stamina
+Ronaldo Henrique,MF,R,32,BRA,4,true,false,false,tackling,pace
+Luiz Guilherme,MF,R,24,BRA,4,true,false,false,marking,passing
+Gustavo Bochecha,MF,R,30,BRA,4,true,false,false,passing,pace
+Fabricio Dias,MF,R,24,BRA,6,false,false,false,playmaking,dribbling
+Lucas Buchecha,MF,R,24,BRA,7,false,false,false,tackling,passing
+Marco Antônio,MF,R,29,BRA,5,false,false,false,tackling,pace
+Gabriel Santiago,MF,R,24,BRA,4,false,false,false,tackling,finishing
+Emerson Santos,MF,R,34,BRA,8,false,false,false,tackling,finishing
+Romarinho,MF,R,24,BRA,4,false,false,false,finishing,playmaking
+Alef,MF,R,31,BRA,5,false,false,false,tackling,heading
+Rafael Oller,FW,R,31,BRA,6,true,false,false,pace,finishing
+Miguel Bianconi,FW,R,34,BRA,3,true,false,false,finishing,heading
+Vitor Leque,FW,R,25,BRA,4,false,false,false,finishing,pace
+Richard,FW,R,24,BRA,9,false,false,false,finishing,heading
+Felipe Saraiva,FW,R,28,BRA,5,false,false,false,heading,pace
+Getúlio,FW,R,29,BRA,9,false,false,false,finishing,dribbling

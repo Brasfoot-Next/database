@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Jean Butez,GK,R,32,FRA,2,true,false,false,reflexes,positioning
-Mauro Vigorito,GK,R,37,ITA,6,false,false,false,positioning,reflexes
+Jean Butez,GK,R,31,FRA,2,true,false,false,reflexes,positioning
+Mauro Vigorito,GK,R,36,ITA,6,false,false,false,positioning,reflexes
 Robert Sánchez,GK,R,29,ESP,6,false,false,false,reflexes,penalty-saving
-Marc Oliver Kempf,CB,L,32,GER,6,false,false,false,stamina,tackling
-Jacobo Ramón,CB,R,22,ESP,7,true,false,false,heading,tackling
+Marc Oliver Kempf,CB,L,31,GER,6,false,false,false,stamina,tackling
+Jacobo Ramón,CB,R,21,ESP,7,true,false,false,heading,tackling
 Alberto Dossena,CB,R,28,ITA,5,true,false,false,tackling,marking
-Kaiki Bruno,CB,R,24,BRA,7,false,false,false,tackling,pace
+Kaiki Bruno,CB,R,23,BRA,7,false,false,false,tackling,pace
 Edoardo Goldaniga,CB,R,33,ITA,6,false,false,false,marking,tackling
-Yan Couto,CB,R,25,BRA,6,false,false,false,dribbling,passing
-Álex Valle,FB,L,23,ESP,6,true,false,false,pace,stamina
-Ivan Smolcic,FB,R,27,CRO,8,true,false,false,tackling,marking
-Willy Kambwala,FB,R,24,COD,4,false,false,false,tackling,pace
-Trevoh Chalobah,FB,R,28,ENG,8,false,false,false,tackling,marking
-Maximo Perrone,MF,L,24,ARG,6,true,false,false,passing,playmaking
+Yan Couto,CB,R,24,BRA,6,false,false,false,dribbling,passing
+Álex Valle,FB,L,22,ESP,6,true,false,false,pace,stamina
+Ivan Smolcic,FB,R,26,CRO,8,true,false,false,tackling,marking
+Willy Kambwala,FB,R,22,COD,4,false,false,false,tackling,pace
+Trevoh Chalobah,FB,R,27,ENG,8,false,false,false,tackling,marking
+Maximo Perrone,MF,L,23,ARG,6,true,false,false,passing,playmaking
 Luis Milla,MF,R,32,ESP,6,false,false,false,passing,stamina
-Lucas Da Cunha,MF,L,26,FRA,7,true,false,false,dribbling,tackling
-Maxence Caqueret,MF,R,27,FRA,8,false,false,false,tackling,passing
-Nico Paz,MF,L,23,ARG,8,true,false,false,dribbling,passing
+Lucas Da Cunha,MF,L,25,FRA,7,true,false,false,dribbling,tackling
+Maxence Caqueret,MF,R,26,FRA,8,false,false,false,tackling,passing
+Nico Paz,MF,L,22,ARG,8,true,false,false,dribbling,passing
 Adrian Lahdo,MF,R,19,SWE,7,false,false,false,pace,passing
-Martin Baturina,MF,R,24,CRO,6,true,false,false,dribbling,passing
-Samuele Ricci,MF,R,26,ITA,8,false,false,false,stamina,passing
-Mattia Liberali,MF,L,20,ITA,6,false,false,false,stamina,passing
-Anastasios Douvikas,FW,R,24,GRE,8,false,false,false,finishing,pace
-Assane Diao,FW,L,22,SEN,5,true,false,false,pace,finishing
+Martin Baturina,MF,R,23,CRO,6,true,false,false,dribbling,passing
+Samuele Ricci,MF,R,25,ITA,8,false,false,false,stamina,passing
+Mattia Liberali,MF,L,19,ITA,6,false,false,false,stamina,passing
+Anastasios Douvikas,FW,R,27,GRE,8,false,false,false,finishing,pace
+Assane Diao,FW,L,21,SEN,5,true,false,false,pace,finishing
 Jesús Rodríguez,FW,L,21,ESP,5,true,false,false,dribbling,pace
-Jayden Addai,FW,L,22,NED,6,false,false,false,pace,dribbling
-Moise Kean,FW,L,27,ITA,4,false,false,false,finishing,pace
+Jayden Addai,FW,L,21,NED,6,false,false,false,pace,dribbling
+Moise Kean,FW,L,26,ITA,4,false,false,false,finishing,pace

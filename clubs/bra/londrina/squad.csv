@@ -1,20 +1,20 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Luan Ribeiro,GK,R,30,BRA,6,true,false,false,rushing-out,reflexes
 Zanella,GK,L,23,BRA,7,false,false,false,penalty-saving,reflexes
-Mauricio Kozlinski,GK,R,36,BRA,5,false,false,false,reflexes,positioning
+Mauricio Kozlinski,GK,R,35,BRA,5,false,false,false,reflexes,positioning
 Wallace,CB,R,39,BRA,7,false,false,false,tackling,heading
 Gabriel Lacerda,CB,R,27,BRA,5,true,false,false,passing,marking
 Kevyn Lucas,CB,R,24,BRA,4,false,false,false,tackling,stamina
 Heron,CB,R,26,BRA,3,true,false,false,marking,tackling
 Caio,CB,R,22,BRA,7,false,false,false,marking,passing
-Nino Paraíba,FB,L,32,BRA,1,false,false,false,crossing,passing
+Nino Paraíba,FB,L,40,BRA,1,false,false,false,crossing,passing
 André Dhominique,FB,L,23,BRA,6,true,false,false,passing,pace
-Artur,FB,L,31,BRA,9,false,false,false,stamina,tackling
+Artur,FB,L,32,BRA,9,false,false,false,stamina,tackling
 Rafael Monteiro,FB,R,23,BRA,5,false,false,false,marking,crossing
-Weverton,FB,R,28,BRA,7,true,false,false,passing,crossing
+Weverton,FB,R,27,BRA,7,true,false,false,passing,crossing
 Victor Feitosa,MF,R,24,BRA,6,true,false,false,passing,finishing
-Tarik,MF,L,34,BRA,5,false,false,false,dribbling,pace
-Lucas Marques,MF,R,32,BRA,6,false,false,false,tackling,marking
+Tarik,MF,L,33,BRA,5,false,false,false,dribbling,pace
+Lucas Marques,MF,R,31,BRA,6,false,false,false,tackling,marking
 André Cardoso,MF,R,24,BRA,7,true,false,false,marking,passing
 Juninho,MF,R,21,BRA,7,false,false,false,heading,pace
 João Vitor,MF,L,29,BRA,5,true,false,false,tackling,passing
@@ -22,18 +22,17 @@ João Tavares,MF,R,23,BRA,6,false,false,false,dribbling,pace
 Geovane Meurer,MF,L,25,BRA,5,false,false,false,stamina,pace
 Chumbinho,MF,L,23,BRA,6,false,false,false,playmaking,passing
 Cainã,MF,R,24,BRA,6,false,false,false,playmaking,pace
-Thalis,MF,R,31,BRA,7,true,false,false,finishing,passing
+Thalis,MF,R,30,BRA,7,true,false,false,finishing,passing
 Fabiano,MF,R,22,BRA,1,false,false,false,tackling,marking
 Vitinho Mota,FW,L,23,BRA,5,true,false,false,dribbling,playmaking
-Gilberto,FW,L,38,BRA,4,false,false,false,finishing,dribbling
-Pablo Dyego,FW,R,33,BRA,6,false,false,false,pace,crossing
+Gilberto,FW,L,37,BRA,4,false,false,false,finishing,dribbling
+Pablo Dyego,FW,R,32,BRA,6,false,false,false,pace,crossing
 Fellipinho,FW,R,24,BRA,9,false,false,false,finishing,pace
-William Pottker,FW,R,24,BRA,7,false,false,false,dribbling,finishing
-Guilherme Cachoeira,FW,R,25,BRA,7,false,false,false,dribbling,playmaking
-Caio Maia,FW,L,22,BRA,6,false,false,false,finishing,pace
-Raí Nascimento,FW,R,29,BRA,5,true,false,false,dribbling,pace
+William Pottker,FW,R,33,BRA,7,false,false,false,dribbling,finishing
+Guilherme Cachoeira,FW,R,24,BRA,7,false,false,false,dribbling,playmaking
+Caio Maia,FW,L,21,BRA,6,false,false,false,finishing,pace
+Raí Nascimento,FW,R,28,BRA,5,true,false,false,dribbling,pace
 Herbert,FW,R,24,BRA,7,false,false,false,dribbling,passing
 Guilherme Portuga,FW,R,24,BRA,3,false,false,false,dribbling,passing
 Igor Bahia,FW,R,24,BRA,8,false,false,false,finishing,dribbling
 João Andrade,FW,R,24,BRA,7,false,false,false,pace,dribbling
-Herbert,FW,R,24,BRA,7,false,false,false,dribbling,passing

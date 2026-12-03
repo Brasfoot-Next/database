@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Kacper Tobiasz,GK,L,24,POL,6,true,false,false,reflexes,penalty-saving
-Ataberk Dadakdeniz,GK,R,28,TUR,3,false,false,false,positioning,reflexes
+Ataberk Dadakdeniz,GK,R,27,TUR,3,false,false,false,positioning,reflexes
 Cemilhan Aslan,GK,R,24,TUR,4,false,false,false,positioning,rushing-out
 İbrahim Kağan Alkış,GK,R,24,TUR,5,false,false,false,positioning,reflexes
-Arda Kızıldağ,CB,R,24,TUR,3,true,false,false,tackling,marking
-Efe Sarıkaya,CB,R,24,TUR,4,true,false,false,heading,stamina
+Arda Kızıldağ,CB,R,28,TUR,3,true,false,false,tackling,marking
+Efe Sarıkaya,CB,R,21,TUR,4,true,false,false,heading,stamina
 Myenty Abena,CB,R,32,SUR,7,false,false,false,stamina,pace
-Deian Sorescu,CB,R,30,ROU,7,false,false,false,stamina,pace
+Deian Sorescu,CB,R,29,ROU,7,false,false,false,stamina,pace
 Abakar Sylla,CB,L,24,CIV,4,false,false,false,heading,tackling
-Nazım Sangaré,CB,R,24,TUR,6,false,false,false,tackling,heading
+Sabahattin Destici,CB,R,24,TUR,6,false,false,false,tackling,stamina
+Burak Enes Yıkıcı,CB,R,24,TUR,6,false,false,false,tackling,stamina
 Kerim Calhanoglu,FB,L,24,GER,5,true,false,false,pace,tackling
-Luis Pérez,FB,R,32,ESP,5,true,false,false,stamina,pace
-Sabahattin Destici,FB,R,24,TUR,6,false,false,false,tackling,stamina
-Burak Enes Yıkıcı,FB,R,24,TUR,6,false,false,false,tackling,stamina
-Drissa Camara,MF,R,25,CIV,6,true,false,false,dribbling,passing
-Ulrich Meleke,MF,R,24,CIV,4,true,false,false,playmaking,passing
-Juninho Bacuna,MF,R,30,CUW,6,true,false,false,stamina,dribbling
-Victor Gidado,MF,R,24,TUR,6,false,false,false,finishing,playmaking
-Kacper Kozłowski,MF,R,24,POL,6,false,false,false,tackling,pace
-Mirza Cihan,MF,R,24,TUR,5,false,false,false,playmaking,pace
-Karamba Gassama,MF,R,24,GAM,6,false,false,false,playmaking,dribbling
-Alexandru Maxim,MF,L,37,ROU,5,false,false,false,dribbling,passing
+Luis Pérez,FB,R,31,ESP,5,true,false,false,stamina,pace
+Nazım Sangaré,FB,R,32,TUR,6,false,false,false,marking,crossing
+Drissa Camara,MF,R,24,CIV,6,true,false,false,dribbling,passing
+Ulrich Meleke,MF,R,27,CIV,4,true,false,false,playmaking,passing
+Juninho Bacuna,MF,R,29,CUW,6,true,false,false,stamina,dribbling
+Victor Gidado,MF,R,22,TUR,6,false,false,false,finishing,playmaking
+Kacper Kozłowski,MF,R,23,POL,6,false,false,false,tackling,pace
+Mirza Cihan,MF,R,26,TUR,5,false,false,false,playmaking,pace
+Karamba Gassama,MF,R,21,GAM,6,false,false,false,playmaking,dribbling
+Alexandru Maxim,MF,L,36,ROU,5,false,false,false,dribbling,passing
 Ali Osman Kalın,MF,R,24,TUR,4,false,false,false,finishing,playmaking
-Ogun Ozcicek,MF,R,28,TUR,7,true,false,false,passing,dribbling
+Ogun Ozcicek,MF,R,27,TUR,7,true,false,false,passing,dribbling
 Taha Güneş,MF,R,24,TUR,3,false,false,false,passing,finishing
-Trivante Stewart,FW,R,24,JAM,5,true,false,false,dribbling,passing
+Trivante Stewart,FW,R,26,JAM,5,true,false,false,dribbling,passing
 Serdar Dursun,FW,R,35,TUR,5,false,false,false,heading,stamina
 Sontje Hansen,FW,R,24,CUW,5,true,false,false,dribbling,passing
 Enver Kulasin,FW,R,23,BIH,6,false,false,false,pace,dribbling

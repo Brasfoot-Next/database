@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Tarık Çetin,GK,R,30,TUR,6,false,false,false,reflexes,rushing-out
-Ederson,GK,L,34,BRA,7,true,true,false,positioning,reflexes
-Mert Günok,GK,R,38,TUR,7,false,false,false,reflexes,positioning
-Yiğit Efe Demir,CB,R,23,TUR,9,false,false,false,tackling,pace
-Nathan Aké,CB,L,32,NED,6,true,false,false,tackling,marking
-Kojo Peprah Oppong,CB,R,23,GHA,8,false,false,false,pace,tackling
-Jayden Oosterwolde,CB,L,26,NED,5,true,false,false,pace,marking
-Milan Škriniar,CB,L,32,SVK,7,false,false,false,tackling,marking
-Archie Brown,FB,L,25,ENG,6,true,false,false,pace,stamina
+Tarık Çetin,GK,R,29,TUR,6,false,false,false,reflexes,rushing-out
+Ederson,GK,L,33,BRA,7,true,true,false,positioning,reflexes
+Mert Günok,GK,R,37,TUR,7,false,false,false,reflexes,positioning
+Yiğit Efe Demir,CB,R,22,TUR,9,false,false,false,tackling,pace
+Nathan Aké,CB,L,31,NED,6,true,false,false,tackling,marking
+Kojo Peprah Oppong,CB,R,22,GHA,8,false,false,false,pace,tackling
+Jayden Oosterwolde,CB,L,25,NED,5,true,false,false,pace,marking
+Milan Škriniar,CB,L,31,SVK,7,false,false,false,tackling,marking
+Archie Brown,FB,L,24,ENG,6,true,false,false,pace,stamina
 Levent Mercan,FB,L,26,TUR,6,false,false,false,passing,crossing
-Mert Müldür,FB,R,28,TUR,8,true,false,false,stamina,pace
+Mert Müldür,FB,R,27,TUR,8,true,false,false,stamina,pace
 Nélson Semedo,FB,R,33,POR,4,false,false,false,pace,stamina
 Ognjen Mimović,FB,R,22,SRB,6,false,false,false,pace,crossing
-İsmail Yüksek,MF,R,28,TUR,7,true,false,false,stamina,tackling
-Mattéo Guendouzi,MF,R,28,FRA,7,true,false,false,stamina,passing
-Mert Hakan Yandaş,MF,R,33,TUR,7,false,false,false,crossing,passing
-Marco Asensio,MF,L,31,ESP,6,true,false,false,dribbling,crossing
-İrfan Can Kahveci,MF,L,32,TUR,7,false,false,false,crossing,dribbling
-Bartuğ Elmaz,MF,R,24,TUR,6,false,false,false,playmaking,passing
-N'Golo Kanté,MF,R,36,FRA,5,true,true,false,tackling,stamina
-Abdou Aziz Fall,MF,R,20,SEN,6,false,false,false,finishing,playmaking
+İsmail Yüksek,MF,R,27,TUR,7,true,false,false,stamina,tackling
+Mattéo Guendouzi,MF,R,27,FRA,7,true,false,false,stamina,passing
+Mert Hakan Yandaş,MF,R,32,TUR,7,false,false,false,crossing,passing
+Marco Asensio,MF,L,30,ESP,6,true,false,false,dribbling,crossing
+İrfan Can Kahveci,MF,L,31,TUR,7,false,false,false,crossing,dribbling
+Bartuğ Elmaz,MF,R,23,TUR,6,false,false,false,playmaking,passing
+N'Golo Kanté,MF,R,35,FRA,5,true,true,false,tackling,stamina
+Abdou Aziz Fall,MF,R,19,SEN,6,false,false,false,finishing,playmaking
 Daniel Amoh,MF,R,24,GHA,7,false,false,false,marking,stamina
 Kerem Aktürkoğlu,FW,L,28,TUR,9,true,false,false,stamina,pace
-Romelu Lukaku,FW,L,34,BEL,7,false,false,false,pace,finishing
+Romelu Lukaku,FW,L,33,BEL,7,false,false,false,pace,finishing
 Mason Greenwood,FW,L,25,ENG,9,true,false,false,dribbling,pace
-Vedat Muriqi,FW,R,33,KVX,4,false,false,false,dribbling,finishing
-Amara Diouf,FW,R,19,SEN,6,false,false,false,finishing,pace
+Vedat Muriqi,FW,R,32,KVX,4,false,false,false,dribbling,finishing
+Amara Diouf,FW,R,18,SEN,6,false,false,false,finishing,pace
 Dorgeles Nene,FW,L,24,MLI,5,false,false,false,pace,dribbling
 Oğuz Aydın,FW,L,26,TUR,6,false,false,false,pace,dribbling

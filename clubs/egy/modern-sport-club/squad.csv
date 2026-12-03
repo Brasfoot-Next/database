@@ -1,8 +1,8 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Ahmed Yehia,GK,R,24,EGY,4,true,false,false,penalty-saving,reflexes
-Karim Emad,GK,R,24,EGY,5,false,false,false,penalty-saving,reflexes
-Mahmoud El Zanfaly,GK,R,35,EGY,6,false,false,false,penalty-saving,reflexes
-Mostafa Makhlouf,GK,R,24,EGY,10,false,false,false,penalty-saving,reflexes
+Ahmed Yehia,GK,R,38,EGY,4,false,false,false,penalty-saving,reflexes
+Karim Emad,GK,R,24,EGY,5,true,false,false,penalty-saving,reflexes
+Mahmoud El Zanfaly,GK,R,34,EGY,6,false,false,false,penalty-saving,reflexes
+Mostafa Makhlouf,GK,R,23,EGY,10,false,false,false,penalty-saving,reflexes
 Sayed Sobhy,GK,L,26,EGY,3,false,false,false,positioning,penalty-saving
 Sharkia,CB,R,24,EGY,4,false,false,false,tackling,pace
 Khaled Reda,CB,R,24,EGY,3,false,false,false,tackling,stamina
@@ -20,14 +20,13 @@ Ahmed Mostafa,MF,R,29,EGY,7,true,false,false,playmaking,finishing
 Abdelrahman Shika,MF,R,27,EGY,6,false,false,false,marking,passing
 Mohamed Mosaad,MF,R,25,EGY,5,false,false,false,finishing,dribbling
 Ali Zazaa,MF,R,26,EGY,5,false,false,false,finishing,playmaking
-Ghanam Mohamed,MF,R,30,EGY,5,false,false,false,dribbling,passing
+Ghanam Mohamed,MF,R,29,EGY,5,false,false,false,dribbling,passing
 Arnold Eba,MF,R,24,CMR,6,false,false,false,dribbling,pace
-Ali Fawzi,MF,R,33,EGY,6,false,false,false,stamina,pace
+Ali Fawzi,MF,R,34,EGY,6,false,false,false,stamina,pace
 El Limby,MF,R,27,EGY,4,true,false,false,playmaking,dribbling
 Mahmoud Mamdouh,FW,R,25,EGY,5,true,false,false,dribbling,finishing
 Michael Ephson,FW,R,24,GHA,8,false,false,false,dribbling,passing
 Youssef Ali,FW,L,28,EGY,7,true,false,false,pace,dribbling
-Mohamed Gharib,FW,R,24,EGY,8,false,false,false,pace,dribbling
 Kamel Kaboria,FW,R,30,EGY,7,false,false,false,finishing,dribbling
 Ismail Ayodele,FW,R,24,EGY,7,false,false,false,finishing,heading
 Seif Oufa,FW,R,23,EGY,4,false,false,false,dribbling,pace

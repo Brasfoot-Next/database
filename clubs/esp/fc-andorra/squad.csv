@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Nico Ratti,GK,R,24,ARG,9,true,false,false,reflexes,positioning
+Nico Ratti,GK,R,33,ARG,9,true,false,false,reflexes,positioning
 Pau López,GK,L,32,ESP,6,false,false,false,positioning,reflexes
-Jesús Owono,GK,R,24,EQG,8,false,false,false,positioning,rushing-out
-Lautaro Spatz,CB,R,24,ARG,8,true,false,false,tackling,stamina
-Gael Alonso,CB,L,25,ESP,5,false,false,false,heading,tackling
-Marc Bombardó,CB,R,24,ESP,8,false,false,false,heading,stamina
-Andoni López,CB,R,24,ESP,7,false,false,false,tackling,marking
-Diego Alende,CB,R,30,ESP,6,true,false,false,tackling,heading
+Jesús Owono,GK,R,25,EQG,8,false,false,false,positioning,rushing-out
+Lautaro Spatz,CB,R,25,ARG,8,true,false,false,tackling,stamina
+Gael Alonso,CB,L,24,ESP,5,false,false,false,heading,tackling
+Marc Bombardó,CB,R,21,ESP,8,false,false,false,heading,stamina
+Diego Alende,CB,R,29,ESP,6,true,false,false,tackling,heading
 Tiago Olmedo,CB,R,24,ESP,3,false,false,false,tackling,pace
-Martí Vilà,FB,L,28,ESP,5,true,false,false,stamina,tackling
-Juan Sebastián,FB,R,25,ESP,6,false,false,false,playmaking,crossing
-Thomas Carrique,FB,R,28,FRA,6,true,false,false,dribbling,pace
-Hugo Solozábal,MF,R,24,ESP,5,true,false,false,marking,stamina
-Efe Akman,MF,R,21,TUR,5,true,false,false,dribbling,passing
+Martí Vilà,FB,L,27,ESP,5,true,false,false,stamina,tackling
+Juan Sebastián,FB,R,24,ESP,6,false,false,false,playmaking,crossing
+Thomas Carrique,FB,R,27,FRA,6,true,false,false,dribbling,pace
+Andoni López,FB,R,30,ESP,7,false,false,false,marking,finishing
+Hugo Solozábal,MF,R,23,ESP,5,true,false,false,marking,stamina
+Efe Akman,MF,R,20,TUR,5,true,false,false,dribbling,passing
 Marc Doménech,MF,R,24,ESP,6,true,false,false,playmaking,passing
-Sergio Molina,MF,R,31,ESP,2,false,false,false,tackling,playmaking
-Randy Schneider,MF,R,24,PHI,6,false,false,false,marking,pace
-Nacho Quintana,MF,R,24,ESP,7,false,false,false,finishing,playmaking
-Theo Le Normand,MF,L,27,FRA,4,true,false,false,pace,dribbling
-Álex Calvo,FW,L,23,ESP,7,true,false,false,pace,dribbling
-Julian Rijkhoff,FW,R,24,NED,7,true,false,false,dribbling,passing
-Lautaro de León,FW,R,24,URU,4,false,false,false,dribbling,passing
-Enes Sali,FW,L,21,ROU,5,false,false,false,pace,dribbling
-Jordi Cano,FW,R,24,ESP,4,false,false,false,finishing,pace
-Moró Sidibe,FW,R,24,ESP,5,false,false,false,finishing,passing
-Diego Díaz,FW,R,22,ESP,6,false,false,false,pace,dribbling
-Stefan Golubović,FW,R,24,SRB,4,false,false,false,finishing,dribbling
-Hugo López,FW,R,24,ESP,5,false,false,false,pace,dribbling
+Sergio Molina,MF,R,30,ESP,2,false,false,false,tackling,playmaking
+Randy Schneider,MF,R,25,PHI,6,false,false,false,marking,pace
+Nacho Quintana,MF,R,25,ESP,7,false,false,false,finishing,playmaking
+Theo Le Normand,MF,L,26,FRA,4,true,false,false,pace,dribbling
+Álex Calvo,FW,L,22,ESP,7,true,false,false,pace,dribbling
+Julian Rijkhoff,FW,R,21,NED,7,false,false,false,dribbling,passing
+Lautaro de León,FW,R,25,URU,4,true,false,false,dribbling,passing
+Enes Sali,FW,L,20,ROU,5,false,false,false,pace,dribbling
+Jordi Cano,FW,R,31,ESP,4,false,false,false,finishing,pace
+Moró Sidibe,FW,R,25,ESP,5,false,false,false,finishing,passing
+Diego Díaz,FW,R,21,ESP,6,false,false,false,pace,dribbling
+Stefan Golubović,FW,R,20,SRB,4,false,false,false,finishing,dribbling
+Hugo López,FW,R,19,ESP,5,false,false,false,pace,dribbling

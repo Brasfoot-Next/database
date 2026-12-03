@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Massamba Ndiaye,GK,L,25,SEN,5,false,false,false,reflexes,penalty-saving
 Theo Guivarch,GK,R,31,FRA,4,true,false,false,positioning,reflexes
-Andy Pelmard,CB,R,24,MAD,9,true,false,false,tackling,marking
-Ethan Kena Kabeya,CB,R,24,COD,7,false,false,false,tackling,marking
-Vital Nsimba,CB,R,24,COD,3,false,false,false,heading,stamina
+Ethan Kena Kabeya,CB,R,24,COD,7,true,false,false,tackling,marking
+Vital Nsimba,CB,R,33,COD,3,false,false,false,heading,stamina
 Yoann Salmier,CB,L,34,FRA,2,true,false,false,heading,marking
-Matys Donavin,FB,L,20,FRA,6,false,false,false,tackling,pace
-Kenji Van Boto,FB,L,31,MAD,5,true,false,false,stamina,pace
-Ivan M'Bahia,FB,R,24,CIV,8,true,false,false,marking,pace
+Ivan M'Bahia,CB,R,24,CIV,8,false,false,false,marking,pace
+Matys Donavin,CB,L,20,FRA,6,false,false,false,tackling,pace
+Kenji Van Boto,FB,L,30,MAD,5,true,false,false,stamina,pace
+Andy Pelmard,FB,R,26,MAD,9,true,false,false,marking,passing
 Ibrahim Coulibaly,FB,R,21,FRA,6,false,false,false,pace,stamina
 Abdellah Baallal,MF,L,22,MAR,7,true,false,false,pace,dribbling
 Jean Grillot,MF,R,24,FRA,5,false,false,false,playmaking,finishing
 El Hadj Koné,MF,R,24,FRA,8,false,false,false,marking,stamina
 Yuliwes Bellache,MF,R,24,ALG,7,true,false,false,pace,dribbling
-Junior Sambia,MF,R,24,CTA,4,false,false,false,playmaking,pace
+Junior Sambia,MF,R,30,CTA,4,false,false,false,playmaking,pace
 Julien Astic,MF,R,22,FRA,7,false,false,false,passing,tackling
 Noam Strotz,MF,R,24,FRA,3,false,false,false,playmaking,passing
 Mohamed-Amine Bouchenna,MF,R,24,FRA,8,false,false,false,tackling,heading
-Adrien Hunou,MF,R,33,FRA,1,true,false,false,playmaking,passing
+Adrien Hunou,MF,R,32,FRA,1,true,false,false,playmaking,passing
 Rominigue Kouame,MF,L,30,MLI,7,false,false,false,stamina,passing
 Allan Ackra,MF,R,23,FRA,7,true,false,false,stamina,pace
-Florian Bianchini,FW,R,26,FRA,4,true,false,false,pace,dribbling
-Luís Semedo,FW,R,24,POR,7,true,false,false,stamina,pace
-Maidine Douane,FW,L,25,ALG,1,false,false,false,dribbling,playmaking
+Florian Bianchini,FW,R,25,FRA,4,true,false,false,pace,dribbling
+Luís Semedo,FW,R,23,POR,7,true,false,false,stamina,pace
+Maidine Douane,FW,L,24,ALG,1,false,false,false,dribbling,playmaking
 Ousmane Diop,FW,R,22,SEN,5,false,false,false,pace,dribbling
 Arthur Saintorens,FW,R,24,FRA,8,false,false,false,dribbling,passing
 Jean Nyindong Tsamouna,FW,R,24,FRA,5,false,false,false,finishing,dribbling

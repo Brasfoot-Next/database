@@ -1,26 +1,25 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Ángel Fortuño,GK,R,24,ESP,6,false,false,false,reflexes,positioning
-Marko Dmitrovic,GK,L,35,SRB,6,true,false,false,positioning,reflexes
-Andoni Gorosabel,CB,R,24,ESP,6,true,false,false,tackling,marking
-Clemens Riedel,CB,R,24,GER,8,true,false,false,tackling,marking
-Leandro Cabrera,CB,L,36,URU,6,false,false,false,heading,tackling
-Unai Núñez,CB,R,30,ESP,6,false,false,false,heading,marking
+Ángel Fortuño,GK,R,25,ESP,6,false,false,false,reflexes,positioning
+Marko Dmitrovic,GK,L,34,SRB,6,true,false,false,positioning,reflexes
+Clemens Riedel,CB,R,23,GER,8,true,false,false,tackling,marking
+Leandro Cabrera,CB,L,35,URU,6,true,false,false,heading,tackling
+Unai Núñez,CB,R,29,ESP,6,false,false,false,heading,marking
 Vanja Drkusic,CB,R,27,SVN,6,false,false,false,tackling,heading
-Quilindschy Hartman,FB,L,25,NED,7,true,false,false,passing,tackling
-Roger Hinojo,FB,L,22,ESP,7,false,false,false,pace,passing
+Andoni Gorosabel,FB,L,30,ESP,6,true,false,false,crossing,marking
+Roger Hinojo,FB,L,21,ESP,7,false,false,false,pace,passing
 Omar El Hilali,FB,R,23,MAR,7,true,false,false,pace,stamina
-Urko González de Zárate,MF,R,24,ESP,5,true,false,false,playmaking,pace
-Edu Expósito,MF,R,31,ESP,7,true,false,false,dribbling,playmaking
+Urko González de Zárate,MF,R,25,ESP,5,true,false,false,playmaking,pace
+Edu Expósito,MF,R,30,ESP,7,true,false,false,dribbling,playmaking
 Pol Lozano,MF,L,27,ESP,6,true,false,false,stamina,playmaking
-Gabriel Moscardo,MF,R,24,BRA,7,true,false,false,playmaking,passing
-Álex Calatrava,MF,L,27,ESP,7,false,false,false,stamina,crossing
-Rafel Bauzà,MF,R,24,ESP,9,false,false,false,tackling,marking
-Javi Puado,FW,R,24,ESP,4,true,false,false,finishing,passing
+Gabriel Moscardo,MF,R,21,BRA,7,false,false,false,playmaking,passing
+Álex Calatrava,MF,L,26,ESP,7,true,false,false,stamina,crossing
+Rafel Bauzà,MF,R,21,ESP,9,false,false,false,tackling,marking
+Javi Puado,FW,R,28,ESP,4,true,false,false,finishing,passing
 Roberto Fernández,FW,R,24,ESP,8,false,false,false,finishing,heading
 Pere Milla,FW,L,34,ESP,5,false,false,false,stamina,pace
 Bryan Zaragoza,FW,L,25,ESP,6,false,false,false,dribbling,crossing
-Jofre Carreras,FW,R,24,ESP,7,false,false,false,finishing,heading
-Marcos Fernández,FW,R,24,ESP,6,false,false,false,pace,finishing
+Jofre Carreras,FW,R,25,ESP,7,false,false,false,finishing,heading
+Marcos Fernández,FW,R,23,ESP,6,false,false,false,pace,finishing
 Kike García,FW,R,37,ESP,6,false,false,false,finishing,heading
 Tyrhys Dolan,FW,R,25,ENG,5,true,false,false,pace,dribbling
-Javi Hernández,FW,L,23,ESP,5,false,false,false,pace,passing
+Javi Hernández,FW,L,22,ESP,5,false,false,false,pace,passing

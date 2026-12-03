@@ -1,0 +1,14 @@
+name = "Floresta"
+country = "BRA"
+state = "CE"
+level = 9
+reputation = 1
+colors = ["#FFFFFF", "#003D32"]
+
+[stadium]
+name = "Presidente Vargas"
+capacity = 20262
+
+[coach]
+name = "Leston Júnior"
+country = "BRA"

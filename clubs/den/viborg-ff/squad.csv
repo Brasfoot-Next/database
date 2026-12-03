@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Lucas Lund,GK,R,27,DEN,7,true,false,false,reflexes,positioning
-Kasper Kiilerich,GK,R,24,DEN,7,false,false,false,rushing-out,penalty-saving
-Mohamed Iyadh Riahi,CB,R,24,TUN,8,true,false,false,tackling,stamina
-Valgeir Lunddal Friðriksson,CB,R,24,ISL,8,false,false,false,marking,pace
-Lukas Kirkegaard,CB,R,22,DEN,6,true,false,false,tackling,marking
-Žan Zaletel,CB,R,24,SVN,8,false,false,false,marking,pace
+Lucas Lund,GK,R,26,DEN,7,true,false,false,reflexes,positioning
+Kasper Kiilerich,GK,R,21,DEN,7,false,false,false,rushing-out,penalty-saving
+Valgeir Lunddal Friðriksson,CB,R,25,ISL,8,true,false,false,marking,pace
+Lukas Kirkegaard,CB,R,21,DEN,6,true,false,false,tackling,marking
+Žan Zaletel,CB,R,27,SVN,8,false,false,false,marking,pace
 Emil Monrad,CB,R,24,DEN,4,false,false,false,marking,pace
-Daniel Anyembe,FB,L,29,KEN,6,true,false,false,pace,stamina
-Oliver Bundgaard,FB,R,26,DEN,7,true,false,false,pace,stamina
-Hjalte Bidstrup,FB,R,21,DEN,5,false,false,false,pace,dribbling
+Oliver Bundgaard,FB,L,25,DEN,7,false,false,false,pace,stamina
+Daniel Anyembe,FB,L,28,KEN,6,true,false,false,pace,stamina
+Mohamed Iyadh Riahi,FB,R,21,TUN,8,true,false,false,crossing,marking
+Hjalte Bidstrup,FB,R,20,DEN,5,false,false,false,pace,dribbling
 Mads Søndergaard,MF,R,24,DEN,4,true,false,false,playmaking,finishing
-Asker Beck,MF,L,24,DEN,7,true,false,false,passing,pace
-Jeppe Grønning,MF,R,24,DEN,4,true,false,false,tackling,pace
-Ruben Alte,MF,R,27,NOR,1,true,false,false,stamina,pace
+Asker Beck,MF,L,23,DEN,7,true,false,false,passing,pace
+Jeppe Grønning,MF,R,35,DEN,4,true,false,false,tackling,pace
+Ruben Alte,MF,R,26,NOR,1,true,false,false,stamina,pace
 Lasso Coulibaly,MF,R,24,CIV,2,false,false,false,pace,dribbling
-Frederik Damkjer,MF,R,20,DEN,6,false,false,false,passing,tackling
-Philip Keller,MF,R,24,DEN,4,false,false,false,tackling,marking
-Yonis Njoh,FW,R,23,FRA,6,false,false,false,pace,dribbling
+Frederik Damkjer,MF,R,19,DEN,6,false,false,false,passing,tackling
+Philip Keller,MF,R,18,DEN,4,false,false,false,tackling,marking
+Yonis Njoh,FW,R,22,FRA,6,false,false,false,pace,dribbling
 Tim Freriks,FW,R,28,NED,3,true,false,false,pace,finishing
-Sami Jalal,FW,R,24,DEN,7,false,false,false,finishing,dribbling
-Charly Nouck,FW,R,23,DEN,5,true,false,false,pace,dribbling
-Osman Addo,FW,R,24,SOM,7,false,false,false,dribbling,finishing
-Dorian Jr.,FW,R,24,EQG,8,false,false,false,finishing,dribbling
+Sami Jalal,FW,L,22,DEN,7,false,false,false,finishing,dribbling
+Charly Nouck,FW,R,22,DEN,5,true,false,false,pace,dribbling
+Osman Addo,FW,R,22,SOM,7,false,false,false,dribbling,finishing
+Dorian Jr.,FW,R,25,EQG,8,false,false,false,finishing,dribbling
 Giulio Gabriel da Silva,FW,R,24,BRA,5,false,false,false,finishing,pace
-Roald Mitchell,FW,R,24,TRI,6,false,false,false,dribbling,passing
-Adam Kleis-Kristoffersen,FW,R,24,DEN,3,false,false,false,dribbling,finishing
+Roald Mitchell,FW,R,23,TRI,6,false,false,false,dribbling,passing
+Adam Kleis-Kristoffersen,FW,R,18,DEN,3,false,false,false,dribbling,finishing

@@ -1,34 +1,34 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Saif Al-Zaabi,GK,R,26,UAE,4,true,false,false,reflexes,positioning
-Sultan Al-Mantheri,GK,R,32,UAE,6,false,false,false,positioning,penalty-saving
+Sultan Al-Mantheri,GK,R,31,UAE,6,false,false,false,positioning,penalty-saving
 Hamad Al-Mansoori,GK,R,31,UAE,7,false,false,false,reflexes,positioning
 Michel Dreifke,CB,R,24,BRA,5,true,false,false,tackling,heading
-Salem Rashid,CB,R,24,UAE,4,true,false,false,tackling,marking
-Koray Günter,CB,R,24,GER,3,false,false,false,heading,stamina
+Koray Günter,CB,R,32,GER,3,true,false,false,heading,stamina
 Waleed Rashid,CB,L,25,UAE,8,false,false,false,tackling,heading
-Abdusalam Mohammed,CB,R,24,UAE,4,false,false,false,tackling,marking
+Abdusalam Mohammed,CB,R,34,UAE,4,false,false,false,tackling,marking
 Yousif Al-Mheiri,CB,R,24,UAE,7,false,false,false,tackling,pace
 Ahmed Malallah,CB,R,24,UAE,6,false,false,false,tackling,marking
 Alejandro Vergaz,CB,L,21,ESP,7,false,false,false,heading,tackling
 Abdulaziz Al-Hamhami,FB,L,28,UAE,8,true,false,false,passing,crossing
 Marwan Fahad,FB,R,27,UAE,9,true,false,false,marking,crossing
-Ibrahim Cissé,FB,R,24,FRA,3,false,false,false,marking,pace
-Abdalla Al Refaey,FB,R,24,EGY,7,false,false,false,tackling,marking
+Ibrahim Cissé,FB,R,30,FRA,3,false,false,false,marking,pace
+Abdalla Al Refaey,FB,R,31,EGY,7,false,false,false,tackling,marking
 Amir Hossein Samdaliri,MF,R,24,IRN,5,true,false,false,tackling,finishing
-Ali Salmeen,MF,R,24,UAE,4,true,false,false,playmaking,passing
+Ali Salmeen,MF,R,31,UAE,4,true,false,false,playmaking,passing
 Rejan Alivoda,MF,L,24,ALB,7,false,false,false,tackling,passing
 Saman Ghoddos,MF,R,33,IRN,6,true,false,false,tackling,passing
 Caio Eduardo,MF,R,24,BRA,6,true,false,false,tackling,marking
-Guilherme Biro,MF,R,23,BRA,7,false,false,false,dribbling,finishing
-Ahmad Nourollahi,MF,R,34,IRN,6,false,false,false,dribbling,playmaking
-Saile Souza,MF,R,24,BRA,8,false,false,false,tackling,passing
+Guilherme Biro,MF,R,22,BRA,7,false,false,false,dribbling,finishing
+Ahmad Nourollahi,MF,R,33,IRN,6,false,false,false,dribbling,playmaking
+Salem Rashid,MF,R,33,UAE,4,false,false,false,marking,passing
+Saile Souza,MF,R,26,BRA,8,false,false,false,tackling,passing
 Khalid Al-Darmaki,MF,R,35,UAE,6,false,false,false,tackling,stamina
 Kouadjo Koffi,MF,R,24,CIV,3,false,false,false,playmaking,dribbling
 Neto,MF,R,24,BRA,5,false,false,false,finishing,playmaking
-Ahmed Abunamous,MF,R,24,PLE,7,false,false,false,tackling,heading
-Yan Phillipe,MF,L,23,BRA,5,false,false,false,passing,finishing
+Ahmed Abunamous,MF,R,27,PLE,7,false,false,false,tackling,heading
+Yan Phillipe,MF,L,22,BRA,5,false,false,false,passing,finishing
 Yaser Al-Blooshi,FW,R,26,UAE,6,true,false,false,dribbling,pace
-Adyson,FW,R,24,BRA,5,false,false,false,dribbling,passing
+Adyson,FW,R,21,BRA,5,false,false,false,dribbling,passing
 Nemanja Jovic,FW,R,24,SRB,6,false,false,false,crossing,pace
-Juninho,FW,R,24,BRA,6,false,false,false,finishing,heading
-Carlos Alberto,FW,L,25,BRA,7,true,false,false,pace,dribbling
+Juninho,FW,R,26,BRA,6,false,false,false,finishing,heading
+Carlos Alberto,FW,L,24,BRA,7,true,false,false,pace,dribbling

@@ -1,0 +1,30 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Dida,GK,R,24,BRA,6,true,false,false,positioning,penalty-saving
+Renato,GK,R,24,BRA,6,false,false,false,reflexes,positioning
+João Paulo,GK,R,24,BRA,8,false,false,false,rushing-out,penalty-saving
+Arthurzinho,CB,R,24,BRA,4,true,false,false,tackling,pace
+Léo Príncipe,CB,R,30,BRA,4,true,false,false,tackling,marking
+Jan Pieter,CB,R,24,BRA,5,false,false,false,tackling,stamina
+Paulinho,CB,R,24,BRA,9,false,false,false,tackling,stamina
+Jackson,CB,R,24,BRA,5,false,false,false,tackling,stamina
+Fábio Aguiar,FB,R,37,BRA,6,true,false,false,tackling,marking
+Roni Lobo,FB,R,24,BRA,3,true,false,false,tackling,pace
+Mattheus Silva,FB,R,24,BRA,5,false,false,false,tackling,stamina
+Ailton,FB,R,31,BRA,4,false,false,false,heading,stamina
+Allef,MF,R,24,BRA,7,true,false,false,passing,finishing
+Natan Nunes,MF,R,24,BRA,9,true,false,false,playmaking,dribbling
+Léo Bahia,MF,R,24,BRA,6,true,false,false,playmaking,dribbling
+Ferreira,MF,R,30,BRA,5,true,false,false,passing,pace
+Sammuel,MF,R,24,BRA,8,false,false,false,playmaking,pace
+Jailson,MF,R,34,BRA,8,false,false,false,playmaking,dribbling
+Higor Leite,MF,R,33,BRA,8,false,false,false,dribbling,passing
+Richard Franco,MF,R,34,PAR,4,false,false,false,playmaking,passing
+Ytallo Lima,MF,R,24,BRA,4,false,false,false,passing,pace
+Yohan Miranda,MF,R,24,BRA,5,false,false,false,playmaking,dribbling
+Pedro Colina,MF,R,24,BRA,9,false,false,false,tackling,heading
+Gustavo Ramos,FW,R,30,BRA,7,true,false,false,finishing,heading
+Jonata,FW,R,29,BRA,7,true,false,false,finishing,dribbling
+Mbappé da Shopee,FW,R,24,BRA,6,false,false,false,finishing,pace
+Marquinhos Brazion,FW,R,26,BRA,4,false,false,false,finishing,dribbling
+Michel Douglas,FW,R,34,BRA,6,false,false,false,heading,pace
+Wandson,FW,R,24,BRA,9,false,false,false,finishing,heading

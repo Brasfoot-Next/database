@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Kim Dong-jun,GK,R,24,KOR,5,true,false,false,penalty-saving,reflexes
+Kim Dong-jun,GK,R,32,KOR,5,true,false,false,penalty-saving,reflexes
 Joo Seung-min,GK,R,24,KOR,8,false,false,false,rushing-out,penalty-saving
 Heo Ja-woong,GK,R,24,KOR,6,false,false,false,positioning,penalty-saving
-Tobias Figueiredo,CB,R,33,POR,2,true,false,false,tackling,pace
-Julien Célestine,CB,L,30,FRA,5,true,false,false,stamina,heading
+Tobias Figueiredo,CB,R,32,POR,2,true,false,false,tackling,pace
+Julien Célestine,CB,L,29,FRA,5,true,false,false,stamina,heading
 Heo Kang-jun,CB,R,24,KOR,6,false,false,false,marking,pace
 Kwon Gi-min,CB,R,24,KOR,4,false,false,false,marking,pace
-Chung Woon,CB,R,24,KOR,4,false,false,false,tackling,pace
-Yu In-soo,CB,R,24,KOR,7,false,false,false,tackling,heading
-Rim Chang-woo,CB,R,24,KOR,4,false,false,false,tackling,finishing
+Rim Chang-woo,CB,R,34,KOR,4,false,false,false,tackling,finishing
 Kim Ryun-seong,CB,R,24,KOR,3,false,false,false,tackling,heading
+Kim Jae-woo,CB,R,28,KOR,6,false,false,false,tackling,heading
 Park Min-jae,FB,L,24,KOR,9,true,false,false,tackling,heading
-Kim Jae-woo,FB,R,24,KOR,6,true,false,false,tackling,heading
-Kim Tae Hwan,FB,R,21,KOR,2,false,false,false,pace,stamina
+Chung Woon,FB,R,37,KOR,4,true,false,false,crossing,passing
+Kim Tae Hwan,FB,R,26,KOR,2,false,false,false,pace,stamina
 Jo In-jung,FB,R,24,KOR,7,false,false,false,tackling,heading
 Italo,MF,L,30,BRA,7,true,false,false,stamina,dribbling
-Lee Chang-min,MF,R,24,KOR,5,true,false,false,dribbling,passing
+Lee Chang-min,MF,R,32,KOR,5,true,false,false,dribbling,passing
+Yu In-soo,MF,R,32,KOR,7,true,false,false,marking,pace
 Gu Bon-seo,MF,R,24,KOR,4,true,false,false,dribbling,passing
-Park Soo-bin,MF,R,24,KOR,8,true,false,false,finishing,passing
+Park Soo-bin,MF,R,24,KOR,8,false,false,false,finishing,passing
 Kim Jae-min,MF,R,24,KOR,8,false,false,false,dribbling,passing
 Kang Dong-hwi,MF,R,24,KOR,8,false,false,false,passing,finishing
 Park Chang-jun,FW,R,24,KOR,6,true,false,false,pace,dribbling
 Matheus Aiás,FW,R,30,BRA,6,false,false,false,pace,dribbling
 Lee Kun-hee,FW,R,24,KOR,7,false,false,false,finishing,dribbling
 Shin Sang-eun,FW,R,24,KOR,4,false,false,false,finishing,passing
-Kim Sin-jin,FW,R,24,KOR,8,false,false,false,finishing,passing
-Eraldo Çinari,FW,R,24,ALB,5,false,false,false,dribbling,finishing
+Kim Sin-jin,FW,R,25,KOR,8,false,false,false,finishing,passing
+Eraldo Çinari,FW,R,30,ALB,5,false,false,false,dribbling,finishing
 Choi Byeong-wook,FW,R,24,KOR,9,false,false,false,pace,dribbling
 Emerson Negueba,FW,R,26,BRA,2,true,false,false,pace,crossing

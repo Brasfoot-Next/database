@@ -1,33 +1,33 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Rehenesh TP,GK,R,24,IND,7,true,false,false,positioning,penalty-saving
-Ahan Prakash,GK,R,23,IND,7,false,false,false,reflexes,positioning
+Rehenesh TP,GK,R,33,IND,7,true,false,false,positioning,penalty-saving
+Ahan Prakash,GK,R,22,IND,7,false,false,false,reflexes,positioning
 Ashish Sibi,GK,R,24,IND,3,false,false,false,positioning,reflexes
 Harsh Kadam,GK,R,24,IND,7,false,false,false,positioning,rushing-out
 Dhruv Alva,CB,R,24,IND,3,true,false,false,tackling,marking
-Lazar Cirkovic,CB,R,35,SRB,6,true,false,false,heading,tackling
-Carlos Delgado,CB,L,37,ESP,7,false,false,false,stamina,tackling
-Bijay Chhetri,CB,R,24,IND,7,false,false,false,tackling,marking
+Lazar Cirkovic,CB,R,34,SRB,6,true,false,false,heading,tackling
+Carlos Delgado,CB,L,36,ESP,7,false,false,false,stamina,tackling
+Bijay Chhetri,CB,R,25,IND,7,false,false,false,tackling,marking
 Amandeep,CB,R,24,IND,7,false,false,false,tackling,heading
-Sahil Panwar,CB,R,24,IND,5,false,false,false,tackling,marking
+Sahil Panwar,CB,R,27,IND,5,false,false,false,tackling,marking
 Steiner D'Souza,CB,R,24,IND,6,false,false,false,tackling,marking
-Nathan Rodrigues,FB,L,23,IND,4,false,false,false,stamina,pace
+Nathan Rodrigues,FB,L,22,IND,4,false,false,false,stamina,pace
 Akash Mishra,FB,L,25,IND,7,true,false,false,stamina,pace
-Hmingthanmawia Ralte,FB,R,27,IND,5,true,false,false,stamina,tackling
-Sergio Llamas,MF,R,24,ESP,7,true,false,false,passing,pace
+Hmingthanmawia Ralte,FB,R,26,IND,5,true,false,false,stamina,tackling
+Sergio Llamas,MF,R,33,ESP,7,true,false,false,passing,pace
 Brandon Fernandes,MF,L,32,IND,4,true,false,false,pace,stamina
 Hadrian dos Santos,MF,R,24,BRA,5,true,false,false,marking,pace
 Lalnuntluanga Bawitlung,MF,R,27,IND,6,true,false,false,pace,stamina
 Franklin Nazareth,MF,R,23,IND,4,false,false,false,passing,pace
-Hridaya Jain,MF,R,24,IND,6,false,false,false,finishing,playmaking
-Ishaan Shishodia,MF,R,24,IND,6,false,false,false,playmaking,passing
+Hridaya Jain,MF,R,21,IND,6,false,false,false,finishing,playmaking
+Ishaan Shishodia,MF,R,21,IND,6,false,false,false,playmaking,passing
 Supratim Das,MF,R,24,IND,4,false,false,false,marking,stamina
 Aadil Sheikh,MF,R,24,IND,4,false,false,false,tackling,passing
 Zothanpuia,MF,R,24,IND,4,false,false,false,tackling,finishing
 Vikram Partap Singh,FW,R,24,IND,8,true,false,false,finishing,heading
 Farukh Choudhary,FW,L,30,IND,6,false,false,false,pace,passing
 Wilmar Jordán Gil,FW,R,24,COL,9,false,false,false,finishing,passing
-Leandro Otormín,FW,R,24,URU,8,false,false,false,heading,pace
-Muhammad Ajsal,FW,R,24,IND,6,false,false,false,pace,dribbling
+Leandro Otormín,FW,R,30,URU,8,false,false,false,heading,pace
+Muhammad Ajsal,FW,R,23,IND,6,false,false,false,pace,dribbling
 Yuvraj Kadam,FW,R,24,IND,7,false,false,false,finishing,dribbling
 Noufal PN,FW,L,26,IND,5,true,false,false,pace,crossing
-Luka Majcen,FW,R,24,IND,3,false,false,false,finishing,pace
+Luka Majcen,FW,R,37,IND,3,false,false,false,finishing,pace

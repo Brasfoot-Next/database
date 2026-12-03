@@ -1,31 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Ahmet Doğan Yıldırım,GK,R,24,TUR,7,false,false,false,rushing-out,penalty-saving
-Andre Onana,GK,R,31,CMR,5,true,false,false,reflexes,penalty-saving
-Onuralp Cevikkan,GK,R,21,TUR,6,false,false,false,reflexes,penalty-saving
+Ahmet Doğan Yıldırım,GK,R,20,TUR,7,false,false,false,rushing-out,penalty-saving
+Andre Onana,GK,R,30,CMR,5,true,false,false,reflexes,penalty-saving
+Onuralp Cevikkan,GK,R,20,TUR,6,false,false,false,reflexes,penalty-saving
 Erol Can Çolak,GK,R,24,TUR,3,false,false,false,positioning,reflexes
-Samet Akaydin,CB,L,33,TUR,4,true,false,false,heading,tackling
-Stefan Savic,CB,R,36,MNE,5,true,false,false,heading,tackling
-Chibuike Nwaiwu,CB,R,24,NGA,7,false,false,false,heading,tackling
-Cenk Ozkacar,FB,L,26,TUR,5,true,false,false,heading,tackling
+Samet Akaydin,CB,L,32,TUR,4,true,false,false,heading,tackling
+Stefan Savic,CB,R,35,MNE,5,true,false,false,heading,tackling
+Chibuike Nwaiwu,FB,L,23,NGA,7,true,false,false,heading,tackling
+Cenk Ozkacar,FB,L,26,TUR,5,false,false,false,heading,tackling
 Wagner Pina,FB,R,24,CPV,6,true,false,false,stamina,pace
-Arseniy Batahov,FB,R,24,UKR,4,false,false,false,tackling,pace
 Sidny Lopes Cabral,FB,R,24,CPV,7,false,false,false,marking,pace
-Batista Mendy,MF,R,27,FRA,4,false,false,false,stamina,tackling
-Okay Yokuslu,MF,L,33,TUR,5,false,false,false,stamina,heading
-Fabinho,MF,R,24,BRA,8,false,false,false,dribbling,passing
-Ernest Muci,MF,L,26,ALB,7,true,false,false,dribbling,pace
+Batista Mendy,MF,R,26,FRA,4,false,false,false,stamina,tackling
+Okay Yokuslu,MF,L,32,TUR,5,false,false,false,stamina,heading
+Fabinho,MF,R,33,BRA,8,false,false,false,dribbling,passing
+Ernest Muci,MF,L,25,ALB,7,true,false,false,dribbling,pace
 Benjamin Bouchouari,MF,R,25,MAR,6,true,false,false,dribbling,passing
-Ozan Tufan,MF,R,32,TUR,7,true,false,false,pace,dribbling
-Ruslan Malinovskyi,MF,L,34,UKR,7,false,false,false,crossing,playmaking
-Mustafa Eskihellac,MF,L,30,TUR,6,true,false,false,pace,stamina
+Ozan Tufan,MF,R,31,TUR,7,true,false,false,pace,dribbling
+Ruslan Malinovskyi,MF,L,33,UKR,7,false,false,false,crossing,playmaking
+Mustafa Eskihellac,MF,L,29,TUR,6,true,false,false,pace,stamina
 Tim Jabol Folcarelli,MF,R,27,FRA,5,false,false,false,stamina,passing
-Melih Kabasakal,MF,R,31,TUR,2,false,false,false,stamina,passing
-Cihan Canak,MF,L,22,TUR,5,false,false,false,pace,dribbling
-Metehan Mimaroğlu,MF,R,24,TUR,8,false,false,false,finishing,passing
+Arseniy Batahov,MF,R,24,UKR,4,false,false,false,marking,stamina
+Melih Kabasakal,MF,R,30,TUR,2,false,false,false,stamina,passing
+Cihan Canak,MF,L,21,TUR,5,false,false,false,pace,dribbling
+Metehan Mimaroğlu,MF,R,32,TUR,8,false,false,false,finishing,passing
 Ali Habeşoğlu,MF,R,24,TUR,7,false,false,false,tackling,passing
-Franculino,FW,R,24,GNB,9,true,false,false,pace,dribbling
-Mohamed Salah,FW,L,35,EGY,9,true,true,true,finishing,dribbling
-Umut Nayir,FW,R,34,TUR,4,false,false,false,heading,finishing
-Paul Onuachu,FW,L,33,NGA,10,false,false,false,heading,finishing
-Aral Simsir,FW,L,25,TUR,5,false,false,false,pace,dribbling
-Noah Saviolo,FW,R,24,POR,6,false,false,false,finishing,dribbling
+Franculino,FW,R,22,GNB,9,true,false,false,pace,dribbling
+Mohamed Salah,FW,L,34,EGY,9,true,true,true,finishing,dribbling
+Umut Nayir,FW,R,33,TUR,4,false,false,false,heading,finishing
+Paul Onuachu,FW,L,32,NGA,10,false,false,false,heading,finishing
+Aral Simsir,FW,L,24,TUR,5,false,false,false,pace,dribbling
+Noah Saviolo,FW,R,22,POR,6,false,false,false,finishing,dribbling

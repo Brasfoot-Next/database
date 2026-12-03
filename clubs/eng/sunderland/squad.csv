@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Simon Moore,GK,R,37,ENG,4,false,false,false,reflexes,penalty-saving
-Robin Roefs,GK,L,24,NED,7,true,false,false,reflexes,penalty-saving
-Melker Ellborg,GK,R,24,SWE,6,false,false,false,positioning,rushing-out
+Simon Moore,GK,R,36,ENG,4,false,false,false,reflexes,penalty-saving
+Robin Roefs,GK,L,23,NED,7,true,false,false,reflexes,penalty-saving
+Melker Ellborg,GK,R,23,SWE,6,false,false,false,positioning,rushing-out
 Kevin Danso,CB,R,28,AUT,6,true,false,false,heading,tackling
-Dan Ballard,CB,R,24,NIR,8,false,false,false,tackling,heading
-Dayann Methalie,CB,L,21,FRA,6,false,false,false,tackling,passing
+Dan Ballard,CB,R,27,NIR,8,false,false,false,tackling,heading
+Dayann Methalie,CB,L,20,FRA,6,false,false,false,tackling,passing
 Omar Alderete,CB,L,30,PAR,2,false,false,false,marking,heading
 Nordi Mukiele,CB,R,29,FRA,7,true,false,false,tackling,marking
-Thomas Meunier,FB,L,35,BEL,7,true,false,false,heading,crossing
-Reinildo,FB,L,33,MOZ,8,false,false,false,stamina,pace
-Trai Hume,FB,R,25,NIR,6,true,false,false,stamina,pace
-Alan Browne,MF,R,32,IRL,7,false,false,false,stamina,passing
-Chris Rigg,MF,L,20,ENG,8,false,false,false,passing,stamina
-Luke O'Nien,MF,R,24,ENG,8,false,false,false,passing,pace
-Habib Diarra,MF,R,23,SEN,4,true,false,false,dribbling,passing
+Reinildo,FB,L,32,MOZ,8,true,false,false,stamina,pace
+Thomas Meunier,FB,R,35,BEL,7,false,false,false,heading,crossing
+Trai Hume,FB,R,24,NIR,6,true,false,false,stamina,pace
+Alan Browne,MF,R,31,IRL,7,false,false,false,stamina,passing
+Chris Rigg,MF,L,19,ENG,8,false,false,false,passing,stamina
+Luke O'Nien,MF,R,32,ENG,8,false,false,false,passing,pace
+Habib Diarra,MF,R,22,SEN,4,true,false,false,dribbling,passing
 Noah Sadiki,MF,L,22,COD,8,true,false,false,stamina,passing
-Enzo Le Fee,MF,R,27,FRA,6,true,false,false,dribbling,passing
-Jules Ahoka,MF,R,24,COD,8,false,false,false,marking,stamina
+Enzo Le Fee,MF,R,26,FRA,6,true,false,false,dribbling,passing
+Jules Ahoka,MF,R,20,COD,8,false,false,false,marking,stamina
 Granit Xhaka,MF,L,34,SUI,6,true,true,false,passing,playmaking
-Abdoullah Ba,MF,R,24,MTN,6,false,false,false,stamina,pace
-Chemsdine Talbi,FW,R,22,MAR,5,true,false,false,pace,dribbling
-Brian Brobbey,FW,R,25,NED,4,true,false,false,pace,finishing
-Nilson Angulo,FW,L,24,ECU,6,false,false,false,pace,dribbling
-Romaine Mundle,FW,L,24,ENG,7,false,false,false,pace,dribbling
-Wilson Isidor,FW,R,27,HAI,8,false,false,false,pace,finishing
-Jocelin Ta Bi,FW,R,24,CIV,8,false,false,false,finishing,heading
-Malick Fofana,FW,L,22,BEL,8,false,false,false,pace,dribbling
-Juan Riquelme Angulo,FW,R,24,ECU,3,false,false,false,finishing,heading
-Timur Tutyerov,FW,R,24,UKR,5,false,false,false,dribbling,passing
+Abdoullah Ba,MF,R,23,MTN,6,false,false,false,stamina,pace
+Chemsdine Talbi,FW,R,21,MAR,5,true,false,false,pace,dribbling
+Brian Brobbey,FW,R,24,NED,4,true,false,false,pace,finishing
+Nilson Angulo,FW,L,23,ECU,6,false,false,false,pace,dribbling
+Romaine Mundle,FW,L,23,ENG,7,false,false,false,pace,dribbling
+Wilson Isidor,FW,R,26,HAI,8,false,false,false,pace,finishing
+Jocelin Ta Bi,FW,R,21,CIV,8,false,false,false,finishing,heading
+Malick Fofana,FW,L,21,BEL,8,false,false,false,pace,dribbling
+Juan Riquelme Angulo,FW,R,18,ECU,3,false,false,false,finishing,heading
+Timur Tutyerov,FW,R,21,UKR,5,false,false,false,dribbling,passing

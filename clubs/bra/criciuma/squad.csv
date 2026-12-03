@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Alisson,GK,L,32,BRA,9,true,false,false,reflexes,penalty-saving
-Airton,GK,L,33,BRA,5,false,false,false,penalty-saving,reflexes
+Alisson,GK,L,34,BRA,9,true,false,false,reflexes,penalty-saving
+Airton,GK,L,31,BRA,5,false,false,false,penalty-saving,reflexes
 Pedro Santos,GK,R,22,BRA,6,false,false,false,reflexes,positioning
 Kauã Moroso,GK,R,24,BRA,5,false,false,false,penalty-saving,reflexes
-Rodrigo,CB,R,22,BRA,8,false,false,false,tackling,heading
+Rodrigo,CB,R,39,BRA,8,false,false,false,tackling,heading
 Luciano Castán,CB,L,37,BRA,6,false,false,false,heading,tackling
 Octávio Henrique,CB,R,22,BRA,4,false,false,false,tackling,heading
-Bruno Alves,CB,L,36,BRA,4,true,false,false,tackling,stamina
+Bruno Alves,CB,L,35,BRA,4,true,false,false,tackling,stamina
 César Martins,CB,L,34,BRA,7,true,false,false,tackling,heading
 Ruan Carvalho,CB,R,20,BRA,5,false,false,false,stamina,heading
-Rômulo Júnior,CB,R,24,BRA,4,false,false,false,tackling,heading
-Marcelo Hermes,FB,L,32,BRA,5,true,false,false,dribbling,pace
-Marcinho,FB,R,31,BRA,5,true,false,false,tackling,stamina
+Rômulo Júnior,CB,R,22,BRA,4,false,false,false,tackling,heading
+Marcelo Hermes,FB,L,31,BRA,5,true,false,false,dribbling,pace
+Marcinho,FB,R,30,BRA,5,true,false,false,tackling,stamina
 Hiago Alves,FB,R,21,BRA,5,false,false,false,passing,pace
-Willean Lepo,FB,R,30,BRA,7,false,false,false,tackling,stamina
-Eduardo,MF,R,30,BRA,1,true,false,false,stamina,pace
-Fellipe Mateus,MF,R,36,BRA,7,true,false,false,playmaking,finishing
+Willean Lepo,FB,R,29,BRA,7,false,false,false,tackling,stamina
+Eduardo,MF,R,29,BRA,1,true,false,false,stamina,pace
+Fellipe Mateus,MF,R,35,BRA,7,true,false,false,playmaking,finishing
 Gui Lobo,MF,R,24,BRA,4,true,false,false,tackling,passing
-Ronald,MF,R,30,BRA,7,true,false,false,marking,passing
+Ronald,MF,R,29,BRA,7,true,false,false,marking,passing
 Jean Irmer,MF,L,32,BRA,5,false,false,false,tackling,passing
 Thiaguinho,MF,R,21,BRA,6,false,false,false,finishing,passing
 Rómulo Otero,MF,L,34,VEN,6,false,false,false,dribbling,finishing
 Nicolas,FW,R,37,BRA,4,false,false,false,heading,stamina
 Jhonata Robert,FW,R,27,BRA,6,false,false,false,playmaking,finishing
-Romarinho,FW,R,33,BRA,7,false,false,false,dribbling,finishing
-Waguininho,FW,R,37,BRA,5,false,false,false,finishing,heading
+Romarinho,FW,R,32,BRA,7,false,false,false,dribbling,finishing
+Waguininho,FW,R,36,BRA,5,false,false,false,finishing,heading
 Thales,FW,L,20,BRA,3,false,false,false,dribbling,playmaking
 João Carlos,FW,R,26,BRA,4,false,false,false,pace,dribbling
 Yuri Tanque,FW,L,29,BRA,7,false,false,false,finishing,dribbling

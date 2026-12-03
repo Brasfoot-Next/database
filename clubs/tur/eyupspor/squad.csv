@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Emre Bilgin,GK,L,23,TUR,6,true,false,false,penalty-saving,reflexes
-Horatiu Moldovan,GK,R,29,ROU,5,false,false,false,reflexes,positioning
+Emre Bilgin,GK,L,22,TUR,6,true,false,false,penalty-saving,reflexes
+Horatiu Moldovan,GK,R,28,ROU,5,false,false,false,reflexes,positioning
 Umut Keseci,GK,R,24,TUR,7,false,false,false,rushing-out,penalty-saving
 Arda Yavuz,CB,R,24,TUR,8,true,false,false,tackling,marking
 Anıl Yaşar,CB,R,24,TUR,7,true,false,false,tackling,stamina
-Jawad El Yamiq,CB,L,35,MAR,3,false,false,false,pace,heading
+Jawad El Yamiq,CB,L,34,MAR,3,false,false,false,pace,heading
 Yiğit Demir,CB,R,24,TUR,9,false,false,false,tackling,marking
-Zak Jules,CB,L,30,SCO,5,false,false,false,stamina,pace
+Zak Jules,CB,L,29,SCO,5,false,false,false,stamina,pace
 Berhan Şatlı,CB,R,24,TUR,3,false,false,false,tackling,marking
 Simone Giordano,FB,L,25,ITA,7,true,false,false,stamina,pace
-Talha Ulvan,FB,R,26,TUR,5,true,false,false,dribbling,stamina
+Talha Ulvan,FB,R,25,TUR,5,true,false,false,dribbling,stamina
 Ömer Ceyhan,FB,R,24,TUR,4,false,false,false,tackling,heading
 Diabel Ndoye,FB,R,24,SEN,6,false,false,false,tackling,marking
-David Costa,MF,R,24,CPV,4,true,false,false,playmaking,pace
+David Costa,MF,R,22,CPV,4,true,false,false,playmaking,pace
 Abdelhamid Sabiri,MF,R,30,MAR,6,true,false,false,dribbling,passing
 Charles-André Raux-Yao,MF,R,24,FRA,8,true,false,false,marking,pace
-Hamza Akman,MF,R,24,TUR,4,true,false,false,playmaking,dribbling
-Taşkın İlter,MF,R,24,TUR,9,false,false,false,marking,stamina
-Mete Demir,MF,R,24,TUR,5,false,false,false,passing,finishing
-Konrad Michalak,MF,R,24,POL,5,false,false,false,tackling,pace
-Chandrel Massanga,MF,R,24,CGO,4,false,false,false,marking,pace
-Yusuf Barası,FW,R,24,TUR,5,true,false,false,pace,stamina
-Lenny Pintor,FW,L,27,FRA,1,true,false,false,pace,dribbling
+Hamza Akman,MF,R,22,TUR,4,true,false,false,playmaking,dribbling
+Taşkın İlter,MF,R,32,TUR,9,false,false,false,marking,stamina
+Mete Demir,MF,R,28,TUR,5,false,false,false,passing,finishing
+Konrad Michalak,MF,R,29,POL,5,false,false,false,tackling,pace
+Chandrel Massanga,MF,R,27,CGO,4,false,false,false,marking,pace
+Yusuf Barası,FW,R,23,TUR,5,true,false,false,pace,stamina
+Lenny Pintor,FW,L,26,FRA,1,true,false,false,pace,dribbling
 Abdou Khadre Sy,FW,R,24,SEN,7,false,false,false,finishing,heading
-Ahmed Abdullahi,FW,R,23,NGA,6,false,false,false,pace,dribbling
+Ahmed Abdullahi,FW,R,22,NGA,6,false,false,false,pace,dribbling
 Musa Eren Karakaş,FW,R,24,TUR,9,false,false,false,dribbling,finishing
 Christ Sadia,FW,R,24,CIV,5,false,false,false,finishing,passing
-Bilal Boutobba,FW,L,29,FRA,7,false,false,false,pace,dribbling
+Bilal Boutobba,FW,L,28,FRA,7,false,false,false,pace,dribbling

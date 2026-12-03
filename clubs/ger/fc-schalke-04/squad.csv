@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Loris Karius,GK,R,34,GER,7,true,false,false,reflexes,penalty-saving
-Kevin Muller,GK,R,36,GER,5,false,false,false,reflexes,positioning
+Loris Karius,GK,R,33,GER,7,true,false,false,reflexes,penalty-saving
+Kevin Muller,GK,R,35,GER,5,false,false,false,reflexes,positioning
 Johannes Siebeking,GK,L,21,GER,5,false,false,false,reflexes,penalty-saving
-Hasan Kurucay,CB,R,30,TUR,7,true,false,false,passing,stamina
-Timo Becker,CB,R,30,GER,6,true,false,false,stamina,pace
-Adrian Gantenbein,CB,R,26,SUI,3,false,false,false,pace,stamina
-Vitalie Becker,FB,L,22,GER,7,true,false,false,crossing,dribbling
-Maximilian Wober,FB,L,29,AUT,7,false,false,false,heading,tackling
+Hasan Kurucay,CB,R,29,TUR,7,true,false,false,passing,stamina
+Timo Becker,CB,R,29,GER,6,true,false,false,stamina,pace
+Adrian Gantenbein,CB,R,25,SUI,3,false,false,false,pace,stamina
+Vitalie Becker,FB,L,21,GER,7,false,false,false,crossing,dribbling
+Maximilian Wober,FB,L,28,AUT,7,true,false,false,heading,tackling
 Nikola Katic,FB,R,30,BIH,7,true,false,false,heading,stamina
-Mertcan Ayhan,FB,R,21,TUR,5,false,false,false,tackling,passing
+Mertcan Ayhan,FB,R,20,TUR,5,false,false,false,tackling,passing
 Ron Schallenberg,MF,R,28,GER,5,true,false,false,stamina,pace
-Robin Gosens,MF,L,33,GER,5,false,false,false,stamina,heading
+Robin Gosens,MF,L,32,GER,5,false,false,false,stamina,heading
 Satoshi Tanaka,MF,R,24,JPN,9,false,false,false,playmaking,passing
-Janik Bachmann,MF,R,31,GER,5,true,false,false,stamina,heading
-Dejan Ljubičić,MF,R,24,AUT,5,false,false,false,tackling,marking
-Soufiane El Faouzi,MF,L,25,MAR,3,true,false,false,stamina,dribbling
+Janik Bachmann,MF,R,30,GER,5,true,false,false,stamina,heading
+Dejan Ljubičić,MF,R,29,AUT,5,false,false,false,tackling,marking
+Soufiane El Faouzi,MF,L,24,MAR,3,true,false,false,stamina,dribbling
 Adil Aouchiche,MF,R,24,ALG,6,false,false,false,playmaking,passing
-Finn Porath,MF,R,30,GER,3,true,false,false,stamina,pace
-Junior Dina Ebimbe,MF,R,24,CMR,3,false,false,false,marking,passing
+Finn Porath,MF,R,29,GER,3,true,false,false,stamina,pace
+Junior Dina Ebimbe,MF,R,26,CMR,3,false,false,false,marking,passing
 Luca Vozar,MF,R,24,GER,8,false,false,false,playmaking,dribbling
-Hwang Hee Chan,FW,R,31,KOR,9,false,false,false,dribbling,finishing
+Hwang Hee Chan,FW,R,30,KOR,9,false,false,false,dribbling,finishing
 Moussa Sylla,FW,R,27,MLI,6,false,false,false,pace,finishing
-Edin Dzeko,FW,R,41,BIH,2,false,false,false,heading,finishing
+Edin Dzeko,FW,R,40,BIH,2,false,false,false,heading,finishing
 Bryan Lasme,FW,R,28,FRA,6,true,false,false,pace,stamina
-Emil Højlund,FW,R,24,DEN,8,false,false,false,heading,pace
-Kenan Karaman,FW,R,33,TUR,7,true,false,false,stamina,dribbling
-Junior Adamu,FW,R,26,AUT,9,false,false,false,pace,stamina
+Emil Højlund,FW,R,21,DEN,8,false,false,false,heading,pace
+Kenan Karaman,FW,R,32,TUR,7,true,false,false,stamina,dribbling
+Junior Adamu,FW,R,25,AUT,9,false,false,false,pace,stamina

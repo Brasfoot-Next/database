@@ -1,11 +1,11 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Ángelo Campos,GK,R,34,PER,7,false,false,false,reflexes,positioning
+Ángelo Campos,GK,R,33,PER,7,false,false,false,reflexes,positioning
 Ricardo Bettocchi,GK,R,25,PER,5,true,false,false,positioning,reflexes
 Ignacio Barrios,GK,R,34,URU,4,false,false,false,positioning,rushing-out
-Bruno Duarte,CB,R,32,ARG,4,true,false,false,stamina,heading
+Bruno Duarte,CB,R,31,ARG,4,true,false,false,stamina,heading
 Manuel Ganoza,CB,R,28,PER,6,true,false,false,marking,passing
 Francesco Cavagna,CB,R,26,PER,5,false,false,false,tackling,marking
-Junior Huerto,FB,L,28,PER,8,true,false,false,crossing,passing
+Junior Huerto,FB,L,27,PER,8,true,false,false,crossing,passing
 Luis Garro,FB,L,30,PER,4,false,false,false,marking,pace
 Gilmar Paredes,FB,L,24,PER,6,false,false,false,pace,tackling
 Dylan Caro,FB,R,28,PER,6,true,false,false,marking,pace

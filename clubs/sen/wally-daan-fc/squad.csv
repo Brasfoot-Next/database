@@ -1,14 +1,12 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Youssou Ndour,GK,R,21,SEN,6,false,false,false,reflexes,positioning
 Moustapha Camara,GK,R,21,SEN,7,false,false,false,reflexes,penalty-saving
-Alioune Seck,GK,R,26,SEN,3,true,false,false,rushing-out,positioning
 Lamine Diop,CB,R,18,SEN,5,false,false,false,marking,stamina
 Justin Sambou,CB,R,25,SEN,6,true,false,false,marking,heading
 Abdourahmane Diatta,CB,R,26,SEN,7,true,false,false,tackling,marking
 Alamine Dramé,CB,R,23,SEN,3,false,false,false,stamina,heading
 Marcel Bakhoum,CB,R,20,SEN,5,false,false,false,tackling,marking
 Amadou Ba,FB,R,22,SEN,6,true,false,false,dribbling,pace
-Mamadou Diouf,FB,R,20,SEN,6,false,false,false,passing,crossing
 Alioune Ndione,FB,L,23,SEN,8,true,false,false,tackling,marking
 Mamadou Sonko,FB,R,19,SEN,4,false,false,false,crossing,passing
 Khabane Sarr,FB,L,21,SEN,5,false,false,false,crossing,pace

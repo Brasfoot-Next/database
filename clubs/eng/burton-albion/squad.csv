@@ -1,26 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Kamil Dudek,GK,R,21,POL,6,false,false,false,reflexes,penalty-saving
-Corey Addai,GK,R,24,ENG,8,true,false,false,reflexes,positioning
-Jack Armer,CB,L,26,SCO,7,true,false,false,stamina,pace
-Toby Sibbick,CB,L,28,UGA,6,true,false,false,pace,stamina
+Corey Addai,GK,R,29,ENG,8,true,false,false,reflexes,positioning
+Jack Armer,CB,L,25,SCO,7,true,false,false,stamina,pace
+Toby Sibbick,CB,L,27,UGA,6,true,false,false,pace,stamina
 Kyran Lofthouse,CB,R,26,ENG,5,false,false,false,pace,stamina
-Curtis Tilt,CB,L,36,JAM,4,false,false,false,stamina,tackling
+Curtis Tilt,CB,L,35,JAM,4,false,false,false,stamina,tackling
 Jason Sraha,CB,L,24,ENG,5,false,false,false,pace,marking
-Harvey Araujo,FB,L,23,ENG,5,true,false,false,pace,heading
-Emeka Adiele,FB,R,24,ENG,3,true,false,false,tackling,stamina
-Finn Delap,FB,R,22,ENG,6,false,false,false,stamina,pace
+Harvey Araujo,FB,L,22,ENG,5,true,false,false,pace,heading
+Emeka Adiele,FB,R,19,ENG,3,true,false,false,tackling,stamina
+Finn Delap,FB,R,21,ENG,6,false,false,false,stamina,pace
 Joe Lewis,FB,R,27,WAL,3,false,false,false,stamina,heading
-Kegs Chauke,MF,L,24,RSA,6,true,false,false,stamina,pace
-Charlie Webster,MF,R,23,ENG,7,true,false,false,dribbling,passing
+Kegs Chauke,MF,L,23,RSA,6,true,false,false,stamina,pace
+Charlie Webster,MF,R,22,ENG,7,true,false,false,dribbling,passing
 George Evans,MF,R,32,ENG,6,true,false,false,tackling,marking
-Will Collar,MF,R,30,ENG,7,false,false,false,stamina,pace
-Ciaran Gilligan,MF,R,25,IRL,5,true,false,false,pace,stamina
-Sulyman Krubally,MF,R,24,ESP,3,false,false,false,tackling,heading
-Gbemi Arubi,FW,R,23,IRL,6,true,false,false,pace,crossing
-Mark O'Mahony,FW,R,24,IRL,7,true,false,false,finishing,heading
-Raphael Borges Rodrigues,FW,R,24,AUS,6,false,false,false,finishing,pace
+Will Collar,MF,R,29,ENG,7,false,false,false,stamina,pace
+Ciaran Gilligan,MF,R,24,IRL,5,true,false,false,pace,stamina
+Sulyman Krubally,MF,R,18,ESP,3,false,false,false,tackling,heading
+Gbemi Arubi,FW,R,22,IRL,6,true,false,false,pace,crossing
+Mark O'Mahony,FW,R,21,IRL,7,true,false,false,finishing,heading
+Raphael Borges Rodrigues,FW,R,23,AUS,6,false,false,false,finishing,pace
 Caylan Vickers,FW,R,22,ENG,2,false,false,false,pace,dribbling
-Matthew Dennis,FW,L,25,ENG,8,false,false,false,pace,dribbling
+Matthew Dennis,FW,L,24,ENG,8,false,false,false,pace,dribbling
 Millar Matthews-Lewis,FW,R,24,ENG,6,false,false,false,finishing,dribbling
-Kain Adom,FW,R,24,ENG,6,false,false,false,finishing,passing
+Kain Adom,FW,R,25,ENG,6,false,false,false,finishing,passing
 Zac Scutt,FW,R,24,ENG,8,false,false,false,pace,dribbling

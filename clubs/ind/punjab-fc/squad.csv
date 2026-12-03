@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Arshdeep Singh,GK,R,29,IND,5,true,false,false,positioning,rushing-out
-Muheet Shabir,GK,R,24,IND,4,false,false,false,reflexes,positioning
-Muhammad Uvais,CB,R,24,IND,4,false,false,false,tackling,marking
-Bijoy Varghese,CB,R,27,IND,5,true,false,false,pace,stamina
+Muheet Shabir,GK,R,25,IND,4,false,false,false,reflexes,positioning
+Muhammad Uvais,CB,R,28,IND,4,false,false,false,tackling,marking
+Bijoy Varghese,CB,R,26,IND,5,true,false,false,pace,stamina
 Nikhil Prabhu,CB,R,26,IND,7,true,false,false,passing,dribbling
 Patrick Bahanack,CB,R,24,CMR,3,false,false,false,marking,pace
-Suresh Meitei,FB,L,33,IND,7,true,false,false,tackling,marking
+Suresh Meitei,FB,L,32,IND,7,true,false,false,tackling,marking
 Khaiminthang Lhungdim,FB,R,24,IND,5,true,false,false,tackling,pace
 Karish Soram,FB,R,24,IND,8,false,false,false,tackling,pace
 Ngarin Shaiza,FB,R,24,IND,7,false,false,false,tackling,marking
 Ricky Shabong,MF,R,24,IND,2,true,false,false,stamina,tackling
-Mohammad Inam,MF,R,24,IND,6,true,false,false,marking,pace
+Mohammad Inam,MF,R,26,IND,6,true,false,false,marking,pace
 Bishu Sharma,MF,R,24,IND,8,true,false,false,passing,pace
-Manglenthang Kipgen,MF,R,22,IND,6,false,false,false,passing,pace
+Manglenthang Kipgen,MF,R,21,IND,6,false,false,false,passing,pace
 Laishram Rishikanta Meitei,MF,R,24,IND,8,false,false,false,passing,finishing
 Leon Augustine,MF,R,28,IND,6,true,false,false,pace,stamina
 Arshvir Singh,MF,R,24,IND,5,false,false,false,playmaking,dribbling
-Mickaël Malsa,MF,R,24,MTQ,5,false,false,false,finishing,playmaking
-Alfred Planas,FW,R,24,ESP,5,true,false,false,finishing,pace
+Mickaël Malsa,MF,R,31,MTQ,5,false,false,false,finishing,playmaking
+Alfred Planas,FW,R,30,ESP,5,true,false,false,finishing,pace
 Diego Raposo,FW,R,24,BRA,4,true,false,false,heading,pace
 Vishal Yadav,FW,L,19,IND,7,false,false,false,pace,dribbling
-Muhammad Suhail F,FW,R,24,IND,8,false,false,false,dribbling,finishing
+Muhammad Suhail F,FW,R,20,IND,8,false,false,false,dribbling,finishing
 Singamayum Shami,FW,R,20,IND,3,false,false,false,pace,passing
-Bikash Singh Sagolsem,FW,R,24,IND,8,false,false,false,dribbling,passing
-Raphaël Messi Bouli,FW,R,24,CMR,5,false,false,false,finishing,pace
-Gurkirat Singh,FW,L,24,IND,2,false,false,false,pace,finishing
+Bikash Singh Sagolsem,FW,R,25,IND,8,false,false,false,dribbling,passing
+Raphaël Messi Bouli,FW,R,34,CMR,5,false,false,false,finishing,pace
+Gurkirat Singh,FW,L,23,IND,2,false,false,false,pace,finishing
 Konsam Sanathoi Singh,FW,R,24,IND,9,false,false,false,dribbling,finishing

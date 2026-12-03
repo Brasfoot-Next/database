@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Alexandre Oukidja,GK,R,24,ALG,7,false,false,false,positioning,reflexes
+Alexandre Oukidja,GK,R,38,ALG,7,false,false,false,positioning,reflexes
 Zakaria Saidi,GK,L,30,ALG,5,true,false,false,positioning,rushing-out
 Zakaria Trad,GK,R,24,ALG,8,false,false,false,penalty-saving,reflexes
 Issam Naim,CB,R,24,ALG,5,true,false,false,tackling,marking
-Hadi Al-Hourani,CB,R,24,JOR,3,false,false,false,marking,pace
+Hadi Al-Hourani,CB,R,26,JOR,3,false,false,false,marking,pace
 Chemseddine Lakehal,CB,R,27,ALG,7,false,false,false,playmaking,dribbling
 Mick Omfia,CB,R,26,GAB,7,true,false,false,tackling,heading
 Amine Zenadji,CB,R,24,ALG,8,false,false,false,tackling,heading
 Slimane Bouteldja,CB,R,32,ALG,4,false,false,false,stamina,heading
-Aïssa Boudechicha,FB,L,27,ALG,6,true,false,false,marking,crossing
-Anis Khemaissia,FB,R,28,ALG,5,true,false,false,crossing,passing
+Aïssa Boudechicha,FB,L,26,ALG,6,true,false,false,marking,crossing
+Anis Khemaissia,FB,R,27,ALG,5,true,false,false,crossing,passing
 Kamel Hamidi,FB,R,31,ALG,7,false,false,false,stamina,pace
 Idris Messahel,MF,R,24,ALG,7,true,false,false,playmaking,passing
 Mohamed Hamek,MF,R,29,ALG,7,true,false,false,dribbling,passing
-Larbi Tabti,MF,R,34,ALG,7,true,false,false,dribbling,playmaking
+Larbi Tabti,MF,R,33,ALG,7,true,false,false,dribbling,playmaking
 Abderrahmane Boungab,MF,R,24,ALG,7,false,false,false,finishing,playmaking
 Dalil Hassen-Khodja,MF,R,28,ALG,2,true,false,false,tackling,passing
 Salim Akkal,MF,R,24,ALG,6,false,false,false,tackling,marking
-Mohamed Reda Boumechra,MF,R,24,ALG,5,false,false,false,tackling,finishing
+Mohamed Reda Boumechra,MF,R,29,ALG,5,false,false,false,tackling,finishing
 Salifu Mudasiru,MF,R,24,GHA,4,false,false,false,passing,pace
-Mohamed Islam Belkhir,FW,R,26,ALG,6,true,false,false,finishing,heading
+Mohamed Islam Belkhir,FW,R,25,ALG,6,true,false,false,finishing,heading
 Riad Benayad,FW,R,30,ALG,3,true,false,false,crossing,pace
-Yousef Abu Jalboush,FW,R,24,JOR,3,false,false,false,finishing,passing
+Yousef Abu Jalboush,FW,R,28,JOR,3,false,false,false,finishing,passing
 Mohamed Boukerma,FW,R,25,ALG,1,false,false,false,finishing,stamina
-Zakaria Benchaâ,FW,L,30,ALG,5,false,false,false,finishing,pace
-Merouane Zerrouki,FW,R,26,ALG,6,false,false,false,crossing,pace
+Zakaria Benchaâ,FW,L,29,ALG,5,false,false,false,finishing,pace
+Merouane Zerrouki,FW,R,25,ALG,6,false,false,false,crossing,pace
 Imadeddine Bouchagoura,FW,R,24,ALG,5,false,false,false,finishing,stamina

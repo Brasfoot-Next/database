@@ -1,0 +1,14 @@
+name = "Botafogo-PB"
+country = "BRA"
+state = "PB"
+level = 9
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Almeidão"
+capacity = 25770
+
+[coach]
+name = "Victor Ferraz"
+country = "BRA"

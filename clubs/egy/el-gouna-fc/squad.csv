@@ -1,6 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Ahmed Masoud,GK,R,35,EGY,6,false,false,false,reflexes,rushing-out
-Islam Reisha,GK,R,29,EGY,5,false,false,false,positioning,reflexes
 Ziad Askar,GK,R,25,EGY,1,true,false,false,rushing-out,reflexes
 Badreldin Walid,GK,L,21,EGY,7,false,false,false,positioning,penalty-saving
 Saber El Shimi,CB,L,34,EGY,5,true,false,false,marking,stamina
@@ -11,19 +10,18 @@ Abdelgawad Taalab,FB,R,25,EGY,7,true,false,false,stamina,pace
 Khaled Ahmed,FB,R,23,EGY,6,false,false,false,tackling,pace
 Hafiz Ibrahim,MF,R,24,GHA,8,true,false,false,tackling,marking
 Reda Salah,MF,R,29,EGY,2,true,false,false,dribbling,pace
-Mohamed Mahmoud,MF,R,29,EGY,5,true,false,false,stamina,passing
+Mohamed Mahmoud,MF,R,28,EGY,5,true,false,false,stamina,passing
 Mahmoud Hassouna,MF,R,30,EGY,5,true,false,false,dribbling,playmaking
 Omar El Gazar,MF,R,22,EGY,10,false,false,false,tackling,marking
-Nour El Sayed,MF,R,32,EGY,6,false,false,false,tackling,passing
+Nour El Sayed,MF,R,42,EGY,6,false,false,false,tackling,passing
 Belal El Sayed,MF,L,26,EGY,6,false,false,false,playmaking,dribbling
-Mohamed Reda,MF,R,21,EGY,1,false,false,false,heading,stamina
 Mohamed Emad,MF,L,25,EGY,4,false,false,false,pace,dribbling
 David Simukonda,MF,R,21,ZAM,4,false,false,false,tackling,passing
-Alpha Turay,MF,R,24,SLE,6,false,false,false,tackling,marking
+Alpha Turay,MF,R,21,SLE,6,false,false,false,tackling,marking
 Michael Egbemba,MF,R,24,CMR,5,false,false,false,passing,finishing
 Wilfried Teukeu,MF,R,24,CMR,8,false,false,false,marking,passing
-Ahmed Refaat,FW,R,27,EGY,6,true,false,false,pace,finishing
-Marwan Mohsen,FW,R,38,EGY,6,false,false,false,finishing,dribbling
+Ahmed Refaat,FW,R,33,EGY,6,true,false,false,pace,finishing
+Marwan Mohsen,FW,R,37,EGY,6,false,false,false,finishing,dribbling
 Ahmed Zaki,FW,R,24,EGY,3,true,false,false,pace,finishing
 Ali El Zahdi,FW,R,31,EGY,6,false,false,false,dribbling,pace
 Salah Zayed,FW,L,26,EGY,5,false,false,false,pace,crossing

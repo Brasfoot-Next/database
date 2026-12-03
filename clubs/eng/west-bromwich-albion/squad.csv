@@ -1,23 +1,23 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Max O'Leary,GK,R,24,IRL,8,true,false,false,positioning,rushing-out
+Max O'Leary,GK,R,30,IRL,8,true,false,false,positioning,rushing-out
 Matt Ingram,GK,L,33,ENG,2,false,false,false,reflexes,penalty-saving
 Chris Mepham,CB,R,29,WAL,5,true,false,false,tackling,marking
-Nat Phillips,CB,R,30,ENG,5,false,false,false,heading,marking
-George Campbell,CB,L,26,USA,4,true,false,false,pace,stamina
-Brayann Pereira,CB,R,24,FRA,8,false,false,false,pace,tackling
-Callum Styles,FB,L,27,HUN,7,true,false,false,stamina,tackling
-Conor Townsend,FB,R,34,ENG,6,true,false,false,tackling,crossing
-Nolan Galves,FB,R,24,FRA,5,false,false,false,pace,stamina
-Felix Horn Myhre,MF,L,28,NOR,7,true,false,false,stamina,passing
-Jayson Molumby,MF,R,28,IRL,6,true,false,false,passing,stamina
-Toby Collyer,MF,R,23,ENG,4,true,false,false,passing,playmaking
-Ousmane Diakite,MF,R,27,MLI,5,false,false,false,stamina,tackling
+Nat Phillips,CB,R,29,ENG,5,false,false,false,heading,marking
+George Campbell,CB,L,25,USA,4,true,false,false,pace,stamina
+Brayann Pereira,CB,R,23,FRA,8,false,false,false,pace,tackling
+Callum Styles,FB,L,26,HUN,7,true,false,false,stamina,tackling
+Conor Townsend,FB,R,33,ENG,6,true,false,false,tackling,crossing
+Nolan Galves,FB,R,23,FRA,5,false,false,false,pace,stamina
+Felix Horn Myhre,MF,L,27,NOR,7,true,false,false,stamina,passing
+Jayson Molumby,MF,R,27,IRL,6,true,false,false,passing,stamina
+Toby Collyer,MF,R,22,ENG,4,true,false,false,passing,playmaking
+Ousmane Diakite,MF,R,26,MLI,5,false,false,false,stamina,tackling
 Rabby Nzingoula,MF,R,21,FRA,6,false,false,false,stamina,tackling
 Isaac Price,MF,R,23,NIR,4,true,false,false,stamina,passing
-Harry Whitwell,MF,R,24,ENG,7,false,false,false,marking,stamina
-Barney Stewart,FW,R,24,SCO,7,false,false,false,dribbling,finishing
-Mikey Johnston,FW,L,28,IRL,7,true,false,false,pace,dribbling
-Jimmy Jay Morgan,FW,R,21,ENG,7,false,false,false,pace,finishing
-Aune Heggebø,FW,R,24,NOR,3,false,false,false,heading,pace
+Harry Whitwell,MF,R,21,ENG,7,false,false,false,marking,stamina
+Barney Stewart,FW,R,22,SCO,7,false,false,false,dribbling,finishing
+Mikey Johnston,FW,L,27,IRL,7,true,false,false,pace,dribbling
+Jimmy Jay Morgan,FW,R,20,ENG,7,false,false,false,pace,finishing
+Aune Heggebø,FW,R,25,NOR,3,false,false,false,heading,pace
 Tammer Bany,FW,R,23,JOR,8,true,false,false,pace,dribbling
-Kareem Tunde,FW,R,24,ESP,3,false,false,false,dribbling,passing
+Kareem Tunde,FW,R,21,ESP,3,false,false,false,dribbling,passing

@@ -1,23 +1,23 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Brian Maher,GK,R,26,IRL,6,true,false,false,positioning,reflexes
 Conal McDermott,GK,R,24,NIR,6,false,false,false,rushing-out,penalty-saving
-Patrick McClean,CB,L,26,NIR,6,true,false,false,tackling,heading
+Patrick McClean,CB,L,30,NIR,6,true,false,false,tackling,heading
 Conor Barr,CB,R,24,NIR,6,true,false,false,tackling,stamina
-Brooklyn Lyons-Foster,CB,R,24,ENG,5,false,false,false,marking,pace
-Christy Grogan,CB,R,24,IRL,7,false,false,false,tackling,heading
+Brooklyn Lyons-Foster,CB,R,26,ENG,5,false,false,false,marking,pace
+Christy Grogan,CB,R,21,IRL,7,false,false,false,tackling,heading
 Brandon Fleming,FB,L,27,ENG,3,true,false,false,pace,crossing
-Cameron Dummigan,FB,R,31,NIR,4,true,false,false,passing,tackling
-Michael Duffy,MF,L,33,IRL,7,false,false,false,pace,playmaking
-Adam O'Reilly,MF,R,24,IRL,3,true,false,false,playmaking,passing
-Darragh Markey,MF,R,30,IRL,9,true,false,false,stamina,pace
-Gavin Whyte,MF,R,31,NIR,6,true,false,false,pace,playmaking
-Darragh Burns,MF,L,25,IRL,3,false,false,false,pace,stamina
-Ellis Chapman,MF,L,26,ENG,7,false,false,false,stamina,passing
-James Clarke,MF,R,24,IRL,5,false,false,false,tackling,pace
-Nick Twisk,MF,R,24,NED,4,false,false,false,marking,stamina
-Carl Winchester,MF,L,34,NIR,6,true,false,false,stamina,pace
+Cameron Dummigan,FB,R,30,NIR,4,true,false,false,passing,tackling
+Michael Duffy,MF,L,32,IRL,7,true,false,false,pace,playmaking
+Adam O'Reilly,MF,R,25,IRL,3,true,false,false,playmaking,passing
+Darragh Markey,MF,R,29,IRL,9,true,false,false,stamina,pace
+Gavin Whyte,MF,R,30,NIR,6,false,false,false,pace,playmaking
+Darragh Burns,MF,L,24,IRL,3,false,false,false,pace,stamina
+Ellis Chapman,MF,L,25,ENG,7,false,false,false,stamina,passing
+James Clarke,MF,R,25,IRL,5,false,false,false,tackling,pace
+Nick Twisk,MF,R,23,NED,4,false,false,false,marking,stamina
+Carl Winchester,MF,L,33,NIR,6,true,false,false,stamina,pace
 Kévin dos Santos,MF,R,24,POR,4,false,false,false,marking,passing
 James Olayinka,MF,R,26,ENG,5,false,false,false,pace,dribbling
 Aaron Heaney,MF,R,23,IRL,5,false,false,false,pace,stamina
-Tyler Smith,FW,R,24,ENG,9,true,false,false,heading,pace
+Tyler Smith,FW,R,28,ENG,9,true,false,false,heading,pace
 Terence Doherty,FW,R,24,IRL,4,true,false,false,pace,dribbling

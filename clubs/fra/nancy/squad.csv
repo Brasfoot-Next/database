@@ -1,31 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Enzo Basilio,GK,R,32,FRA,5,true,false,false,reflexes,positioning
-Geoffrey Lembet,GK,R,24,CTA,8,false,false,false,reflexes,positioning
+Geoffrey Lembet,GK,R,38,CTA,8,false,false,false,reflexes,positioning
 Yanis Kouini,GK,R,24,MAR,8,false,false,false,positioning,penalty-saving
 Kenzo Noël,GK,R,24,FRA,5,false,false,false,rushing-out,penalty-saving
 Héliohdino Tavares,CB,R,24,FRA,6,true,false,false,tackling,pace
 Nehemiah Fernandez,CB,L,22,CGO,5,false,false,false,pace,marking
 Nicolas Saint Ruf,CB,R,34,GLP,6,false,false,false,stamina,pace
-Elydjah Mendy,CB,L,27,GNB,6,true,false,false,tackling,passing
-Thierno Balde,FB,L,25,FRA,6,true,false,false,pace,dribbling
-Logan Ndenbe,FB,L,27,BEL,6,false,false,false,pace,stamina
+Elydjah Mendy,CB,L,26,GNB,6,true,false,false,tackling,passing
+Thierno Balde,FB,L,24,FRA,6,true,false,false,pace,dribbling
+Logan Ndenbe,FB,L,26,BEL,6,false,false,false,pace,stamina
 Enzo Tacafred,FB,R,24,FRA,9,false,false,false,tackling,marking
 Yannis Nahounou,FB,R,23,FRA,3,true,false,false,pace,tackling
 Kouroufia Kébé,MF,R,24,FRA,4,true,false,false,marking,pace
 Zakaria Fdaouch,MF,L,30,FRA,2,true,false,false,stamina,pace
-Sidi Cissé,MF,R,24,FRA,4,true,false,false,dribbling,passing
-Mamadou Fofana,MF,R,24,MTN,7,true,false,false,tackling,heading
+Sidi Cissé,MF,R,23,FRA,4,true,false,false,dribbling,passing
+Mamadou Fofana,MF,R,26,MTN,7,true,false,false,tackling,heading
 Hugo Barbier,MF,R,24,FRA,5,false,false,false,marking,pace
 Yanis Delaveau,MF,R,24,ALG,8,false,false,false,tackling,pace
-Jérémy Gelin,MF,R,24,FRA,5,false,false,false,tackling,marking
+Jérémy Gelin,MF,R,29,FRA,5,false,false,false,tackling,marking
 Zakaria Ztouti,MF,R,20,FRA,8,false,false,false,pace,heading
 Issam Bouaoune,MF,R,24,ALG,9,false,false,false,finishing,playmaking
 Chafik El Hansar,MF,R,22,FRA,5,false,false,false,pace,stamina
 Joël-Emmanuel Coulibaly,MF,R,24,FRA,9,false,false,false,playmaking,passing
-Pape Meïssa Ba,FW,R,30,SEN,5,true,false,false,pace,heading
+Pape Meïssa Ba,FW,R,29,SEN,5,true,false,false,pace,heading
 Walid Bouabdeli,FW,R,27,FRA,6,true,false,false,stamina,pace
-Ilyes Housni,FW,R,24,MAR,6,false,false,false,pace,finishing
-Adrian Dabasse,FW,L,34,FRA,5,false,false,false,stamina,heading
-El Hadary Raheriniaina,FW,R,24,MAD,4,false,false,false,dribbling,finishing
-Noam Obougou,FW,R,24,FRA,5,false,false,false,dribbling,finishing
+Ilyes Housni,FW,R,21,MAR,6,false,false,false,pace,finishing
+Adrian Dabasse,FW,L,33,FRA,5,false,false,false,stamina,heading
+El Hadary Raheriniaina,FW,R,20,MAD,4,false,false,false,dribbling,finishing
+Noam Obougou,FW,R,20,FRA,5,false,false,false,dribbling,finishing
 Nordine Kandil,FW,L,25,MAR,1,false,false,false,stamina,pace

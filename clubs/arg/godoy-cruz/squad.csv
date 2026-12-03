@@ -1,5 +1,4 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Gonzalo Abrego,MF,R,26,ARG,5,true,false,false,stamina,playmaking
 Nicolas Fernandez,MF,L,28,URU,6,true,false,false,pace,stamina
 Pol Fernández,MF,R,34,ARG,7,true,false,false,passing,stamina
 Walter Montoya,MF,R,33,ARG,3,true,false,false,pace,stamina
@@ -26,12 +25,10 @@ Misael Sosa,FW,R,24,ARG,5,false,false,false,pace,dribbling
 Luca Martinez Dupuy,FW,R,25,MEX,6,false,false,false,pace,finishing
 Maximiliano Porcel,FW,L,20,ARG,7,false,false,false,dribbling,pace
 Facundo Ardiles,FB,R,27,ARG,4,true,false,false,pace,crossing
-Agustin Auzmendi,FW,R,29,ARG,5,true,false,false,heading,finishing
 Francisco Facello,FB,R,23,ARG,6,false,false,false,pace,stamina
 Santiago Martinez,MF,L,22,ARG,7,false,false,false,dribbling,playmaking
 Tomas Rossi,CB,R,27,ARG,6,true,false,false,tackling,marking
 Leandro Quiroz,CB,L,22,ARG,7,true,false,false,stamina,tackling
-Franco Petroli,GK,L,28,ARG,1,true,false,false,reflexes,positioning
 Roberto Ramirez,GK,R,30,ARG,5,false,false,false,reflexes,penalty-saving
 Edilson Salinas,GK,R,24,ARG,6,false,false,false,positioning,reflexes
 Nicolas Claa,GK,R,22,ARG,7,false,false,false,reflexes,penalty-saving

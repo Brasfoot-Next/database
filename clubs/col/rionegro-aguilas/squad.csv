@@ -2,28 +2,28 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Jorge Soto,GK,R,34,COL,6,true,false,false,reflexes,penalty-saving
 Héctor Arango,GK,R,24,COL,5,false,false,false,rushing-out,penalty-saving
 John García,CB,R,35,COL,7,true,false,false,tackling,marking
-Andrés Mosquera,CB,R,37,COL,6,false,false,false,stamina,marking
-Lucho Vásquez,CB,R,24,COL,7,true,false,false,tackling,heading
+Andrés Mosquera,CB,R,36,COL,6,false,false,false,stamina,marking
+Lucho Vásquez,CB,R,23,COL,7,true,false,false,tackling,heading
 Alberto Higgins,CB,R,24,COL,8,false,false,false,tackling,marking
 Dylan Lozano,FB,L,22,COL,7,true,false,false,stamina,crossing
 Nicolás Lara,FB,L,21,COL,7,false,false,false,stamina,heading
 Sebastián Rodríguez,FB,R,24,COL,1,false,false,false,marking,passing
 Javier Mena,FB,R,20,COL,7,true,false,false,dribbling,pace
 Jhon Ontaneda,MF,R,24,ECU,9,true,false,false,passing,finishing
-Iván Rojas,MF,L,30,COL,6,true,false,false,stamina,marking
-Andrés Ricaurte,MF,R,33,COL,5,false,false,false,finishing,playmaking
+Iván Rojas,MF,L,29,COL,6,true,false,false,stamina,marking
+Andrés Ricaurte,MF,R,35,COL,5,false,false,false,finishing,playmaking
 Junior Noguera,MF,R,24,PAR,9,true,false,false,tackling,marking
 Jhon Meléndez,MF,R,22,COL,6,false,false,false,finishing,heading
 Fabián Charales,MF,L,20,COL,6,false,false,false,pace,finishing
 Tomás Blandón,MF,R,24,COL,5,false,false,false,playmaking,passing
 Frank Lozano,MF,R,31,COL,5,true,false,false,playmaking,passing
 Juan Esteban Ávalo,MF,R,24,COL,4,false,false,false,playmaking,passing
-Juan Camilo Roa,MF,R,24,COL,8,false,false,false,playmaking,passing
+Juan Camilo Roa,MF,R,32,COL,8,false,false,false,playmaking,passing
 Carlos Londoño,MF,R,24,COL,6,false,false,false,tackling,marking
 Eduar Arízalas,FW,R,23,COL,6,true,false,false,crossing,pace
 Anthony Vásquez,FW,R,24,COL,4,true,false,false,finishing,passing
-Matías Ramírez,FW,R,25,ARG,5,false,false,false,pace,crossing
+Matías Ramírez,FW,R,27,ARG,5,false,false,false,pace,crossing
 Andrés Carreño,FW,R,24,COL,6,false,false,false,dribbling,passing
-Ricardo Márquez,FW,L,27,COL,5,false,false,false,dribbling,playmaking
+Ricardo Márquez,FW,L,29,COL,5,false,false,false,dribbling,playmaking
 Juan Sebastián Quintero,FW,R,24,COL,4,false,false,false,finishing,pace
 Carlos Rojas,FW,R,26,COL,5,false,false,false,finishing,pace

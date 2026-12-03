@@ -1,26 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Carlos Marín,GK,R,30,ESP,5,true,false,false,reflexes,penalty-saving
-Diego Mariño,GK,R,37,ESP,2,false,false,false,positioning,rushing-out
+Carlos Marín,GK,R,29,ESP,5,true,false,false,reflexes,penalty-saving
+Diego Mariño,GK,R,36,ESP,2,false,false,false,positioning,rushing-out
 Lorenzo Aguado,CB,R,24,ESP,6,true,false,false,tackling,heading
-Javi Moreno,CB,R,27,ESP,3,false,false,false,pace,tackling
-Lluís López,CB,R,30,ESP,5,false,false,false,stamina,tackling
-Pepe Sánchez,CB,L,27,ESP,5,true,false,false,heading,tackling
-Jesús Vallejo,CB,R,24,ESP,7,false,false,false,tackling,marking
-Carlos Neva,FB,L,31,ESP,6,true,false,false,stamina,pace
-Dani Bernabéu,FB,L,20,ESP,6,false,false,false,pace,dribbling
-Fran Gámez,FB,R,36,ESP,4,true,false,false,stamina,pace
-Agus Medina,MF,R,33,ESP,6,true,false,false,stamina,marking
+Javi Moreno,CB,R,26,ESP,3,false,false,false,pace,tackling
+Lluís López,CB,R,29,ESP,5,false,false,false,stamina,tackling
+Pepe Sánchez,CB,L,26,ESP,5,true,false,false,heading,tackling
+Jesús Vallejo,CB,R,29,ESP,7,false,false,false,tackling,marking
+Carlos Neva,FB,L,30,ESP,6,true,false,false,stamina,pace
+Dani Bernabéu,FB,L,19,ESP,6,false,false,false,pace,dribbling
+Fran Gámez,FB,R,35,ESP,4,true,false,false,stamina,pace
+Agus Medina,MF,R,32,ESP,6,true,false,false,stamina,marking
 Antonio Pacheco,MF,R,24,ESP,5,true,false,false,tackling,pace
-Javi Villar,MF,R,24,ESP,6,true,false,false,passing,tackling
-Rober González,MF,R,24,ESP,4,true,false,false,finishing,playmaking
-Víctor San Bartolomé,MF,R,24,ESP,6,false,false,false,finishing,playmaking
-José Corpas,MF,R,24,ESP,5,false,false,false,tackling,pace
-Sergio Ortuño,MF,R,28,ESP,6,false,false,false,stamina,dribbling
-Antonio Puertas,FW,R,24,ESP,5,true,false,false,heading,pace
-Mario Soberón,FW,R,24,ESP,6,true,false,false,finishing,heading
-Víctor Valverde,FW,R,25,ESP,5,false,false,false,pace,dribbling
-Higinio Marín,FW,R,24,ESP,6,false,false,false,dribbling,finishing
-Munir El Haddadi,FW,R,24,MAR,9,false,false,false,dribbling,finishing
+Javi Villar,MF,R,23,ESP,6,true,false,false,passing,tackling
+Rober González,MF,R,25,ESP,4,true,false,false,finishing,playmaking
+Víctor San Bartolomé,MF,R,27,ESP,6,false,false,false,finishing,playmaking
+José Corpas,MF,R,35,ESP,5,false,false,false,tackling,pace
+Sergio Ortuño,MF,R,27,ESP,6,false,false,false,stamina,dribbling
+Antonio Puertas,FW,R,34,ESP,5,false,false,false,heading,pace
+Mario Soberón,FW,R,29,ESP,6,true,false,false,finishing,heading
+Víctor Valverde,FW,R,25,ESP,5,true,false,false,pace,dribbling
+Higinio Marín,FW,R,33,ESP,6,false,false,false,dribbling,finishing
+Munir El Haddadi,FW,R,31,MAR,9,false,false,false,dribbling,finishing
 Álex Rubio,FW,R,24,ESP,5,false,false,false,finishing,heading
-Samuel Obeng,FW,L,30,GHA,7,false,false,false,pace,stamina
-Agustín Albarracín,FW,R,24,URU,8,false,false,false,finishing,passing
+Samuel Obeng,FW,L,29,GHA,7,false,false,false,pace,stamina
+Agustín Albarracín,FW,R,21,URU,8,false,false,false,finishing,passing

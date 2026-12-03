@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Mathieu Michel,GK,R,36,FRA,2,false,false,false,reflexes,penalty-saving
-Simon Ngapandouetnbu,GK,R,24,CMR,5,true,false,false,reflexes,penalty-saving
+Mathieu Michel,GK,R,35,FRA,2,false,false,false,reflexes,penalty-saving
+Simon Ngapandouetnbu,GK,R,23,CMR,5,true,false,false,reflexes,penalty-saving
 Viktor Dzodic,GK,R,20,SRB,6,false,false,false,penalty-saving,rushing-out
 Kevin Kamdem,GK,R,24,CMR,5,false,false,false,positioning,rushing-out
 Naoufel El Hannach,CB,R,20,MAR,3,true,false,false,tackling,pace
-Yael Mouanga,CB,R,22,FRA,7,true,false,false,tackling,heading
+Yael Mouanga,CB,R,21,FRA,7,true,false,false,tackling,heading
 Oscar Etoundi,CB,R,24,CMR,8,false,false,false,tackling,stamina
 Julien Laporte,CB,R,33,FRA,6,false,false,false,heading,marking
 Daylam Meddah,CB,R,24,FRA,6,false,false,false,pace,tackling
 Theo Sainte Luce,FB,L,28,FRA,8,true,false,false,pace,stamina
-Yanis Zouaoui,FB,L,29,FRA,8,false,false,false,crossing,stamina
-Wilfried Ndollo Bille,FB,R,22,CMR,6,true,false,false,tackling,pace
-Alpha Sissoko,FB,R,30,FRA,3,false,false,false,stamina,pace
-Florian Tardieu,MF,R,35,FRA,5,true,false,false,stamina,passing
+Wilfried Ndollo Bille,FB,R,21,CMR,6,false,false,false,tackling,pace
+Yanis Zouaoui,FB,R,28,FRA,8,true,false,false,crossing,stamina
+Alpha Sissoko,FB,R,29,FRA,3,false,false,false,stamina,pace
+Florian Tardieu,MF,R,34,FRA,5,true,false,false,stamina,passing
 Nabil Homssa,MF,R,24,FRA,9,true,false,false,playmaking,dribbling
 Yvan Djemba Mbappé,MF,R,24,CMR,6,true,false,false,playmaking,finishing
-Theo Chennahi,MF,R,22,FRA,2,true,false,false,passing,dribbling
-Everson Junior,MF,R,23,FRA,5,false,false,false,pace,stamina
+Theo Chennahi,MF,R,21,FRA,2,false,false,false,passing,dribbling
+Everson Junior,MF,R,23,FRA,5,true,false,false,pace,stamina
 Grégory Ayem,MF,R,24,FRA,7,false,false,false,playmaking,passing
-Laciné Megnan-Pavé,FW,R,24,FRA,5,false,false,false,heading,pace
+Laciné Megnan-Pavé,FW,R,16,FRA,5,false,false,false,heading,pace
 Yassine Benhattab,FW,L,24,FRA,7,false,false,false,dribbling,pace
-Mamadou Camara,FW,L,26,MLI,9,false,false,false,stamina,pace
-Nicolas Pays,FW,L,24,FRA,6,true,false,false,playmaking,passing
-Nordan Mukiele,FW,R,24,FRA,4,false,false,false,finishing,heading
-Axel Gueguin,FW,L,22,FRA,7,true,false,false,pace,dribbling
+Mamadou Camara,FW,L,25,MLI,9,false,false,false,stamina,pace
+Nicolas Pays,FW,L,23,FRA,6,true,false,false,playmaking,passing
+Nordan Mukiele,FW,R,20,FRA,4,false,false,false,finishing,heading
+Axel Gueguin,FW,L,21,FRA,7,true,false,false,pace,dribbling
 Daryll Benlahlou,FW,R,24,ALG,6,false,false,false,dribbling,finishing
 Jeremy Hatchi,FW,L,22,FRA,5,false,false,false,pace,passing

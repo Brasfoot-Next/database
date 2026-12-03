@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Cieran Slicker,GK,R,24,SCO,6,true,false,false,rushing-out,reflexes
-Rogan Ravenhill,GK,R,24,ENG,4,false,false,false,positioning,rushing-out
+Rogan Ravenhill,GK,R,21,ENG,4,false,false,false,positioning,rushing-out
 Kieren Flavell,GK,R,23,ENG,6,false,false,false,penalty-saving,reflexes
-Arley Kay,CB,R,24,ENG,8,true,false,false,tackling,pace
+Arley Kay,CB,R,18,ENG,8,false,false,false,tackling,pace
 Sam Gale,CB,R,22,ENG,7,true,false,false,pace,stamina
-Jack Shepherd,CB,L,26,ENG,7,false,false,false,stamina,marking
-Connor O'Riordan,CB,R,24,IRL,9,false,false,false,tackling,pace
+Jack Shepherd,CB,L,25,ENG,7,true,false,false,stamina,marking
+Connor O'Riordan,CB,R,23,IRL,9,false,false,false,tackling,pace
 Tyrese Noslin,CB,L,24,CUW,5,false,false,false,pace,stamina
 Ziyad Larkeche,FB,L,24,FRA,5,true,false,false,pace,tackling
-Jubril Okedina,FB,R,24,MWI,7,true,false,false,tackling,marking
+Jubril Okedina,FB,R,26,MWI,7,true,false,false,tackling,marking
 Isaac Smith,FB,R,24,ENG,7,false,false,false,heading,stamina
-Connor Barratt,FB,R,23,IRL,7,false,false,false,pace,stamina
-Cameron Mcgeehan,MF,R,32,NIR,3,true,false,false,stamina,pace
-Daniel Johnson,MF,R,35,JAM,6,true,false,false,stamina,playmaking
+Connor Barratt,FB,R,22,IRL,7,false,false,false,pace,stamina
+Cameron Mcgeehan,MF,R,31,NIR,3,true,false,false,stamina,pace
+Daniel Johnson,MF,R,34,JAM,6,true,false,false,stamina,playmaking
 Patrick Kelly,MF,R,22,NIR,7,true,false,false,pace,stamina
 Jonathan Bland,MF,R,21,WAL,6,false,false,false,stamina,pace
-Vimal Yoganathan,MF,L,21,WAL,6,false,false,false,pace,passing
-Luca Connell,MF,L,26,IRL,3,true,false,false,stamina,passing
-Tobi Adeyemo,FW,R,24,ENG,4,true,false,false,finishing,stamina
-Makenzie Kirk,FW,R,23,NIR,5,false,false,false,pace,stamina
-Ben Hamed Toure,FW,R,24,CIV,6,false,false,false,heading,finishing
-Clayton Taylor,FW,L,23,AUS,1,false,false,false,pace,stamina
-Amani Richards,FW,R,24,ENG,8,false,false,false,dribbling,passing
+Vimal Yoganathan,MF,L,20,WAL,6,false,false,false,pace,passing
+Luca Connell,MF,L,25,IRL,3,true,false,false,stamina,passing
+Tobi Adeyemo,FW,R,21,ENG,4,false,false,false,finishing,stamina
+Makenzie Kirk,FW,R,22,NIR,5,true,false,false,pace,stamina
+Ben Hamed Toure,FW,R,23,CIV,6,false,false,false,heading,finishing
+Clayton Taylor,FW,L,22,AUS,1,false,false,false,pace,stamina
+Amani Richards,FW,R,22,ENG,8,false,false,false,dribbling,passing
 Fábio Jaló,FW,L,21,POR,5,false,false,false,pace,dribbling
-Reyes Cleary,FW,R,23,ENG,3,true,false,false,pace,stamina
-Luke Alker,FW,R,24,ENG,8,false,false,false,pace,dribbling
+Reyes Cleary,FW,R,22,ENG,3,true,false,false,pace,stamina
+Luke Alker,FW,R,20,ENG,8,false,false,false,pace,dribbling

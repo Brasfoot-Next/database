@@ -1,31 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Matteo Pisseri,GK,R,35,ITA,7,false,false,false,rushing-out,reflexes
-Lorenzo Palmisani,GK,R,23,ITA,3,true,false,false,reflexes,penalty-saving
-Sebastiano Desplanches,GK,R,24,ITA,7,false,false,false,reflexes,penalty-saving
-Eldin Lolic,GK,R,23,BIH,5,false,false,false,penalty-saving,positioning
-Giorgio Cittadini,CB,R,25,ITA,7,true,false,false,tackling,heading
-Gabriele Calvani,CB,R,23,ITA,3,true,false,false,tackling,stamina
-Wisdom Amey,CB,R,24,ITA,7,false,false,false,tackling,marking
-Kevin Akpoguma,CB,R,32,NGA,6,false,false,false,tackling,pace
+Lorenzo Palmisani,GK,R,22,ITA,3,true,false,false,reflexes,penalty-saving
+Sebastiano Desplanches,GK,R,23,ITA,7,false,false,false,reflexes,penalty-saving
+Eldin Lolic,GK,R,22,BIH,5,false,false,false,penalty-saving,positioning
+Giorgio Cittadini,CB,R,24,ITA,7,true,false,false,tackling,heading
+Gabriele Calvani,CB,R,22,ITA,3,true,false,false,tackling,stamina
+Wisdom Amey,CB,R,21,ITA,7,false,false,false,tackling,marking
+Kevin Akpoguma,CB,R,31,NGA,6,false,false,false,tackling,pace
 Ilario Monterisi,CB,L,25,ITA,6,false,false,false,heading,tackling
-Omar Fayed,CB,R,24,EGY,5,false,false,false,tackling,marking
-Gabriele Bracaglia,CB,L,24,ITA,5,false,false,false,heading,stamina
-Aleksa Terzic,FB,L,28,SRB,2,true,false,false,pace,stamina
-Anthony Oyono,FB,R,26,GAB,10,true,false,false,stamina,pace
+Omar Fayed,CB,R,23,EGY,5,false,false,false,tackling,marking
+Gabriele Bracaglia,CB,L,23,ITA,5,false,false,false,heading,stamina
+Aleksa Terzic,FB,L,27,SRB,2,true,false,false,pace,stamina
+Anthony Oyono,FB,R,25,GAB,10,true,false,false,stamina,pace
 Enzo Tchato,FB,R,24,CMR,6,false,false,false,pace,tackling
-Ben Lhassine Kone,MF,L,27,CIV,5,true,false,false,stamina,pace
-Romano Schmid,MF,R,27,AUT,5,true,false,false,stamina,dribbling
-Giacomo Calo,MF,R,30,ITA,6,true,false,false,stamina,passing
+Ben Lhassine Kone,MF,L,26,CIV,5,true,false,false,stamina,pace
+Romano Schmid,MF,R,26,AUT,5,true,false,false,stamina,dribbling
+Giacomo Calo,MF,R,29,ITA,6,true,false,false,stamina,passing
 Matteo Cichella,MF,R,21,ITA,7,false,false,false,stamina,passing
-Florian Grillitsch,MF,R,24,AUT,4,false,false,false,playmaking,dribbling
-Anouar El Azzouzi,MF,R,26,MAR,7,false,false,false,stamina,passing
-Patrizio Masini,MF,R,26,ITA,7,false,false,false,passing,pace
+Florian Grillitsch,MF,R,31,AUT,4,false,false,false,playmaking,dribbling
+Anouar El Azzouzi,MF,R,25,MAR,7,false,false,false,stamina,passing
+Patrizio Masini,MF,R,25,ITA,7,false,false,false,passing,pace
 Francesco Gelli,MF,R,30,ITA,7,true,false,false,stamina,passing
-Fares Ghedjemis,FW,L,25,ALG,6,false,false,false,pace,dribbling
-Antonio Raimondo,FW,L,23,ITA,3,true,false,false,finishing,dribbling
-Daniel Birligea,FW,R,27,ROU,6,false,false,false,pace,stamina
-Giorgi Kvernadze,FW,L,24,GEO,4,true,false,false,pace,dribbling
-Alessio Zerbin,FW,R,28,ITA,6,false,false,false,stamina,dribbling
-Seydou Fini,FW,R,21,ITA,7,false,false,false,pace,dribbling
-Luis Hasa,FW,R,24,ALB,7,false,false,false,finishing,heading
-Tomas Bobcek,FW,R,26,SVK,2,false,false,false,heading,stamina
+Fares Ghedjemis,FW,L,24,ALG,6,false,false,false,pace,dribbling
+Antonio Raimondo,FW,L,22,ITA,3,true,false,false,finishing,dribbling
+Daniel Birligea,FW,R,26,ROU,6,false,false,false,pace,stamina
+Giorgi Kvernadze,FW,L,23,GEO,4,true,false,false,pace,dribbling
+Alessio Zerbin,FW,R,27,ITA,6,false,false,false,stamina,dribbling
+Seydou Fini,FW,R,20,ITA,7,false,false,false,pace,dribbling
+Luis Hasa,FW,R,22,ALB,7,false,false,false,finishing,heading
+Tomas Bobcek,FW,R,25,SVK,2,false,false,false,heading,stamina

@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Mads Hermansen,GK,R,27,DEN,2,true,false,false,reflexes,positioning
-Alphonse Areola,GK,R,34,FRA,7,false,false,false,reflexes,penalty-saving
-Finlay Herrick,GK,R,24,ENG,9,false,false,false,positioning,penalty-saving
-Maximilian Kilman,CB,L,30,ENG,8,true,false,false,tackling,marking
-Morato,CB,R,24,BRA,9,false,false,false,tackling,marking
+Mads Hermansen,GK,R,26,DEN,2,true,false,false,reflexes,positioning
+Alphonse Areola,GK,R,33,FRA,7,false,false,false,reflexes,penalty-saving
+Finlay Herrick,GK,R,20,ENG,9,false,false,false,positioning,penalty-saving
+Maximilian Kilman,CB,L,29,ENG,8,true,false,false,tackling,marking
+Morato,CB,R,25,BRA,9,false,false,false,tackling,marking
 Konstantinos Mavropanos,CB,R,29,GRE,5,true,false,false,tackling,heading
-Adama Boiro,CB,R,24,ESP,3,false,false,false,tackling,pace
-Airidas Golambeckis,CB,R,24,ENG,6,false,false,false,tackling,marking
-Ezra Mayers,CB,R,24,ENG,8,false,false,false,heading,stamina
+Airidas Golambeckis,CB,R,19,ENG,6,false,false,false,tackling,marking
+Ezra Mayers,CB,R,19,ENG,8,false,false,false,heading,stamina
 Oliver Scarles,FB,L,21,ENG,6,true,false,false,pace,crossing
-Kyle Walker Peters,FB,R,30,ENG,7,true,false,false,stamina,pace
-Joel Veltman,FB,R,35,NED,7,false,false,false,tackling,marking
-Edson Álvarez,MF,R,24,MEX,9,true,false,false,marking,pace
-Arne Engels,MF,R,24,BEL,2,true,false,false,stamina,playmaking
-Divine Mukasa,MF,R,24,ENG,4,false,false,false,tackling,passing
-Mohamadou Kanté,MF,R,24,MLI,7,false,false,false,marking,pace
-Keiber Lamadrid,MF,R,24,VEN,5,false,false,false,finishing,playmaking
+Kyle Walker Peters,FB,R,29,ENG,7,true,false,false,stamina,pace
+Joel Veltman,FB,R,34,NED,7,false,false,false,tackling,marking
+Edson Álvarez,MF,R,29,MEX,9,true,false,false,marking,pace
+Arne Engels,MF,R,23,BEL,2,true,false,false,stamina,playmaking
+Divine Mukasa,MF,R,19,ENG,4,false,false,false,tackling,passing
+Mohamadou Kanté,MF,R,21,MLI,7,false,false,false,marking,pace
+Keiber Lamadrid,MF,L,23,VEN,5,false,false,false,finishing,playmaking
 Soungoutou Magassa,MF,R,23,FRA,7,true,false,false,tackling,passing
-Tomas Soucek,MF,R,32,CZE,7,true,false,false,stamina,heading
-Edvin Austbø,MF,R,24,NOR,6,false,false,false,playmaking,passing
-Lewis Orford,MF,R,21,ENG,5,false,false,false,passing,stamina
-Joël Piroe,FW,R,24,SUR,8,true,false,false,finishing,dribbling
-Manor Solomon,FW,R,24,ISR,7,false,false,false,finishing,passing
-Taty Castellanos,FW,R,24,ARG,9,false,false,false,heading,pace
-Pablo,FW,R,24,BRA,7,false,false,false,finishing,heading
+Tomas Soucek,MF,R,31,CZE,7,true,false,false,stamina,heading
+Edvin Austbø,MF,R,21,NOR,6,false,false,false,playmaking,passing
+Lewis Orford,MF,R,20,ENG,5,false,false,false,passing,stamina
+Joël Piroe,FW,R,27,SUR,8,true,false,false,finishing,dribbling
+Manor Solomon,FW,R,27,ISR,7,false,false,false,finishing,passing
+Taty Castellanos,FW,R,28,ARG,9,false,false,false,heading,pace
+Adama Boiro,FW,R,24,ESP,3,false,false,false,heading,pace
+Pablo,FW,R,22,BRA,7,false,false,false,finishing,heading
 Jarrod Bowen,FW,L,30,ENG,8,true,false,false,finishing,stamina
 Maxwel Cornet,FW,L,30,CIV,5,false,false,false,pace,dribbling
-Joshua Ajala,FW,R,24,ENG,6,false,false,false,dribbling,finishing
+Joshua Ajala,FW,R,20,ENG,6,false,false,false,dribbling,finishing

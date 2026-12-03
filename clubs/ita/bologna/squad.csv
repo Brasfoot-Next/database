@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Łukasz Skorupski,GK,R,24,POL,4,false,false,false,reflexes,positioning
+Łukasz Skorupski,GK,R,35,POL,4,false,false,false,reflexes,positioning
 Massimo Pessina,GK,R,19,ITA,9,true,false,false,reflexes,positioning
-Ukko Happonen,GK,R,24,FIN,8,false,false,false,reflexes,positioning
-Eivind Helland,CB,R,22,NOR,5,true,false,false,pace,crossing
-Torbjørn Heggem,CB,R,24,NOR,4,false,false,false,tackling,marking
-Nicolo Casale,CB,R,29,ITA,2,false,false,false,heading,tackling
-Rahim Alhassane,CB,R,24,NIG,3,false,false,false,tackling,heading
-Martin Vitik,CB,R,24,CZE,5,true,false,false,heading,tackling
-Arthur Theate,FB,L,27,BEL,6,false,false,false,stamina,tackling
-Juan Miranda,FB,L,27,ESP,2,true,false,false,pace,crossing
-Emil Holm,FB,R,27,SWE,1,true,false,false,pace,stamina
-Nadir Zortea,FB,R,28,ITA,9,false,false,false,stamina,pace
-Lorenzo De Silvestri,FB,R,39,ITA,7,false,false,false,heading,crossing
+Ukko Happonen,GK,R,19,FIN,8,false,false,false,reflexes,positioning
+Eivind Helland,CB,R,21,NOR,5,true,false,false,pace,crossing
+Torbjørn Heggem,CB,R,27,NOR,4,false,false,false,tackling,marking
+Nicolo Casale,CB,R,28,ITA,2,false,false,false,heading,tackling
+Martin Vitik,CB,R,23,CZE,5,true,false,false,heading,tackling
+Arthur Theate,FB,L,26,BEL,6,false,false,false,stamina,tackling
+Juan Miranda,FB,L,26,ESP,2,true,false,false,pace,crossing
+Emil Holm,FB,R,26,SWE,1,true,false,false,pace,stamina
+Nadir Zortea,FB,R,27,ITA,9,false,false,false,stamina,pace
+Rahim Alhassane,FB,R,24,NIG,3,false,false,false,crossing,pace
+Lorenzo De Silvestri,FB,R,38,ITA,7,false,false,false,heading,crossing
 Matteo Darmian,FB,R,37,ITA,8,false,false,false,tackling,marking
-Tommaso Pobega,MF,R,28,ITA,7,true,false,false,tackling,heading
-Nikola Moro,MF,L,29,CRO,7,true,false,false,passing,playmaking
-Mikel Amondarain,MF,R,22,ARG,10,false,false,false,pace,passing
-Federico Bernardeschi,MF,L,33,ITA,6,false,false,false,dribbling,crossing
-Oussama El Azzouzi,MF,R,26,MAR,6,false,false,false,passing,heading
-Marco Libra,MF,R,24,VEN,5,false,false,false,playmaking,finishing
-Lewis Ferguson,MF,R,28,SCO,6,true,false,false,passing,dribbling
-Jens Odgaard,MF,L,28,DEN,6,true,false,false,stamina,finishing
-Riccardo Orsolini,FW,L,30,ITA,9,true,false,false,crossing,dribbling
-Artem Dovbyk,FW,L,30,UKR,7,true,false,false,finishing,pace
-Samuel Mbangula,FW,L,23,BEL,2,false,false,false,pace,dribbling
-Jay Enem,FW,R,24,NED,5,false,false,false,finishing,pace
+Tommaso Pobega,MF,R,27,ITA,7,true,false,false,tackling,heading
+Nikola Moro,MF,L,28,CRO,7,true,false,false,passing,playmaking
+Mikel Amondarain,MF,R,21,ARG,10,false,false,false,pace,passing
+Federico Bernardeschi,MF,L,32,ITA,6,false,false,false,dribbling,crossing
+Oussama El Azzouzi,MF,R,25,MAR,6,false,false,false,passing,heading
+Marco Libra,MF,R,18,VEN,5,false,false,false,playmaking,finishing
+Lewis Ferguson,MF,R,27,SCO,6,true,false,false,passing,dribbling
+Jens Odgaard,MF,L,27,DEN,6,true,false,false,stamina,finishing
+Riccardo Orsolini,FW,L,29,ITA,9,true,false,false,crossing,dribbling
+Artem Dovbyk,FW,L,29,UKR,7,true,false,false,finishing,pace
+Samuel Mbangula,FW,L,22,BEL,2,false,false,false,pace,dribbling
+Jay Enem,FW,R,23,NED,5,false,false,false,finishing,pace
 Nicolo Cambiaghi,FW,L,26,ITA,6,false,false,false,dribbling,pace
-Roberto Piccoli,FW,R,26,ITA,8,false,false,false,pace,finishing
+Roberto Piccoli,FW,R,25,ITA,8,false,false,false,pace,finishing

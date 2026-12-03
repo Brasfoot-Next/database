@@ -2,23 +2,23 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Mateus Claus,GK,R,32,BRA,5,true,false,false,reflexes,penalty-saving
 Andrey Ventura,GK,R,34,BRA,7,false,false,false,reflexes,rushing-out
 Fred Conte,GK,R,24,BRA,6,false,false,false,positioning,rushing-out
-Rafael Donato,CB,R,38,BRA,7,false,false,false,stamina,heading
-Raphael Rodrigues,CB,R,24,BRA,8,true,false,false,tackling,stamina
+Rafael Donato,CB,R,37,BRA,7,false,false,false,stamina,heading
+Raphael Rodrigues,CB,R,27,BRA,8,true,false,false,tackling,stamina
 Yan Henrique,CB,R,24,BRA,6,true,false,false,tackling,stamina
 Rian,FB,L,23,BRA,7,false,false,false,crossing,passing
 Ynaiã,FB,L,28,BRA,5,true,false,false,tackling,pace
 Edson Rogério,FB,R,24,BRA,3,true,false,false,tackling,pace
-Maurício Antônio,FB,R,35,BRA,3,false,false,false,heading,tackling
+Maurício Antônio,FB,R,34,BRA,3,false,false,false,heading,tackling
 Carlos Eduardo,MF,L,25,BRA,5,false,false,false,heading,finishing
 Igor Pereira,MF,R,26,BRA,6,true,false,false,passing,playmaking
 Nathan Melo,MF,R,26,BRA,6,true,false,false,passing,playmaking
-Willian Farias,MF,R,38,BRA,4,false,false,false,pace,dribbling
+Willian Farias,MF,R,37,BRA,4,false,false,false,pace,dribbling
 Diego Torres,MF,R,36,ARG,1,true,false,false,playmaking,dribbling
-Isaque,MF,L,30,BRA,6,true,false,false,finishing,playmaking
+Isaque,MF,L,29,BRA,6,true,false,false,finishing,playmaking
 Kauã Jesus,MF,R,23,BRA,7,false,false,false,stamina,tackling
 João Paulo,MF,R,36,BRA,5,false,false,false,crossing,marking
 Kewen,FW,R,22,BRA,5,true,false,false,pace,dribbling
-Lucca,FW,R,37,BRA,2,true,false,false,finishing,dribbling
+Lucca,FW,R,36,BRA,2,true,false,false,finishing,dribbling
 Rafael Freitas,FW,R,24,BRA,6,false,false,false,finishing,heading
 Éverton Brito,FW,R,32,BRA,5,false,false,false,finishing,pace
 Matheus Guilherme,FW,L,27,BRA,6,false,false,false,playmaking,finishing

@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Matheus Alves,GK,R,24,BRA,9,true,false,false,rushing-out,penalty-saving
+Rodolfo Castro,GK,R,24,BRA,5,false,false,false,positioning,penalty-saving
+Vitor Luiz,GK,R,24,BRA,5,false,false,false,reflexes,positioning
+Lucas Souza,CB,R,28,BRA,5,true,false,false,tackling,stamina
+Dudu Mandai,CB,R,24,BRA,4,true,false,false,marking,pace
+Lucas Marques,CB,R,24,BRA,7,false,false,false,tackling,marking
+Thallyson,CB,R,35,BRA,8,false,false,false,tackling,marking
+Darlan,CB,R,24,BRA,5,false,false,false,tackling,finishing
+Cayo Tenório,CB,R,27,BRA,4,false,false,false,tackling,marking
+Davi,FB,R,24,BRA,7,true,false,false,tackling,marking
+Fabão,FB,R,24,BRA,4,true,false,false,tackling,marking
+Wellington Carvalho,FB,R,33,BRA,4,false,false,false,tackling,finishing
+João Victor,FB,R,24,BRA,8,false,false,false,tackling,stamina
+Geilson,MF,R,24,BRA,4,true,false,false,tackling,heading
+Régis Potiguar,MF,R,24,BRA,6,true,false,false,tackling,marking
+Edson,MF,R,35,BRA,3,true,false,false,finishing,playmaking
+Wellington Reis,MF,R,24,BRA,4,true,false,false,playmaking,passing
+Lima,MF,R,27,BRA,3,false,false,false,playmaking,passing
+Mateus Bernardo,MF,R,24,BRA,6,false,false,false,marking,stamina
+Ramires,MF,R,24,BRA,8,false,false,false,tackling,passing
+Rikelmi,FW,R,25,BRA,7,true,false,false,heading,pace
+Emanuel,FW,R,24,BRA,4,true,false,false,finishing,stamina
+Wallyson,FW,R,38,BRA,4,false,false,false,heading,pace

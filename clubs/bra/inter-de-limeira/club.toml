@@ -1,0 +1,14 @@
+name = "Inter de Limeira"
+country = "BRA"
+state = "SP"
+level = 11
+reputation = 2
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Major José Levy Sobrinho"
+capacity = 23475
+
+[coach]
+name = "Matheus Costa"
+country = "BRA"

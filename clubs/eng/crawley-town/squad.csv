@@ -1,32 +1,32 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Vito Mannone,GK,R,24,ITA,5,true,false,false,positioning,rushing-out
-Nicholas Michalski,GK,R,20,ENG,7,false,false,false,penalty-saving,rushing-out
+Vito Mannone,GK,R,38,ITA,5,true,false,false,positioning,rushing-out
+Nicholas Michalski,GK,R,19,ENG,7,false,false,false,penalty-saving,rushing-out
 Jackson Izquierdo,GK,R,24,ENG,9,false,false,false,reflexes,positioning
 Josh Flint,CB,L,26,ENG,6,true,false,false,pace,stamina
-Charlie Barker,CB,R,24,ENG,6,true,false,false,pace,stamina
-Priestley Farquharson,CB,R,30,ENG,5,false,false,false,heading,tackling
-Lewis Richards,CB,R,24,ENG,7,false,false,false,marking,pace
-Jonny Russell,CB,R,24,NIR,9,false,false,false,tackling,stamina
-Akin Odimayo,CB,R,24,ENG,9,false,false,false,heading,stamina
+Charlie Barker,CB,R,23,ENG,6,true,false,false,pace,stamina
+Priestley Farquharson,CB,R,29,ENG,5,false,false,false,heading,tackling
+Lewis Richards,CB,R,25,ENG,7,false,false,false,marking,pace
+Jonny Russell,CB,R,22,NIR,9,false,false,false,tackling,stamina
+Akin Odimayo,CB,R,27,ENG,9,false,false,false,heading,stamina
 Omari Mrisho,FB,L,24,ENG,4,true,false,false,tackling,finishing
 Kellan Gordon,FB,R,29,ENG,7,true,false,false,pace,stamina
 Ty Ewens-Findlay,FB,R,24,ENG,8,false,false,false,heading,stamina
 Ben Heneghan,FB,R,33,ENG,6,false,false,false,heading,tackling
-Louie Watson,MF,R,26,IRL,7,true,false,false,stamina,passing
-Stephen Duke Mckenna,MF,L,27,GUY,1,true,false,false,pace,passing
-Jude Arthurs,MF,R,26,ENG,6,true,false,false,stamina,pace
-Justin Ferizaj,MF,R,24,IRL,3,true,false,false,tackling,marking
-Ayman Benarous,MF,L,24,ENG,2,false,false,false,dribbling,stamina
+Louie Watson,MF,R,25,IRL,7,true,false,false,stamina,passing
+Stephen Duke Mckenna,MF,L,26,GUY,1,true,false,false,pace,passing
+Jude Arthurs,MF,R,25,ENG,6,true,false,false,stamina,pace
+Justin Ferizaj,MF,R,21,IRL,3,true,false,false,tackling,marking
+Ayman Benarous,MF,L,23,ENG,2,false,false,false,dribbling,stamina
 Nathan Tinsdale,MF,R,22,ENG,6,false,false,false,pace,dribbling
-Kai Jennings,MF,R,24,ENG,7,false,false,false,dribbling,passing
+Kai Jennings,MF,R,20,ENG,7,false,false,false,dribbling,passing
 Jude Robertson,MF,R,19,ENG,1,false,false,false,pace,stamina
-Malcolm Ebiowei,FW,R,24,ENG,8,true,false,false,finishing,passing
-Danilo Orsi,FW,R,31,ENG,7,false,false,false,stamina,pace
+Malcolm Ebiowei,FW,R,23,ENG,8,true,false,false,finishing,passing
+Danilo Orsi,FW,R,30,ENG,7,false,false,false,stamina,pace
 Pemi Aderoju,FW,R,24,ENG,4,false,false,false,pace,dribbling
-Gianmarco Di Biase,FW,R,24,ITA,4,false,false,false,finishing,heading
+Gianmarco Di Biase,FW,R,21,ITA,4,false,false,false,finishing,heading
 Osman Kamara,FW,R,24,SLE,6,false,false,false,finishing,heading
-Dion Pereira,FW,L,28,ATG,7,true,false,false,pace,dribbling
-Ade Adeyemo,FW,R,29,ENG,6,false,false,false,pace,stamina
+Dion Pereira,FW,L,27,ATG,7,true,false,false,pace,dribbling
+Ade Adeyemo,FW,R,28,ENG,6,false,false,false,pace,stamina
 Fate Kotey,FW,R,24,ENG,8,false,false,false,finishing,heading
 Dylan Morgan,FW,R,24,ENG,6,false,false,false,dribbling,finishing
-Connor Wickham,FW,R,24,ENG,4,false,false,false,dribbling,finishing
+Connor Wickham,FW,R,33,ENG,4,false,false,false,dribbling,finishing

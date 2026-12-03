@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Germán Parreño,GK,R,34,ESP,6,true,false,false,positioning,rushing-out
-Leo Román,GK,R,27,ESP,6,false,false,false,reflexes,penalty-saving
-Álvaro Fernández,GK,R,24,ESP,4,false,false,false,rushing-out,penalty-saving
-Adrià Altimira,CB,R,24,ESP,7,false,false,false,tackling,pace
-Arnau Comas,CB,L,27,ESP,3,true,false,false,pace,tackling
-Lucas Noubi,CB,R,22,BEL,5,true,false,false,pace,stamina
-Dani Barcia,CB,L,24,ESP,6,false,false,false,heading,tackling
-Miguel Loureiro,CB,R,24,ESP,9,false,false,false,tackling,pace
-Angeliño,CB,R,24,ESP,3,false,false,false,tackling,marking
-Giacomo Quagliata,FB,L,27,ITA,6,true,false,false,stamina,pace
-Bright Ede,FB,L,20,POL,7,false,false,false,pace,tackling
-Jose Maria Gimenez,FB,R,32,URU,8,false,false,false,marking,tackling
-Ximo Navarro,FB,R,37,ESP,6,true,false,false,pace,stamina
+Germán Parreño,GK,R,33,ESP,6,true,false,false,positioning,rushing-out
+Leo Román,GK,R,26,ESP,6,false,false,false,reflexes,penalty-saving
+Álvaro Fernández,GK,R,28,ESP,4,false,false,false,rushing-out,penalty-saving
+Adrià Altimira,CB,R,25,ESP,7,false,false,false,tackling,pace
+Arnau Comas,CB,L,26,ESP,3,true,false,false,pace,tackling
+Lucas Noubi,CB,R,21,BEL,5,true,false,false,pace,stamina
+Dani Barcia,CB,L,23,ESP,6,false,false,false,heading,tackling
+Miguel Loureiro,CB,R,30,ESP,9,false,false,false,tackling,pace
+Jose Maria Gimenez,CB,R,31,URU,8,false,false,false,marking,tackling
+Bright Ede,CB,L,19,POL,7,false,false,false,pace,tackling
+Giacomo Quagliata,FB,L,26,ITA,6,true,false,false,stamina,pace
+Angeliño,FB,R,29,ESP,3,false,false,false,crossing,passing
+Ximo Navarro,FB,R,36,ESP,6,true,false,false,pace,stamina
 Marc Casadó,MF,R,23,ESP,6,true,false,false,passing,tackling
-Diego Villares,MF,R,24,ESP,7,true,false,false,finishing,passing
-Riki Rodríguez,MF,R,24,ESP,7,true,false,false,marking,passing
-Lorenzo Amatucci,MF,L,23,ITA,9,false,false,false,passing,playmaking
-Jonathan Asp Jensen,MF,L,21,DEN,7,false,false,false,passing,playmaking
-Mario Soriano,MF,R,25,ESP,5,true,false,false,pace,dribbling
-Pierre-Emerick Aubameyang,FW,R,24,GAB,7,false,false,false,pace,dribbling
-Zakaria Eddahchouri,FW,R,27,NED,6,true,false,false,heading,finishing
+Diego Villares,MF,R,30,ESP,7,true,false,false,finishing,passing
+Riki Rodríguez,MF,R,29,ESP,7,true,false,false,marking,passing
+Lorenzo Amatucci,MF,L,22,ITA,9,false,false,false,passing,playmaking
+Jonathan Asp Jensen,MF,L,20,DEN,7,false,false,false,passing,playmaking
+Mario Soriano,MF,R,24,ESP,5,true,false,false,pace,dribbling
+Pierre-Emerick Aubameyang,FW,R,37,GAB,7,false,false,false,pace,dribbling
+Zakaria Eddahchouri,FW,R,26,NED,6,true,false,false,heading,finishing
 Yeremay Hernández,FW,R,24,ESP,3,false,false,false,pace,dribbling
-David Mella,FW,R,24,ESP,7,false,false,false,pace,finishing
-Luismi Cruz,FW,L,26,ESP,7,true,false,false,pace,dribbling
-Adama Traoré,FW,R,31,ESP,9,false,false,false,pace,dribbling
-Bil Nsongo,FW,R,24,CMR,5,false,false,false,finishing,heading
+David Mella,FW,R,21,ESP,7,false,false,false,pace,finishing
+Luismi Cruz,FW,L,25,ESP,7,true,false,false,pace,dribbling
+Adama Traoré,FW,R,30,ESP,9,false,false,false,pace,dribbling
+Bil Nsongo,FW,R,22,CMR,5,false,false,false,finishing,heading

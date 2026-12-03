@@ -1,31 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Joe Lumley,GK,R,32,ENG,6,true,false,false,reflexes,penalty-saving
-Ashley Maynard Brewer,GK,R,28,AUS,6,false,false,false,reflexes,penalty-saving
-Connal Trueman,GK,R,31,ENG,1,false,false,false,reflexes,rushing-out
+Joe Lumley,GK,R,31,ENG,6,true,false,false,reflexes,penalty-saving
+Ashley Maynard Brewer,GK,R,27,AUS,6,false,false,false,reflexes,penalty-saving
+Connal Trueman,GK,R,30,ENG,1,false,false,false,reflexes,rushing-out
 Jack Phillips,GK,R,24,ENG,8,false,false,false,positioning,reflexes
-Max Lowe,CB,L,30,ENG,6,true,false,false,pace,tackling
-Ricardo Santos,CB,R,32,CPV,6,false,false,false,stamina,heading
-Di'Shon Bernard,CB,R,24,JAM,5,false,false,false,tackling,heading
-Liam Cooper,CB,R,24,SCO,7,false,false,false,tackling,stamina
-Yan Valery,CB,R,28,TUN,7,true,false,false,stamina,tackling
+Max Lowe,CB,L,29,ENG,6,true,false,false,pace,tackling
+Ricardo Santos,CB,R,31,CPV,6,false,false,false,stamina,heading
+Di'Shon Bernard,CB,R,26,JAM,5,false,false,false,tackling,heading
+Liam Cooper,CB,R,35,SCO,7,false,false,false,tackling,stamina
+Yan Valery,CB,R,27,TUN,7,true,false,false,stamina,tackling
 Gabriel Otegbayo,FB,L,22,IRL,7,true,false,false,stamina,tackling
-Sil Swinkels,FB,L,23,NED,2,false,false,false,tackling,marking
+Sil Swinkels,FB,L,22,NED,2,false,false,false,tackling,marking
 Liam Palmer,FB,R,35,SCO,5,true,false,false,stamina,tackling
-Reece James,FB,R,27,ENG,6,false,false,false,crossing,tackling
-Callum Slattery,MF,R,28,ENG,4,true,false,false,stamina,passing
+Reece James,FB,R,33,ENG,6,false,false,false,crossing,tackling
+Callum Slattery,MF,R,27,ENG,4,true,false,false,stamina,passing
 Barry Bannan,MF,L,37,SCO,7,true,false,false,stamina,playmaking
-Sean Fusire,MF,R,22,ZIM,8,true,false,false,pace,playmaking
-Billy Mitchell,MF,R,26,ENG,5,true,false,false,stamina,passing
-Jaden Heskey,MF,R,24,ENG,3,false,false,false,marking,passing
-Tyler Onyango,MF,R,24,ENG,5,false,false,false,stamina,passing
-Jordi Liongola,MF,R,24,BDI,5,false,false,false,playmaking,pace
-Jarvis Thornton,MF,R,24,ENG,7,false,false,false,playmaking,pace
-Jamal Lowe,FW,L,33,JAM,2,true,false,false,pace,finishing
-Louie Barry,FW,L,24,ENG,6,true,false,false,pace,dribbling
-Ali Al Hamadi,FW,R,25,IRQ,4,false,false,false,pace,finishing
-Will Grainger,FW,R,24,WAL,7,false,false,false,finishing,heading
-Kieran Morrison,FW,R,24,NIR,4,false,false,false,finishing,dribbling
-Harry Gray,FW,R,24,ENG,7,false,false,false,finishing,heading
-George Brown,FW,R,24,ENG,6,false,false,false,finishing,dribbling
-Mason Burstow,FW,R,24,ENG,5,false,false,false,pace,dribbling
+Sean Fusire,MF,R,21,ZIM,8,true,false,false,pace,playmaking
+Billy Mitchell,MF,R,25,ENG,5,true,false,false,stamina,passing
+Jaden Heskey,MF,R,21,ENG,3,false,false,false,marking,passing
+Tyler Onyango,MF,R,23,ENG,5,false,false,false,stamina,passing
+Jordi Liongola,MF,R,26,BDI,5,false,false,false,playmaking,pace
+Jarvis Thornton,MF,R,20,ENG,7,false,false,false,playmaking,pace
+Jamal Lowe,FW,L,32,JAM,2,true,false,false,pace,finishing
+Louie Barry,FW,L,23,ENG,6,true,false,false,pace,dribbling
+Ali Al Hamadi,FW,R,24,IRQ,4,false,false,false,pace,finishing
+Will Grainger,FW,R,18,WAL,7,false,false,false,finishing,heading
+Kieran Morrison,FW,R,20,NIR,4,false,false,false,finishing,dribbling
+Harry Gray,FW,R,18,ENG,7,false,false,false,finishing,heading
+George Brown,FW,R,20,ENG,6,false,false,false,finishing,dribbling
+Mason Burstow,FW,R,23,ENG,5,false,false,false,pace,dribbling
 Davis Keillor Dunn,FW,L,29,ENG,7,false,false,false,stamina,pace

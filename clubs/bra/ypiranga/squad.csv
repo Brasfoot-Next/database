@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Edu Araújo,GK,R,24,BRA,8,true,false,false,positioning,penalty-saving
+Zé Carlos,GK,R,41,BRA,6,false,false,false,positioning,penalty-saving
+Lucas Maticoli,GK,R,24,BRA,4,false,false,false,positioning,rushing-out
+Cleiton,CB,R,24,BRA,7,true,false,false,tackling,marking
+Willian Gomes,CB,R,24,BRA,9,true,false,false,tackling,pace
+Reinaldo,CB,R,24,BRA,8,false,false,false,tackling,marking
+Léo Gobo,FB,R,24,BRA,7,true,false,false,tackling,marking
+Walce,FB,R,27,BRA,4,true,false,false,tackling,heading
+Adilson Júnior,FB,R,24,BRA,9,false,false,false,tackling,marking
+Wesllen,FB,R,24,BRA,9,false,false,false,tackling,finishing
+Robson Lopes,MF,R,24,BRA,8,true,false,false,marking,passing
+Léo Rafael,MF,R,25,BRA,3,true,false,false,tackling,passing
+Allison,MF,R,24,BRA,5,true,false,false,passing,finishing
+Lucas Ramos,MF,R,25,BRA,3,true,false,false,marking,passing
+Dudu,MF,R,24,BRA,4,false,false,false,passing,pace
+Dionísio,MF,R,32,BRA,8,false,false,false,marking,passing
+Kauan Bruno,MF,R,24,BRA,9,false,false,false,marking,pace
+Ramon Vinicius,MF,R,26,BRA,3,false,false,false,tackling,finishing
+Nathan Zamith,MF,R,24,BRA,9,false,false,false,passing,finishing
+Felipe Ferreira,FW,R,32,BRA,3,true,false,false,dribbling,passing
+Vinicius Charopem,FW,R,24,BRA,7,true,false,false,finishing,heading
+Henrique,FW,R,33,BRA,8,false,false,false,finishing,heading
+Gustavo Simões,FW,R,24,BRA,8,false,false,false,finishing,heading
+Marcelinho,FW,R,30,BRA,6,false,false,false,dribbling,passing

@@ -2,31 +2,31 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Alexander Nubel,GK,R,30,GER,6,true,false,false,reflexes,penalty-saving
 Doğan Alemdar,GK,R,24,TUR,7,false,false,false,rushing-out,penalty-saving
 Emir Yaşar,GK,R,24,TUR,5,false,false,false,positioning,penalty-saving
-Kassoum Ouattara,CB,R,24,CIV,4,false,false,false,tackling,pace
-Emmanuel Agbadou,CB,R,30,CIV,6,false,false,false,pace,tackling
-Rıdvan Yılmaz,CB,R,24,TUR,8,false,false,false,tackling,heading
-Tiago Djaló,CB,R,27,POR,5,true,false,false,pace,tackling
+Kassoum Ouattara,CB,R,22,CIV,4,false,false,false,tackling,pace
+Emmanuel Agbadou,CB,R,29,CIV,6,false,false,false,pace,tackling
+Tiago Djaló,CB,R,26,POR,5,true,false,false,pace,tackling
 Umit Akdag,CB,L,23,ROU,7,false,false,false,heading,tackling
 Emirhan Topcu,CB,L,26,TUR,6,true,false,false,tackling,pace
-Yasin Ozcan,FB,L,21,TUR,6,false,false,false,pace,tackling
-Amir Murillo,FB,L,31,PAN,2,true,false,false,pace,stamina
-Taylan Bulut,FB,R,21,GER,1,true,false,false,pace,stamina
-Azem Yortaç,FB,R,24,TUR,9,false,false,false,tackling,heading
+Yasin Ozcan,CB,L,20,TUR,6,false,false,false,pace,tackling
+Azem Yortaç,CB,R,24,TUR,9,false,false,false,tackling,heading
+Rıdvan Yılmaz,FB,L,25,TUR,8,true,false,false,crossing,passing
+Taylan Bulut,FB,R,20,GER,1,true,false,false,pace,stamina
+Amir Murillo,FB,R,30,PAN,2,false,false,false,pace,stamina
 Wilfred Ndidi,MF,R,30,NGA,7,true,false,false,stamina,tackling
-Salih Ozcan,MF,R,29,TUR,7,true,false,false,tackling,stamina
-Kartal Yılmaz,MF,R,24,TUR,5,true,false,false,tackling,marking
+Salih Ozcan,MF,R,28,TUR,7,true,false,false,tackling,stamina
+Kartal Yılmaz,MF,R,26,TUR,5,true,false,false,tackling,marking
 Orkun Kokcu,MF,L,26,TUR,9,true,false,false,stamina,playmaking
 Junior Olaitan,MF,R,24,BEN,3,false,false,false,tackling,heading
 Vaclav Cerny,MF,L,29,CZE,8,false,false,false,stamina,pace
 Leandro Trossard,MF,L,32,BEL,4,false,false,false,dribbling,finishing
-Fabio Miretti,MF,R,24,ITA,8,false,false,false,passing,playmaking
+Fabio Miretti,MF,R,23,ITA,8,false,false,false,passing,playmaking
 Ozan Sevim,MF,R,24,TUR,7,false,false,false,dribbling,passing
-Milot Rashica,FW,L,31,KVX,5,true,false,false,pace,stamina
-Oh Hyeon Gyu,FW,R,26,KOR,9,true,false,false,pace,stamina
-Ernest Poku,FW,R,23,NED,10,false,false,false,pace,stamina
-Mustafa Erhan Hekimoglu,FW,R,20,TUR,7,false,false,false,pace,stamina
-Dusan Vlahovic,FW,L,27,SRB,6,false,false,false,finishing,heading
-İlhan Fakılı,FW,R,24,TUR,5,false,false,false,finishing,stamina
+Milot Rashica,FW,L,30,KVX,5,true,false,false,pace,stamina
+Oh Hyeon Gyu,FW,R,25,KOR,9,true,false,false,pace,stamina
+Ernest Poku,FW,R,22,NED,10,false,false,false,pace,stamina
+Mustafa Erhan Hekimoglu,FW,R,19,TUR,7,false,false,false,pace,stamina
+Dusan Vlahovic,FW,L,26,SRB,6,false,false,false,finishing,heading
+İlhan Fakılı,FW,R,20,TUR,5,false,false,false,finishing,stamina
 Sami Bircan,FW,R,24,TUR,4,false,false,false,finishing,passing
-Can Keleş,FW,R,24,AUT,8,false,false,false,finishing,passing
-Semih Kılıçsoy,FW,R,24,TUR,6,false,false,false,finishing,dribbling
+Can Keleş,FW,R,25,AUT,8,false,false,false,finishing,passing
+Semih Kılıçsoy,FW,R,21,TUR,6,false,false,false,finishing,dribbling

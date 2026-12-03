@@ -1,0 +1,14 @@
+name = "Ferroviária"
+country = "BRA"
+state = "SP"
+level = 11
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Fonte Luminosa"
+capacity = 20000
+
+[coach]
+name = "Rogério Corrêa"
+country = "BRA"

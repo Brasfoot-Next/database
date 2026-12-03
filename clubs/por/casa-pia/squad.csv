@@ -1,30 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Patrick Sequeira,GK,R,24,CRC,4,false,false,false,positioning,reflexes
-Daniel Azevedo,GK,R,29,POR,7,false,false,false,positioning,reflexes
-André Gomes,GK,R,34,POR,9,false,false,false,playmaking,passing
+Patrick Sequeira,GK,R,27,CRC,4,false,false,false,positioning,reflexes
+Daniel Azevedo,GK,R,28,POR,7,false,false,false,positioning,reflexes
+André Gomes,GK,R,22,POR,9,false,false,false,playmaking,passing
 Ivan Mandic,GK,L,24,CRO,5,true,false,false,reflexes,positioning
 Khaly,CB,R,23,ANG,6,false,false,false,tackling,pace
-João Goulart,CB,R,27,POR,7,true,false,false,marking,tackling
+João Goulart,CB,R,26,POR,7,true,false,false,marking,tackling
 Kevin Prieto,CB,R,24,URU,5,false,false,false,pace,stamina
-Kaique Rocha,CB,R,26,BRA,6,true,false,false,tackling,heading
-David Sousa,CB,L,26,BRA,5,false,false,false,heading,tackling
-Abdu Conté,FB,L,29,POR,7,true,false,false,pace,dribbling
-André Geraldes,FB,R,36,POR,4,true,false,false,pace,stamina
+Kaique Rocha,CB,R,25,BRA,6,true,false,false,tackling,heading
+David Sousa,CB,L,25,BRA,5,false,false,false,heading,tackling
+Abdu Conté,FB,L,28,POR,7,true,false,false,pace,dribbling
+André Geraldes,FB,R,35,POR,4,true,false,false,pace,stamina
 Lipe,FB,R,24,BRA,7,false,false,false,tackling,marking
-Pedro Rosas,FB,R,24,POR,3,false,false,false,tackling,marking
+Pedro Rosas,FB,R,26,POR,3,false,false,false,tackling,marking
 Gabi,MF,R,24,POR,4,true,false,false,marking,stamina
-Mo Salah,MF,R,24,BEL,8,true,false,false,finishing,passing
-Selvi Clua,MF,R,24,ESP,8,true,false,false,passing,finishing
-Sebastian Perez,MF,R,34,COL,6,false,false,false,passing,stamina
+Mo Salah,MF,R,22,BEL,8,true,false,false,finishing,passing
+Selvi Clua,MF,R,21,ESP,8,true,false,false,passing,finishing
+Sebastian Perez,MF,R,33,COL,6,false,false,false,passing,stamina
 Abdu Dafé,MF,R,24,POR,6,true,false,false,marking,stamina
-João Rego,MF,R,22,POR,9,false,false,false,dribbling,passing
+João Rego,MF,R,21,POR,9,false,false,false,dribbling,passing
 Benjamin Pauwels,MF,R,22,BEL,5,false,false,false,pace,dribbling
-Lawrence Ofori,MF,R,29,GHA,5,false,false,false,pace,stamina
-João Pedro,MF,L,24,BRA,10,false,false,false,heading,pace
-Henrique Araújo,FW,R,25,POR,6,true,false,false,finishing,heading
-Rochinha,FW,R,24,POR,5,false,false,false,finishing,pace
-Evans Maurin,FW,R,26,FRA,7,false,false,false,pace,dribbling
-Alassana Jatta,FW,R,28,GAM,6,false,false,false,pace,stamina
+Lawrence Ofori,MF,R,28,GHA,5,false,false,false,pace,stamina
+Henrique Araújo,FW,R,24,POR,6,true,false,false,finishing,heading
+Rochinha,FW,R,31,POR,5,false,false,false,finishing,pace
+Evans Maurin,FW,R,25,FRA,7,false,false,false,pace,dribbling
+Alassana Jatta,FW,R,27,GAM,6,false,false,false,pace,stamina
 Aymen Zouin,FW,R,24,MAR,9,false,false,false,finishing,dribbling
-Jeremy Livolant,FW,R,29,FRA,5,true,false,false,pace,stamina
-Cassiano,FW,R,38,BRA,5,false,false,false,heading,finishing
+Jeremy Livolant,FW,R,28,FRA,5,true,false,false,pace,stamina
+Cassiano,FW,R,37,BRA,5,false,false,false,heading,finishing

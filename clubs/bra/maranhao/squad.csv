@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Jean,GK,R,24,BRA,3,true,false,false,positioning,reflexes
+Victor Guilherme,GK,R,24,BRA,9,false,false,false,rushing-out,penalty-saving
+Ball,CB,R,24,BRA,7,true,false,false,tackling,finishing
+Edson Fernando,CB,R,24,BRA,5,true,false,false,tackling,pace
+Iran,CB,R,31,BRA,8,false,false,false,tackling,heading
+Almeida,FB,R,24,BRA,8,true,false,false,tackling,stamina
+André Radija,FB,R,24,BRA,5,true,false,false,tackling,pace
+Rodrigo Negueba,FB,R,24,BRA,5,false,false,false,tackling,stamina
+Maurício Maranhão,FB,R,24,BRA,6,false,false,false,tackling,marking
+Railson,MF,R,24,BRA,9,true,false,false,playmaking,passing
+Jorge Rocha,MF,R,24,BRA,5,true,false,false,playmaking,pace
+Vagalume,MF,R,24,BRA,9,true,false,false,playmaking,pace
+Pedro Lucas,MF,R,24,BRA,7,true,false,false,tackling,heading
+Rodrigo,MF,R,32,BRA,9,false,false,false,finishing,passing
+Luis Gustavo,MF,R,24,BRA,6,false,false,false,marking,stamina
+Peu,MF,R,24,BRA,9,false,false,false,tackling,passing
+Felipe Sales,FW,R,24,BRA,3,true,false,false,finishing,heading
+Erverson,FW,R,24,BRA,6,true,false,false,finishing,heading
+Pimentinha,FW,R,39,BRA,6,false,false,false,finishing,heading
+Kleberson,FW,R,24,BRA,6,false,false,false,finishing,pace
+Rafael Texieira,FW,R,24,BRA,4,false,false,false,finishing,heading
+Ronald Makalysten,FW,R,24,BRA,3,false,false,false,dribbling,finishing
+Felipe Cruz,FW,R,26,BRA,4,false,false,false,finishing,pace

@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Diego Romero,GK,R,26,PER,6,true,false,false,positioning,rushing-out
+Diego Romero,GK,R,25,PER,6,true,false,false,positioning,rushing-out
 Jhefferson Rodríguez,GK,L,21,PER,3,false,false,false,positioning,reflexes
-Miguel Vargas,GK,R,31,CHI,7,false,false,false,positioning,reflexes
-Caín Fara,CB,R,33,ARG,7,true,false,false,tackling,heading
+Miguel Vargas,GK,R,30,CHI,7,false,false,false,positioning,reflexes
+Caín Fara,CB,R,32,ARG,7,true,false,false,tackling,heading
 Williams Riveros,CB,R,34,PAR,6,false,false,false,marking,tackling
-Anderson Santamaría,CB,R,35,PER,5,true,false,false,heading,stamina
-César Inga,FB,L,25,PER,6,true,false,false,pace,tackling
+Anderson Santamaría,CB,R,34,PER,5,true,false,false,heading,stamina
+César Inga,FB,L,24,PER,6,true,false,false,pace,tackling
 Jorge Gutiérrez,FB,L,28,PAN,1,false,false,false,pace,crossing
 Matías Di Benedetto,FB,R,34,ARG,3,true,false,false,tackling,marking
-Aldo Corzo,FB,R,38,PER,5,false,false,false,marking,heading
-Horacio Calcaterra,MF,R,38,PER,5,false,false,false,passing,crossing
+Aldo Corzo,FB,R,37,PER,5,false,false,false,marking,heading
+Horacio Calcaterra,MF,R,37,PER,5,false,false,false,passing,crossing
 Juan Manuel Requena,MF,L,28,ARG,4,true,false,false,passing,playmaking
-Jairo Concha,MF,L,28,PER,6,true,false,false,playmaking,stamina
-Jordan Guivin,MF,R,29,PER,5,false,false,false,pace,dribbling
-Jorge Murrugarra,MF,R,30,PER,8,true,false,false,passing,tackling
+Jairo Concha,MF,L,27,PER,6,true,false,false,playmaking,stamina
+Jordan Guivin,MF,R,28,PER,5,false,false,false,pace,dribbling
+Jorge Murrugarra,MF,R,29,PER,8,true,false,false,passing,tackling
 Adrián Quiroz,MF,L,28,PER,10,true,false,false,playmaking,passing
 Diogo Vásquez,MF,R,20,PER,5,false,false,false,finishing,playmaking
 Fabián Cabanillas,MF,R,22,PER,7,false,false,false,tackling,marking
-Piero Quispe,MF,R,24,PER,4,false,false,false,finishing,passing
+Piero Quispe,MF,R,25,PER,4,false,false,false,finishing,passing
 Héctor Fértoli,FW,L,32,ARG,5,false,false,false,pace,dribbling
-José Rivera,FW,R,30,PER,7,true,false,false,dribbling,finishing
-Gianluca Lapadula,FW,L,37,PER,5,false,false,false,finishing,heading
-Edison Flores,FW,L,33,PER,1,false,false,false,dribbling,pace
-Álex Valera,FW,L,31,PER,5,true,false,false,heading,finishing
+José Rivera,FW,R,29,PER,7,true,false,false,dribbling,finishing
+Gianluca Lapadula,FW,L,36,PER,5,false,false,false,finishing,heading
+Edison Flores,FW,L,32,PER,1,false,false,false,dribbling,pace
+Álex Valera,FW,L,30,PER,5,true,false,false,heading,finishing
 Andy Polo,FW,R,32,PER,10,false,false,false,pace,stamina
-Lisandro Alzugaray,FW,L,37,ARG,4,false,false,false,finishing,passing
+Lisandro Alzugaray,FW,L,36,ARG,4,false,false,false,finishing,passing
 Christopher Loayza,FW,R,20,PER,6,false,false,false,pace,crossing
 Nicolás Rengifo,FW,R,20,PER,6,false,false,false,heading,stamina
-Bryan Reyna,FW,L,29,PER,2,false,false,false,pace,dribbling
+Bryan Reyna,FW,L,28,PER,2,false,false,false,pace,dribbling

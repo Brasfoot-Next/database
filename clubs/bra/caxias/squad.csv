@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Marcelo Dal Soler,GK,R,24,BRA,3,true,false,false,positioning,rushing-out
+Gabriel Toebe,GK,R,24,BRA,4,false,false,false,positioning,reflexes
+Vitor Gabriel,CB,R,24,BRA,6,true,false,false,tackling,pace
+Ianson,CB,R,31,BRA,3,true,false,false,tackling,marking
+Mancha,CB,R,24,BRA,7,false,false,false,heading,stamina
+Roberto,CB,R,36,BRA,3,false,false,false,tackling,marking
+Windson,CB,R,24,BRA,8,false,false,false,tackling,stamina
+Maurício,FB,R,24,BRA,6,true,false,false,heading,stamina
+Felipe Albuquerque,FB,R,27,BRA,5,true,false,false,tackling,finishing
+André,FB,R,24,BRA,8,false,false,false,tackling,marking
+Vitinho,FB,R,24,BRA,8,false,false,false,tackling,marking
+Breno Santos,MF,R,24,BRA,3,true,false,false,tackling,heading
+Marcelo Freitas,MF,R,32,BRA,5,true,false,false,tackling,passing
+Matheus Anjos,MF,R,28,BRA,5,true,false,false,playmaking,pace
+Grígor,MF,R,24,BRA,4,true,false,false,passing,finishing
+Ravanelli,MF,R,29,BRA,5,false,false,false,dribbling,passing
+Matheus Nunes,MF,R,23,BRA,3,false,false,false,playmaking,passing
+Dentinho,FW,R,29,BRA,6,true,false,false,finishing,passing
+Diego Quirino,FW,R,33,BRA,3,true,false,false,dribbling,passing
+Vitor Feijão,FW,R,30,BRA,6,false,false,false,pace,dribbling
+Salatiel,FW,R,34,BRA,4,false,false,false,dribbling,passing
+Jhonatan Ribeiro,FW,R,24,BRA,8,false,false,false,finishing,passing
+Calyson,FW,R,24,BRA,7,false,false,false,finishing,passing
+João Lucas,FW,R,24,BRA,8,false,false,false,finishing,heading

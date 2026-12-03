@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-James Beadle,GK,R,23,ENG,5,true,false,false,reflexes,positioning
-Ryan Allsop,GK,R,35,ENG,8,false,false,false,reflexes,rushing-out
+James Beadle,GK,R,22,ENG,5,true,false,false,reflexes,positioning
+Ryan Allsop,GK,R,34,ENG,8,false,false,false,reflexes,rushing-out
 Brad Mayo,GK,R,22,ENG,6,false,false,false,positioning,rushing-out
-Christoph Klarer,CB,L,27,AUT,7,true,false,false,tackling,marking
-Phil Neumann,CB,R,30,GER,5,true,false,false,stamina,pace
-Dael Fry,CB,R,30,ENG,4,false,false,false,marking,heading
-Ethan Laird,FB,L,26,ENG,6,true,false,false,pace,dribbling
-Lee Buchanan,FB,L,26,ENG,5,false,false,false,pace,stamina
-Alex Cochrane,FB,L,27,ENG,5,false,false,false,stamina,pace
-Kristoffer Lund,FB,L,25,USA,2,false,false,false,pace,stamina
+Christoph Klarer,CB,L,26,AUT,7,true,false,false,tackling,marking
+Phil Neumann,CB,R,29,GER,5,true,false,false,stamina,pace
+Dael Fry,CB,R,29,ENG,4,false,false,false,marking,heading
+Ethan Laird,FB,L,25,ENG,6,true,false,false,pace,dribbling
+Lee Buchanan,FB,L,25,ENG,5,false,false,false,pace,stamina
+Alex Cochrane,FB,L,26,ENG,5,false,false,false,stamina,pace
+Kristoffer Lund,FB,L,24,USA,2,false,false,false,pace,stamina
 Bright Osayi Samuel,FB,R,29,NGA,2,true,false,false,pace,dribbling
-Carlos Vicente,MF,R,28,ESP,6,true,false,false,pace,crossing
-Paik Seung Ho,MF,L,30,KOR,5,true,false,false,stamina,dribbling
-Demarai Gray,MF,L,31,JAM,10,true,false,false,pace,dribbling
-Scott Wright,MF,R,30,SCO,6,false,false,false,pace,dribbling
+Carlos Vicente,MF,R,27,ESP,6,true,false,false,pace,crossing
+Paik Seung Ho,MF,L,29,KOR,5,true,false,false,stamina,dribbling
+Demarai Gray,MF,L,30,JAM,10,true,false,false,pace,dribbling
+Scott Wright,MF,R,29,SCO,6,false,false,false,pace,dribbling
 Marc Leonard,MF,R,25,SCO,8,false,false,false,stamina,pace
 Jhon Solis,MF,R,22,COL,6,false,false,false,stamina,passing
 Max Bird,MF,L,26,ENG,4,false,false,false,stamina,passing
 Taylor Gardner Hickman,MF,R,25,ENG,5,false,false,false,pace,passing
-Tomoki Iwata,MF,R,30,JPN,6,true,false,false,stamina,pace
+Tomoki Iwata,MF,R,29,JPN,6,true,false,false,stamina,pace
 Cobi Maddox,MF,R,24,ENG,5,false,false,false,playmaking,dribbling
-August Priske,FW,R,23,DEN,5,true,false,false,pace,heading
-Patrick Roberts,FW,L,30,ENG,5,false,false,false,pace,dribbling
+August Priske,FW,R,22,DEN,5,true,false,false,pace,heading
+Patrick Roberts,FW,L,29,ENG,5,false,false,false,pace,dribbling
 Liam Millar,FW,L,27,CAN,6,false,false,false,pace,dribbling
 Jay Stansfield,FW,R,24,ENG,6,true,false,false,pace,stamina
-Luis Vazquez,FW,R,26,ARG,6,false,false,false,heading,stamina
-Marvin Ducksch,FW,R,33,GER,7,false,false,false,playmaking,crossing
+Luis Vazquez,FW,R,25,ARG,6,false,false,false,heading,stamina
+Marvin Ducksch,FW,R,32,GER,7,false,false,false,playmaking,crossing

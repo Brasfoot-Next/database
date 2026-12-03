@@ -1,0 +1,14 @@
+name = "Gama"
+country = "BRA"
+state = "DF"
+level = 9
+reputation = 1
+colors = ["#016637", "#FFFFFF"]
+
+[stadium]
+name = "Bezerrão"
+capacity = 20310
+
+[coach]
+name = "Luiz Carlos Souza"
+country = "BRA"

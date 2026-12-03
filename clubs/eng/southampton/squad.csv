@@ -1,26 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Daniel Peretz,GK,L,23,ISR,2,true,false,false,positioning,penalty-saving
+Daniel Peretz,GK,L,26,ISR,2,true,false,false,positioning,penalty-saving
 George Long,GK,L,33,ENG,6,false,false,false,reflexes,penalty-saving
-Jamie Jones,GK,R,24,ENG,4,false,false,false,positioning,reflexes
-Aaron Ramsdale,GK,R,29,ENG,6,false,false,false,reflexes,penalty-saving
-Jack Stephens,CB,R,33,ENG,6,true,false,false,heading,tackling
-Zach Abbott,CB,R,21,ENG,5,false,false,false,tackling,marking
-Keven Schlotterbeck,CB,L,30,GER,8,false,false,false,tackling,heading
-Nathan Wood,CB,R,25,ENG,8,true,false,false,pace,tackling
-Welington,CB,L,26,BRA,1,false,false,false,pace,dribbling
-Ryan Manning,FB,L,31,IRL,5,true,false,false,stamina,crossing
-Mads Roerslev,FB,R,28,DEN,6,true,false,false,crossing,stamina
+Jamie Jones,GK,R,37,ENG,4,false,false,false,positioning,reflexes
+Aaron Ramsdale,GK,R,28,ENG,6,false,false,false,reflexes,penalty-saving
+Jack Stephens,CB,R,32,ENG,6,true,false,false,heading,tackling
+Zach Abbott,CB,R,20,ENG,5,false,false,false,tackling,marking
+Keven Schlotterbeck,CB,L,29,GER,8,false,false,false,tackling,heading
+Nathan Wood,CB,R,24,ENG,8,true,false,false,pace,tackling
+Welington,CB,L,25,BRA,1,false,false,false,pace,dribbling
+Ryan Manning,FB,L,30,IRL,5,true,false,false,stamina,crossing
+Mads Roerslev,FB,R,27,DEN,6,true,false,false,crossing,stamina
 James Bree,FB,R,29,ENG,6,false,false,false,tackling,crossing
-Flynn Downes,MF,L,28,ENG,2,true,false,false,stamina,passing
+Flynn Downes,MF,L,27,ENG,2,true,false,false,stamina,passing
 Léo Scienza,MF,L,28,BRA,7,true,false,false,pace,dribbling
-Caspar Jander,MF,R,24,GER,4,true,false,false,stamina,passing
-Finn Azaz,MF,R,27,IRL,7,true,false,false,stamina,playmaking
-Tom Fellows,MF,R,24,ENG,7,false,false,false,pace,crossing
-Samuel Edozie,MF,L,24,ENG,6,false,false,false,pace,dribbling
+Caspar Jander,MF,R,23,GER,4,true,false,false,stamina,passing
+Finn Azaz,MF,R,26,IRL,7,true,false,false,stamina,playmaking
+Tom Fellows,MF,R,23,ENG,7,false,false,false,pace,crossing
+Samuel Edozie,MF,L,23,ENG,6,false,false,false,pace,dribbling
 Cam Bragg,MF,R,24,SCO,4,false,false,false,passing,pace
-Kuryu Matsuki,MF,L,24,JPN,5,false,false,false,stamina,dribbling
-Romeo Akachukwu,MF,R,24,IRL,6,false,false,false,passing,finishing
+Kuryu Matsuki,MF,L,23,JPN,5,false,false,false,stamina,dribbling
+Romeo Akachukwu,MF,R,20,IRL,6,false,false,false,passing,finishing
 James Ward Prowse,MF,L,32,ENG,4,false,false,false,crossing,stamina
-Cyle Larin,FW,R,32,CAN,7,true,false,false,finishing,heading
-Lewis Dobbin,FW,L,24,ENG,10,true,false,false,pace,dribbling
+Cyle Larin,FW,R,31,CAN,7,true,false,false,finishing,heading
+Lewis Dobbin,FW,L,23,ENG,10,true,false,false,pace,dribbling
 Divin Mubama,FW,L,22,ENG,3,false,false,false,pace,finishing

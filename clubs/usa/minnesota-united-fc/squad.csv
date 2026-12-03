@@ -1,6 +1,4 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Robin Lod,FW,L,33,FIN,3,false,false,false,playmaking,passing
-Dominik Fitz,MF,R,27,AUT,5,true,false,false,stamina,playmaking
 Julian Gressel,FW,R,32,USA,6,false,false,false,stamina,crossing
 Joaquin Pereyra,MF,L,27,ARG,7,true,false,false,playmaking,passing
 Bongokuhle Hlongwane,FB,R,26,USA,3,true,false,false,pace,stamina
@@ -18,5 +16,4 @@ Carlos Harvey,CB,R,26,PAN,7,false,false,false,tackling,passing
 DJ Taylor,FB,R,29,USA,2,false,false,false,pace,stamina
 Morris Duggan,CB,L,25,GER,5,true,false,false,tackling,pace
 Loic Mesanvi,FW,L,23,USA,6,false,false,false,pace,finishing
-Dayne St Clair,GK,L,29,CAN,10,true,false,false,reflexes,penalty-saving
 Alec Smir,GK,R,27,USA,5,false,false,false,penalty-saving,rushing-out

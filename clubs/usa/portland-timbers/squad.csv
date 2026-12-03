@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Trey Muse,GK,R,28,USA,5,true,false,false,reflexes,positioning
+Trey Muse,GK,R,27,USA,5,true,false,false,reflexes,positioning
 Hunter Sulte,GK,R,24,USA,4,false,false,false,positioning,penalty-saving
-James Pantemis,GK,L,30,CAN,1,false,false,false,reflexes,positioning
-Joel Waterman,CB,R,31,CAN,6,false,false,false,passing,marking
-Kamal Miller,CB,L,30,CAN,5,true,false,false,stamina,pace
-Alex Bonetig,CB,L,25,AUS,5,false,false,false,stamina,tackling
+James Pantemis,GK,L,29,CAN,1,false,false,false,reflexes,positioning
+Joel Waterman,CB,R,30,CAN,6,false,false,false,passing,marking
+Kamal Miller,CB,L,29,CAN,5,true,false,false,stamina,pace
+Alex Bonetig,CB,L,24,AUS,5,false,false,false,stamina,tackling
 Ronald Hernandez,CB,L,29,VEN,7,false,false,false,pace,stamina
 Sawyer Jura,CB,R,24,USA,4,false,false,false,tackling,marking
-Zac Mcgraw,CB,R,30,CAN,5,false,false,false,heading,stamina
+Zac Mcgraw,CB,R,29,CAN,5,false,false,false,heading,stamina
 Finn Surman,CB,R,23,NZL,3,true,false,false,stamina,tackling
 Ian Smith,CB,L,25,USA,5,false,false,false,tackling,stamina
-Eric Miller,FB,L,34,USA,7,true,false,false,stamina,pace
+Eric Miller,FB,L,33,USA,7,true,false,false,stamina,pace
 Brandon Bye,FB,R,31,USA,5,false,false,false,stamina,pace
-Jimer Fory,FB,R,25,COL,6,true,false,false,stamina,pace
-Juan David Mosquera,FB,R,25,COL,5,false,false,false,stamina,pace
-David da Costa,MF,R,26,POR,3,true,false,false,dribbling,crossing
-Cole Bassett,MF,R,26,USA,7,true,false,false,playmaking,stamina
-Diego Chara,MF,R,41,COL,6,false,false,false,stamina,tackling
-Omir Fernandez,MF,R,28,USA,5,true,false,false,pace,dribbling
+Jimer Fory,FB,R,24,COL,6,true,false,false,stamina,pace
+Juan David Mosquera,FB,R,24,COL,5,false,false,false,stamina,pace
+David da Costa,MF,R,25,POR,3,true,false,false,dribbling,crossing
+Cole Bassett,MF,R,25,USA,7,true,false,false,playmaking,stamina
+Diego Chara,MF,R,40,COL,6,false,false,false,stamina,tackling
+Omir Fernandez,MF,R,27,USA,5,true,false,false,pace,dribbling
 José Caicedo,MF,R,24,COL,6,false,false,false,tackling,marking
-Eric Izoita,MF,R,24,USA,6,false,false,false,passing,finishing
-Joao Ortiz,MF,R,31,ECU,7,true,false,false,stamina,pace
+Eric Izoita,MF,R,19,USA,6,false,false,false,passing,finishing
+Joao Ortiz,MF,R,30,ECU,7,true,false,false,stamina,pace
 Ariel Lassiter,FW,L,32,CRC,7,false,false,false,pace,stamina
-Antony,FW,L,26,BRA,6,true,false,false,pace,dribbling
-Vincent Janssen,FW,L,33,NED,8,false,false,false,stamina,finishing
-Alexander Aravena,FW,R,20,CHI,1,false,false,false,dribbling,finishing
+Antony,FW,L,25,BRA,6,true,false,false,pace,dribbling
+Vincent Janssen,FW,L,32,NED,8,false,false,false,stamina,finishing
+Alexander Aravena,FW,R,24,CHI,1,false,false,false,dribbling,finishing
 Gage Guerra,FW,R,24,USA,6,false,false,false,pace,finishing
 Kristoffer Velde,FW,L,27,NOR,7,true,false,false,pace,stamina

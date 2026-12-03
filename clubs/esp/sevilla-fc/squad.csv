@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Odysseas Vlachodimos,GK,R,33,GRE,5,true,false,false,penalty-saving,positioning
-Fran González,GK,R,22,ESP,7,false,false,false,reflexes,positioning
+Odysseas Vlachodimos,GK,R,32,GRE,5,true,false,false,penalty-saving,positioning
+Fran González,GK,R,21,ESP,7,false,false,false,reflexes,positioning
 Rafa Romero,GK,L,24,ESP,4,false,false,false,reflexes,positioning
-Julio Díaz,CB,R,24,ESP,3,false,false,false,tackling,heading
-Kike Salas,CB,L,25,ESP,6,true,false,false,heading,marking
-Andrés Castrín,CB,R,24,ESP,6,true,false,false,tackling,heading
-Arouna Sangante,CB,R,25,SEN,1,false,false,false,tackling,heading
-Fábio Cardoso,CB,R,33,POR,7,false,false,false,heading,marking
-Gabriel Suazo,FB,L,30,CHI,5,true,false,false,stamina,tackling
-Marcão,FB,L,31,BRA,5,false,false,false,stamina,tackling
-Juan Iglesias,FB,R,29,ESP,5,true,false,false,pace,stamina
+Julio Díaz,CB,R,21,ESP,3,false,false,false,tackling,heading
+Kike Salas,CB,L,24,ESP,6,true,false,false,heading,marking
+Andrés Castrín,CB,R,23,ESP,6,true,false,false,tackling,heading
+Arouna Sangante,CB,R,24,SEN,1,false,false,false,tackling,heading
+Fábio Cardoso,CB,R,32,POR,7,false,false,false,heading,marking
+Gabriel Suazo,FB,L,29,CHI,5,true,false,false,stamina,tackling
+Marcão,FB,L,30,BRA,5,false,false,false,stamina,tackling
+Juan Iglesias,FB,R,28,ESP,5,true,false,false,pace,stamina
 José Ángel Carmona,FB,R,24,ESP,6,false,false,false,tackling,heading
-Lucien Agoume,MF,R,25,FRA,7,true,false,false,passing,stamina
-Giorgi Kochorashvili,MF,R,28,GEO,6,true,false,false,stamina,passing
+Lucien Agoume,MF,R,24,FRA,7,true,false,false,passing,stamina
+Giorgi Kochorashvili,MF,R,27,GEO,6,true,false,false,stamina,passing
 Peque Fernández,MF,R,24,ESP,7,true,false,false,passing,finishing
-Manu Bueno,MF,L,23,ESP,5,true,false,false,passing,dribbling
-Jon Guridi,MF,R,24,ESP,7,false,false,false,playmaking,finishing
-Youssouf Fofana,MF,R,28,FRA,4,false,false,false,stamina,tackling
+Manu Bueno,MF,L,22,ESP,5,true,false,false,passing,dribbling
+Jon Guridi,MF,R,31,ESP,7,false,false,false,playmaking,finishing
+Youssouf Fofana,MF,R,27,FRA,4,false,false,false,stamina,tackling
 Alfon González,FW,R,24,ESP,3,false,false,false,finishing,passing
-Robbie Ure,FW,R,23,SCO,10,false,false,false,stamina,pace
-Ruben Vargas,FW,R,29,SUI,6,true,false,false,pace,stamina
-Isaac Romero,FW,L,27,ESP,6,true,false,false,pace,heading
+Robbie Ure,FW,R,22,SCO,10,false,false,false,stamina,pace
+Ruben Vargas,FW,R,28,SUI,6,true,false,false,pace,stamina
+Isaac Romero,FW,L,26,ESP,6,true,false,false,pace,heading
 Lucas Stassin,FW,R,22,BEL,6,false,false,false,finishing,dribbling
-Félix Correia,FW,L,26,POR,6,false,false,false,pace,stamina
-Chidera Ejuke,FW,R,29,NGA,6,false,false,false,pace,dribbling
-Miguel Sierra,FW,R,24,ESP,6,false,false,false,finishing,pace
+Félix Correia,FW,L,25,POR,6,false,false,false,pace,stamina
+Chidera Ejuke,FW,R,28,NGA,6,false,false,false,pace,dribbling
+Miguel Sierra,FW,R,22,ESP,6,false,false,false,finishing,pace

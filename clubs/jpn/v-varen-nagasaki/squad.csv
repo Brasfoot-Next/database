@@ -1,9 +1,9 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Masaaki Goto,GK,R,33,JPN,6,true,false,false,rushing-out,reflexes
-Go Hatano,GK,L,29,JPN,7,false,false,false,rushing-out,reflexes
+Masaaki Goto,GK,R,32,JPN,6,true,false,false,rushing-out,reflexes
+Go Hatano,GK,L,28,JPN,7,false,false,false,rushing-out,reflexes
 Kaito Ioka,GK,R,29,JPN,5,false,false,false,reflexes,positioning
 Luka Radotic,GK,L,27,SRB,1,false,false,false,rushing-out,positioning
-Eduardo,CB,R,34,BRA,3,false,false,false,marking,heading
+Eduardo,CB,R,33,BRA,3,false,false,false,marking,heading
 Yusei Egawa,CB,L,26,JPN,5,false,false,false,marking,stamina
 Takuma Ominami,CB,L,29,JPN,5,true,false,false,pace,stamina
 Ikki Arai,CB,L,33,JPN,6,false,false,false,heading,passing
@@ -11,25 +11,25 @@ Kanta Doi,CB,R,22,JPN,6,true,false,false,tackling,stamina
 Shunya Yoneda,FB,L,31,JPN,7,true,false,false,pace,crossing
 Keita Takahata,FB,R,26,JPN,3,true,false,false,crossing,passing
 Roh Hyeong-Jun,FB,R,24,KOR,4,false,false,false,tackling,marking
-Ryosuke Shindo,FB,R,31,JPN,7,false,false,false,heading,stamina
+Ryosuke Shindo,FB,R,30,JPN,7,false,false,false,heading,stamina
 Hotaru Yamaguchi,MF,L,36,JPN,5,false,false,false,finishing,playmaking
-Kenshin Yasuda,MF,L,22,JPN,7,false,false,false,dribbling,playmaking
-Yuto Iwasaki,MF,R,29,JPN,5,false,false,false,finishing,pace
-Matheus Jesus,MF,L,30,BRA,5,true,false,false,finishing,passing
-Takumi Nagura,MF,L,29,JPN,7,false,false,false,passing,playmaking
-Emerson Deocleciano,MF,R,24,BRA,3,false,false,false,playmaking,dribbling
-Takashi Sawada,MF,L,36,JPN,1,false,false,false,pace,crossing
-Keita Nakamura,MF,R,34,JPN,2,false,false,false,passing,playmaking
+Kenshin Yasuda,MF,L,21,JPN,7,false,false,false,dribbling,playmaking
+Yuto Iwasaki,MF,R,28,JPN,5,false,false,false,finishing,pace
+Matheus Jesus,MF,L,29,BRA,5,true,false,false,finishing,passing
+Takumi Nagura,MF,L,28,JPN,7,false,false,false,passing,playmaking
+Emerson Deocleciano,MF,R,27,BRA,3,false,false,false,playmaking,dribbling
+Takashi Sawada,MF,L,35,JPN,1,false,false,false,pace,crossing
+Keita Nakamura,MF,R,33,JPN,2,false,false,false,passing,playmaking
 Diego Pituca,MF,R,34,BRA,5,true,false,false,playmaking,passing
-Hijiri Onaga,MF,R,32,JPN,6,true,false,false,passing,crossing
-Riku Yamada,MF,R,29,JPN,3,false,false,false,finishing,playmaking
+Hijiri Onaga,MF,R,31,JPN,6,true,false,false,passing,crossing
+Riku Yamada,MF,R,28,JPN,3,false,false,false,finishing,playmaking
 Temmu Matsumoto,MF,L,24,JPN,6,true,false,false,dribbling,pace
 Motoki Hasegawa,MF,R,28,JPN,6,false,false,false,finishing,passing
 Harumu Nabeshima,MF,R,23,JPN,7,false,false,false,dribbling,pace
 Choi Hae-seok,MF,R,24,KOR,5,false,false,false,tackling,passing
-Asahi Masuyama,MF,R,30,JPN,5,false,false,false,pace,crossing
-Thiago Santana,FW,R,34,BRA,5,true,false,false,finishing,stamina
+Asahi Masuyama,MF,R,29,JPN,5,false,false,false,pace,crossing
+Thiago Santana,FW,R,33,BRA,5,true,false,false,finishing,stamina
 Norman Campbell,FW,R,27,JAM,7,true,false,false,pace,dribbling
 Ryogo Yamasaki,FW,R,34,JPN,6,false,false,false,finishing,dribbling
 Kou Reijin,FW,R,24,KOR,6,false,false,false,heading,pace
-Jonathan Júnior,FW,R,24,BRA,3,false,false,false,finishing,pace
+Jonathan Júnior,FW,R,28,BRA,3,false,false,false,finishing,pace

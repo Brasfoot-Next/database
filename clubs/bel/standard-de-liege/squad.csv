@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Matthieu Epolo,GK,R,22,COD,6,true,false,false,penalty-saving,reflexes
-Lucas Pirard,GK,R,32,BEL,5,false,false,false,reflexes,penalty-saving
-Belmin Dizdarević,GK,R,24,BIH,8,false,false,false,positioning,reflexes
-Gustav Mortensen,CB,R,24,DEN,8,false,false,false,tackling,heading
-Dimitri Lavalee,CB,L,30,BEL,2,false,false,false,stamina,pace
+Matthieu Epolo,GK,R,21,COD,6,true,false,false,penalty-saving,reflexes
+Lucas Pirard,GK,R,31,BEL,5,false,false,false,reflexes,penalty-saving
+Belmin Dizdarević,GK,R,25,BIH,8,false,false,false,positioning,reflexes
+Gustav Mortensen,CB,R,22,DEN,8,false,false,false,tackling,heading
+Dimitri Lavalee,CB,L,29,BEL,2,false,false,false,stamina,pace
 Henry Lawrence,CB,R,25,ENG,7,true,false,false,stamina,pace
-Ibrahim Karamoko,CB,R,26,FRA,4,true,false,false,heading,stamina
+Ibrahim Karamoko,CB,R,25,FRA,4,true,false,false,heading,stamina
 Josue Homawoo,CB,L,29,TOG,4,false,false,false,stamina,pace
-Ibe Hautekiet,FB,L,25,BEL,6,true,false,false,marking,stamina
+Ibe Hautekiet,FB,L,24,BEL,6,true,false,false,marking,stamina
 Marlon Fossey,FB,R,28,USA,3,true,false,false,pace,stamina
-Daan Dierckx,FB,R,24,BEL,3,false,false,false,tackling,marking
+Daan Dierckx,FB,R,23,BEL,3,false,false,false,tackling,marking
 Noah Sy,FB,R,24,BEL,6,false,false,false,tackling,heading
 Laurens Goemaere,MF,R,24,BEL,6,true,false,false,marking,stamina
-Tobias Mohr,MF,L,32,GER,5,true,false,false,pace,stamina
+Tobias Mohr,MF,L,31,GER,5,true,false,false,pace,stamina
 Alexis Trouillet,MF,L,26,FRA,7,true,false,false,stamina,playmaking
-Marco Ilaimaharitra,MF,L,32,MAD,6,false,false,false,stamina,marking
-Mohamed El Hankouri,MF,R,24,MAR,7,false,false,false,marking,stamina
+Marco Ilaimaharitra,MF,L,31,MAD,6,false,false,false,stamina,marking
+Mohamed El Hankouri,MF,R,29,MAR,7,false,false,false,marking,stamina
 Ryan Fosso,MF,R,24,CMR,9,false,false,false,tackling,passing
 Rayan Touzghar,MF,L,23,MAR,7,false,false,false,pace,passing
-Casper Nielsen,MF,R,33,DEN,7,true,false,false,stamina,passing
-Andi Zeqiri,FW,L,28,SUI,7,true,false,false,stamina,finishing
-Dennis Eckert,FW,R,24,IRN,9,false,false,false,finishing,dribbling
+Casper Nielsen,MF,R,32,DEN,7,true,false,false,stamina,passing
+Andi Zeqiri,FW,L,27,SUI,7,true,false,false,stamina,finishing
+Dennis Eckert,FW,R,29,IRN,9,false,false,false,finishing,dribbling
 Adnane Abid,FW,R,24,BEL,7,true,false,false,dribbling,pace
-Salieu Drammeh,FW,R,24,GAM,5,false,false,false,finishing,pace
-Bernard Nguene,FW,R,21,CMR,6,false,false,false,pace,dribbling
+Salieu Drammeh,FW,R,23,GAM,5,false,false,false,finishing,pace
+Bernard Nguene,FW,R,20,CMR,6,false,false,false,pace,dribbling
 Sylvester Jasper,FW,R,25,BUL,7,false,false,false,heading,pace
-Bruny Nsimba,FW,R,27,BEL,6,false,false,false,pace,dribbling
+Bruny Nsimba,FW,R,26,BEL,6,false,false,false,pace,dribbling

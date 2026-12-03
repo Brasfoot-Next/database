@@ -1,24 +1,23 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Luca Lezzerini,GK,R,32,ITA,1,true,false,false,reflexes,positioning
-David de Gea,GK,R,24,ESP,8,false,false,false,positioning,penalty-saving
-Oliver Christensen,GK,R,28,DEN,5,false,false,false,reflexes,penalty-saving
+Luca Lezzerini,GK,R,31,ITA,1,true,false,false,reflexes,positioning
+David de Gea,GK,R,36,ESP,8,false,false,false,positioning,penalty-saving
+Oliver Christensen,GK,R,27,DEN,5,false,false,false,reflexes,penalty-saving
 Dodô,CB,R,28,BRA,7,true,false,false,pace,stamina
-Radu Dragusin,CB,R,25,ROU,7,false,false,false,tackling,heading
 Marin Pongracic,CB,R,29,CRO,5,true,false,false,tackling,heading
-Luca Ranieri,CB,L,28,ITA,7,false,false,false,marking,heading
-João Mário,CB,R,27,POR,6,false,false,false,stamina,pace
+Luca Ranieri,CB,L,27,ITA,7,false,false,false,marking,heading
+João Mário,CB,R,26,POR,6,false,false,false,stamina,pace
 Fabiano Parisi,FB,L,26,ITA,6,true,false,false,dribbling,crossing
-Álex Jiménez,FB,R,22,ESP,6,true,false,false,pace,dribbling
-Víctor Valdepeñas,FB,R,24,ESP,7,false,false,false,tackling,marking
-Viery,FB,R,24,BRA,8,false,false,false,tackling,pace
-Marco Brescianini,MF,L,27,ITA,7,true,false,false,passing,dribbling
-Arthur Atta,MF,R,24,FRA,5,true,false,false,passing,pace
-Cher Ndour,MF,R,23,ITA,6,true,false,false,passing,playmaking
-Christ Inao Oulaï,MF,R,24,CIV,5,false,false,false,playmaking,finishing
-Nicolo Fagioli,MF,L,26,ITA,6,true,false,false,passing,dribbling
-Beto,FW,R,24,GNB,3,true,false,false,finishing,dribbling
-Alieu Njie,FW,R,22,SWE,6,true,false,false,pace,dribbling
-Pedro Gonçalves,FW,L,29,POR,6,false,false,false,passing,playmaking
+Álex Jiménez,FB,R,21,ESP,6,true,false,false,pace,dribbling
+Víctor Valdepeñas,FB,R,20,ESP,7,false,false,false,tackling,marking
+Viery,FB,R,21,BRA,8,false,false,false,tackling,pace
+Marco Brescianini,MF,L,26,ITA,7,true,false,false,passing,dribbling
+Arthur Atta,MF,R,23,FRA,5,true,false,false,passing,pace
+Cher Ndour,MF,R,22,ITA,6,true,false,false,passing,playmaking
+Christ Inao Oulaï,MF,R,20,CIV,5,false,false,false,playmaking,finishing
+Nicolo Fagioli,MF,L,25,ITA,6,true,false,false,passing,dribbling
+Beto,FW,R,28,GNB,3,true,false,false,finishing,dribbling
+Alieu Njie,FW,R,21,SWE,6,false,false,false,pace,dribbling
+Pedro Gonçalves,FW,L,28,POR,6,true,false,false,passing,playmaking
 Wilfried Gnonto,FW,L,23,ITA,6,false,false,false,pace,dribbling
-Franco Mastantuono,FW,L,20,ARG,6,false,false,false,dribbling,playmaking
+Franco Mastantuono,FW,L,19,ARG,6,false,false,false,dribbling,playmaking
 Mateo Pellegrino,FW,L,25,ARG,6,false,false,false,heading,finishing

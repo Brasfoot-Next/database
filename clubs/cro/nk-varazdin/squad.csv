@@ -1,5 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Robby McCrorie,GK,R,24,SCO,9,true,false,false,positioning,rushing-out
+Robby McCrorie,GK,R,28,SCO,9,true,false,false,positioning,rushing-out
 Josip Silic,GK,R,27,CRO,4,false,false,false,reflexes,rushing-out
 Sven Lesjak,CB,R,20,CRO,7,true,false,false,stamina,heading
 Mario Mladenovski,CB,L,26,MKD,6,true,false,false,heading,passing
@@ -8,16 +8,16 @@ Novak Tepsic,CB,L,25,CRO,1,false,false,false,tackling,pace
 Mateo Barac,CB,R,32,CRO,5,false,false,false,stamina,heading
 Petar Bockaj,FB,L,30,CRO,1,true,false,false,pace,tackling
 Luka Posinkovic,FB,L,24,CRO,2,false,false,false,tackling,pace
-Elvir Durakovic,FB,R,27,BIH,5,false,false,false,crossing,pace
-Gregor Sikosek,FB,R,33,SVN,5,false,false,false,pace,crossing
+Elvir Durakovic,FB,R,26,BIH,5,false,false,false,crossing,pace
+Gregor Sikosek,FB,R,32,SVN,5,false,false,false,pace,crossing
 Frane Maglica,FB,R,30,CRO,8,true,false,false,crossing,pace
 Luka Skaricic,MF,R,25,CRO,6,true,false,false,marking,stamina
-David Puclin,MF,R,35,CRO,6,false,false,false,passing,tackling
-Matej Vuk,MF,R,27,CRO,4,true,false,false,dribbling,finishing
-Tomislav Duvnjak,MF,R,24,CRO,5,true,false,false,passing,stamina
-Emmanuel Uchegbu,MF,R,24,NGA,8,false,false,false,tackling,passing
+David Puclin,MF,R,34,CRO,6,false,false,false,passing,tackling
+Matej Vuk,MF,R,26,CRO,4,true,false,false,dribbling,finishing
+Tomislav Duvnjak,MF,R,23,CRO,5,true,false,false,passing,stamina
+Emmanuel Uchegbu,MF,R,21,NGA,8,false,false,false,tackling,passing
 Silvio Ilinkovic,MF,L,24,BIH,2,true,false,false,tackling,marking
-Luka Lukanić,MF,R,24,CRO,8,false,false,false,finishing,playmaking
+Luka Lukanić,MF,R,22,CRO,8,false,false,false,finishing,playmaking
 Ivan Posavec,MF,R,29,CRO,6,false,false,false,finishing,passing
 Luka Mamic,MF,R,24,CRO,5,false,false,false,dribbling,pace
 Mario Marina,MF,R,37,CRO,7,false,false,false,tackling,marking
@@ -25,4 +25,4 @@ Ivan Canjuga,MF,R,21,CRO,5,false,false,false,dribbling,pace
 Stipe Juric,FW,R,28,BIH,6,false,false,false,pace,finishing
 Aleksa Latkovic,FW,R,26,MNE,6,true,false,false,finishing,passing
 Valentin Akrap,FW,R,24,CRO,7,false,false,false,finishing,dribbling
-Iuri Tavares,FW,R,26,CPV,3,true,false,false,heading,finishing
+Iuri Tavares,FW,R,25,CPV,3,true,false,false,heading,finishing

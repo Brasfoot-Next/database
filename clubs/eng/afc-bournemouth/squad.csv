@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Đorđe Petrović,GK,R,24,SRB,3,true,false,false,positioning,penalty-saving
-Fraser Forster,GK,R,24,ENG,8,false,false,false,positioning,reflexes
-Michele Di Gregorio,GK,R,30,ITA,2,false,false,false,reflexes,positioning
-James Hill,CB,R,25,ENG,7,true,false,false,tackling,marking
+Đorđe Petrović,GK,R,27,SRB,3,true,false,false,positioning,penalty-saving
+Fraser Forster,GK,R,38,ENG,8,false,false,false,positioning,reflexes
+Michele Di Gregorio,GK,R,29,ITA,2,false,false,false,reflexes,positioning
+James Hill,CB,R,24,ENG,7,true,false,false,tackling,marking
 António Silva,CB,R,23,POR,7,false,false,false,stamina,tackling
-Bafode Diakite,CB,R,26,FRA,6,true,false,false,heading,tackling
-Veljko Milosavljevic,CB,R,20,SRB,10,false,false,false,tackling,marking
+Bafode Diakite,CB,R,25,FRA,6,true,false,false,heading,tackling
+Veljko Milosavljevic,CB,R,19,SRB,10,false,false,false,tackling,marking
 Adrien Truffert,FB,L,25,FRA,6,true,false,false,stamina,crossing
-Julio Soler,FB,L,22,ARG,4,false,false,false,pace,crossing
-Julian Araujo,FB,R,26,MEX,6,true,false,false,pace,tackling
-Adam Smith,FB,R,36,ENG,6,false,false,false,tackling,passing
-Juanlu Sánchez,FB,R,24,ESP,7,false,false,false,crossing,dribbling
-Max Aarons,FB,R,27,ENG,6,false,false,false,stamina,pace
-Lewis Cook,MF,R,30,ENG,4,true,false,false,stamina,passing
-David Brooks,MF,L,30,WAL,8,false,false,false,dribbling,playmaking
-Alex Scott,MF,R,24,ENG,4,true,false,false,dribbling,passing
-Ryan Christie,MF,L,32,SCO,8,false,false,false,stamina,passing
-Tyler Adams,MF,L,28,USA,7,true,false,false,tackling,stamina
-Marcus Tavernier,MF,L,28,ENG,6,true,false,false,stamina,dribbling
-Amine Adli,MF,L,27,MAR,7,false,false,false,dribbling,pace
-Alex Tóth,MF,R,24,HUN,5,false,false,false,passing,finishing
+Julio Soler,FB,L,21,ARG,4,false,false,false,pace,crossing
+Julian Araujo,FB,R,25,MEX,6,true,false,false,pace,tackling
+Adam Smith,FB,R,35,ENG,6,false,false,false,tackling,passing
+Juanlu Sánchez,FB,R,23,ESP,7,false,false,false,crossing,dribbling
+Max Aarons,FB,R,26,ENG,6,false,false,false,stamina,pace
+Lewis Cook,MF,R,29,ENG,4,true,false,false,stamina,passing
+David Brooks,MF,L,29,WAL,8,false,false,false,dribbling,playmaking
+Alex Scott,MF,R,23,ENG,4,true,false,false,dribbling,passing
+Ryan Christie,MF,L,31,SCO,8,false,false,false,stamina,passing
+Tyler Adams,MF,L,27,USA,7,true,false,false,tackling,stamina
+Marcus Tavernier,MF,L,27,ENG,6,true,false,false,stamina,dribbling
+Amine Adli,MF,L,26,MAR,7,false,false,false,dribbling,pace
+Alex Tóth,MF,R,21,HUN,5,false,false,false,passing,finishing
 Evanilson,FW,R,27,BRA,8,true,false,false,finishing,dribbling
 Ben Gannon Doak,FW,R,21,SCO,8,false,false,false,pace,dribbling
-Justin Kluivert,FW,R,28,NED,6,true,false,false,pace,dribbling
-Eli Junior Kroupi,FW,R,21,FRA,2,false,false,false,dribbling,pace
-Daniel Jebbison,FW,R,24,CAN,6,false,false,false,pace,finishing
-Álvaro Rodríguez,FW,L,23,URU,5,false,false,false,heading,dribbling
-Rayan,FW,R,24,BRA,8,false,false,false,finishing,dribbling
+Justin Kluivert,FW,R,27,NED,6,true,false,false,pace,dribbling
+Eli Junior Kroupi,FW,R,20,FRA,2,false,false,false,dribbling,pace
+Daniel Jebbison,FW,R,23,CAN,6,false,false,false,pace,finishing
+Álvaro Rodríguez,FW,L,22,URU,5,false,false,false,heading,dribbling
+Rayan,FW,R,20,BRA,8,false,false,false,finishing,dribbling

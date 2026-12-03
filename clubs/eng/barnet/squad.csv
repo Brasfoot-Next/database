@@ -1,25 +1,25 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Taye Ashby Hammond,GK,R,28,ENG,5,true,false,false,reflexes,positioning
-Matthew Cox,GK,R,24,ENG,6,false,false,false,penalty-saving,reflexes
+Taye Ashby Hammond,GK,R,27,ENG,5,true,false,false,reflexes,positioning
+Matthew Cox,GK,R,23,ENG,6,false,false,false,penalty-saving,reflexes
 Anthony Haralambous,GK,R,24,ENG,9,false,false,false,rushing-out,penalty-saving
-Romoney Crichlow,CB,L,28,ENG,7,true,false,false,stamina,pace
-Danny Collinge,CB,R,29,ENG,6,true,false,false,stamina,tackling
-Adam Senior,CB,L,25,ENG,5,false,false,false,stamina,pace
-Zac Williams,CB,L,23,WAL,3,false,false,false,stamina,pace
-Nikola Tavares,CB,R,24,CRO,5,false,false,false,tackling,stamina
+Romoney Crichlow,CB,L,27,ENG,7,true,false,false,stamina,pace
+Danny Collinge,CB,R,28,ENG,6,true,false,false,stamina,tackling
+Adam Senior,CB,L,24,ENG,5,false,false,false,stamina,pace
+Zac Williams,CB,L,22,WAL,3,false,false,false,stamina,pace
+Nikola Tavares,CB,R,27,CRO,5,false,false,false,tackling,stamina
 Noye Richard,CB,R,24,NED,9,false,false,false,heading,stamina
-Craig Farquhar,CB,R,24,NIR,4,false,false,false,tackling,pace
+Craig Farquhar,CB,R,23,NIR,4,false,false,false,tackling,pace
 Myles Kenlock,FB,L,30,ENG,7,true,false,false,stamina,pace
-Kane Smith,FB,R,31,ENG,6,true,false,false,pace,stamina
+Kane Smith,FB,R,30,ENG,6,true,false,false,pace,stamina
 Aaron Liwala,FB,R,24,COD,5,false,false,false,tackling,heading
 Rohat Matyar,FB,R,22,ENG,3,false,false,false,pace,stamina
-Tom Knowles,MF,R,24,ENG,9,true,false,false,playmaking,finishing
-Charlie Lakin,MF,L,28,ENG,7,true,false,false,stamina,pace
+Tom Knowles,MF,R,28,ENG,9,true,false,false,playmaking,finishing
+Charlie Lakin,MF,L,27,ENG,7,true,false,false,stamina,pace
 Nnamdi Ofoborh,MF,L,27,NGA,5,true,false,false,pace,stamina
 Idris Kanu,MF,R,27,SLE,5,true,false,false,pace,stamina
 Brandon Comley,MF,R,31,MSR,6,false,false,false,stamina,tackling
 Oisin Gallagher,MF,R,22,IRL,4,false,false,false,stamina,passing
-Jake Reeves,MF,L,34,ENG,6,false,false,false,stamina,pace
+Jake Reeves,MF,L,33,ENG,6,false,false,false,stamina,pace
 Isiah Noel-Williams,MF,R,24,ENG,4,false,false,false,tackling,marking
 Bright Siaw,MF,R,24,ENG,9,false,false,false,finishing,playmaking
 Mitchell Issott,MF,R,24,ENG,9,false,false,false,tackling,passing

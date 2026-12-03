@@ -1,0 +1,32 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Matheus Nogueira,GK,R,24,BRA,6,true,false,false,penalty-saving,reflexes
+Paulo Gianezini,GK,R,24,BRA,6,false,false,false,rushing-out,penalty-saving
+José Vinicius,GK,R,24,BRA,7,false,false,false,rushing-out,penalty-saving
+Lucas Moura,GK,R,24,BRA,7,false,false,false,positioning,reflexes
+Jeferson,CB,R,30,BRA,9,true,false,false,tackling,marking
+João Maistro,CB,R,24,BRA,4,true,false,false,tackling,finishing
+Cipriano,CB,R,24,BRA,4,false,false,false,tackling,pace
+Raimar,CB,R,24,BRA,7,false,false,false,tackling,marking
+Ryan Santos,CB,R,24,BRA,5,false,false,false,heading,stamina
+Rafael Milhorim,CB,R,24,BRA,9,false,false,false,tackling,pace
+Davi Gabriel,FB,R,24,BRA,7,true,false,false,tackling,stamina
+Italo Lucas,FB,R,24,BRA,8,true,false,false,marking,pace
+Leonardo Ataíde,FB,R,22,BRA,4,false,false,false,tackling,pace
+Alisson Cassiano,FB,R,32,BRA,9,false,false,false,tackling,marking
+Bernardo Lemes,MF,R,24,BRA,8,true,false,false,tackling,pace
+Gazão,MF,R,24,BRA,4,true,false,false,tackling,finishing
+Jonatan Lucca,MF,R,32,BRA,8,true,false,false,finishing,passing
+Ariel Palácio,MF,R,28,BRA,6,true,false,false,playmaking,pace
+Pedro Medeiros,MF,R,24,BRA,8,false,false,false,dribbling,passing
+Alex Paulino,MF,R,24,BRA,7,false,false,false,tackling,passing
+Rafa Fonseca,MF,R,24,BRA,9,false,false,false,finishing,playmaking
+Leonardo,MF,R,24,BRA,4,false,false,false,marking,passing
+João Vithor,MF,R,24,BRA,8,false,false,false,dribbling,passing
+Marlyson,FW,R,29,BRA,4,true,false,false,finishing,stamina
+João Pedro,FW,R,26,BRA,7,true,false,false,finishing,dribbling
+Petterson Novaes,FW,R,22,BRA,8,false,false,false,finishing,stamina
+Renan Henrique,FW,R,24,BRA,3,false,false,false,pace,finishing
+Adrianinho,FW,R,22,BRA,3,false,false,false,heading,pace
+Álvaro,FW,R,29,BRA,8,false,false,false,dribbling,finishing
+Macário,FW,R,24,BRA,5,false,false,false,finishing,pace
+Udeh Clinton,FW,R,24,NGA,8,false,false,false,dribbling,passing

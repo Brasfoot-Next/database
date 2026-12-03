@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Stefan Ortega,GK,R,34,GER,8,true,false,false,reflexes,positioning
-Balsa Popovic,GK,R,27,MNE,9,false,false,false,reflexes,positioning
-Dimitrios Stournaras,GK,L,26,GRE,5,false,false,false,rushing-out,reflexes
+Balsa Popovic,GK,R,26,MNE,9,false,false,false,reflexes,positioning
+Dimitrios Stournaras,GK,L,25,GRE,5,false,false,false,rushing-out,reflexes
 Manolis Saliakas,CB,R,30,GRE,6,true,false,false,stamina,crossing
 Zinedin Smajlović,CB,R,23,BIH,1,false,false,false,pace,marking
-Lorenzo Pirola,CB,L,25,ITA,6,true,false,false,tackling,heading
-David Carmo,CB,L,28,ANG,7,false,false,false,marking,tackling
-Marcus Pedersen,FB,L,27,NOR,6,true,false,false,pace,stamina
-Bruno Onyemaechi,FB,L,28,NGA,6,false,false,false,pace,crossing
-Panagiotis Retsos,FB,R,29,GRE,7,true,false,false,tackling,passing
-Nair Tiknizyan,FB,R,24,ARM,5,false,false,false,tackling,finishing
-Kostas Fortounis,MF,R,24,GRE,6,false,false,false,marking,pace
+Lorenzo Pirola,CB,L,24,ITA,6,true,false,false,tackling,heading
+David Carmo,FB,L,27,ANG,7,true,false,false,marking,tackling
+Bruno Onyemaechi,FB,L,27,NGA,6,false,false,false,pace,crossing
+Marcus Pedersen,FB,R,26,NOR,6,false,false,false,pace,stamina
+Panagiotis Retsos,FB,R,28,GRE,7,true,false,false,tackling,passing
+Kostas Fortounis,MF,R,34,GRE,6,false,false,false,marking,pace
 Gustavo Sá,MF,R,22,POR,1,false,false,false,playmaking,passing
-Gelson Martins,MF,L,32,POR,6,false,false,false,pace,dribbling
-Gustavo Puerta,MF,R,24,COL,5,false,false,false,stamina,dribbling
+Gelson Martins,MF,L,31,POR,6,false,false,false,pace,dribbling
+Gustavo Puerta,MF,R,23,COL,5,false,false,false,stamina,dribbling
 Lorenzo Scipioni,MF,R,22,ARG,7,true,false,false,passing,stamina
-Leon Bailey,MF,L,30,JAM,7,false,false,false,dribbling,pace
-Remo Freuler,MF,R,35,SUI,5,false,false,false,stamina,tackling
-Jota Silva,MF,R,28,POR,6,true,false,false,pace,dribbling
-Theofanis Bakoulas,MF,R,22,GRE,10,false,false,false,stamina,passing
-Chiquinho,MF,R,32,POR,7,false,false,false,stamina,passing
+Leon Bailey,MF,L,29,JAM,7,false,false,false,dribbling,pace
+Remo Freuler,MF,R,34,SUI,5,false,false,false,stamina,tackling
+Jota Silva,MF,R,27,POR,6,true,false,false,pace,dribbling
+Theofanis Bakoulas,MF,R,21,GRE,10,false,false,false,stamina,passing
+Chiquinho,MF,R,31,POR,7,false,false,false,stamina,passing
 Santiago Hezze,MF,R,25,ARG,6,true,false,false,stamina,tackling
-Joel Roca,MF,R,22,ESP,8,false,false,false,pace,dribbling
-Yusuf Yazıcı,MF,L,30,TUR,1,true,false,false,dribbling,playmaking
-Ayoub El Kaabi,FW,L,34,MAR,9,true,false,false,finishing,pace
+Nair Tiknizyan,MF,R,27,ARM,5,false,false,false,playmaking,passing
+Joel Roca,MF,R,21,ESP,8,false,false,false,pace,dribbling
+Yusuf Yazıcı,MF,L,29,TUR,1,true,false,false,dribbling,playmaking
+Ayoub El Kaabi,FW,L,33,MAR,9,true,false,false,finishing,pace
 Roman Yaremchuk,FW,R,31,UKR,5,true,false,false,finishing,pace
-Armando González,FW,R,24,MEX,9,false,false,false,finishing,passing
-Clayton,FW,R,28,BRA,7,false,false,false,finishing,stamina
-Marius Mouandilmadji,FW,R,24,CHA,6,false,false,false,finishing,heading
+Armando González,FW,R,23,MEX,9,false,false,false,finishing,passing
+Clayton,FW,R,27,BRA,7,false,false,false,finishing,stamina
+Marius Mouandilmadji,FW,R,28,CHA,6,false,false,false,finishing,heading

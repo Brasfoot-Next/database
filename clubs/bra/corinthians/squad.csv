@@ -1,34 +1,33 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Hugo Souza,GK,L,28,BRA,6,true,false,false,positioning,reflexes
-Felipe Longo,GK,R,22,BRA,1,false,false,false,positioning,penalty-saving
+Hugo Souza,GK,L,27,BRA,6,true,false,false,positioning,reflexes
+Felipe Longo,GK,R,21,BRA,1,false,false,false,positioning,penalty-saving
 Kauê,GK,R,23,BRA,6,false,false,false,penalty-saving,reflexes
 Gabriel Paulista,CB,R,36,BRA,6,true,false,false,heading,marking
-André Ramalho,CB,R,35,BRA,7,true,false,false,heading,tackling
-Gustavo Henrique,CB,R,34,BRA,2,false,false,false,marking,passing
-Iago Machado,CB,R,24,BRA,5,false,false,false,tackling,marking
+André Ramalho,CB,R,34,BRA,7,true,false,false,heading,tackling
+Gustavo Henrique,CB,R,33,BRA,2,false,false,false,marking,passing
+Iago Machado,CB,R,17,BRA,5,false,false,false,tackling,marking
 Matheuzinho,FB,L,26,BRA,8,true,false,false,tackling,marking
-João Pedro,FB,L,24,BRA,10,false,false,false,heading,pace
-Pedro Milans,FB,R,25,URU,5,false,false,false,stamina,crossing
-Matheus Bidu,FB,R,28,BRA,7,true,false,false,marking,crossing
-Fabrizio Angileri,FB,R,33,ARG,7,false,false,false,crossing,passing
+João Pedro,FB,L,23,BRA,10,false,false,false,heading,pace
+Pedro Milans,FB,R,24,URU,5,false,false,false,stamina,crossing
+Matheus Bidu,FB,R,27,BRA,7,true,false,false,marking,crossing
+Fabrizio Angileri,FB,R,32,ARG,7,false,false,false,crossing,passing
 Hugo,FB,R,29,BRA,6,false,false,false,crossing,passing
-Breno Bidon,MF,L,22,BRA,6,true,false,false,stamina,tackling
-Rodrigo Garro,MF,R,29,ARG,4,true,false,false,passing,finishing
+Breno Bidon,MF,L,21,BRA,6,true,false,false,stamina,tackling
+Rodrigo Garro,MF,R,28,ARG,4,true,false,false,passing,finishing
 Vitinho,MF,R,33,BRA,4,false,false,false,finishing,dribbling
 Raniele,MF,R,30,BRA,6,true,false,false,pace,dribbling
-André Carrillo,MF,R,36,PER,6,false,false,false,marking,passing
-Matheus Pereira,MF,L,26,BRA,8,false,false,false,pace,stamina
-Allan,MF,R,30,BRA,7,false,false,false,pace,dribbling
-Charles,MF,R,31,BRA,9,false,false,false,dribbling,pace
-André,MF,R,21,BRA,7,true,false,false,marking,passing
-Zakaria Labyad,MF,L,34,MAR,7,false,false,false,playmaking,crossing
-Luiz Gustavo,MF,R,39,BRA,7,false,false,false,playmaking,passing
+André Carrillo,MF,R,35,PER,6,false,false,false,marking,passing
+Matheus Pereira,MF,L,28,BRA,8,false,false,false,pace,stamina
+Allan,MF,R,29,BRA,7,false,false,false,pace,dribbling
+Charles,MF,R,30,BRA,9,false,false,false,dribbling,pace
+André,MF,R,20,BRA,7,true,false,false,marking,passing
+Zakaria Labyad,MF,L,33,MAR,7,false,false,false,playmaking,crossing
 Jesse Lingard,MF,R,34,ENG,6,false,false,false,stamina,dribbling
-Alex Santana,MF,R,32,BRA,6,false,false,false,dribbling,pace
-Yuri Alberto,FW,R,26,BRA,5,true,false,false,finishing,heading
-Memphis Depay,FW,R,33,NED,6,true,false,false,dribbling,playmaking
+Alex Santana,MF,R,31,BRA,6,false,false,false,dribbling,pace
+Yuri Alberto,FW,R,25,BRA,5,true,false,false,finishing,heading
+Memphis Depay,FW,R,32,NED,6,true,false,false,dribbling,playmaking
 Pedro Raul,FW,R,30,BRA,10,false,false,false,heading,finishing
-Kayke,FW,L,23,BRA,8,false,false,false,dribbling,playmaking
-Kaio César,FW,L,23,BRA,6,false,false,false,pace,dribbling
-Gui Negão,FW,R,20,BRA,7,false,false,false,dribbling,pace
+Kayke,FW,L,22,BRA,8,false,false,false,dribbling,playmaking
+Kaio César,FW,L,22,BRA,6,false,false,false,pace,dribbling
+Gui Negão,FW,R,19,BRA,7,false,false,false,dribbling,pace
 Dieguinho,FW,R,19,BRA,8,false,false,false,finishing,heading

@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Jasper Schendelaar,GK,R,27,NED,6,true,false,false,reflexes,penalty-saving
+Jasper Schendelaar,GK,R,26,NED,6,true,false,false,reflexes,penalty-saving
 Tom De Graaff,GK,L,22,NED,7,false,false,false,reflexes,penalty-saving
 ,GK,R,24,NED,8,false,false,false,positioning,rushing-out
-Tijs Velthuis,CB,L,25,NED,6,true,false,false,tackling,marking
-Jan Bürger,CB,R,24,GER,8,true,false,false,marking,pace
-Nick Viergever,CB,L,38,NED,9,false,false,false,marking,tackling
-Sherel Floranus,FB,L,29,CUW,6,true,false,false,pace,stamina
-Olivier Aertssen,FB,R,23,NED,5,false,false,false,pace,tackling
-Simon Graves,FB,R,28,DEN,6,true,false,false,marking,tackling
+Tijs Velthuis,CB,L,24,NED,6,true,false,false,tackling,marking
+Jan Bürger,CB,R,19,GER,8,true,false,false,marking,pace
+Nick Viergever,CB,L,37,NED,9,false,false,false,marking,tackling
+Sherel Floranus,FB,L,28,CUW,6,true,false,false,pace,stamina
+Olivier Aertssen,FB,R,22,NED,5,false,false,false,pace,tackling
+Simon Graves,FB,R,27,DEN,6,true,false,false,marking,tackling
 ,FB,R,24,NED,8,false,false,false,tackling,heading
 Tobias Sommer,MF,L,25,DEN,3,true,false,false,passing,tackling
 ,MF,R,24,NED,8,true,false,false,playmaking,passing
-Thijs Oosting,MF,L,27,NED,7,true,false,false,stamina,finishing
-Jadiel Pereira da Gama,MF,R,24,NED,6,false,false,false,tackling,marking
+Thijs Oosting,MF,L,26,NED,7,true,false,false,stamina,finishing
+Jadiel Pereira da Gama,MF,R,17,NED,6,false,false,false,tackling,marking
 Ryan Thomas,MF,R,32,NZL,1,true,false,false,playmaking,stamina
-Nick Fichtinger,MF,R,23,NED,3,false,false,false,stamina,tackling
+Nick Fichtinger,MF,R,22,NED,3,false,false,false,stamina,tackling
 Gilles van der Wal,MF,R,24,NED,4,false,false,false,marking,pace
 ,MF,R,24,NED,8,false,false,false,playmaking,passing
 Filip Krastev,MF,L,25,BUL,3,false,false,false,dribbling,pace
-Younes Namli,FW,L,33,DEN,4,false,false,false,playmaking,dribbling
-Elias Sørensen,FW,R,24,DEN,7,true,false,false,finishing,pace
+Younes Namli,FW,L,32,DEN,4,true,false,false,playmaking,dribbling
+Elias Sørensen,FW,R,27,DEN,7,false,false,false,finishing,pace
 Koen Kostons,FW,R,27,NED,5,true,false,false,pace,stamina
 Dylan Mbayo,FW,L,25,BEL,3,false,false,false,pace,dribbling
-Sydney Van Hooijdonk,FW,R,27,NED,5,false,false,false,stamina,pace
-Odysseus Velanas,FW,L,29,NED,3,false,false,false,stamina,pace
-Ibrahim Cissoko,FW,R,24,GUI,3,false,false,false,finishing,passing
+Sydney Van Hooijdonk,FW,R,26,NED,5,false,false,false,stamina,pace
+Odysseus Velanas,FW,L,28,NED,3,false,false,false,stamina,pace
+Ibrahim Cissoko,FW,R,23,GUI,3,false,false,false,finishing,passing

@@ -1,31 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Emiliano Martinez,GK,R,35,ARG,8,true,true,false,positioning,reflexes
-Teddy Sharman Lowe,GK,R,24,ENG,1,false,false,false,reflexes,penalty-saving
-Mike Penders,GK,L,22,BEL,1,false,false,false,penalty-saving,reflexes
-Gabriel Slonina,GK,R,23,USA,8,false,false,false,reflexes,penalty-saving
-Marco Palestra,CB,R,22,ITA,6,true,false,false,passing,pace
-Wesley Fofana,CB,R,26,FRA,7,false,false,false,tackling,marking
-Maxence Lacroix,CB,R,27,FRA,6,false,false,false,pace,tackling
-Levi Colwill,CB,L,24,ENG,7,true,false,false,tackling,marking
-Aaron Anselmino,CB,R,22,ARG,6,false,false,false,tackling,marking
-Olutayo Subuloye,CB,R,24,ENG,9,false,false,false,tackling,heading
-Jorrel Hato,FB,L,21,NED,5,true,false,false,pace,passing
-Pep Chavarría,FB,L,29,ESP,7,false,false,false,stamina,pace
+Emiliano Martinez,GK,R,34,ARG,8,true,true,false,positioning,reflexes
+Teddy Sharman Lowe,GK,R,23,ENG,1,false,false,false,reflexes,penalty-saving
+Mike Penders,GK,L,21,BEL,1,false,false,false,penalty-saving,reflexes
+Gabriel Slonina,GK,R,22,USA,8,false,false,false,reflexes,penalty-saving
+Marco Palestra,CB,R,21,ITA,6,false,false,false,passing,pace
+Wesley Fofana,CB,R,26,FRA,7,true,false,false,tackling,marking
+Maxence Lacroix,CB,R,26,FRA,6,false,false,false,pace,tackling
+Levi Colwill,CB,L,23,ENG,7,true,false,false,tackling,marking
+Aaron Anselmino,CB,R,21,ARG,6,false,false,false,tackling,marking
+Olutayo Subuloye,CB,R,19,ENG,9,false,false,false,tackling,heading
+Jorrel Hato,FB,L,20,NED,5,true,false,false,pace,passing
+Pep Chavarría,FB,L,28,ESP,7,false,false,false,stamina,pace
 Reece James,FB,R,27,ENG,6,true,false,false,crossing,tackling
-Malo Gusto,FB,R,24,FRA,7,false,false,false,stamina,pace
-Josh Acheampong,FB,R,21,ENG,8,false,false,false,pace,dribbling
-Valentin Barco,MF,L,23,ARG,6,true,false,false,passing,dribbling
-Cole Palmer,MF,L,25,ENG,6,true,true,false,playmaking,dribbling
-Jordan Henderson,MF,R,37,ENG,5,false,false,false,crossing,passing
-Morgan Rogers,MF,L,25,ENG,6,true,false,false,dribbling,playmaking
+Malo Gusto,FB,R,23,FRA,7,false,false,false,stamina,pace
+Josh Acheampong,FB,R,20,ENG,8,false,false,false,pace,dribbling
+Valentin Barco,MF,L,22,ARG,6,true,false,false,passing,dribbling
+Cole Palmer,MF,L,24,ENG,6,true,true,false,playmaking,dribbling
+Jordan Henderson,MF,R,36,ENG,5,false,false,false,crossing,passing
+Morgan Rogers,MF,L,24,ENG,6,true,false,false,dribbling,playmaking
 Moises Caicedo,MF,R,25,ECU,4,true,true,false,stamina,tackling
-Reggie Watson,MF,R,24,ENG,3,false,false,false,dribbling,passing
-Mahdi Nicoll-Jazuli,MF,R,24,ENG,5,false,false,false,playmaking,passing
-Romeo Lavia,MF,R,23,BEL,5,false,false,false,passing,tackling
-Pedro Neto,FW,L,27,POR,9,false,false,false,pace,dribbling
+Reggie Watson,MF,R,16,ENG,3,false,false,false,dribbling,passing
+Mahdi Nicoll-Jazuli,MF,R,16,ENG,5,false,false,false,playmaking,passing
+Romeo Lavia,MF,R,22,BEL,5,false,false,false,passing,tackling
+Pedro Neto,FW,L,26,POR,9,false,false,false,pace,dribbling
 João Pedro,FW,R,25,BRA,6,true,false,false,dribbling,finishing
-Jamie Gittens,FW,L,23,ENG,6,false,false,false,pace,dribbling
+Jamie Gittens,FW,L,22,ENG,6,false,false,false,pace,dribbling
 Danny Welbeck,FW,R,36,ENG,6,false,false,false,finishing,heading
-Emmanuel Emegha,FW,R,24,NED,3,false,false,false,pace,dribbling
-Geovany Quenda,FW,L,20,POR,6,false,false,false,pace,dribbling
-Estêvão,FW,L,20,BRA,4,true,false,false,pace,dribbling
+Emmanuel Emegha,FW,R,23,NED,3,false,false,false,pace,dribbling
+Geovany Quenda,FW,L,19,POR,6,false,false,false,pace,dribbling
+Estêvão,FW,L,19,BRA,4,true,false,false,pace,dribbling

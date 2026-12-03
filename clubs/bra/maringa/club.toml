@@ -1,0 +1,14 @@
+name = "Maringá"
+country = "BRA"
+state = "PR"
+level = 11
+reputation = 2
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Willie Davids"
+capacity = 16226
+
+[coach]
+name = "Ivan Campanari"
+country = "BRA"

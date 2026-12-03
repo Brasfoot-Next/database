@@ -1,26 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Altay Bayındır,GK,R,24,TUR,9,false,false,false,reflexes,positioning
-Ionuț Radu,GK,R,24,ROU,3,false,false,false,penalty-saving,reflexes
-Iván Villar,GK,R,30,ESP,10,true,false,false,reflexes,positioning
-Carl Starfelt,CB,R,32,SWE,2,true,false,false,tackling,pace
+Altay Bayındır,GK,R,28,TUR,9,false,false,false,reflexes,positioning
+Ionuț Radu,GK,R,29,ROU,3,false,false,false,penalty-saving,reflexes
+Iván Villar,GK,R,29,ESP,10,true,false,false,reflexes,positioning
+Carl Starfelt,CB,R,31,SWE,2,true,false,false,tackling,pace
 Marcos Alonso,CB,L,36,ESP,6,false,false,false,crossing,passing
 Abdoulaye Faye,CB,L,22,SEN,6,false,false,false,pace,tackling
-Sergio Carreira,CB,R,24,ESP,5,false,false,false,tackling,heading
-Yoel Lago,CB,R,23,ESP,5,false,false,false,tackling,heading
-Javi Rodríguez,CB,R,24,ESP,6,true,false,false,stamina,tackling
+Sergio Carreira,CB,R,26,ESP,5,false,false,false,tackling,heading
+Yoel Lago,CB,R,22,ESP,5,false,false,false,tackling,heading
+Javi Rodríguez,CB,R,23,ESP,6,true,false,false,stamina,tackling
 Sebastián Cáceres,CB,R,27,URU,6,false,false,false,passing,finishing
-Álvaro Núñez,FB,L,27,ESP,6,true,false,false,stamina,pace
+Álvaro Núñez,FB,L,26,ESP,6,true,false,false,stamina,pace
 Javi Galán,FB,L,32,ESP,6,false,false,false,dribbling,crossing
-Javi Rueda,FB,R,25,ESP,6,true,false,false,pace,stamina
-Ilaix Moriba,MF,L,24,GUI,6,true,false,false,stamina,passing
+Javi Rueda,FB,R,24,ESP,6,true,false,false,pace,stamina
+Ilaix Moriba,MF,L,23,GUI,6,true,false,false,stamina,passing
 Miguel Román,MF,R,24,ESP,6,true,false,false,passing,playmaking
-Aleix Febas,MF,R,31,ESP,8,true,false,false,stamina,playmaking
-Borja Iglesias,FW,R,34,ESP,7,false,false,false,heading,finishing
-Ferran Jutglà,FW,R,28,ESP,6,true,false,false,dribbling,finishing
-Iago Aspas,FW,L,40,ESP,8,false,false,false,dribbling,finishing
-Pablo Durán,FW,R,26,ESP,8,false,false,false,finishing,dribbling
-Hugo González,FW,R,24,ESP,6,false,false,false,finishing,passing
-Williot Swedberg,FW,L,23,SWE,8,true,false,false,stamina,dribbling
-Hugo Álvarez,FW,L,24,ESP,6,false,false,false,dribbling,passing
-Couhaib Driouech,FW,L,25,MAR,6,false,false,false,pace,stamina
-Jones El Abdellaoui,FW,R,21,MAR,6,false,false,false,pace,dribbling
+Aleix Febas,MF,R,30,ESP,8,true,false,false,stamina,playmaking
+Borja Iglesias,FW,R,33,ESP,7,false,false,false,heading,finishing
+Ferran Jutglà,FW,R,27,ESP,6,true,false,false,dribbling,finishing
+Iago Aspas,FW,L,39,ESP,8,false,false,false,dribbling,finishing
+Pablo Durán,FW,R,25,ESP,8,false,false,false,finishing,dribbling
+Hugo González,FW,R,23,ESP,6,false,false,false,finishing,passing
+Williot Swedberg,FW,L,22,SWE,8,true,false,false,stamina,dribbling
+Hugo Álvarez,FW,L,23,ESP,6,false,false,false,dribbling,passing
+Couhaib Driouech,FW,L,24,MAR,6,false,false,false,pace,stamina
+Jones El Abdellaoui,FW,R,20,MAR,6,false,false,false,pace,dribbling

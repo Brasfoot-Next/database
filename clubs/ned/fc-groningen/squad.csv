@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Etienne Vaessen,GK,R,32,SUR,1,true,false,false,reflexes,positioning
+Etienne Vaessen,GK,R,31,SUR,1,true,false,false,reflexes,positioning
 ,GK,R,24,SVN,8,false,false,false,positioning,rushing-out
-Pelle Boevink,GK,R,29,NED,7,false,false,false,reflexes,positioning
+Pelle Boevink,GK,R,28,NED,7,false,false,false,reflexes,positioning
 ,GK,R,24,NED,8,false,false,false,positioning,rushing-out
-Thijmen Blokzijl,CB,R,22,NED,6,true,false,false,marking,tackling
-Márk Csinger,CB,R,24,HUN,6,true,false,false,tackling,pace
-Nikolas Brandis,CB,R,24,SVK,8,false,false,false,marking,pace
-Elvis Van Der Laan,CB,R,19,SWE,5,false,false,false,stamina,tackling
-Malcolm Jeng,CB,L,22,SWE,5,false,false,false,pace,stamina
-Hans Hateboer,CB,R,33,NED,8,false,false,false,heading,tackling
+Thijmen Blokzijl,CB,R,21,NED,6,true,false,false,marking,tackling
+Márk Csinger,CB,R,23,HUN,6,true,false,false,tackling,pace
+Nikolas Brandis,CB,R,21,SVK,8,false,false,false,marking,pace
+Elvis Van Der Laan,CB,R,18,SWE,5,false,false,false,stamina,tackling
+Malcolm Jeng,CB,L,21,SWE,5,false,false,false,pace,stamina
+Hans Hateboer,CB,R,32,NED,8,false,false,false,heading,tackling
 Jesper Mosselaar,CB,R,24,NED,8,false,false,false,tackling,stamina
-Wouter Prins,FB,L,23,NED,7,false,false,false,pace,stamina
+Wouter Prins,FB,L,22,NED,7,false,false,false,pace,stamina
 Tyrique Mercera,FB,L,23,CUW,7,true,false,false,pace,stamina
-Marco Rente,FB,R,30,GER,7,true,false,false,pace,tackling
+Marco Rente,FB,R,29,GER,7,true,false,false,pace,tackling
 Travis Hernes,MF,R,21,NOR,6,false,false,false,stamina,pace
-Tika De Jonge,MF,R,24,NED,7,true,false,false,stamina,passing
+Tika De Jonge,MF,R,23,NED,7,true,false,false,stamina,passing
 Jorg Schreuders,MF,L,22,NED,5,true,false,false,stamina,pace
-Alvin Nordin,MF,R,24,SWE,5,false,false,false,finishing,passing
-David Van Der Werff,MF,R,23,NED,5,true,false,false,passing,playmaking
-Tygo Land,MF,R,21,NED,6,true,false,false,pace,dribbling
-Pelle Clement,MF,L,31,NED,7,false,false,false,stamina,pace
-Brynjolfur Willumsson,FW,R,27,ISL,5,true,false,false,stamina,finishing
-Jacob Ondrejka,FW,L,25,SWE,5,false,false,false,pace,dribbling
-Oskar Zawada,FW,R,31,POL,2,false,false,false,stamina,heading
+Alvin Nordin,MF,R,19,SWE,5,false,false,false,finishing,passing
+David Van Der Werff,MF,R,22,NED,5,true,false,false,passing,playmaking
+Tygo Land,MF,R,20,NED,6,true,false,false,pace,dribbling
+Pelle Clement,MF,L,30,NED,7,false,false,false,stamina,pace
+Brynjolfur Willumsson,FW,R,26,ISL,5,true,false,false,stamina,finishing
+Jacob Ondrejka,FW,L,24,SWE,5,false,false,false,pace,dribbling
+Oskar Zawada,FW,R,30,POL,2,false,false,false,stamina,heading
 ,FW,R,24,NED,8,false,false,false,finishing,dribbling
-Thom Van Bergen,FW,R,23,NED,6,true,false,false,stamina,pace
+Thom Van Bergen,FW,R,22,NED,6,true,false,false,stamina,pace
 Ryan Metu,FW,R,24,NED,8,false,false,false,dribbling,passing

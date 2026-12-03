@@ -1,0 +1,33 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Matheus Keyser,GK,R,24,BRA,7,true,false,false,positioning,rushing-out
+Luiz Fabiano,GK,R,24,BRA,9,false,false,false,positioning,reflexes
+Fabian Volpi,GK,R,29,BRA,5,false,false,false,reflexes,positioning
+Gabriel Jesus,CB,R,24,BRA,8,true,false,false,tackling,heading
+Kayque,CB,R,24,BRA,8,true,false,false,marking,pace
+Guilherme Lazaroni,CB,R,34,BRA,4,false,false,false,tackling,stamina
+Da Rocha,CB,R,24,BRA,3,false,false,false,tackling,heading
+Vavá,CB,R,24,BRA,4,false,false,false,heading,stamina
+Vitão,CB,R,24,BRA,8,false,false,false,tackling,pace
+João Vinícius,CB,R,24,BRA,5,false,false,false,tackling,pace
+Augusto Potiguar,CB,R,24,BRA,7,false,false,false,tackling,marking
+Éverton Alemão,FB,R,33,BRA,4,true,false,false,tackling,stamina
+Léo Duarte,FB,R,27,BRA,8,true,false,false,tackling,stamina
+Jean Pierre,FB,R,24,BRA,7,false,false,false,tackling,pace
+Barba,MF,R,27,BRA,5,true,false,false,dribbling,passing
+Matheus Barbosa,MF,R,32,BRA,7,true,false,false,tackling,pace
+Marquinho,MF,R,24,BRA,5,true,false,false,passing,finishing
+Gaudencio,MF,R,24,BRA,7,true,false,false,tackling,marking
+Pedro Peçanha,MF,R,24,BRA,3,false,false,false,playmaking,dribbling
+Esquerdinha,MF,R,24,BRA,6,false,false,false,tackling,passing
+Elvinho,MF,R,24,BRA,8,false,false,false,dribbling,passing
+Rick,MF,R,24,BRA,4,false,false,false,marking,pace
+Warley,MF,R,24,BRA,6,false,false,false,marking,pace
+Giovani Albuquerque,FW,R,24,BRA,6,true,false,false,dribbling,finishing
+Renan Bernabé,FW,R,24,BRA,4,true,false,false,pace,dribbling
+Betinho,FW,R,24,BRA,9,false,false,false,finishing,dribbling
+Matheuzinho,FW,R,24,BRA,5,false,false,false,pace,finishing
+Nicolas,FW,R,24,BRA,8,false,false,false,finishing,heading
+Vinícius Popó,FW,R,25,BRA,6,false,false,false,finishing,heading
+Saymon,FW,R,24,BRA,8,false,false,false,finishing,pace
+Cléo Silva,FW,R,37,BRA,7,false,false,false,pace,dribbling
+Lucas Vargas,FW,R,24,BRA,7,false,false,false,finishing,heading

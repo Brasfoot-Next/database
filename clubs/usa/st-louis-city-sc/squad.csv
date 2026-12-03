@@ -1,6 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Eduard Lowen,MF,R,29,GER,6,true,false,false,stamina,passing
-Marcel Hartel,MF,L,30,GER,6,true,false,false,stamina,playmaking
 Conrad Wallem,FW,L,26,NOR,1,true,false,false,pace,stamina
 Klauss,FW,R,29,BRA,5,false,false,false,stamina,heading
 Alfredo Morales,MF,R,36,USA,6,false,false,false,stamina,passing
@@ -11,11 +10,9 @@ Rasmus Alm,FW,R,31,SWE,6,false,false,false,pace,dribbling
 Akil Watts,FB,R,26,USA,8,true,false,false,pace,stamina
 Jeong Sang Bin,FW,R,24,KOR,4,false,false,false,pace,dribbling
 Miguel Perez,MF,R,21,USA,5,false,false,false,dribbling,passing
-Jake Girdwood Reich,CB,R,22,AUS,6,false,false,false,stamina,passing
 Célio Pompeu,FW,L,26,BRA,8,false,false,false,dribbling,pace
 Tomas Totland,FW,R,27,NOR,4,true,false,false,pace,stamina
 Timo Baumgartl,CB,R,30,GER,5,false,false,false,heading,tackling
-Henry Kessler,CB,R,28,USA,6,true,false,false,stamina,heading
 Fallou Fall,CB,L,22,SEN,8,true,false,false,tackling,marking
 Joshua Yaro,CB,R,32,GHA,4,false,false,false,pace,stamina
 Jayden Reid,FB,L,25,USA,5,true,false,false,pace,stamina

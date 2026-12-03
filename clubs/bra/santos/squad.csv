@@ -1,38 +1,37 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Diógenes,GK,R,26,BRA,7,false,false,false,rushing-out,positioning
-João Paulo,GK,R,32,BRA,6,false,false,false,positioning,rushing-out
-Rodrigo Falcão,GK,R,22,BRA,8,false,false,false,rushing-out,reflexes
+Diógenes,GK,R,25,BRA,7,false,false,false,rushing-out,positioning
+João Paulo,GK,R,31,BRA,6,false,false,false,positioning,rushing-out
+Rodrigo Falcão,GK,R,21,BRA,8,false,false,false,rushing-out,reflexes
 Gabriel Brazão,GK,L,26,BRA,6,true,false,false,rushing-out,reflexes
-João Pedro,GK,L,24,BRA,10,false,false,false,heading,pace
-Lucas Veríssimo,CB,R,32,BRA,5,true,false,false,passing,marking
+João Pedro,GK,L,18,BRA,10,false,false,false,heading,pace
+Lucas Veríssimo,CB,R,31,BRA,5,true,false,false,passing,marking
 Luan Peres,CB,L,32,BRA,5,false,false,false,stamina,heading
-Rodinei,CB,R,24,BRA,5,false,false,false,tackling,marking
+Rodinei,CB,R,34,BRA,5,false,false,false,tackling,marking
 Gabriel Menino,CB,R,26,BRA,6,true,false,false,finishing,playmaking
-João Ananias,CB,R,20,BRA,6,false,false,false,marking,stamina
-Davizinho,CB,R,24,BRA,8,false,false,false,heading,stamina
-Rafael Gonzaga,CB,R,24,BRA,8,false,false,false,tackling,finishing
+João Ananias,CB,R,19,BRA,6,false,false,false,marking,stamina
+Davizinho,CB,R,18,BRA,8,false,false,false,heading,stamina
+Rafael Gonzaga,CB,R,18,BRA,8,false,false,false,tackling,finishing
 João Alencar,CB,R,20,BRA,6,false,false,false,marking,heading
-Igor Vinícius,FB,L,30,BRA,5,true,false,false,passing,crossing
-Gonzalo Escobar,FB,L,30,ARG,9,false,false,false,passing,pace
+Igor Vinícius,FB,L,29,BRA,5,true,false,false,passing,crossing
+Gonzalo Escobar,FB,L,29,ARG,9,false,false,false,passing,pace
 Vinicius Lira,FB,R,19,BRA,7,true,false,false,tackling,pace
-João Schmidt,MF,R,34,BRA,5,false,false,false,dribbling,passing
-Arthur,MF,R,24,BRA,9,true,false,false,tackling,heading
-Gabriel Bontempo,MF,R,22,BRA,4,true,false,false,stamina,tackling
-Neymar,MF,R,35,BRA,8,true,false,false,tackling,passing
-Philippe Coutinho,MF,R,24,BRA,7,false,false,false,finishing,passing
-Willian Arão,MF,R,35,BRA,9,false,false,false,passing,playmaking
+João Schmidt,MF,R,33,BRA,5,false,false,false,dribbling,passing
+Arthur,MF,R,30,BRA,9,true,false,false,tackling,heading
+Gabriel Bontempo,MF,R,21,BRA,4,true,false,false,stamina,tackling
+Neymar,MF,R,34,BRA,8,true,false,false,tackling,passing
+Philippe Coutinho,MF,R,34,BRA,7,false,false,false,finishing,passing
+Willian Arão,MF,R,34,BRA,9,false,false,false,passing,playmaking
 Pepê Fermino,MF,L,20,BRA,6,false,false,false,dribbling,pace
-Christian Oliva,MF,R,31,URU,7,false,false,false,passing,stamina
-Miguel Terceros,MF,R,24,BOL,4,false,false,false,tackling,finishing
-Benjamín Rollheiser,MF,L,27,ARG,6,true,false,false,finishing,stamina
-Lima,MF,R,24,BRA,3,false,false,false,playmaking,passing
-Gustavo Henrique,MF,R,34,BRA,2,false,false,false,marking,passing
-Samuel Pierri,MF,R,24,BRA,3,false,false,false,tackling,passing
-Everton Cebolinha,FW,R,24,BRA,6,true,false,false,dribbling,finishing
-Gabriel Barbosa,FW,R,28,BRA,6,false,false,false,heading,finishing
-Thaciano,FW,R,32,BRA,6,false,false,false,passing,stamina
+Christian Oliva,MF,R,30,URU,7,false,false,false,passing,stamina
+Miguel Terceros,MF,R,22,BOL,4,false,false,false,tackling,finishing
+Benjamín Rollheiser,MF,L,26,ARG,6,true,false,false,finishing,stamina
+Lima,MF,R,30,BRA,3,false,false,false,playmaking,passing
+Samuel Pierri,MF,R,18,BRA,3,false,false,false,tackling,passing
+Everton Cebolinha,FW,R,30,BRA,6,true,false,false,dribbling,finishing
+Gabriel Barbosa,FW,R,30,BRA,6,false,false,false,heading,finishing
+Thaciano,FW,R,31,BRA,6,false,false,false,passing,stamina
 Gustavo Caballero,FW,R,25,PAR,6,false,false,false,dribbling,pace
 Moisés,FW,R,30,BRA,5,false,false,false,finishing,dribbling
 Álvaro Barreal,FW,R,26,ARG,8,true,false,false,finishing,pace
-Rony,FW,R,32,BRA,5,false,false,false,pace,finishing
-Nadson,FW,R,24,BRA,4,false,false,false,heading,pace
+Rony,FW,R,31,BRA,5,false,false,false,pace,finishing
+Nadson,FW,R,17,BRA,4,false,false,false,heading,pace

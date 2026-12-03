@@ -4,7 +4,7 @@ Rafael Ramírez,GK,R,24,VEN,3,false,false,false,reflexes,rushing-out
 Jeremías Medina,GK,R,26,VEN,6,true,false,false,rushing-out,positioning
 Frank Chávez,CB,R,22,VEN,3,true,false,false,tackling,pace
 Paolo Chacón,CB,R,30,VEN,7,false,false,false,heading,passing
-Óscar Conde,CB,R,25,VEN,2,false,false,false,stamina,heading
+Óscar Conde,CB,R,24,VEN,2,false,false,false,stamina,heading
 Samuel Orejuela,CB,R,26,VEN,7,false,false,false,marking,heading
 Oscar García,CB,R,21,VEN,5,true,false,false,marking,stamina
 Albert Barboza,CB,R,24,VEN,8,false,false,false,tackling,stamina
@@ -13,7 +13,7 @@ Jaider Julio,FB,L,26,VEN,6,true,false,false,dribbling,pace
 Daniel Rivillo,FB,R,30,VEN,4,true,false,false,pace,crossing
 Andrés Kinsler,FB,R,22,VEN,8,false,false,false,marking,crossing
 Angel Jimenez,FB,R,21,VEN,5,false,false,false,crossing,pace
-Johao Martínez,MF,R,28,VEN,6,true,false,false,passing,stamina
+Johao Martínez,MF,R,27,VEN,6,true,false,false,passing,stamina
 Jhan Velez,MF,R,21,VEN,9,false,false,false,dribbling,pace
 Josier Arias,MF,R,24,VEN,7,false,false,false,finishing,passing
 Cristian Romero,MF,R,22,VEN,4,true,false,false,heading,pace
@@ -31,4 +31,3 @@ José Luis Ochoa,FW,L,28,VEN,2,false,false,false,crossing,pace
 Bryan Duarte,FW,R,24,VEN,7,false,false,false,finishing,pace
 Jesús Blois,FW,R,24,VEN,7,false,false,false,finishing,dribbling
 Lewuis Peña,FW,R,23,VEN,6,false,false,false,dribbling,pace
-Maiken González,FW,R,21,VEN,7,false,false,false,dribbling,pace

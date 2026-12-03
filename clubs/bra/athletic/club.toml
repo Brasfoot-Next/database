@@ -1,0 +1,14 @@
+name = "Athletic"
+country = "BRA"
+state = "MG"
+level = 11
+reputation = 2
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Estádio Joaquim Portugal"
+capacity = 4655
+
+[coach]
+name = "Alex"
+country = "BRA"

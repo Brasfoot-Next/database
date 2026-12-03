@@ -1,35 +1,35 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Oliver Whatmuff,GK,R,24,ENG,4,true,false,false,rushing-out,penalty-saving
-Luca Ashby Hammond,GK,R,26,ENG,3,false,false,false,reflexes,penalty-saving
+Oliver Whatmuff,GK,R,19,ENG,4,true,false,false,rushing-out,penalty-saving
+Luca Ashby Hammond,GK,R,25,ENG,3,false,false,false,reflexes,penalty-saving
 Andrew Wogan,GK,R,21,IRL,1,false,false,false,reflexes,penalty-saving
 Cian O'Shea,GK,R,24,ENG,5,false,false,false,positioning,reflexes
 Ethan Pye,CB,L,24,ENG,7,true,false,false,stamina,pace
-Eoghan O'Connell,CB,R,24,IRL,6,true,false,false,tackling,finishing
+Eoghan O'Connell,CB,R,31,IRL,6,true,false,false,tackling,finishing
 Tom Wilson-Brown,CB,R,24,ENG,8,false,false,false,tackling,heading
 Kyron Gordon,CB,R,24,ENG,4,false,false,false,tackling,stamina
-Mamadou Jobe,CB,R,24,ENG,5,false,false,false,tackling,pace
+Mamadou Jobe,CB,R,22,ENG,5,false,false,false,tackling,pace
 Jay Mingi,CB,R,26,ENG,5,false,false,false,pace,stamina
-Tayo Edun,FB,L,29,ENG,4,true,false,false,stamina,pace
-Josh Dacres Cogley,FB,R,31,ENG,5,true,false,false,stamina,pace
-Brad Hills,FB,R,23,ENG,6,false,false,false,stamina,pace
+Tayo Edun,FB,L,28,ENG,4,true,false,false,stamina,pace
+Josh Dacres Cogley,FB,R,30,ENG,5,true,false,false,stamina,pace
+Brad Hills,FB,R,22,ENG,6,false,false,false,stamina,pace
 Dan Marshall,FB,R,24,ENG,7,false,false,false,tackling,marking
 Lewis Bate,MF,L,24,ENG,3,true,false,false,stamina,pace
 Callum Camps,MF,R,31,NIR,6,true,false,false,stamina,pace
-Oliver Norwood,MF,R,36,NIR,6,true,false,false,stamina,crossing
+Oliver Norwood,MF,R,35,NIR,6,true,false,false,stamina,crossing
 Ryan Glover,MF,L,26,ENG,8,false,false,false,stamina,pace
-Harry Wood,MF,R,25,ENG,5,false,false,false,stamina,pace
-Ryan Rydel,MF,L,26,ENG,7,false,false,false,pace,stamina
-Lewis Fiorini,MF,R,25,SCO,7,true,false,false,stamina,dribbling
-Jason Adigun,MF,R,24,ENG,5,false,false,false,marking,stamina
-Ben Osborn,MF,L,33,ENG,3,false,false,false,crossing,passing
+Harry Wood,MF,R,24,ENG,5,false,false,false,stamina,pace
+Ryan Rydel,MF,L,25,ENG,7,false,false,false,pace,stamina
+Lewis Fiorini,MF,R,24,SCO,7,true,false,false,stamina,dribbling
+Jason Adigun,MF,R,23,ENG,5,false,false,false,marking,stamina
+Ben Osborn,MF,L,32,ENG,3,false,false,false,crossing,passing
 Ethan Ennis,MF,L,22,ENG,7,false,false,false,pace,dribbling
 James Bailey,MF,R,24,ENG,4,false,false,false,tackling,heading
 Richard Ilara,MF,R,24,ENG,6,false,false,false,tackling,passing
-Jack Diamond,FW,R,27,ENG,6,true,false,false,pace,stamina
+Jack Diamond,FW,R,26,ENG,6,true,false,false,pace,stamina
 Benony Breki Andresson,FW,R,21,ISL,1,true,false,false,pace,finishing
 Kyle Wootton,FW,R,30,ENG,3,false,false,false,stamina,pace
 Mikael Mandron,FW,L,32,FRA,5,false,false,false,stamina,finishing
-Che Gardner,FW,L,20,JAM,5,false,false,false,pace,dribbling
-Adama Sidibeh,FW,R,24,GAM,6,false,false,false,dribbling,finishing
+Che Gardner,FW,L,23,JAM,5,false,false,false,pace,dribbling
+Adama Sidibeh,FW,R,28,GAM,6,false,false,false,dribbling,finishing
 Bruno Cina,FW,R,24,ENG,5,false,false,false,finishing,heading
 Joe Astles,FW,R,24,ENG,5,false,false,false,finishing,heading

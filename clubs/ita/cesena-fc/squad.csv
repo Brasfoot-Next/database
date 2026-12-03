@@ -1,30 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Alessandro Siano,GK,R,26,ITA,8,false,false,false,penalty-saving,positioning
-Luca Ferretti,GK,R,24,ITA,6,false,false,false,positioning,reflexes
-Jonathan Klinsmann,GK,R,30,USA,6,true,false,false,reflexes,positioning
+Alessandro Siano,GK,R,25,ITA,8,false,false,false,penalty-saving,positioning
+Luca Ferretti,GK,R,43,ITA,6,false,false,false,positioning,reflexes
+Jonathan Klinsmann,GK,R,29,USA,6,true,false,false,reflexes,positioning
 Niccolò Fontana,GK,R,24,ITA,8,false,false,false,positioning,penalty-saving
 Tommaso Mazzi,GK,R,24,ITA,5,false,false,false,rushing-out,penalty-saving
 Mark Natta,CB,L,24,AUS,5,false,false,false,stamina,pace
-Antonio David,CB,R,24,ROU,8,false,false,false,tackling,finishing
-Jacopo Gelli,CB,R,26,ITA,5,false,false,false,heading,tackling
-Mihajlo Ilic,CB,R,24,SRB,5,false,false,false,tackling,marking
-Andrea Ciofi,CB,R,28,ITA,6,true,false,false,tackling,pace
+Antonio David,CB,R,22,ROU,8,false,false,false,tackling,finishing
+Jacopo Gelli,CB,R,25,ITA,5,false,false,false,heading,tackling
+Mihajlo Ilic,CB,R,23,SRB,5,false,false,false,tackling,marking
+Andrea Ciofi,CB,R,27,ITA,6,true,false,false,tackling,pace
 Matteo Guidi,CB,R,24,ITA,4,true,false,false,marking,passing
-Gianluca Frabotta,FB,L,28,ITA,5,true,false,false,stamina,tackling
-Massimiliano Mangraviti,FB,L,29,ITA,3,false,false,false,pace,stamina
-Vittorio Magni,FB,R,21,ITA,7,false,false,false,stamina,pace
-Matteo Piacentini,FB,R,28,ITA,5,true,false,false,tackling,stamina
+Gianluca Frabotta,FB,L,27,ITA,5,true,false,false,stamina,tackling
+Massimiliano Mangraviti,FB,L,28,ITA,3,false,false,false,pace,stamina
+Vittorio Magni,FB,R,20,ITA,7,false,false,false,stamina,pace
+Matteo Piacentini,FB,R,27,ITA,5,true,false,false,tackling,stamina
 Luca Schirone,MF,R,24,ITA,4,true,false,false,finishing,passing
 Matteo Francesconi,MF,R,23,ITA,7,true,false,false,stamina,pace
 Riccardo Pagano,MF,L,22,ITA,3,true,false,false,passing,playmaking
 Matteo Casadei,MF,R,24,ITA,8,false,false,false,passing,pace
-Dimitri Bisoli,MF,R,33,ITA,5,true,false,false,stamina,pace
+Dimitri Bisoli,MF,R,32,ITA,5,true,false,false,stamina,pace
 Marco Dalla Vecchia,MF,R,22,ITA,4,false,false,false,passing,stamina
-Emil Bohinen,MF,L,28,NOR,8,false,false,false,stamina,passing
-Cristian Shpendi,FW,L,24,ALB,6,true,false,false,stamina,finishing
-Maat Daniel Caprini,FW,L,21,ITA,2,true,false,false,pace,passing
+Emil Bohinen,MF,L,27,NOR,8,false,false,false,stamina,passing
+Cristian Shpendi,FW,L,23,ALB,6,true,false,false,stamina,finishing
+Maat Daniel Caprini,FW,L,20,ITA,2,true,false,false,pace,passing
 Xavello Druiventak,FW,R,24,NED,6,false,false,false,pace,dribbling
-Luca D'Andrea,FW,R,24,ITA,6,false,false,false,finishing,pace
+Luca D'Andrea,FW,R,22,ITA,6,false,false,false,finishing,pace
 Filippo Bertaccini,FW,R,24,ITA,9,false,false,false,finishing,heading
 Antonio Fiori,FW,L,24,ITA,6,false,false,false,dribbling,pace
 Alessandro Debenedetti,FW,R,23,ITA,7,false,false,false,heading,finishing

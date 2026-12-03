@@ -1,0 +1,17 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Marcão,GK,R,24,BRA,7,true,false,false,rushing-out,penalty-saving
+Rafael Santos,GK,R,37,BRA,7,false,false,false,penalty-saving,reflexes
+Raphael Borges,CB,R,27,BRA,3,true,false,false,marking,pace
+Renan Castro,CB,R,24,BRA,5,true,false,false,tackling,stamina
+Castro,FB,R,31,BRA,4,true,false,false,tackling,stamina
+Edílson,FB,R,31,BRA,9,true,false,false,tackling,heading
+Eduardo Biazus,FB,R,25,BRA,6,false,false,false,tackling,marking
+Iarley,FB,R,24,BRA,9,false,false,false,tackling,heading
+Brian,MF,R,24,BRA,4,true,false,false,finishing,playmaking
+Henrico,MF,R,24,BRA,3,true,false,false,playmaking,pace
+Lucas Mila,MF,R,23,BRA,6,true,false,false,passing,finishing
+Matheus Vargas,MF,R,30,BRA,4,false,false,false,finishing,passing
+Riquelmy,MF,R,24,BRA,4,false,false,false,playmaking,pace
+Juninho,FW,R,24,BRA,6,true,false,false,finishing,heading
+Nicolás Schiappacasse,FW,R,27,URU,9,false,false,false,finishing,heading
+Thalyson,FW,R,24,BRA,6,false,false,false,pace,dribbling
