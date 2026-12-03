@@ -1,28 +1,37 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Konstantinos Fortounis,FW,R,33,GRE,6,true,false,false,playmaking,passing
-Pedro Rebocho,FB,L,31,POR,10,true,false,false,stamina,pace
-Georgios Masouras,FW,R,32,GRE,3,true,false,false,crossing,dribbling
-Joshua King,FW,L,34,NOR,5,false,false,false,dribbling,pace
-Mansour Hamzi,MF,R,34,KSA,6,true,false,false,stamina,pace
-Dimitrios Kourbelis,MF,R,32,GRE,7,true,false,false,pace,stamina
-Paolo Fernandes,FW,L,28,ESP,3,false,false,false,dribbling,pace
-Saleh Al Amri,FW,L,32,KSA,5,false,false,false,stamina,pace
-Bart Schenkeveld,CB,L,35,NED,6,true,false,false,tackling,heading
-Aref Al Haider,FB,R,29,KSA,7,false,false,false,pace,stamina
-Majed Kanabah,MF,L,33,KSA,5,true,false,false,stamina,passing
-Saeed Al Hamsal,FB,R,30,KSA,6,false,false,false,pace,stamina
-Hamad Al Jayzani,FB,L,33,KSA,7,true,false,false,stamina,pace
-Murad Hawsawi,MF,L,25,KSA,2,true,false,false,pace,stamina
-Ahmed Asiri,CB,R,34,KSA,5,false,false,false,stamina,heading
-Bandar Al Mutairi,FB,L,36,KSA,6,false,false,false,pace,stamina
-Abdullah Al Hafith,CB,R,33,KSA,7,true,false,false,stamina,heading
-Abdulmajeed Al Khathami,FW,R,21,KSA,2,false,false,false,pace,heading
-Ali Al Abdrabalnabi,FW,L,22,KSA,5,false,false,false,pace,stamina
-Mohammed Khubrani,CB,R,32,KSA,6,false,false,false,stamina,tackling
-Mohammed Al Abdullah,FW,L,24,KSA,4,false,false,false,pace,passing
-Ali Al Shaefi,FB,L,24,KSA,5,false,false,false,pace,tackling
-Anthony Moris,GK,L,36,KSA,6,true,false,false,positioning,reflexes
-Hussain Al Sultan,FW,R,22,KSA,7,false,false,false,stamina,heading
-Marwan Al Haidari,GK,L,30,KSA,4,false,false,false,positioning,reflexes
-Mohammed Al Ghanem,GK,R,19,KSA,5,false,false,false,penalty-saving,reflexes
-Rayan Al Dawsari,GK,R,22,KSA,6,false,false,false,reflexes,positioning
+Mohammed Al Ibrahim,GK,R,24,KSA,6,false,false,false,reflexes,positioning
+Mohammed Al Ghanem,GK,R,20,KSA,5,false,false,false,penalty-saving,reflexes
+Anthony Moris,GK,L,37,LUX,6,true,false,false,positioning,reflexes
+Marwan Al Haidari,GK,L,31,KSA,4,false,false,false,positioning,reflexes
+Mohammed Al-Khabrani,CB,R,24,KSA,6,true,false,false,tackling,pace
+Kiki Kouyaté,CB,R,24,GUI,5,false,false,false,tackling,marking
+Ahmed Assiri,CB,R,24,KSA,7,false,false,false,tackling,marking
+Ali Al-Shaafi,CB,R,24,KSA,8,false,false,false,tackling,stamina
+Abdullah Al Hafith,CB,R,34,KSA,7,true,false,false,stamina,heading
+Hamed Al-Zahri,CB,R,24,KSA,6,false,false,false,tackling,pace
+Fawaz Al-Sqoor,CB,R,24,KSA,8,false,false,false,tackling,heading
+Raed Al-Shanqiti,CB,R,24,KSA,6,false,false,false,tackling,marking
+Pedro Rebocho,FB,L,32,POR,10,true,false,false,stamina,pace
+Abdullah Al Ammar,FB,L,33,KSA,7,false,false,false,stamina,pace
+Hamad Al Jayzani,FB,R,34,KSA,7,true,false,false,stamina,pace
+Saeed Al Hamsal,FB,R,31,KSA,6,false,false,false,pace,stamina
+Omar Mascarell,MF,R,24,EQG,4,true,false,false,tackling,pace
+Angelo Fulgini,MF,R,24,NCL,3,true,false,false,marking,passing
+Saleh Al Amri,MF,L,33,KSA,5,false,false,false,stamina,pace
+Majed Kanabah,MF,L,34,KSA,5,true,false,false,stamina,passing
+Mansour Hamzi,MF,R,35,KSA,6,true,false,false,stamina,pace
+Bader Munshi,MF,R,24,KSA,7,false,false,false,playmaking,passing
+Nawaf Al-Sadi,MF,R,24,KSA,6,false,false,false,tackling,finishing
+Miguel Crespo,MF,R,30,POR,6,false,false,false,stamina,dribbling
+Rakan Al-Kaabi,MF,R,24,KSA,4,false,false,false,tackling,pace
+Ali Abdulrouf,MF,R,24,KSA,4,false,false,false,passing,pace
+Hussain Al-Eisa,MF,R,24,KSA,8,false,false,false,tackling,finishing
+Faisal Al-Bakr,MF,R,24,KSA,4,false,false,false,dribbling,passing
+Abdoulie Mboge,MF,R,24,GAM,5,false,false,false,passing,finishing
+Fahad Al Rashidi,MF,R,30,KSA,6,false,false,false,pace,dribbling
+Joshua King,FW,L,35,NOR,5,true,false,false,dribbling,pace
+Mateo Benegas,FW,R,24,ARG,6,true,false,false,finishing,heading
+Witcha,FW,R,24,CPV,7,false,false,false,finishing,heading
+Thamer Al Khaibari,FW,L,21,KSA,6,false,false,false,stamina,pace
+Abdulmajeed Al Khathami,FW,R,22,KSA,2,false,false,false,pace,heading
+Musa Barrow,FW,L,28,GAM,9,false,false,false,pace,dribbling

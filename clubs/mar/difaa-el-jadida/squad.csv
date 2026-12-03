@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Babacar Niasse,GK,R,29,MAR,7,true,false,false,penalty-saving,reflexes
-Marouane Bessak,GK,R,29,MAR,2,false,false,false,reflexes,rushing-out
-Ayoub Ait Wahmane,GK,R,24,MAR,5,false,false,false,rushing-out,reflexes
-Mohamed Bentarcha,CB,R,27,MAR,6,true,false,false,tackling,pace
-Abdoulaye Sanogo,CB,R,22,MLI,7,false,false,false,tackling,pace
-Yassine Fatine,CB,R,29,MAR,2,true,false,false,marking,stamina
-Aymen Riyane,CB,R,24,MAR,6,false,false,false,stamina,heading
-Aymane Takoua,CB,R,22,MAR,7,false,false,false,tackling,stamina
-Hamza Malki,FB,L,30,MAR,1,false,false,false,tackling,marking
-Soufiane Abaaziz,FB,R,28,MAR,5,true,false,false,stamina,crossing
-Marouane Lemzaouri,FB,L,33,MAR,6,false,false,false,dribbling,pace
-Zakaria Oubraim,FB,L,24,MAR,7,false,false,false,stamina,pace
-Oussama Benchchaoui,FB,R,25,MAR,1,true,false,false,stamina,crossing
-Moctar El Hacen,MF,R,28,MAR,5,false,false,false,pace,dribbling
-Youssef Michte,MF,R,27,MAR,6,true,false,false,playmaking,finishing
-Brahim El Idrissi Bouzidi,MF,R,26,MAR,7,false,false,false,finishing,passing
-Achraf Al Idrissi,MF,R,31,MAR,2,false,false,false,dribbling,passing
-Mouad Mouchtanim,MF,R,27,MAR,5,true,false,false,tackling,passing
-Ayoub El Khafi,MF,R,27,MAR,6,true,false,false,marking,passing
-Houdaifa Jamaäne,MF,R,19,MAR,7,false,false,false,pace,dribbling
-Mohamed Hilali,MF,R,27,MAR,5,true,false,false,passing,finishing
-Abdellah Ziani,FW,R,23,MAR,6,false,false,false,dribbling,finishing
-Yassine Lamine,FW,R,26,MAR,7,true,false,false,pace,dribbling
-Imad Sabik,FW,R,29,MAR,4,false,false,false,dribbling,pace
-Romuald Dacosta,FW,R,26,SEN,5,true,false,false,finishing,heading
-Abdoulaye Kanou,FW,R,25,MLI,6,false,false,false,pace,finishing
-Abderrazak Ennakouss,FW,R,25,MAR,8,false,false,false,crossing,pace
-Papa Souley Diallo,FW,R,20,SEN,4,false,false,false,heading,pace
+Ayoub Ait Wahmane,GK,R,25,MAR,5,false,false,false,rushing-out,reflexes
+Babacar Niasse,GK,R,30,MTN,7,true,false,false,penalty-saving,reflexes
+Aymen Riyane,CB,R,25,MAR,6,true,false,false,stamina,heading
+Mohamed Bentarcha,CB,R,28,MAR,6,true,false,false,tackling,pace
+Boulkassoum Diarra,CB,R,24,MLI,5,false,false,false,tackling,finishing
+Anas Moulhami,CB,R,24,MAR,8,false,false,false,tackling,stamina
+Hamza Malki,FB,L,31,MAR,1,false,false,false,tackling,marking
+Soufiane Abaaziz,FB,L,29,MAR,5,true,false,false,stamina,crossing
+Zakaria Oubraim,FB,L,25,MAR,7,false,false,false,stamina,pace
+Oussama Benchchaoui,FB,R,26,MAR,1,true,false,false,stamina,crossing
+Reda Ech-Chgraoui,MF,R,24,MAR,8,false,false,false,dribbling,passing
+Brahim Bouzidi,MF,R,24,MAR,5,false,false,false,playmaking,finishing
+Imad Sabik,MF,R,30,MAR,4,false,false,false,dribbling,pace
+Ayoub El Khafi,MF,R,28,MAR,6,true,false,false,marking,passing
+Mouad Mouchtanim,MF,R,28,MAR,5,true,false,false,tackling,passing
+Omar Hmamouch,MF,R,24,MAR,3,false,false,false,dribbling,passing
+Yassine El Ouatki,MF,R,24,FRA,8,false,false,false,passing,pace
+Moctar El Hacen,MF,R,29,MTN,5,false,false,false,pace,dribbling
+Houdaifa Jamaäne,MF,R,20,MAR,7,false,false,false,pace,dribbling
+Mohamed Hilali,MF,R,28,MAR,5,true,false,false,passing,finishing
+Megue,MF,R,24,ANG,6,false,false,false,marking,stamina
+Youssef Michte,MF,R,28,MAR,6,true,false,false,playmaking,finishing
+Achraf Al Idrissi,MF,R,32,MAR,2,false,false,false,dribbling,passing
+Romuald Dacosta,FW,R,27,SEN,5,true,false,false,finishing,heading
+Abderrazak Ennakouss,FW,R,26,MAR,8,true,false,false,crossing,pace
+Papa Diallo,FW,R,24,SEN,5,false,false,false,finishing,heading
+Ibra Lo,FW,R,20,SEN,5,false,false,false,finishing,stamina
+Abdellah Farah,FW,R,26,MAR,7,false,false,false,dribbling,finishing

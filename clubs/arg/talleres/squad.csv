@@ -1,27 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Emanuel Reynoso,MF,L,30,ARG,6,true,false,false,playmaking,dribbling
-Ruben Botta,MF,L,36,ARG,7,false,false,false,pace,passing
-Matias Galarza,MF,R,24,ARG,2,true,false,false,passing,tackling
-Matias Catalan,CB,R,34,CHI,6,false,false,false,pace,marking
-Nahuel Bustos,FW,R,28,ARG,6,true,false,false,pace,stamina
-Juan Camilo Portilla,MF,R,27,COL,7,false,false,false,stamina,passing
-Joaquin Mosqueira,MF,R,22,ARG,4,true,false,false,stamina,passing
-Luis Sequeira,MF,R,23,ARG,7,false,false,false,playmaking,passing
-Gabriel Baez,FB,L,31,ARG,10,false,false,false,stamina,crossing
-Ulises Ortegoza,MF,L,29,ARG,5,true,false,false,passing,dribbling
-Mateo Caceres,MF,R,23,ARG,5,false,false,false,passing,stamina
-Juan Gabriel Rodriguez,CB,L,32,ARG,6,false,false,false,tackling,heading
-Federico Girotti,FW,R,27,ARG,7,false,false,false,heading,finishing
-Luis Miguel Angulo,FW,L,22,COL,2,false,false,false,dribbling,pace
-Augusto Schott,FB,R,26,ARG,5,true,false,false,pace,stamina
-Matias Gomez,MF,R,20,ARG,6,false,false,false,passing,pace
-Valentin Depietri,FW,R,25,ARG,7,false,false,false,pace,dribbling
-Rodrigo Guth,CB,R,25,BRA,4,true,false,false,pace,marking
-Miguel Navarro,FB,L,27,VEN,6,true,false,false,pace,stamina
-Jose Luis Palomino,CB,L,36,ARG,6,false,false,false,heading,tackling
-Tomas Olmos,FB,R,21,ARG,7,false,false,false,stamina,tackling
-Rick,FW,L,27,BRA,2,true,false,false,dribbling,finishing
-Santiago Fernandez,CB,R,21,ARG,5,true,false,false,tackling,stamina
-Ignacio Alastra,FW,R,18,ARG,6,false,false,false,pace,stamina
-Guido Herrera,GK,L,34,ARG,7,true,false,false,reflexes,penalty-saving
-Javier Burrai,GK,R,35,ECU,2,false,false,false,penalty-saving,positioning
+Santino Barbi,GK,R,24,ARG,7,true,false,false,reflexes,positioning
+Ezequiel Unsain,GK,R,24,ARG,6,false,false,false,positioning,penalty-saving
+Timoteo Chamorro,CB,R,24,ARG,7,true,false,false,tackling,pace
+Alexandro Maidana,CB,R,24,PAR,3,false,false,false,heading,stamina
+Matias Catalan,CB,R,35,CHI,6,false,false,false,pace,marking
+Román Riquelme,CB,R,24,ARG,9,false,false,false,tackling,heading
+Valentin Fascendini,CB,L,24,ARG,5,false,false,false,tackling,heading
+Thiago Baroni,CB,R,24,ARG,6,false,false,false,tackling,pace
+Gonzalo Nuccio,CB,R,24,ARG,7,false,false,false,tackling,finishing
+Santiago Fernandez,CB,R,22,ARG,5,true,false,false,tackling,stamina
+Gabriel Baez,FB,L,32,ARG,10,true,false,false,stamina,crossing
+Augusto Schott,FB,R,27,ARG,5,true,false,false,pace,stamina
+Tomas Olmos,FB,R,22,ARG,7,false,false,false,stamina,tackling
+Matias Galarza,MF,R,25,ARG,2,true,false,false,passing,tackling
+Federico Fattori,MF,L,35,ARG,2,true,false,false,stamina,passing
+Giovanni Baroni,MF,R,24,ARG,5,true,false,false,tackling,passing
+Juan Sforza,MF,R,24,ARG,4,true,false,false,playmaking,finishing
+Franco Cristaldo,MF,R,24,ARG,7,false,false,false,playmaking,passing
+Matias Gomez,MF,R,21,ARG,6,false,false,false,passing,pace
+Mateo Caceres,MF,R,24,ARG,5,false,false,false,passing,stamina
+Bruno Trey,MF,R,24,ARG,8,false,false,false,marking,pace
+Lautaro Ortiz,MF,R,24,ARG,8,false,false,false,finishing,playmaking
+Jeremías Gallard,MF,R,24,ARG,8,false,false,false,finishing,passing
+Diego Valoyes,FW,R,24,COL,3,true,false,false,pace,finishing
+Valentin Depietri,FW,R,26,ARG,7,false,false,false,pace,dribbling
+Agustín Álvarez,FW,R,26,URU,7,false,false,false,stamina,heading
+Ignacio Alastra,FW,R,19,ARG,6,false,false,false,pace,stamina
+Emiliano Chiavassa,FW,R,24,ARG,7,false,false,false,finishing,heading
+Rick,FW,L,28,BRA,2,true,false,false,dribbling,finishing
+Valentín Dávila,FW,R,24,ARG,8,false,false,false,dribbling,finishing

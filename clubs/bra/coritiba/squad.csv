@@ -1,33 +1,34 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Pedro Morisco,GK,L,22,BRA,6,true,false,false,positioning,reflexes
-Pedro Rangel,GK,L,26,BRA,6,false,false,false,positioning,rushing-out
-Keiller,GK,R,29,BRA,7,false,false,false,penalty-saving,reflexes
-Benassi,GK,R,22,BRA,10,false,false,false,penalty-saving,reflexes
-Jacy,CB,R,29,BRA,5,true,false,false,marking,stamina
-Tiago Cóser,CB,R,22,BRA,6,true,false,false,tackling,heading
-Maicon,CB,R,37,BRA,7,false,false,false,tackling,stamina
-Rodrigo Moledo,CB,R,38,BRA,1,false,false,false,tackling,stamina
-Thiago Santos,CB,R,36,BRA,5,false,false,false,tackling,heading
-Felipe Jonatan,FB,R,28,BRA,6,true,false,false,tackling,marking
-João Almeida,FB,R,20,BRA,8,false,false,false,tackling,marking
-Bruno Melo,FB,L,33,BRA,5,false,false,false,passing,pace
-JP Chermont,FB,L,20,BRA,6,true,false,false,crossing,passing
-Tinga,FB,R,32,BRA,7,false,false,false,pace,tackling
-Vini Paulista,MF,R,25,BRA,9,true,false,false,passing,finishing
-Wallisson,MF,R,28,BRA,5,true,false,false,stamina,passing
-Willian Oliveira,MF,R,33,BRA,6,false,false,false,passing,playmaking
-Sebastián Gómez,MF,R,30,COL,7,true,false,false,dribbling,pace
-Fernando Sobral,MF,R,31,BRA,9,true,false,false,tackling,passing
-Geovane Meurer,MF,L,24,BRA,5,false,false,false,stamina,pace
-Gustavo,MF,L,23,BRA,7,false,false,false,tackling,passing
-Josué,MF,R,35,POR,5,false,false,false,playmaking,passing
-Joaquín Lavega,FW,R,21,URU,6,true,false,false,pace,crossing
-Breno Lopes,FW,L,30,BRA,6,false,false,false,dribbling,finishing
-Brian Ocampo,FW,L,27,URU,7,false,false,false,pace,crossing
-Keno,FW,R,36,BRA,5,false,false,false,pace,finishing
-Lucas Ronier,FW,R,21,BRA,6,true,false,false,heading,stamina
-Fabinho,FW,R,26,BRA,7,false,false,false,finishing,stamina
-Pedro Rocha,FW,R,31,BRA,8,false,false,false,heading,stamina
-Renato Marques,FW,R,22,BRA,5,false,false,false,playmaking,finishing
-Rodrigo Rodrigues,FW,R,30,BRA,7,false,false,false,dribbling,playmaking
-Éberth,FW,R,23,BRA,2,false,false,false,pace,dribbling
+Pedro Morisco,GK,L,23,BRA,6,true,false,false,positioning,reflexes
+Keiller,GK,R,30,BRA,7,false,false,false,penalty-saving,reflexes
+Pedro Rangel,GK,L,27,BRA,6,false,false,false,positioning,rushing-out
+Benassi,GK,R,23,BRA,10,false,false,false,penalty-saving,reflexes
+Maicon,CB,R,38,BRA,7,false,false,false,tackling,stamina
+Rodrigo Moledo,CB,R,39,BRA,1,false,false,false,tackling,stamina
+Thiago Santos,CB,R,37,BRA,5,false,false,false,tackling,heading
+Tiago Cóser,CB,R,23,BRA,6,true,false,false,tackling,heading
+Jacy,CB,R,30,BRA,5,true,false,false,marking,stamina
+Rodrigo Gelado,CB,R,24,BRA,4,false,false,false,tackling,marking
+Lucas Taverna,CB,R,24,BRA,7,false,false,false,tackling,finishing
+Tinga,FB,L,33,BRA,7,true,false,false,pace,tackling
+Bruno Melo,FB,L,34,BRA,5,false,false,false,passing,pace
+Felipe Jonatan,FB,R,29,BRA,6,true,false,false,tackling,marking
+Fabricio Bustos,FB,R,31,ARG,7,false,false,false,stamina,pace
+Nicolás Fonseca,MF,R,24,URU,4,true,false,false,passing,pace
+Josué Pesqueira,MF,R,24,POR,4,true,false,false,passing,pace
+Alejandro Ararat,MF,R,24,COL,4,false,false,false,marking,pace
+Sebastián Gómez,MF,R,31,COL,7,true,false,false,dribbling,pace
+Richard,MF,R,24,BRA,9,false,false,false,passing,pace
+Vini Paulista,MF,R,26,BRA,9,true,false,false,passing,finishing
+Gustavo,MF,L,24,BRA,7,false,false,false,tackling,passing
+Vitor Tissi,MF,R,24,BRA,8,false,false,false,passing,pace
+Joaquín Lavega,FW,R,22,URU,6,true,false,false,pace,crossing
+Lucas Ronier,FW,R,22,BRA,6,true,false,false,heading,stamina
+Brian Ocampo,FW,L,28,URU,7,false,false,false,pace,crossing
+Paulo Roberto,FW,R,24,BRA,4,false,false,false,finishing,passing
+Keno,FW,R,37,BRA,5,false,false,false,pace,finishing
+Fabinho,FW,R,27,BRA,7,false,false,false,finishing,stamina
+Pedro Rocha,FW,R,32,BRA,8,false,false,false,heading,stamina
+Breno Lopes,FW,L,31,BRA,6,false,false,false,dribbling,finishing
+Renato Marques,FW,R,23,BRA,5,false,false,false,playmaking,finishing
+Rodrigo Rodrigues,FW,R,31,BRA,7,false,false,false,dribbling,playmaking

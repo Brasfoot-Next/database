@@ -1,30 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Luís Esteves,MF,L,28,POR,7,true,false,false,stamina,pace
-Ghislain Konan,FB,L,30,CIV,3,true,false,false,stamina,pace
-Santi García,MF,R,25,ESP,5,true,false,false,stamina,passing
-Hevertton,FW,R,25,BRA,6,false,false,false,pace,stamina
-Facundo Agustin Caseres,MF,R,25,ARG,7,false,false,false,passing,stamina
-Murilo,FW,L,31,BRA,4,false,false,false,pace,stamina
-Pablo Felipe,FW,R,22,BRA,5,false,false,false,finishing,stamina
-Martin Fernandez Benitez,FW,L,23,URU,6,false,false,false,pace,dribbling
-Zé Carlos,FB,R,24,POR,7,true,false,false,stamina,pace
-Bermejo,FW,L,29,ESP,5,false,false,false,pace,dribbling
-Zé Carlos,FB,R,24,POR,5,false,false,false,stamina,pace
-Tidjany Toure,FW,L,24,FRA,6,false,false,false,pace,dribbling
-Mohamed Bamba,MF,L,21,CIV,7,true,false,false,tackling,passing
-Joelson Fernandes,FW,L,23,POR,4,false,false,false,pace,dribbling
-Buatu,CB,R,32,ANG,5,true,false,false,stamina,tackling
-Jonathan Mutombo,FB,R,24,FRA,6,false,false,false,pace,tackling
-Gui Beleza,MF,L,19,POR,8,false,false,false,pace,stamina
-Gustavo Varela,FW,R,21,POR,4,true,false,false,finishing,dribbling
-Espigares,CB,R,22,ESP,5,false,false,false,heading,tackling
-Gonçalo Maia,MF,R,20,POR,6,false,false,false,playmaking,pace
-Agustin Moreira,FW,R,25,URU,7,true,false,false,pace,dribbling
-Gui Freitas,MF,R,20,POR,4,false,false,false,stamina,pace
-Carlos Eduardo,FW,L,24,BRA,5,false,false,false,heading,finishing
-Rodrigo Rodrigues,FW,L,18,POR,6,false,false,false,dribbling,pace
-Diogo Pereira,MF,R,23,POR,8,true,false,false,tackling,passing
-Marvin Elimbi,CB,L,23,FRA,4,true,false,false,tackling,heading
-Andrew,GK,R,25,BRA,6,true,false,false,reflexes,penalty-saving
-Daniel Figueira,GK,R,28,POR,6,false,false,false,reflexes,positioning
-Andre Picornell,GK,L,22,SWE,10,false,false,false,penalty-saving,rushing-out
+Andre Picornell,GK,L,23,SWE,10,true,false,false,penalty-saving,rushing-out
+Lucão,GK,R,24,BRA,6,false,false,false,reflexes,positioning
+Tiago Ferreira,GK,R,24,POR,7,false,false,false,positioning,penalty-saving
+Samuel Portugal,GK,L,33,BRA,5,false,false,false,reflexes,penalty-saving
+José Silva,CB,R,24,POR,6,true,false,false,marking,pace
+Antonio Espigares,CB,R,24,ESP,6,false,false,false,tackling,marking
+Marvin Elimbi,CB,L,24,FRA,4,true,false,false,tackling,heading
+Weverson,CB,R,24,BRA,6,false,false,false,tackling,pace
+David Moreira,FB,L,24,CPV,4,true,false,false,heading,stamina
+Jonathan Buatu,FB,R,24,ANG,4,true,false,false,heading,stamina
+Ricardo Esgaio,FB,R,34,POR,8,false,false,false,crossing,passing
+Arthur Tchaptchet,FB,R,24,FRA,4,false,false,false,heading,stamina
+Zé Carlos,MF,R,25,POR,5,true,false,false,stamina,pace
+Mohamed Bamba,MF,L,22,CIV,7,true,false,false,tackling,passing
+Santi García,MF,R,26,ESP,5,true,false,false,stamina,passing
+Andreas Lausen,MF,R,24,DEN,6,true,false,false,tackling,passing
+Guilherme Gomes,MF,R,24,BRA,8,false,false,false,playmaking,finishing
+Gil Martins,MF,R,24,POR,6,false,false,false,marking,stamina
+Martin Fernandez,MF,R,26,URU,5,false,false,false,passing,stamina
+Gonçalo Maia,MF,R,21,POR,6,false,false,false,playmaking,pace
+Diogo Prioste,MF,R,23,POR,6,false,false,false,playmaking,passing
+Bassco Soyer,MF,R,24,PER,9,false,false,false,tackling,marking
+Tidjany Toure,FW,L,25,FRA,6,true,false,false,pace,dribbling
+Walace França,FW,R,24,BRA,4,false,false,false,pace,finishing
+Joelson Fernandes,FW,L,24,POR,4,false,false,false,pace,dribbling
+Sergio Bermejo,FW,R,24,ESP,8,false,false,false,finishing,heading
+Héctor Hernández,FW,R,24,ESP,8,false,false,false,finishing,passing
+Agustin Moreira,FW,R,26,URU,7,true,false,false,pace,dribbling
+Murilo Costa,FW,R,24,BRA,3,false,false,false,finishing,stamina
+Mohamed Kaba,FW,R,24,MLI,8,false,false,false,dribbling,finishing

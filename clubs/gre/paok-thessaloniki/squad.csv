@@ -1,32 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Antonis Tsiftsis,GK,R,27,GRE,6,true,false,false,reflexes,penalty-saving
-Jiri Pavlenka,GK,R,34,GRE,6,false,false,false,rushing-out,reflexes
-Luka Gugeshashvili,GK,L,27,GEO,7,false,false,false,penalty-saving,reflexes
-Konstantinos Balomenos,GK,R,24,GRE,8,false,false,false,reflexes,penalty-saving
-Dimitrios Monastirlis,GK,R,22,GRE,5,false,false,false,reflexes,penalty-saving
-Giannis Michailidis,CB,L,26,GRE,6,true,false,false,tackling,heading
-Aritz Elustondo,CB,R,32,ESP,7,true,false,false,heading,passing
-Dimitrios Bataoulas,CB,R,19,GRE,9,false,false,false,stamina,heading
-Greg Taylor,FB,L,28,SCO,5,true,false,false,stamina,passing
-Abdul Rahman Baba,FB,L,32,GHA,6,false,false,false,stamina,pace
-Jonathan Gómez,FB,L,22,USA,5,false,false,false,pace,crossing
-Jonjoe Kenny,FB,R,29,ENG,6,true,false,false,stamina,tackling
-Lefteris Lyratzis,FB,R,26,GRE,7,false,false,false,marking,crossing
-Baptiste Santamaria,MF,L,31,FRA,8,true,false,false,stamina,passing
-Soualiho Meïté,MF,R,32,FRA,5,false,false,false,stamina,passing
-Konstantinos Thymianis,MF,R,25,GRE,6,false,false,false,stamina,tackling
-Christos Zafeiris,MF,R,23,GRE,7,true,false,false,stamina,dribbling
-Mady Camara,MF,L,29,GUI,8,true,false,false,heading,stamina
-Dimitrios Tsopouroglou,MF,R,24,GRE,5,false,false,false,playmaking,finishing
-Giannis Konstantelias,MF,R,23,GRE,6,true,false,false,dribbling,playmaking
-Dimitrios Pelkas,MF,L,32,GRE,8,false,false,false,playmaking,dribbling
-Shola Shoretire,FW,L,22,ENG,6,false,false,false,pace,dribbling
-Taha Ali,FW,R,28,SWE,6,false,false,false,pace,dribbling
-Dimitrios Berdos,FW,R,18,GRE,7,false,false,false,heading,finishing
-Taison,FW,R,38,BRA,2,false,false,false,dribbling,pace
-Andrija Zivkovic,FW,L,30,SRB,6,true,false,false,dribbling,pace
-Kiril Despodov,FW,R,29,BUL,6,true,false,false,pace,finishing
-Dimitrios Chatsidis,FW,L,20,GRE,8,false,false,false,pace,dribbling
-Fedor Chalov,FW,L,28,GRE,4,false,false,false,pace,dribbling
-Anestis Mythou,FW,R,19,GRE,6,false,false,false,pace,heading
-Alexander Jeremejeff,FW,L,32,SWE,7,false,false,false,heading,finishing
+Jiri Pavlenka,GK,R,35,CZE,6,false,false,false,rushing-out,reflexes
+Dimitrios Monastirlis,GK,R,23,GRE,5,false,false,false,reflexes,penalty-saving
+Konstantinos Balomenos,GK,R,25,GRE,8,false,false,false,reflexes,penalty-saving
+Antonis Tsiftsis,GK,R,28,GRE,6,true,false,false,reflexes,penalty-saving
+Pantelis Chatzidiakos,CB,R,24,GRE,9,false,false,false,tackling,stamina
+Giannis Michailidis,CB,L,27,GRE,6,true,false,false,tackling,heading
+Aritz Elustondo,CB,R,33,ESP,7,true,false,false,heading,passing
+Dimitris Giannoulis,CB,L,31,GRE,7,false,false,false,stamina,pace
+Diego Costa,CB,R,27,BRA,6,false,false,false,heading,passing
+Abdul Rahman Baba,FB,L,33,GHA,6,false,false,false,stamina,pace
+Greg Taylor,FB,L,29,SCO,5,true,false,false,stamina,passing
+Jonjoe Kenny,FB,R,30,ENG,6,true,false,false,stamina,tackling
+Mady Camara,MF,L,30,GUI,8,true,false,false,heading,stamina
+Baptiste Santamaria,MF,L,32,FRA,8,true,false,false,stamina,passing
+Soualiho Meïté,MF,R,33,FRA,5,false,false,false,stamina,passing
+Dimitrios Pelkas,MF,L,33,GRE,8,false,false,false,playmaking,dribbling
+Taison,MF,R,39,BRA,2,false,false,false,dribbling,pace
+Andrija Zivkovic,MF,L,31,SRB,6,true,false,false,dribbling,pace
+Ognjen Ugresic,MF,R,21,SRB,7,false,false,false,stamina,passing
+Kristijan Jakic,MF,R,30,CRO,9,false,false,false,stamina,tackling
+Christos Zafeiris,MF,R,24,GRE,7,true,false,false,stamina,dribbling
+Taha Ali,MF,R,29,SWE,6,false,false,false,pace,dribbling
+Tom Louchet,MF,R,24,FRA,8,false,false,false,passing,dribbling
+Shola Shoretire,MF,L,23,ENG,6,false,false,false,pace,dribbling
+Dimitris Chatsidis,MF,R,24,GRE,6,false,false,false,finishing,playmaking
+Kiril Despodov,MF,R,30,BUL,6,false,false,false,pace,finishing
+Fyodor Chalov,FW,R,24,RUS,6,true,false,false,finishing,heading
+Simon Banza,FW,R,24,COD,4,true,false,false,finishing,heading
+Cherif Ndiaye,FW,R,31,SEN,7,false,false,false,pace,stamina
+Anestis Mythou,FW,R,20,GRE,6,false,false,false,pace,heading

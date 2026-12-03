@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Eduard Atuesta,MF,R,29,COL,5,true,false,false,passing,stamina
-Luis Muriel,FW,R,35,COL,6,false,false,false,dribbling,passing
-Martin Ojeda,MF,L,27,ARG,7,true,false,false,pace,stamina
-Wilder Cartagena,MF,R,31,PER,3,false,false,false,stamina,pace
-Marco Pasalic,FW,L,25,CRO,5,true,false,false,dribbling,pace
-Adrián Marín,FB,L,29,ESP,6,false,false,false,pace,stamina
-Alex Freeman,FB,R,22,USA,7,true,false,false,pace,stamina
-Ivan Angulo,FW,L,27,COL,3,true,false,false,pace,stamina
-Dagur Dan Thorhallsson,MF,L,26,ISL,5,true,false,false,dribbling,pace
-Cesar Araujo,MF,R,25,URU,6,true,false,false,stamina,tackling
-David Brekalo,FB,L,27,SVN,4,true,false,false,stamina,pace
-Tyrese Spicer,FW,L,25,TRI,5,false,false,false,pace,dribbling
-Robin Jansson,CB,L,34,SWE,6,true,false,false,tackling,heading
-Kyle Smith,FB,R,34,USA,5,false,false,false,stamina,pace
-Joran Gerbet,MF,R,25,FRA,6,false,false,false,passing,pace
-Shakur Mohammed,FW,L,23,GHA,7,false,false,false,pace,dribbling
-Duncan Mcguire,FW,R,25,USA,3,false,false,false,heading,finishing
-Nicolas Rodriguez,FW,R,22,COL,5,false,false,false,pace,finishing
-Favian Loyola,MF,L,21,USA,6,false,false,false,passing,pace
-Rodrigo Schlegel,CB,R,29,ARG,7,true,false,false,tackling,marking
-Colin Guske,MF,R,19,USA,5,false,false,false,pace,passing
-Thomas Williams,CB,L,22,USA,6,false,false,false,stamina,heading
-Yutaro Tsukada,FW,L,25,JPN,7,false,false,false,pace,finishing
-Pedro Gallese,GK,L,36,PER,2,true,false,false,reflexes,rushing-out
-Tahir Reid Brown,FB,L,20,USA,6,false,false,false,pace,stamina
-Gustavo Caraballo,FW,L,18,VEN,7,false,false,false,pace,dribbling
-Carlos Mercado,GK,R,26,USA,1,false,false,false,penalty-saving,rushing-out
-Javier Otero,GK,R,23,VEN,5,false,false,false,penalty-saving,reflexes
+Javier Otero,GK,R,24,VEN,5,true,false,false,penalty-saving,reflexes
+Tristan Himes,GK,R,24,USA,7,false,false,false,penalty-saving,reflexes
+Maxime Crepeau,GK,R,33,CAN,7,false,false,false,reflexes,penalty-saving
+Robin Jansson,CB,L,35,SWE,6,true,false,false,tackling,heading
+Zakaria Taifi,CB,R,24,USA,5,true,false,false,tackling,pace
+Nolan Miller,CB,R,24,USA,4,false,false,false,tackling,marking
+Clovis Archange,CB,R,24,CAN,7,false,false,false,heading,stamina
+Bernardo Rhein,CB,R,24,BRA,7,false,false,false,tackling,marking
+Iago Teodoro,CB,R,24,BRA,7,false,false,false,heading,stamina
+David Brekalo,FB,L,28,SVN,4,true,false,false,stamina,pace
+Vinícius Nogueira,FB,L,25,BRA,9,false,false,false,stamina,pace
+Adrián Marín,FB,R,30,ESP,6,true,false,false,pace,stamina
+Griffin Dorsey,FB,R,28,USA,5,false,false,false,stamina,pace
+Luis Otávio,MF,R,24,BRA,5,true,false,false,marking,stamina
+Braian Ojeda,MF,R,27,PAR,5,true,false,false,stamina,dribbling
+Martin Ojeda,MF,L,28,ARG,7,true,false,false,pace,stamina
+Wilder Cartagena,MF,R,32,PER,3,false,false,false,stamina,pace
+Eduard Atuesta,MF,R,30,COL,5,true,false,false,passing,stamina
+Joran Gerbet,MF,R,26,FRA,6,false,false,false,passing,pace
+Gustavo Caraballo,MF,L,19,VEN,7,false,false,false,pace,dribbling
+Antoine Griezmann,FW,L,36,FRA,5,false,true,false,playmaking,dribbling
+Daryl Dike,FW,R,27,USA,6,false,false,false,heading,finishing
+Tiago,FW,R,24,BRA,6,false,false,false,dribbling,finishing
+Tyrese Spicer,FW,L,26,TRI,5,false,false,false,pace,dribbling
+Justin Ellis,FW,R,24,USA,7,false,false,false,dribbling,passing
+Harvey Sarajian,FW,R,24,USA,6,false,false,false,finishing,heading
+Ivan Angulo,FW,L,28,COL,3,true,false,false,pace,stamina
+Marco Pasalic,FW,L,26,CRO,5,true,false,false,dribbling,pace

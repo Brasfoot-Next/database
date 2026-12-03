@@ -1,27 +1,33 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Khalid Eisa,GK,R,36,UAE,9,true,false,false,reflexes,penalty-saving
-Mohammed Bu Senda,GK,L,31,UAE,5,false,false,false,rushing-out,reflexes
-Hassan Muhammed,GK,R,19,NGA,6,false,false,false,reflexes,positioning
-Marcel Ratnik,CB,R,22,SVN,7,false,false,false,pace,marking
-Yahya Benkhaleq,CB,R,24,MAR,9,false,false,false,tackling,stamina
-Djordje Skoko,CB,L,23,SRB,5,true,false,false,heading,passing
-Amadou Niang,CB,R,21,SEN,6,false,false,false,pace,tackling
-Ramy Rabia,CB,R,33,EGY,7,true,false,false,tackling,heading
-Erik,FB,L,25,UAE,7,true,false,false,stamina,pace
-Rafa Rodrigues,FB,L,24,POR,4,true,false,false,stamina,dribbling
-Adis Jasic,FB,R,23,AUT,5,false,false,false,stamina,pace
-Adrian Șut,MF,L,27,ROU,6,true,false,false,stamina,passing
-Abdoul Karim Traore,MF,R,21,MLI,7,true,false,false,passing,stamina
-Khauan Schlickmann,MF,R,20,BRA,2,false,false,false,stamina,passing
-Valentino Lazaro,MF,R,30,AUT,6,true,false,false,crossing,passing
-Kaku,MF,L,31,PAR,6,false,false,false,playmaking,passing
-Matías Palacios,MF,R,24,UAE,7,true,false,false,passing,playmaking
-Mohammed Al-Baloushi,MF,R,23,UAE,4,false,false,false,passing,playmaking
-Jonatas Santos,FW,R,24,UAE,6,false,false,false,heading,stamina
-Hazem Mohammad,FW,L,21,UAE,6,false,false,false,pace,dribbling
-Sorin Ziane,FW,R,20,CAN,7,false,false,false,heading,stamina
-Georgios Giakoumakis,FW,R,31,GRE,4,true,false,false,heading,finishing
-Soufiane Rahimi,FW,L,30,MAR,6,true,false,false,pace,stamina
-Baba Bello Ilou,FW,R,21,CMR,6,false,false,false,dribbling,pace
-Houssine Rahimi,FW,R,24,MAR,7,false,false,false,finishing,pace
-Josna Loulendo,FW,L,22,CGO,4,false,false,false,heading,finishing
+Mohammed Abo Sandah,GK,R,24,UAE,4,false,false,false,reflexes,positioning
+Khalid Eisa,GK,R,37,UAE,9,true,false,false,reflexes,penalty-saving
+Hassan Sani,GK,R,24,UAE,6,false,false,false,reflexes,positioning
+Abdullah Hamisi,GK,R,24,TAN,6,false,false,false,rushing-out,penalty-saving
+Vedad Alibasic,GK,R,24,BIH,9,false,false,false,positioning,rushing-out
+Rafael Rodrigues,CB,R,24,POR,7,false,false,false,tackling,marking
+Marcos Maia,CB,R,24,BRA,7,false,false,false,tackling,pace
+Yahya Benkhaleq,CB,R,25,MAR,9,false,false,false,tackling,stamina
+Djordje Skoko,CB,L,24,SRB,5,true,false,false,heading,passing
+Marcel Ratnik,CB,R,23,SVN,7,false,false,false,pace,marking
+Ramy Rabia,CB,R,34,EGY,7,true,false,false,tackling,heading
+Khalid Al-Hassani,CB,R,24,UAE,9,false,false,false,tackling,pace
+Yussif Suleiman,CB,R,24,GHA,6,false,false,false,tackling,marking
+Erik,FB,L,26,UAE,7,true,false,false,stamina,pace
+Ismaila Okpoti,FB,R,24,GHA,7,true,false,false,tackling,heading
+Amadou Niang,FB,R,22,SEN,6,false,false,false,pace,tackling
+Adis Jasic,FB,R,24,AUT,5,false,false,false,stamina,pace
+Teun Gijselhart,MF,R,24,NED,5,true,false,false,finishing,passing
+Mohammed Abbas,MF,R,24,UAE,9,false,false,false,tackling,passing
+Kaku,MF,L,32,PAR,6,false,false,false,playmaking,passing
+Jonatas Santos,MF,R,25,UAE,6,false,false,false,heading,stamina
+Valentino Lazaro,MF,R,31,AUT,6,true,false,false,crossing,passing
+Matías Palacios,MF,R,25,ARG,7,true,false,false,passing,playmaking
+Hazem Mohammad,MF,L,22,UAE,6,false,false,false,pace,dribbling
+Ibrahima Ndiaye,MF,L,30,SEN,5,false,false,false,dribbling,finishing
+Abdoul Karim Traore,MF,R,22,MLI,7,true,false,false,passing,stamina
+Jushoa Udoh,MF,R,24,UAE,4,false,false,false,playmaking,passing
+Hamid Mohammed,MF,R,24,GHA,6,false,false,false,tackling,heading
+Giorgos Giakoumakis,FW,R,24,GRE,3,true,false,false,dribbling,finishing
+Houssine Rahimi,FW,R,25,MAR,7,false,false,false,finishing,pace
+Baba Bello Ilou,FW,R,22,CMR,6,false,false,false,dribbling,pace
+Soufiane Rahimi,FW,L,31,MAR,6,true,false,false,pace,stamina

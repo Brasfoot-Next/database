@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Andrea Franzoni,MF,R,29,ITA,7,true,false,false,passing,stamina
-Ahmad Benali,MF,R,34,ITA,4,false,false,false,stamina,passing
-Tommaso Fumagalli,FW,R,26,ITA,6,true,false,false,pace,finishing
-Nermin Karic,MF,R,27,SWE,7,true,false,false,stamina,passing
-Davide Bariti,FW,L,35,ITA,3,false,false,false,playmaking,crossing
-Stefano Di Mario,FW,L,21,ITA,5,false,false,false,stamina,pace
-Antonio Boccadamo,FB,R,27,ITA,6,true,false,false,stamina,pace
-Bernat Guiu,MF,L,25,ESP,7,true,false,false,dribbling,stamina
-Marco Dalla Vecchia,MF,R,21,ITA,4,true,false,false,passing,stamina
-Luca Parodi,CB,R,31,ITA,5,false,false,false,pace,tackling
-Iacopo Lipani,MF,R,25,ITA,5,false,false,false,stamina,passing
-Marco Nichetti,MF,L,29,ITA,6,false,false,false,passing,tackling
-Alessandro Debenedetti,FW,R,22,ITA,7,false,false,false,heading,finishing
-Ivan Marconi,CB,L,36,ITA,2,false,false,false,heading,tackling
-Andrea Tiritiello,CB,R,31,ITA,5,false,false,false,heading,tackling
-Francesco Mezzoni,FW,R,26,ITA,6,true,false,false,tackling,marking
-Ernesto Matteazzi,MF,R,21,ITA,7,false,false,false,pace,dribbling
-David Ankeye,FW,R,24,NGA,2,true,false,false,pace,passing
-Flavio Russo,FW,R,22,ITA,5,false,false,false,finishing,dribbling
-Tommaso Del Lungo,CB,R,22,ITA,6,true,false,false,tackling,marking
-Denis Portanova,CB,R,25,ITA,4,true,false,false,tackling,marking
-Luigi Palomba,CB,R,23,ITA,5,false,false,false,pace,tackling
-Lorenzo Moretti,CB,R,24,ITA,6,false,false,false,tackling,pace
-Andrea Nabi Bottaro,CB,R,19,ITA,8,false,false,false,pace,marking
-Simone Colombi,GK,R,35,ITA,4,false,false,false,reflexes,penalty-saving
-Ovidijus Siaulys,GK,R,27,LTU,5,true,false,false,reflexes,positioning
-Federico Del Frate,GK,L,30,ITA,6,false,false,false,positioning,reflexes
+Edoardo Torrielli,GK,R,24,ITA,8,true,false,false,reflexes,positioning
+Federico Del Frate,GK,L,31,ITA,6,false,false,false,positioning,reflexes
+Simone Colombi,GK,R,36,ITA,4,false,false,false,reflexes,penalty-saving
+Nicolas Previtali,CB,R,24,ITA,9,true,false,false,tackling,marking
+Andrea Tiritiello,CB,R,32,ITA,5,true,false,false,heading,tackling
+Ivan Marconi,CB,L,37,ITA,2,false,false,false,heading,tackling
+Riccardo Turicchia,CB,R,24,ITA,6,false,false,false,tackling,finishing
+Mattia Alborghetti,FB,L,24,ITA,7,true,false,false,tackling,heading
+Luca Parodi,FB,R,32,ITA,5,true,false,false,pace,tackling
+Mattia Motolese,FB,R,24,ITA,9,false,false,false,tackling,stamina
+Marwane Kritta,FB,R,24,ITA,8,false,false,false,heading,stamina
+Niccolo Squizzato,MF,R,25,ITA,7,true,false,false,playmaking,passing
+Davide Bariti,MF,L,36,ITA,3,false,false,false,playmaking,crossing
+Luca Vignali,MF,R,31,ITA,2,true,false,false,stamina,pace
+Tommaso Annoni,MF,R,24,ITA,8,false,false,false,tackling,pace
+Andrea Franzoni,MF,R,30,ITA,7,true,false,false,passing,stamina
+Stefano Di Mario,MF,L,22,ITA,5,false,false,false,stamina,pace
+Mattia Valori,MF,R,24,ITA,4,false,false,false,marking,stamina
+Gabriele Costa,MF,R,24,ITA,4,false,false,false,tackling,pace
+Lucas Felippe,MF,R,24,BRA,3,false,false,false,playmaking,finishing
+Leonardo Benedetti,MF,R,27,ITA,2,false,false,false,pace,passing
+Francesco Mezzoni,MF,R,27,ITA,6,true,false,false,tackling,marking
+Giacomo Corona,FW,R,23,ITA,7,true,false,false,pace,dribbling
+Luigi Cuppone,FW,R,24,ITA,7,false,false,false,dribbling,finishing
+Bernat Guiu,FW,L,26,ESP,7,true,false,false,dribbling,stamina
+Mattia Tirelli,FW,R,24,ITA,9,false,false,false,finishing,heading
+Francesco Forte,FW,R,24,ITA,6,false,false,false,pace,dribbling

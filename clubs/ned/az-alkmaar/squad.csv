@@ -1,30 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Sven Mijnans,MF,L,26,NED,6,true,false,false,stamina,playmaking
-Jordy Clasie,MF,R,35,NED,7,false,false,false,passing,playmaking
-Seiya Maikuma,FB,R,28,JPN,4,false,false,false,stamina,tackling
-Troy Parrott,FW,R,24,IRL,6,true,false,false,pace,finishing
-Peer Koopmeiners,MF,R,26,NED,6,true,false,false,stamina,passing
-Matej Sin,MF,L,22,CZE,7,true,false,false,stamina,dribbling
-Kees Smit,MF,L,20,NED,8,true,false,false,dribbling,passing
-Mees De Wit,FB,L,28,NED,5,true,false,false,stamina,dribbling
-Mexx Meerdink,FW,L,23,NED,6,true,false,false,stamina,heading
-Ibrahim Sadiq,FW,R,26,GHA,7,false,false,false,pace,stamina
-Denso Kasius,FB,R,23,NED,6,true,false,false,pace,stamina
-Patati,FW,L,22,BRA,7,false,false,false,pace,dribbling
-Mateo Chavez,FB,L,22,MEX,2,false,false,false,pace,stamina
-Dave Kwakman,FW,L,22,NED,5,false,false,false,passing,stamina
-Wouter Goes,CB,R,22,NED,6,true,false,false,marking,tackling
-Isak Jensen,FW,L,22,DEN,7,false,false,false,pace,dribbling
-Alexandre Penetra,CB,L,24,POR,4,true,false,false,marking,tackling
-Ro Zangelo Daal,FW,L,22,NED,6,false,false,false,pace,dribbling
-Elijah Dijkstra,FB,R,20,NED,6,false,false,false,pace,dribbling
-Lequincio Zeefuik,FW,R,21,NED,7,false,false,false,pace,stamina
-Maxim Dekker,CB,L,22,NED,6,false,false,false,heading,marking
-Sem Van Duijn,FW,L,22,NED,7,false,false,false,pace,dribbling
-Jasper Hartog,FW,R,20,NED,9,false,false,false,pace,dribbling
-Andrea Natali,CB,R,18,ITA,5,false,false,false,tackling,passing
-Billy Van Duijl,CB,L,20,NED,6,false,false,false,tackling,marking
-Jeroen Zoet,GK,R,35,NED,7,false,false,false,rushing-out,positioning
-Hobie Verhulst,GK,L,33,NED,1,false,false,false,positioning,reflexes
-Rome Jayden Owusu Oduro,GK,R,22,NED,5,true,false,false,reflexes,positioning
-Daniel Virginio Deen,GK,R,23,NED,6,false,false,false,rushing-out,reflexes
+Rome Jayden Owusu Oduro,GK,R,23,NED,5,true,false,false,reflexes,positioning
+Hobie Verhulst,GK,L,34,NED,1,false,false,false,positioning,reflexes
+Jari De Busser,GK,R,27,BEL,7,false,false,false,reflexes,penalty-saving
+Jeroen Zoet,GK,R,36,NED,7,false,false,false,rushing-out,positioning
+Wouter Goes,CB,R,23,NED,6,true,false,false,marking,tackling
+Lewis Schouten,CB,R,23,NED,6,true,false,false,pace,passing
+Andrea Natali,CB,R,19,ITA,5,false,false,false,tackling,passing
+Wesley Hoedt,CB,L,33,NED,8,false,false,false,tackling,heading
+Rion Ichihara,CB,R,24,JPN,4,false,false,false,tackling,marking
+Mateo Chavez,FB,L,23,MEX,2,false,false,false,pace,stamina
+Mees De Wit,FB,L,29,NED,5,true,false,false,stamina,dribbling
+Seiya Maikuma,FB,R,29,JPN,4,false,false,false,stamina,tackling
+Elijah Dijkstra,FB,R,21,NED,6,false,false,false,pace,dribbling
+Denso Kasius,FB,R,24,NED,6,true,false,false,pace,stamina
+Peer Koopmeiners,MF,R,27,NED,6,true,false,false,stamina,passing
+Jordy Clasie,MF,R,36,NED,7,true,false,false,passing,playmaking
+Kees Smit,MF,L,21,NED,8,true,false,false,dribbling,passing
+Stije Resink,MF,L,24,NED,4,true,false,false,stamina,passing
+Valdemar Byskov,MF,R,22,DEN,3,false,false,false,dribbling,passing
+Dave Kwakman,MF,L,23,NED,5,false,false,false,passing,stamina
+Weslley Patati,FW,R,24,BRA,3,true,false,false,finishing,heading
+Mexx Meerdink,FW,L,24,NED,6,true,false,false,stamina,heading
+Ro Zangelo Daal,FW,L,23,NED,6,false,false,false,pace,dribbling
+Calvin Stengs,FW,L,28,NED,7,false,false,false,playmaking,passing
+Bendegúz Kovács,FW,R,24,HUN,7,false,false,false,finishing,stamina
+Jizz Hornkamp,FW,R,29,NED,8,false,false,false,finishing,heading
+Ayoub Oufkir,FW,R,24,MAR,6,false,false,false,dribbling,passing
+Wassim Bouziane,FW,R,24,NED,7,false,false,false,dribbling,passing

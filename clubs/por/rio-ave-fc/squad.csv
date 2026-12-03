@@ -1,30 +1,33 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Marios Vrousai,FW,R,28,GRE,5,true,false,false,stamina,crossing
-Ole Pohlmann,FW,L,25,GER,6,false,false,false,stamina,dribbling
-Clayton,FW,R,27,BRA,8,false,false,false,finishing,stamina
-Tamas Nikitscher,MF,L,26,HUN,4,true,false,false,stamina,passing
-João Graça,MF,R,31,POR,5,false,false,false,dribbling,passing
-Brandon Aguilera,MF,L,23,POR,6,true,false,false,dribbling,pace
-Dario Spikic,FW,R,27,CRO,1,false,false,false,pace,dribbling
-Jakub Brabec,CB,R,34,CZE,4,false,false,false,tackling,marking
-Omar Richards,FB,L,28,ENG,5,true,false,false,dribbling,tackling
-Georgios Liavas,MF,R,25,GRE,7,true,false,false,stamina,passing
-Jonathan Panzo,CB,L,25,ENG,5,true,false,false,tackling,heading
-Theofanis Bakoulas,MF,R,21,GRE,6,true,false,false,stamina,passing
-Nikolaos Athanasiou,FW,L,25,GRE,7,false,false,false,pace,stamina
-João Tomé,FB,R,23,POR,3,true,false,false,pace,stamina
-Marc Gual,FW,R,30,ESP,4,false,false,false,pace,finishing
-André Luiz,FW,L,24,BRA,5,true,false,false,pace,dribbling
-Rafael Lobato,FW,L,20,BRA,6,false,false,false,pace,dribbling
-Tobias Medina,MF,L,22,ARG,7,false,false,false,playmaking,passing
-Andreas Ntoi,CB,R,23,GRE,4,true,false,false,heading,tackling
-Eric Da Silva Moreira,FW,R,20,GER,5,false,false,false,pace,dribbling
-Antonis Papakanellos,FW,R,21,GRE,4,false,false,false,pace,dribbling
-Georgios Okkas,FB,L,22,CYP,6,false,false,false,pace,dribbling
-Nelson Abbey,CB,L,23,ENG,7,false,false,false,pace,tackling
-Julien Lomboto,CB,R,24,FRA,1,false,false,false,tackling,pace
-Karem Zoabi,FW,L,20,POR,5,false,false,false,pace,finishing
-Francisco Petrasso,CB,R,24,ARG,5,false,false,false,tackling,heading
-Cezary Miszta,GK,R,24,POL,6,true,false,false,reflexes,rushing-out
-Kevin Chamorro,GK,L,26,POR,7,false,false,false,penalty-saving,reflexes
-Alfonso Pastor,GK,R,25,ESP,3,false,false,false,penalty-saving,reflexes
+Cezary Miszta,GK,R,25,POL,6,true,false,false,reflexes,rushing-out
+Kevin Chamorro,GK,L,27,CRC,7,false,false,false,penalty-saving,reflexes
+Vitor Hugo,GK,R,36,BRA,6,false,false,false,marking,passing
+Ennio Van Der Gouw,GK,R,26,NED,7,false,false,false,positioning,reflexes
+Simón García,CB,R,22,COL,4,true,false,false,stamina,pace
+Nelson Abbey,CB,L,24,ENG,7,false,false,false,pace,tackling
+Julien Lomboto,CB,R,25,FRA,1,false,false,false,tackling,pace
+Jakub Brabec,CB,R,35,CZE,4,false,false,false,tackling,marking
+Marios Vrousai,CB,R,29,GRE,5,true,false,false,stamina,crossing
+Francisco Petrasso,CB,R,25,ARG,5,false,false,false,tackling,heading
+Pedro Amaral,CB,L,30,POR,10,false,false,false,pace,stamina
+Zé Carlos,FB,L,25,POR,7,true,false,false,stamina,pace
+João Tomé,FB,R,24,POR,3,true,false,false,pace,stamina
+Gustavo Mancha,FB,R,24,BRA,5,false,false,false,tackling,heading
+Caike,FB,R,24,BRA,5,false,false,false,marking,pace
+Andreas Ntoi,MF,R,24,GRE,4,true,false,false,heading,tackling
+Ryan Guilherme,MF,R,24,BRA,4,false,false,false,finishing,passing
+Brandon Aguilera,MF,L,24,CRC,6,true,false,false,dribbling,pace
+Malik Sellouki,MF,L,27,FRA,7,false,false,false,dribbling,pace
+Tamas Nikitscher,MF,L,27,HUN,4,true,false,false,stamina,passing
+Georgios Liavas,MF,R,26,GRE,7,true,false,false,stamina,passing
+Antoine Wenck,MF,R,24,SEN,4,false,false,false,finishing,passing
+Miguel Patrício,MF,R,24,POR,9,false,false,false,marking,pace
+Diogo Nascimento,MF,R,24,POR,3,false,false,false,playmaking,pace
+Diogo Bezerra,FW,R,24,BRA,7,true,false,false,finishing,dribbling
+Tamble Monteiro,FW,R,24,GNB,7,true,false,false,finishing,pace
+Jalen Blesa,FW,R,26,ESP,6,false,false,false,pace,finishing
+Radek Šiler,FW,R,24,CZE,9,false,false,false,finishing,pace
+Tobias Medina,FW,L,23,ARG,7,false,false,false,playmaking,passing
+Roland Galčík,FW,R,24,SVK,4,false,false,false,finishing,passing
+Dario Spikic,FW,R,28,CRO,1,false,false,false,pace,dribbling
+Sebastian Clemmensen,FW,R,24,TOG,6,false,false,false,finishing,heading

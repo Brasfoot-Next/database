@@ -1,31 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Nadiem Amiri,MF,L,29,GER,8,true,false,false,playmaking,dribbling
-Lee Jae Sung,MF,L,34,KOR,5,false,false,false,stamina,heading
-Anthony Caci,FW,R,29,FRA,6,true,false,false,stamina,tackling
-Silvan Widmer,FB,R,33,SUI,7,true,false,false,pace,crossing
-Kaishu Sano,MF,R,25,JPN,8,true,false,false,stamina,pace
-Danny Da Costa,CB,R,33,GER,5,false,false,false,pace,tackling
-Dominik Kohr,CB,L,32,GER,6,false,false,false,tackling,marking
-Phillipp Mwene,FW,L,32,AUT,7,false,false,false,stamina,crossing
-Paul Nebel,MF,R,23,GER,9,true,false,false,stamina,dribbling
-Benedict Hollerbach,FW,R,25,GER,5,true,false,false,stamina,pace
-Sota Kawasaki,MF,R,25,JPN,7,false,false,false,stamina,dribbling
-Arnaud Nordin,FW,L,28,FRA,8,false,false,false,pace,dribbling
-William Boving,FW,R,23,DEN,5,false,false,false,pace,stamina
-Nikolas Veratschnig,FB,R,23,AUT,6,true,false,false,pace,heading
-Andreas Hanche Olsen,CB,R,29,NOR,7,true,false,false,heading,tackling
-Lennard Maloney,MF,R,26,USA,7,true,false,false,stamina,tackling
-Armindo Sieb,FW,R,23,GER,10,false,false,false,pace,dribbling
-Niklas Tauer,MF,R,25,GER,5,false,false,false,passing,stamina
-Ben Bobzien,FW,R,23,GER,6,false,false,false,dribbling,pace
-Daniel Gleiber,MF,L,21,GER,7,false,false,false,passing,dribbling
-Maxim Leitsch,CB,L,28,GER,6,false,false,false,tackling,marking
-Nelson Weiper,FW,R,21,GER,7,false,false,false,pace,heading
-Kasey Bos,FB,L,22,AUS,4,false,false,false,pace,tackling
-Stefan Bell,CB,R,35,GER,6,false,false,false,heading,marking
-Maxim Dal,CB,L,20,GER,6,false,false,false,tackling,heading
-Kacper Potulski,CB,R,18,POL,8,true,false,false,heading,tackling
-Konstantin Schopp,CB,R,20,AUT,9,false,false,false,pace,tackling
-Robin Zentner,GK,R,31,GER,5,true,false,false,reflexes,penalty-saving
-Daniel Batz,GK,R,35,GER,6,false,false,false,positioning,reflexes
-Lasse Riess,GK,R,25,GER,7,false,false,false,reflexes,positioning
+Alexander Schwolow,GK,R,35,GER,6,false,false,false,reflexes,penalty-saving
+Robin Zentner,GK,R,32,GER,5,true,false,false,reflexes,penalty-saving
+Maximilian Kinzig,GK,R,24,GER,7,false,false,false,positioning,rushing-out
+Phillipp Mwene,CB,L,33,AUT,7,false,false,false,stamina,crossing
+Fabio Gruber,CB,R,24,PER,6,true,false,false,tackling,marking
+Stefan Bell,CB,R,36,GER,6,false,false,false,heading,marking
+Anthony Caci,CB,R,30,FRA,6,true,false,false,stamina,tackling
+Danny Da Costa,CB,R,34,GER,5,false,false,false,pace,tackling
+Dominik Kohr,FB,L,33,GER,6,false,false,false,tackling,marking
+Kacper Potulski,FB,L,19,POL,8,true,false,false,heading,tackling
+Stefan Posch,FB,R,30,AUT,5,false,false,false,tackling,heading
+Silvan Widmer,FB,R,34,SUI,7,true,false,false,pace,crossing
+Eric Martel,MF,R,25,GER,7,false,false,false,stamina,marking
+Kaishu Sano,MF,R,26,JPN,8,true,false,false,stamina,pace
+Lee Jae Sung,MF,L,35,KOR,5,false,false,false,stamina,heading
+Paul Nebel,MF,R,24,GER,9,true,false,false,stamina,dribbling
+Nadiem Amiri,MF,L,30,GER,8,true,false,false,playmaking,dribbling
+Lennard Maloney,MF,R,27,USA,7,true,false,false,stamina,tackling
+Otto Ruoppi,MF,R,17,FIN,10,false,false,false,passing,finishing
+Sota Kawasaki,MF,R,26,JPN,7,false,false,false,stamina,dribbling
+Phillip Tietz,FW,R,30,GER,10,true,false,false,heading,stamina
+Ransford Yeboah Konigsdorffer,FW,R,25,GHA,6,false,false,false,pace,dribbling
+Benedict Hollerbach,FW,R,26,GER,5,true,false,false,stamina,pace
+Sheraldo Becker,FW,R,32,SUR,7,false,false,false,pace,dribbling
+Silas,FW,R,24,COD,8,false,false,false,dribbling,finishing
+Alynho Haïdara,FW,R,24,CIV,3,false,false,false,finishing,stamina

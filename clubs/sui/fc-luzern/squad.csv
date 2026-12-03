@@ -1,28 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Pius Dorn,MF,R,29,GER,7,false,false,false,stamina,pace
-Sinan Karweina,FW,R,27,GER,2,false,false,false,pace,stamina
-Andrejs Ciganiks,FB,L,29,SUI,5,false,false,false,stamina,pace
-Matteo Di Giusto,MF,R,26,SUI,6,true,false,false,stamina,pace
-Levin Winkler,MF,R,23,SUI,7,false,false,false,passing,tackling
-Severin Ottiger,FB,R,23,SUI,2,false,false,false,pace,stamina
-Adrian Grbic,FW,R,30,AUT,5,false,false,false,heading,finishing
-Kevin Spadanuda,FW,L,29,SUI,6,false,false,false,pace,dribbling
-Lars Villiger,FW,R,23,SUI,7,false,false,false,finishing,pace
-Julian Von Moos,FW,L,25,SUI,3,false,false,false,pace,dribbling
-Tyron Owusu,MF,L,23,SUI,6,true,false,false,passing,stamina
-Ruben Dantas Fernandes,FB,L,23,SUI,4,true,false,false,pace,tackling
-Taisei Abe,MF,L,22,JPN,5,true,false,false,stamina,pace
-Stefan Knezevic,CB,R,29,SUI,6,true,false,false,stamina,heading
-Bung Meng Freimann,FB,L,20,SUI,7,true,false,false,pace,marking
-Adrian Bajrami,CB,L,24,ALB,4,true,false,false,marking,tackling
-Mio Zimmermann,MF,R,19,SUI,5,false,false,false,pace,stamina
-Ismajl Beka,CB,L,26,SUI,6,false,false,false,tackling,heading
-Lucas Ferreira,MF,R,19,POR,7,true,false,false,pace,passing
-Jesper Lofgren,CB,R,29,SWE,4,false,false,false,heading,marking
-Andrej Vasovic,FW,R,18,SUI,6,true,false,false,finishing,heading
-Oscar Kabwit,FW,R,21,COD,7,true,false,false,pace,stamina
-Demir Xhemalija,MF,L,20,SUI,5,false,false,false,pace,passing
-Pascal Loretz,GK,R,23,SUI,6,true,false,false,reflexes,positioning
-Sandro Wyss,FW,R,18,SUI,7,false,false,false,pace,finishing
-Vaso Vasic,GK,R,36,SRB,2,false,false,false,positioning,rushing-out
-Julian Bock,GK,R,22,GER,5,false,false,false,reflexes,positioning
+Simon Simoni,GK,R,23,ALB,7,true,false,false,penalty-saving,reflexes
+Tim Hottiger,GK,R,22,SUI,6,false,false,false,penalty-saving,reflexes
+Karlo Letica,GK,R,30,CRO,5,false,false,false,positioning,reflexes
+Jérôme Bieler,GK,R,24,SUI,7,false,false,false,reflexes,positioning
+Raphael Radtke,GK,R,24,SUI,7,false,false,false,reflexes,positioning
+Stefan Knezevic,CB,R,30,SUI,6,true,false,false,stamina,heading
+Bung Hua Freimann,CB,R,24,SUI,4,true,false,false,tackling,marking
+Loic Luthi,CB,R,23,SUI,6,false,false,false,passing,stamina
+Erblin Sadikaj,CB,R,24,SUI,4,false,false,false,tackling,marking
+Andrejs Ciganiks,FB,L,30,LVA,5,false,false,false,stamina,pace
+Ruben Dantas Fernandes,FB,L,24,SUI,4,true,false,false,pace,tackling
+Bung Meng Freimann,FB,R,21,SUI,7,true,false,false,pace,marking
+Leonardo Bertone,MF,L,33,SUI,6,true,false,false,stamina,passing
+Lucas Ferreira,MF,R,20,POR,7,true,false,false,pace,passing
+Matteo Di Giusto,MF,R,27,SUI,6,true,false,false,stamina,pace
+Pius Dorn,MF,R,30,GER,7,false,false,false,stamina,pace
+Tyron Owusu,MF,L,24,SUI,6,true,false,false,passing,stamina
+Levin Winkler,MF,R,24,SUI,7,false,false,false,passing,tackling
+Demir Xhemalija,MF,L,21,KVX,5,false,false,false,pace,passing
+Mio Zimmermann,MF,R,20,SUI,5,false,false,false,pace,stamina
+Aurelio Oehlers,FW,R,23,NED,6,true,false,false,pace,dribbling
+Adrian Grbic,FW,R,31,AUT,5,false,false,false,heading,finishing
+Nando Toggenburger,FW,R,24,SUI,4,false,false,false,finishing,heading
+Oscar Kabwit,FW,R,22,COD,7,true,false,false,pace,stamina
+Sandro Wyss,FW,R,19,SUI,7,false,false,false,pace,finishing
+Faveurdi Bongeli,FW,R,24,COD,7,false,false,false,finishing,pace
+Daniel Mikołajewski,FW,R,24,POL,5,false,false,false,pace,dribbling
+Lars Villiger,FW,R,24,SUI,7,false,false,false,finishing,pace
+Sascha Meyer,FW,R,24,SUI,5,false,false,false,finishing,passing

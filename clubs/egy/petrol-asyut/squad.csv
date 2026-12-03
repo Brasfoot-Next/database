@@ -1,26 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Mohamed Mostafa,GK,R,33,EGY,5,false,false,false,reflexes,positioning
-Amgad Youssef,GK,R,26,EGY,5,true,false,false,reflexes,penalty-saving
-Abdelaziz Ahmed,GK,R,26,EGY,6,false,false,false,penalty-saving,reflexes
-Amr El Basha,CB,R,23,EGY,1,true,false,false,marking,passing
-Mahmoud Alaa,CB,R,29,EGY,5,true,false,false,marking,stamina
-Ahmed Shokry,CB,R,31,EGY,6,false,false,false,passing,marking
-Mahmoud Okal,CB,R,32,EGY,7,false,false,false,passing,marking
-Khaled Abdelaal,CB,R,23,EGY,4,false,false,false,heading,stamina
-Ahmed Refo,FB,L,27,EGY,5,true,false,false,tackling,marking
-Moamen Eid,MF,R,24,EGY,6,false,false,false,playmaking,finishing
-Abdo Keshkesh,MF,L,26,EGY,7,true,false,false,tackling,marking
-Bakr Fawzi,MF,L,27,EGY,1,true,false,false,marking,passing
-Abdelrahman El Khamisi,MF,L,26,EGY,5,false,false,false,dribbling,passing
-Ibrahim Abbas,MF,R,27,EGY,6,true,false,false,playmaking,finishing
-Mohamed Treka,MF,L,28,EGY,7,false,false,false,dribbling,playmaking
-Mohamed Hesha,MF,R,27,EGY,2,true,false,false,stamina,passing
-Ahmed Fathi,MF,R,23,EGY,5,true,false,false,dribbling,playmaking
-Mohamed Eid,FW,R,29,EGY,6,true,false,false,pace,dribbling
-Mostafa Sadafa,FW,R,28,EGY,7,true,false,false,dribbling,playmaking
-Mahmoud Kamal,FW,L,29,EGY,2,false,false,false,dribbling,finishing
-Ahmed Younes,FW,R,24,EGY,6,false,false,false,finishing,stamina
-Mohamed Homos,FW,R,25,EGY,7,false,false,false,heading,stamina
-Ahmed Arabi,FW,R,24,EGY,4,false,false,false,dribbling,finishing
-Abdo Abdallah,FW,R,22,EGY,5,false,false,false,heading,finishing
-Joshua Egaji,FW,R,25,NGA,6,false,false,false,dribbling,finishing
+Amgad Youssef,GK,R,27,EGY,5,true,false,false,reflexes,penalty-saving
+Karim Emad,GK,R,24,EGY,5,false,false,false,penalty-saving,reflexes
+Ahmed Gamal,GK,R,25,EGY,7,false,false,false,pace,dribbling
+Abdelaziz Ahmed,GK,R,27,EGY,6,false,false,false,penalty-saving,reflexes
+Moamen Eid,CB,R,25,EGY,6,true,false,false,playmaking,finishing
+Ali Mahran,CB,R,24,EGY,6,false,false,false,tackling,heading
+Mahmoud Alaa,CB,R,30,EGY,5,true,false,false,marking,stamina
+Ahmed Magdy,CB,R,22,EGY,5,false,false,false,tackling,marking
+Ahmed Shokry,CB,R,32,EGY,6,false,false,false,passing,marking
+Mahmoud Okal,CB,R,33,EGY,7,false,false,false,passing,marking
+Abdelrahman Morgan,FB,L,24,EGY,6,true,false,false,tackling,heading
+Ziad Tarek,FB,R,26,EGY,10,true,false,false,pace,tackling
+Abdelrahman Medhat,FB,R,24,EGY,6,false,false,false,heading,stamina
+Khaled Abdelaal,FB,R,24,EGY,4,false,false,false,heading,stamina
+Fathy Gamal,MF,R,24,EGY,6,true,false,false,marking,passing
+Ahmed Hamzawi,MF,R,24,EGY,8,false,false,false,playmaking,passing
+Abdo Keshkesh,MF,L,27,EGY,7,true,false,false,tackling,marking
+Mohamed Hesha,MF,R,28,EGY,2,true,false,false,stamina,passing
+Bakr Fawzi,MF,L,28,EGY,1,true,false,false,marking,passing
+Abdelrahman El Khamisi,MF,L,27,EGY,5,false,false,false,dribbling,passing
+Alabi Salam,MF,R,24,EGY,3,false,false,false,dribbling,passing
+Youssef Ahmed Hassan,MF,R,22,EGY,6,false,false,false,stamina,passing
+Ahmed Younes,FW,R,25,EGY,6,false,false,false,finishing,stamina
+Mohamed Eid,FW,R,30,EGY,6,true,false,false,pace,dribbling
+Mostafa Sadafa,FW,R,29,EGY,7,true,false,false,dribbling,playmaking
+Ismail Ashraf,FW,R,24,EGY,7,false,false,false,finishing,heading
+Ahmed Arabi,FW,R,25,EGY,4,false,false,false,dribbling,finishing
+Ahmed Khaled,FW,R,28,EGY,3,false,false,false,dribbling,pace
+Che Corines Bodne,FW,R,24,CMR,5,false,false,false,finishing,heading
+Joshua Egaji,FW,R,26,NGA,6,false,false,false,dribbling,finishing

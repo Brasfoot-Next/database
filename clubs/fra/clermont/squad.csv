@@ -1,29 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Henri Saivet,MF,L,35,SEN,7,false,false,false,stamina,crossing
-Adrien Hunou,MF,R,32,FRA,1,true,false,false,playmaking,passing
-Johan Gastien,MF,R,38,FRA,4,false,false,false,marking,stamina
-Kenji Van Boto,FB,L,30,FRA,5,true,false,false,stamina,pace
-Abdoul Kader Bamba,FW,L,32,FRA,7,false,false,false,pace,dribbling
-Maidine Douane,FW,L,24,ALG,1,false,false,false,dribbling,playmaking
-Axel Camblan,FW,R,23,FRA,5,true,false,false,pace,passing
-Famara Diedhiou,FW,R,33,SEN,6,false,false,false,heading,pace
-Allan Ackra,MF,R,22,FRA,7,true,false,false,stamina,pace
-Yoann Salmier,CB,L,33,FRA,2,true,false,false,heading,marking
-Cheick Oumar Konate,FB,R,22,MLI,6,true,false,false,stamina,tackling
-Maximiliano Caufriez,CB,R,29,BEL,1,true,false,false,tackling,heading
-Stan Berkani,MF,R,23,ALG,5,true,false,false,passing,pace
-Ibrahim Coulibaly,FB,R,20,FRA,6,false,false,false,pace,stamina
-Abdellah Baallal,FW,L,21,MAR,7,false,false,false,pace,dribbling
-Loic Socka,FW,R,28,FRA,2,true,false,false,stamina,pace
-Ousmane Diop,FW,R,21,SEN,5,false,false,false,pace,dribbling
-Enzo Cantero,FW,R,21,FRA,6,false,false,false,pace,passing
-Julien Astic,MF,R,21,FRA,7,false,false,false,passing,tackling
-Amine Said,FW,R,23,ALG,2,false,false,false,pace,finishing
-Ivan Mbahia,CB,R,21,CIV,5,false,false,false,tackling,pace
-Yuliwes Bellache,MF,R,23,ALG,7,true,false,false,pace,dribbling
-Sumaila Awudu,FB,L,21,GHA,4,false,false,false,tackling,stamina
-Josue Mwimba Isala,CB,R,23,CGO,5,false,false,false,tackling,stamina
-Matys Donavin,CB,L,19,FRA,6,false,false,false,tackling,pace
-Ilhan Fakili,FW,L,20,FRA,8,false,false,false,pace,dribbling
-Theo Guivarch,GK,R,30,FRA,4,true,false,false,positioning,reflexes
-Massamba Ndiaye,GK,L,24,SEN,5,false,false,false,reflexes,penalty-saving
+Massamba Ndiaye,GK,L,25,SEN,5,false,false,false,reflexes,penalty-saving
+Theo Guivarch,GK,R,31,FRA,4,true,false,false,positioning,reflexes
+Andy Pelmard,CB,R,24,MAD,9,true,false,false,tackling,marking
+Ethan Kena Kabeya,CB,R,24,COD,7,false,false,false,tackling,marking
+Vital Nsimba,CB,R,24,COD,3,false,false,false,heading,stamina
+Yoann Salmier,CB,L,34,FRA,2,true,false,false,heading,marking
+Matys Donavin,FB,L,20,FRA,6,false,false,false,tackling,pace
+Kenji Van Boto,FB,L,31,MAD,5,true,false,false,stamina,pace
+Ivan M'Bahia,FB,R,24,CIV,8,true,false,false,marking,pace
+Ibrahim Coulibaly,FB,R,21,FRA,6,false,false,false,pace,stamina
+Abdellah Baallal,MF,L,22,MAR,7,true,false,false,pace,dribbling
+Jean Grillot,MF,R,24,FRA,5,false,false,false,playmaking,finishing
+El Hadj Koné,MF,R,24,FRA,8,false,false,false,marking,stamina
+Yuliwes Bellache,MF,R,24,ALG,7,true,false,false,pace,dribbling
+Junior Sambia,MF,R,24,CTA,4,false,false,false,playmaking,pace
+Julien Astic,MF,R,22,FRA,7,false,false,false,passing,tackling
+Noam Strotz,MF,R,24,FRA,3,false,false,false,playmaking,passing
+Mohamed-Amine Bouchenna,MF,R,24,FRA,8,false,false,false,tackling,heading
+Adrien Hunou,MF,R,33,FRA,1,true,false,false,playmaking,passing
+Rominigue Kouame,MF,L,30,MLI,7,false,false,false,stamina,passing
+Allan Ackra,MF,R,23,FRA,7,true,false,false,stamina,pace
+Florian Bianchini,FW,R,26,FRA,4,true,false,false,pace,dribbling
+Luís Semedo,FW,R,24,POR,7,true,false,false,stamina,pace
+Maidine Douane,FW,L,25,ALG,1,false,false,false,dribbling,playmaking
+Ousmane Diop,FW,R,22,SEN,5,false,false,false,pace,dribbling
+Arthur Saintorens,FW,R,24,FRA,8,false,false,false,dribbling,passing
+Jean Nyindong Tsamouna,FW,R,24,FRA,5,false,false,false,finishing,dribbling
+Enzo Cantero,FW,R,22,FRA,6,false,false,false,pace,passing
+Christ Okou,FW,R,24,FRA,5,false,false,false,dribbling,finishing

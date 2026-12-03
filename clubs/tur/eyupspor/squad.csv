@@ -1,26 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Kerem Demirbay,MF,L,33,GER,6,true,false,false,playmaking,passing
-Emre Akbaba,MF,L,33,TUR,7,false,false,false,passing,stamina
-Samu Sáiz,MF,R,35,ESP,4,false,false,false,passing,dribbling
-Yalcin Kayan,MF,L,27,TUR,5,false,false,false,stamina,passing
-Taras Stepanenko,MF,L,37,UKR,6,false,false,false,passing,tackling
-Mame Thiam,FW,R,33,SEN,7,false,false,false,heading,finishing
-Serdar Gurler,FW,L,34,TUR,4,false,false,false,pace,dribbling
-Mateusz Legowski,MF,R,23,POL,5,true,false,false,stamina,passing
-Halil Akbunar,FW,L,32,TUR,6,false,false,false,pace,stamina
-Umut Bozok,FW,R,29,TUR,8,false,false,false,pace,finishing
-Robin Yalcin,CB,R,32,GER,5,false,false,false,passing,marking
-Denis Dragus,MF,L,27,ROU,6,true,false,false,pace,dribbling
-Prince Ampem,FW,L,28,GHA,7,false,false,false,pace,finishing
-Svit Seslar,MF,L,24,SVN,2,true,false,false,stamina,passing
-Umut Meras,FB,L,30,TUR,5,true,false,false,stamina,pace
-Calegari,FW,R,24,BRA,6,true,false,false,pace,stamina
-Taskin Ilter,MF,R,32,TUR,6,false,false,false,passing,stamina
-Baran Ali Gezek,MF,R,21,TUR,7,false,false,false,passing,playmaking
-Nihad Mujakic,CB,L,28,BIH,4,true,false,false,pace,stamina
-Talha Ulvan,FB,R,25,TUR,5,true,false,false,dribbling,stamina
-Emir Ortakaya,CB,L,22,TUR,4,true,false,false,tackling,passing
-Metehan Altunbas,FW,R,23,TUR,5,true,false,false,pace,finishing
-Marcos Felipe,GK,R,30,BRA,6,true,false,false,reflexes,positioning
-Jankat Yilmaz,GK,L,22,TUR,10,false,false,false,reflexes,penalty-saving
-Alp Koseer,GK,R,23,TUR,5,false,false,false,reflexes,positioning
+Emre Bilgin,GK,L,23,TUR,6,true,false,false,penalty-saving,reflexes
+Horatiu Moldovan,GK,R,29,ROU,5,false,false,false,reflexes,positioning
+Umut Keseci,GK,R,24,TUR,7,false,false,false,rushing-out,penalty-saving
+Arda Yavuz,CB,R,24,TUR,8,true,false,false,tackling,marking
+Anıl Yaşar,CB,R,24,TUR,7,true,false,false,tackling,stamina
+Jawad El Yamiq,CB,L,35,MAR,3,false,false,false,pace,heading
+Yiğit Demir,CB,R,24,TUR,9,false,false,false,tackling,marking
+Zak Jules,CB,L,30,SCO,5,false,false,false,stamina,pace
+Berhan Şatlı,CB,R,24,TUR,3,false,false,false,tackling,marking
+Simone Giordano,FB,L,25,ITA,7,true,false,false,stamina,pace
+Talha Ulvan,FB,R,26,TUR,5,true,false,false,dribbling,stamina
+Ömer Ceyhan,FB,R,24,TUR,4,false,false,false,tackling,heading
+Diabel Ndoye,FB,R,24,SEN,6,false,false,false,tackling,marking
+David Costa,MF,R,24,CPV,4,true,false,false,playmaking,pace
+Abdelhamid Sabiri,MF,R,30,MAR,6,true,false,false,dribbling,passing
+Charles-André Raux-Yao,MF,R,24,FRA,8,true,false,false,marking,pace
+Hamza Akman,MF,R,24,TUR,4,true,false,false,playmaking,dribbling
+Taşkın İlter,MF,R,24,TUR,9,false,false,false,marking,stamina
+Mete Demir,MF,R,24,TUR,5,false,false,false,passing,finishing
+Konrad Michalak,MF,R,24,POL,5,false,false,false,tackling,pace
+Chandrel Massanga,MF,R,24,CGO,4,false,false,false,marking,pace
+Yusuf Barası,FW,R,24,TUR,5,true,false,false,pace,stamina
+Lenny Pintor,FW,L,27,FRA,1,true,false,false,pace,dribbling
+Abdou Khadre Sy,FW,R,24,SEN,7,false,false,false,finishing,heading
+Ahmed Abdullahi,FW,R,23,NGA,6,false,false,false,pace,dribbling
+Musa Eren Karakaş,FW,R,24,TUR,9,false,false,false,dribbling,finishing
+Christ Sadia,FW,R,24,CIV,5,false,false,false,finishing,passing
+Bilal Boutobba,FW,L,29,FRA,7,false,false,false,pace,dribbling

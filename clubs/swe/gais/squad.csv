@@ -1,26 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Gustav Lundgren,FW,L,31,SWE,5,true,false,false,stamina,pace
-Amin Boudri,MF,L,21,SWE,6,true,false,false,dribbling,pace
-William Milovanovic,MF,R,24,SWE,1,true,false,false,stamina,passing
-Jonas Lindberg,FW,R,37,SWE,5,false,false,false,stamina,playmaking
-Kevin Holmen,MF,L,24,SWE,5,true,false,false,playmaking,passing
-Matteo De Brienne,FB,L,24,CAN,6,true,false,false,pace,stamina
-Joackim Fagerjord,MF,L,28,SWE,7,true,false,false,passing,stamina
-August Wangberg,FB,R,32,SWE,3,false,false,false,stamina,tackling
-Ibrahim Diabate,FW,R,26,CIV,5,false,false,false,pace,finishing
-Lucas Hedlund,FW,R,28,SWE,6,false,false,false,pace,finishing
-Robin Wendin Thomasson,FB,L,27,SWE,5,true,false,false,stamina,pace
-Rasmus Niklasson Petrovic,FW,L,23,SWE,6,true,false,false,pace,playmaking
-Edvin Becirovic,FW,L,26,SWE,7,false,false,false,pace,playmaking
-Anton Kurochkin,FW,L,23,SWE,3,false,false,false,pace,playmaking
-Robert Frosti Thorkelsson,MF,R,21,ISL,5,false,false,false,pace,stamina
-Oskar Agren,CB,L,27,SWE,6,true,false,false,passing,heading
-Filip Gustafsson,MF,R,24,SWE,7,false,false,false,passing,tackling
-Shalom Ekong,FW,R,22,ITA,3,false,false,false,pace,finishing
-Robin Frej,CB,R,28,SWE,5,false,false,false,stamina,heading
-Anes Cardaklija,CB,R,21,SWE,6,false,false,false,stamina,tackling
-Filip Beckman,CB,L,23,SWE,5,true,false,false,heading,tackling
-Simon Sjoholm,FW,R,20,SWE,6,false,false,false,pace,dribbling
-Daniel Bengtsson,FW,R,18,SWE,7,false,false,false,pace,finishing
-Mergim Krasniqi,GK,R,34,SWE,1,false,false,false,penalty-saving,rushing-out
-Kees Sims,GK,R,23,NZL,5,true,false,false,rushing-out,penalty-saving
+Mergim Krasniqi,GK,R,35,SWE,1,true,false,false,penalty-saving,rushing-out
+Andreas Hermansen,GK,R,24,DEN,9,false,false,false,rushing-out,penalty-saving
+Oskar Agren,CB,L,28,SWE,6,true,false,false,passing,heading
+Robin Frej,CB,R,29,SWE,5,false,false,false,stamina,heading
+Anes Cardaklija,CB,R,22,BIH,6,false,false,false,stamina,tackling
+Filip Beckman,CB,L,24,SWE,5,true,false,false,heading,tackling
+Matteo De Brienne,FB,L,25,CAN,6,true,false,false,pace,stamina
+Robin Wendin Thomasson,FB,R,28,SWE,5,true,false,false,stamina,pace
+August Wangberg,FB,R,33,SWE,3,false,false,false,stamina,tackling
+Joackim Fagerjord,MF,L,29,SWE,7,true,false,false,passing,stamina
+William Milovanovic,MF,R,25,SWE,1,true,false,false,stamina,passing
+Gustav Lundgren,MF,L,32,SWE,5,true,false,false,stamina,pace
+Henry Sletsjøe,MF,R,24,SWE,5,false,false,false,tackling,marking
+Simon Girke Jørgensen,MF,R,24,DEN,7,false,false,false,tackling,passing
+Max Andersson,MF,R,24,SWE,9,false,false,false,marking,passing
+Róbert Frosti Þorkelsson,MF,R,24,ISL,3,false,false,false,tackling,pace
+Kevin Holmen,MF,L,25,SWE,5,true,false,false,playmaking,passing
+Christos Gravius,MF,L,29,SWE,6,false,false,false,stamina,playmaking
+Jonas Lindberg,MF,R,38,SWE,5,false,false,false,stamina,playmaking
+Mohamed Bawa,MF,R,24,LBY,7,false,false,false,tackling,finishing
+Dennis Collander,MF,R,25,SWE,6,false,false,false,pace,passing
+Rasmus Niklasson Petrovic,FW,L,24,SWE,6,true,false,false,pace,playmaking
+Samuel Salter,FW,R,24,CAN,9,true,false,false,finishing,passing
+Nikola Vasic,FW,R,35,SWE,8,false,false,false,finishing,pace
+Blessing Asumang,FW,R,24,GHA,6,false,false,false,finishing,heading
+Lucas Hedlund,FW,R,29,SWE,6,false,false,false,pace,finishing
+Oscar Pettersson,FW,R,27,SWE,5,false,false,false,pace,stamina

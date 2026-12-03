@@ -1,34 +1,35 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Dong-heon Kim,GK,R,29,KOR,7,true,false,false,positioning,reflexes
-Tae-heui Lee,GK,R,31,KOR,9,false,false,false,reflexes,rushing-out
-Sang-hyeon Lee,GK,R,19,KOR,4,false,false,false,positioning,reflexes
-Min-jun Wang,GK,R,20,KOR,5,false,false,false,positioning,rushing-out
-Juan Ibiza,CB,L,30,ESP,6,true,false,false,tackling,stamina
-Gun-hee Kim,CB,R,23,KOR,1,true,false,false,marking,passing
-Kyung-sub Park,CB,R,22,KOR,5,false,false,false,tackling,heading
-Tae-wook Jeong,CB,R,29,KOR,5,false,false,false,heading,stamina
-Young-hun Kang,CB,L,27,KOR,6,false,false,false,marking,heading
-Yeon-soo Kim,CB,R,32,KOR,1,false,false,false,passing,marking
-Jung-min Go,CB,R,19,KOR,3,false,false,false,tackling,stamina
-Ju-yong Lee,FB,L,33,KOR,5,false,false,false,tackling,pace
-Seung-won Yeo,FB,L,26,KOR,6,false,false,false,pace,stamina
-Myung-soon Kim,FB,R,26,KOR,7,true,false,false,marking,crossing
-Seung-gu Choi,FB,R,20,KOR,4,true,false,false,pace,crossing
-Sang-ki Lee,FB,R,30,KOR,5,false,false,false,pace,crossing
-Ji-hwan Mun,MF,R,31,KOR,6,false,false,false,passing,playmaking
-Iker Undabarrena,MF,R,31,ESP,7,true,false,false,finishing,playmaking
-Jae-min Seo,MF,L,22,KOR,4,true,false,false,passing,playmaking
-Myung-joo Lee,MF,R,36,KOR,5,true,false,false,tackling,passing
-Young-whan Kim,MF,R,24,KOR,7,false,false,false,dribbling,pace
-Won-jin Jung,MF,L,31,KOR,5,true,false,false,playmaking,dribbling
-Hu-seong Oh,MF,L,27,KOR,6,false,false,false,pace,stamina
-Junyeop,MF,L,24,KOR,7,false,false,false,tackling,marking
-Gerso,FW,R,35,GNB,2,true,false,false,finishing,stamina
-Dong-ryul Lee,FW,L,26,KOR,5,false,false,false,finishing,heading
-Chi-in Jeong,FW,L,29,KOR,6,false,false,false,pace,stamina
-Seung-ho Park,FW,L,22,KOR,7,false,false,false,finishing,pace
-Chung-yong Lee,FW,R,38,KOR,2,false,false,false,playmaking,passing
-Seong-min Kim,FW,R,26,KOR,5,false,false,false,dribbling,playmaking
-Min-gyu Baek,FW,R,20,KOR,7,false,false,false,finishing,dribbling
-Stefan Mugosa,FW,R,34,MNE,1,true,false,false,pace,dribbling
-Morgan Ferrier,FW,R,31,GUY,5,false,false,false,dribbling,pace
+Kim Dong-heon,GK,R,24,KOR,8,true,false,false,penalty-saving,reflexes
+Lee Tae-hui,GK,R,24,KOR,6,false,false,false,positioning,rushing-out
+Wang Min-jun,GK,R,24,KOR,4,false,false,false,penalty-saving,reflexes
+Juan Ibiza,CB,L,31,ESP,6,true,false,false,tackling,stamina
+Lee Sang-gi,CB,R,24,KOR,6,true,false,false,tackling,finishing
+Kim Geon-hui,CB,R,24,KOR,5,false,false,false,tackling,marking
+Choi Seung-gu,CB,R,24,KOR,4,false,false,false,tackling,pace
+Min Kyeong-hyeon,CB,R,24,KOR,5,false,false,false,tackling,heading
+Park Gyeong-seop,CB,R,24,KOR,7,false,false,false,tackling,pace
+Go Jeong-min,CB,R,24,KOR,8,false,false,false,tackling,marking
+Lee Jun-seop,CB,R,24,KOR,9,false,false,false,tackling,stamina
+Kim Yeon-soo,FB,L,24,KOR,5,true,false,false,tackling,marking
+Yeo Seung-won,FB,R,24,KOR,7,true,false,false,tackling,stamina
+Lee Ju-yong,FB,R,24,KOR,5,false,false,false,heading,stamina
+Kim Myung-soon,FB,R,24,KOR,8,false,false,false,tackling,stamina
+Lee Myung-joo,MF,R,24,KOR,6,true,false,false,playmaking,passing
+Mun Ji-hwan,MF,R,24,KOR,9,true,false,false,passing,finishing
+Oh Hu-seong,MF,R,24,KOR,4,true,false,false,finishing,playmaking
+Iker Undabarrena,MF,R,32,ESP,7,true,false,false,finishing,playmaking
+Gerso Fernandes,MF,R,24,GNB,6,false,false,false,playmaking,dribbling
+Baek Min-gyu,MF,R,24,KOR,7,false,false,false,dribbling,passing
+Seo Jae Min,MF,L,29,KOR,5,false,false,false,pace,stamina
+Kim Seong-min,MF,R,24,KOR,5,false,false,false,dribbling,passing
+Jeong Chi In,MF,L,30,KOR,6,false,false,false,pace,stamina
+Lee Min-hyeok,MF,R,24,KOR,3,false,false,false,tackling,passing
+Kim Young-hwan,MF,R,24,KOR,7,false,false,false,marking,passing
+Oh Jun-yeop,MF,R,24,KOR,4,false,false,false,tackling,marking
+Leandro Ribeiro,MF,R,24,BRA,9,false,false,false,tackling,pace
+Lee Chung Yong,MF,R,39,KOR,7,false,false,false,playmaking,passing
+Jung Won-jin,MF,R,24,KOR,6,false,false,false,playmaking,dribbling
+Stefan Mugosa,FW,R,35,MNE,1,true,false,false,pace,dribbling
+Lee Dong-ryul,FW,R,24,KOR,6,true,false,false,pace,finishing
+Park Seung-ho,FW,R,24,KOR,7,false,false,false,pace,dribbling
+Morgan Ferrier,FW,R,32,GUY,5,false,false,false,dribbling,pace

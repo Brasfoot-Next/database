@@ -1,27 +1,35 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Rodri,MF,R,30,ESP,6,true,true,true,passing,stamina
-Tijjani Reijnders,MF,L,28,NED,7,true,true,false,stamina,passing
-Bernardo Silva,MF,L,32,POR,9,true,false,false,stamina,dribbling
-Josko Gvardiol,CB,L,24,CRO,5,true,false,false,tackling,marking
-Erling Haaland,FW,L,26,NOR,6,true,true,true,finishing,pace
-Mateo Kovacic,MF,R,32,CRO,6,false,false,false,passing,dribbling
-Phil Foden,FW,L,26,ENG,7,true,true,false,dribbling,playmaking
-Matheus Nunes,FB,R,28,POR,10,true,false,false,pace,passing
-Omar Marmoush,FW,L,27,EGY,6,false,false,false,pace,dribbling
-Nico González,MF,R,24,ESP,6,true,false,false,passing,stamina
-Rayan Ait Nouri,FB,L,25,ALG,6,true,false,false,dribbling,pace
-Nathan Ake,CB,L,31,NED,7,false,false,false,tackling,marking
-John Stones,CB,R,32,ENG,8,false,false,false,tackling,heading
-Nico Oreilly,FB,L,21,ENG,5,false,false,false,passing,dribbling
-Kalvin Phillips,MF,R,30,ENG,6,false,false,false,passing,tackling
-Rico Lewis,FB,R,21,ENG,7,false,false,false,dribbling,passing
-Jeremy Doku,FW,L,24,BEL,8,false,false,false,dribbling,pace
-Savinho,FW,L,22,BRA,5,false,false,false,dribbling,pace
-Rayan Cherki,FW,L,23,FRA,6,false,false,false,dribbling,playmaking
-Rúben Dias,CB,R,29,POR,7,true,true,false,tackling,marking
-Abdukodir Khusanov,CB,R,22,UZB,6,false,false,false,pace,tackling
-Oscar Bobb,FW,L,23,NOR,6,false,false,false,dribbling,passing
-Stefan Ortega,GK,R,33,GER,8,false,false,false,reflexes,positioning
-Gianluigi Donnarumma,GK,R,27,ITA,2,true,true,false,reflexes,penalty-saving
-James Trafford,GK,R,23,ENG,6,false,false,false,reflexes,penalty-saving
-Marcus Bettinelli,GK,R,34,ENG,6,false,false,false,positioning,reflexes
+Gianluigi Donnarumma,GK,R,28,ITA,2,true,true,false,reflexes,penalty-saving
+Marcus Bettinelli,GK,R,35,ENG,6,false,false,false,positioning,reflexes
+Geronimo Rulli,GK,R,35,ARG,6,false,false,false,reflexes,penalty-saving
+Pierce Charles,GK,R,22,NIR,7,false,false,false,rushing-out,penalty-saving
+Rúben Dias,CB,R,30,POR,7,true,true,false,tackling,marking
+Marc Guehi,CB,L,27,ENG,6,false,false,false,tackling,marking
+Vitor Reis,CB,R,21,BRA,7,false,false,false,tackling,marking
+Josko Gvardiol,CB,L,25,CRO,5,true,false,false,tackling,marking
+Abdukodir Khusanov,CB,R,23,UZB,6,false,false,false,pace,tackling
+Kaden Braithwaite,CB,R,24,ENG,8,false,false,false,tackling,marking
+Max Alleyne,CB,R,22,ENG,5,false,false,false,pace,tackling
+Rayan Ait Nouri,FB,L,26,ALG,6,true,false,false,dribbling,pace
+Matheus Nunes,FB,R,29,POR,10,true,false,false,pace,passing
+Rico Lewis,FB,R,22,ENG,7,false,false,false,dribbling,passing
+Elliot Anderson,MF,L,24,ENG,6,true,false,false,stamina,dribbling
+Mateo Kovacic,MF,R,33,CRO,6,true,false,false,passing,dribbling
+Rayan Cherki,MF,L,24,FRA,6,true,false,false,dribbling,playmaking
+Enzo Fernandez,MF,L,26,ARG,6,false,false,false,passing,playmaking
+Jack Grealish,MF,L,31,ENG,9,false,false,false,dribbling,passing
+Claudio Echeverri,MF,R,21,ARG,9,false,false,false,pace,dribbling
+Ayyoub Bouaddi,MF,R,24,MAR,5,false,false,false,playmaking,finishing
+Nico O'Reilly,MF,R,24,ENG,7,false,false,false,playmaking,dribbling
+Jeremy Monga,MF,R,24,ENG,4,false,false,false,finishing,playmaking
+Sverre Nypan,MF,R,20,NOR,2,false,false,false,stamina,playmaking
+Kalvin Phillips,MF,R,31,ENG,6,false,false,false,passing,tackling
+Phil Foden,MF,L,27,ENG,7,true,true,false,dribbling,playmaking
+Floyd Samba,MF,R,24,GER,4,false,false,false,passing,pace
+Iliman Ndiaye,FW,R,27,SEN,7,true,false,false,dribbling,pace
+Erling Haaland,FW,L,27,NOR,6,true,true,true,finishing,pace
+Jeremy Doku,FW,L,25,BEL,8,false,false,false,dribbling,pace
+Allan,FW,R,24,BRA,8,false,false,false,finishing,dribbling
+Antoine Semenyo,FW,L,27,GHA,2,false,false,false,stamina,finishing
+Ryan McAidoo,FW,R,24,ENG,4,false,false,false,finishing,heading
+Omar Marmoush,FW,L,28,EGY,6,false,false,false,pace,dribbling

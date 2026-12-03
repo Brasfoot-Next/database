@@ -1,31 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Kenneth Taylor,MF,L,24,NED,5,true,false,false,stamina,passing
-Davy Klaassen,MF,R,33,NED,6,false,false,false,stamina,finishing
-Steven Berghuis,FW,L,34,NED,7,false,false,false,playmaking,crossing
-Oliver Edvardsen,FW,L,27,NOR,9,false,false,false,pace,stamina
-Branco Van Den Boomen,MF,R,31,NED,5,false,false,false,crossing,passing
-Youri Regeer,MF,R,23,NED,6,false,false,false,passing,stamina
-Ko Itakura,CB,R,29,JPN,6,false,false,false,passing,tackling
-Kian Fitz Jim,MF,R,23,NED,7,false,false,false,stamina,dribbling
-Wout Weghorst,FW,R,34,NED,10,false,false,false,heading,finishing
-Owen Wijndal,FB,L,26,NED,5,false,false,false,pace,passing
-Anton Gaaei,FB,R,23,DEN,5,true,false,false,stamina,pace
-Kasper Dolberg,FW,R,28,DEN,6,true,false,false,finishing,pace
-Youri Baas,CB,L,23,NED,6,true,false,false,marking,passing
-Mika Godts,FW,L,21,BEL,7,true,false,false,dribbling,pace
-Oscar Gloukh,MF,R,22,NED,5,true,false,false,dribbling,pace
-James Mcconnell,MF,R,21,ENG,6,false,false,false,passing,playmaking
-Josip Sutalo,CB,R,26,CRO,6,true,false,false,pace,tackling
-Lucas Rosa,FB,R,26,BRA,8,true,false,false,stamina,pace
-Raúl Moro,FW,L,23,ESP,5,false,false,false,dribbling,pace
-Jorthy Mokio,MF,L,18,BEL,6,true,false,false,dribbling,tackling
-Sean Steur,MF,R,18,NED,2,true,false,false,pace,playmaking
-Aaron Bouwman,CB,R,19,NED,5,false,false,false,heading,tackling
-Lucas Jetten,FB,L,19,NED,6,false,false,false,pace,stamina
-Gerald Alders,FB,R,21,NED,7,false,false,false,pace,dribbling
-Rayane Bounida,FW,L,20,BEL,4,false,false,false,pace,playmaking
-Don Angelo Konadu,FW,R,20,NED,6,false,false,false,pace,finishing
-Remko Pasveer,GK,R,42,NED,6,false,false,false,positioning,rushing-out
-Vitezslav Jaros,GK,R,25,CZE,7,true,false,false,penalty-saving,rushing-out
-Joeri Heerkens,GK,R,20,NED,4,false,false,false,reflexes,positioning
-Paul Reverson,GK,R,21,GHA,6,false,false,false,reflexes,penalty-saving
+Marc Andre Ter Stegen,GK,R,35,GER,6,true,true,false,reflexes,positioning
+Joeri Heerkens,GK,R,21,NED,4,false,false,false,reflexes,positioning
+Maarten Paes,GK,R,29,IDN,3,false,false,false,reflexes,positioning
+Thilo Kehrer,CB,R,30,GER,2,true,false,false,tackling,marking
+Youri Baas,CB,L,24,NED,6,true,false,false,marking,passing
+Daley Blind,CB,L,37,NED,7,false,false,false,playmaking,passing
+Aaron Bouwman,CB,R,20,NED,5,false,false,false,heading,tackling
+Dies Janse,CB,L,21,NED,6,false,false,false,marking,heading
+Anton Gaaei,FB,L,24,DEN,5,true,false,false,stamina,pace
+Owen Wijndal,FB,L,27,NED,5,false,false,false,pace,passing
+Caio Henrique,FB,L,30,BRA,7,false,false,false,crossing,stamina
+Jofre Torrents,FB,L,20,ESP,5,false,false,false,pace,stamina
+Lucas Rosa,FB,R,27,BRA,8,true,false,false,stamina,pace
+Sofyan Amrabat,MF,R,31,MAR,9,true,false,false,stamina,tackling
+Julian Brandt,MF,R,31,GER,6,true,false,false,playmaking,passing
+Oscar Gloukh,MF,R,23,ISR,5,true,false,false,dribbling,pace
+Viktor Tsyhankov,MF,R,24,UKR,5,false,false,false,playmaking,finishing
+Davy Klaassen,MF,R,34,NED,6,false,false,false,stamina,finishing
+Jorthy Mokio,MF,L,19,COD,6,true,false,false,dribbling,tackling
+Yves Bissouma,MF,R,31,MLI,8,false,false,false,dribbling,passing
+Rayane Bounida,MF,L,21,MAR,4,false,false,false,pace,playmaking
+Abdellah Ouazane,MF,R,24,MAR,5,false,false,false,marking,passing
+Simon Adingra,FW,L,25,CIV,4,true,false,false,pace,dribbling
+Kasper Dolberg,FW,R,29,DEN,6,true,false,false,finishing,pace
+Oliver Edvardsen,FW,L,28,NOR,9,false,false,false,pace,stamina
+Steven Berghuis,FW,L,35,NED,7,false,false,false,playmaking,crossing
+Marcos Leonardo,FW,R,24,BRA,9,false,false,false,finishing,heading
+Tolu Arokodare,FW,R,24,NGA,4,false,false,false,pace,dribbling

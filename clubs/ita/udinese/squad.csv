@@ -1,29 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Nicolo Zaniolo,FW,L,27,ITA,6,true,false,false,playmaking,pace
-Jurgen Ekkelenkamp,MF,R,26,NED,7,true,false,false,passing,playmaking
-Sandi Lovric,MF,L,28,SVN,8,false,false,false,passing,playmaking
-Hassane Kamara,FB,L,32,CIV,5,false,false,false,pace,stamina
-Jesper Karlstrom,MF,R,31,SWE,6,false,false,false,stamina,playmaking
-Lennon Miller,MF,R,20,SCO,7,true,false,false,stamina,playmaking
-Kingsley Ehizibue,FB,R,31,NGA,9,false,false,false,pace,stamina
-Oier Zarraga,MF,R,27,ESP,5,false,false,false,passing,dribbling
-Jakub Piotrowski,MF,R,28,POL,6,true,false,false,pace,passing
-Jordan Zemura,FB,L,26,ZIM,7,true,false,false,stamina,dribbling
-Oumar Solet,CB,L,26,FRA,7,true,false,false,pace,stamina
-Alessandro Zanoli,FB,R,25,ITA,10,true,false,false,pace,tackling
-Arthur Atta,MF,R,23,FRA,5,true,false,false,passing,pace
-Rui Modesto,FW,R,26,ANG,6,false,false,false,pace,crossing
-Keinan Davis,FW,R,28,ENG,6,true,false,false,heading,dribbling
-Adam Buksa,FW,L,30,POL,7,false,false,false,heading,finishing
-Vakoun Issouf Bayo,FW,R,29,CIV,4,false,false,false,pace,finishing
-Christian Kabasele,CB,R,35,BEL,6,false,false,false,tackling,marking
-Iker Bravo,FW,L,21,ESP,6,false,false,false,dribbling,finishing
-Idrissa Gueye,FW,R,19,SEN,7,false,false,false,heading,finishing
-Thomas Kristensen,CB,R,24,DEN,5,true,false,false,tackling,marking
-Nicolo Bertola,CB,R,23,ITA,6,false,false,false,heading,tackling
-Saba Goglichidze,CB,R,22,GEO,7,false,false,false,marking,heading
-Matteo Palma,CB,R,18,GER,1,false,false,false,tackling,marking
-Maduka Okoye,GK,R,27,NGA,5,true,false,false,reflexes,positioning
-Daniele Padelli,GK,R,40,ITA,6,false,false,false,positioning,rushing-out
-Razvan Sava,GK,R,24,ROU,6,false,false,false,reflexes,positioning
-Alessandro Nunziante,GK,R,19,ITA,7,false,false,false,reflexes,positioning
+Maduka Okoye,GK,R,28,NGA,5,true,false,false,reflexes,positioning
+Bartosz Mrozek,GK,R,27,POL,7,false,false,false,positioning,reflexes
+Daniele Padelli,GK,R,41,ITA,6,false,false,false,positioning,rushing-out
+David Alaba,CB,L,35,AUT,8,true,false,false,passing,marking
+Nicolo Bertola,CB,R,24,ITA,6,true,false,false,heading,tackling
+James Abankwah,CB,L,23,IRL,5,false,false,false,pace,tackling
+Matteo Palma,CB,R,19,ITA,1,false,false,false,tackling,marking
+Juan David Arizala,CB,R,24,COL,4,false,false,false,marking,pace
+Mërgim Vojvoda,CB,R,24,KVX,8,false,false,false,tackling,stamina
+Christian Kabasele,CB,R,36,BEL,6,false,false,false,tackling,marking
+Hassane Kamara,FB,L,33,CIV,5,false,false,false,pace,stamina
+Oumar Solet,FB,L,27,CIV,7,true,false,false,pace,stamina
+Enzo Ebosse,FB,L,28,CMR,6,false,false,false,tackling,heading
+Alessandro Zanoli,FB,R,26,ITA,10,true,false,false,pace,tackling
+Sandi Lovric,MF,L,29,SVN,8,true,false,false,passing,playmaking
+Oier Zarraga,MF,R,28,ESP,5,false,false,false,passing,dribbling
+Jesper Karlstrom,MF,R,32,SWE,6,false,false,false,stamina,playmaking
+Jakub Piotrowski,MF,R,29,POL,6,true,false,false,pace,passing
+Giorgi Chakvetadze,MF,L,28,GEO,7,false,false,false,dribbling,pace
+Jurgen Ekkelenkamp,MF,R,27,NED,7,true,false,false,passing,playmaking
+Lennon Miller,MF,R,21,SCO,7,true,false,false,stamina,playmaking
+Unai Gómez,MF,L,24,ESP,5,false,false,false,playmaking,passing
+Idrissa Gueye,FW,R,20,SEN,7,false,false,false,heading,finishing
+Keinan Davis,FW,R,29,ENG,6,true,false,false,heading,dribbling
+Nicolo Zaniolo,FW,L,28,ITA,6,true,false,false,playmaking,pace
+Vakoun Issouf Bayo,FW,R,30,CIV,4,false,false,false,pace,finishing
+Giulio Vinciati,FW,R,24,ITA,5,false,false,false,dribbling,passing
+Lazar Jovanovic,FW,L,20,SRB,5,false,false,false,pace,dribbling

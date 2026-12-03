@@ -1,27 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Mike Steven Bahre,MF,L,31,GER,5,true,false,false,stamina,pace
-Alexander Gorgon,MF,R,37,AUT,6,false,false,false,stamina,passing
-Leonardo Lukacevic,FB,L,27,AUT,7,false,false,false,stamina,crossing
-Moritz Oswald,MF,R,24,AUT,5,false,false,false,stamina,passing
-Patrick Greil,MF,R,30,AUT,6,true,false,false,stamina,pace
-Yann Massombo,MF,L,26,FRA,7,true,false,false,stamina,passing
-Vesel Demaku,MF,R,26,AUT,3,true,false,false,stamina,playmaking
-Marlon Suliman Mustapha,FW,L,25,AUT,5,false,false,false,pace,stamina
-Sandro Ingolitsch,FB,R,29,AUT,6,true,false,false,stamina,pace
-Lukas Jager,MF,R,32,AUT,7,false,false,false,stamina,marking
-Ousmane Diawara,FW,R,26,MLI,7,true,false,false,pace,stamina
-Luca Kronberger,FW,L,24,AUT,4,false,false,false,stamina,pace
-Lukas Gugganig,CB,R,31,AUT,5,false,false,false,stamina,heading
-Benedikt Zech,CB,R,35,AUT,6,false,false,false,marking,stamina
-Mohamed Ouedraogo,FB,L,23,BFA,7,true,false,false,pace,crossing
-Srdjan Hrstic,FW,R,23,SRB,4,true,false,false,pace,heading
-Paul Koller,CB,L,24,AUT,5,true,false,false,stamina,marking
-Diego Madritsch,MF,R,21,AUT,6,false,false,false,pace,passing
-Salif Tietietta,MF,R,21,BFA,8,false,false,false,pace,playmaking
-Gibson Nana Adu,FW,R,18,GER,4,false,false,false,pace,dribbling
-Erkin Yalcin,FW,R,22,AUT,7,false,false,false,pace,stamina
-Filip Milojevic,CB,R,21,AUT,3,true,false,false,stamina,tackling
-Anteo Fetahu,FW,R,24,ALB,5,false,false,false,pace,finishing
-Dejan Stojanovic,GK,L,33,AUT,6,true,false,false,reflexes,penalty-saving
-Daniel Antosch,GK,R,26,AUT,7,false,false,false,reflexes,rushing-out
-Paul Piffer,GK,R,20,AUT,3,false,false,false,reflexes,penalty-saving
+Dejan Stojanovic,GK,L,34,AUT,6,true,false,false,reflexes,penalty-saving
+Elias Scherf,GK,R,24,AUT,6,false,false,false,positioning,rushing-out
+Daniel Antosch,GK,R,27,AUT,7,false,false,false,reflexes,rushing-out
+Paul Piffer,GK,R,21,AUT,3,false,false,false,reflexes,penalty-saving
+Henrique Bell,CB,R,24,BRA,7,true,false,false,tackling,stamina
+Rassa Rahmani,CB,R,24,SWE,9,true,false,false,marking,pace
+Jakob Brandtner,CB,R,24,AUT,3,false,false,false,tackling,pace
+Benedikt Zech,FB,L,36,AUT,6,true,false,false,marking,stamina
+Benjamin Bockle,FB,L,25,AUT,1,false,false,false,stamina,pace
+Filip Milojevic,FB,R,22,AUT,3,true,false,false,stamina,tackling
+Niklas Niehoff,FB,R,23,GER,6,false,false,false,pace,dribbling
+Vesel Demaku,MF,R,27,KVX,3,true,false,false,stamina,playmaking
+Denizcan Cosgun,MF,R,24,AUT,6,false,false,false,passing,pace
+Mike Steven Bahre,MF,L,32,GER,5,true,false,false,stamina,pace
+Lukas Jager,MF,R,33,AUT,7,false,false,false,stamina,marking
+Patrick Greil,MF,R,31,AUT,6,true,false,false,stamina,pace
+Erkin Yalcin,MF,R,23,TUR,7,false,false,false,pace,stamina
+Yanis Eisschill,MF,R,24,AUT,7,false,false,false,dribbling,passing
+Yann Massombo,MF,L,27,FRA,7,true,false,false,stamina,passing
+Adrian Vonbrül,MF,R,24,AUT,6,false,false,false,playmaking,passing
+Marko Raguz,FW,R,29,AUT,5,true,false,false,dribbling,heading
+Ousmane Diawara,FW,R,27,SWE,7,true,false,false,pace,stamina
+Shingo Nakano,FW,R,24,JPN,7,false,false,false,finishing,heading
+Srđan Hrstić,FW,R,24,SRB,4,false,false,false,finishing,pace
+Salif Tietietta,FW,R,22,BFA,8,false,false,false,pace,playmaking
+Rodney Elongo Yombo,FW,L,26,GER,3,false,false,false,pace,stamina

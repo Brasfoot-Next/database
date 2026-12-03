@@ -1,28 +1,33 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Alex Gilbey,MF,L,31,ENG,5,false,false,false,stamina,pace
-Callum Paterson,FW,R,31,SCO,7,false,false,false,stamina,heading
-Kane Wilson,FB,R,26,ENG,3,true,false,false,stamina,pace
-Aaron Collins,FW,R,29,WAL,5,false,false,false,stamina,pace
-Daniel Crowley,MF,R,29,ENG,6,true,false,false,stamina,pace
-Will Collar,MF,R,29,ENG,7,true,false,false,stamina,pace
-Nathaniel Mendez Laing,FW,R,34,GUA,4,true,false,false,pace,stamina
-Liam Kelly,MF,R,30,IRL,5,true,false,false,stamina,pace
-Connor Evans,MF,R,29,WAL,6,true,false,false,pace,stamina
-Gethin Jones,FB,R,30,AUS,7,false,false,false,stamina,pace
-Jon Mellish,CB,L,28,ENG,7,true,false,false,stamina,pace
-Aaron Nemane,FB,R,28,FRA,2,true,false,false,stamina,pace
-Joe Tomlinson,FB,L,26,ENG,5,false,false,false,stamina,pace
-Scott Hogan,FW,R,34,IRL,6,false,false,false,pace,stamina
-Jonathan Leko,FW,R,27,ENG,7,true,false,false,pace,dribbling
-Kane Thompson Sommers,MF,R,25,ENG,3,false,false,false,pace,stamina
-Nathan Thompson,CB,R,35,ENG,5,false,false,false,pace,tackling
-Rushian Hepburn Murphy,FW,L,28,ENG,6,false,false,false,pace,dribbling
-Laurence Maguire,CB,L,29,ENG,7,false,false,false,stamina,heading
-Luke Offord,CB,L,26,ENG,3,false,false,false,stamina,pace
-Marvin Ekpiteta,CB,R,31,ENG,7,false,false,false,marking,tackling
-Callum Tripp,CB,R,20,WAL,8,false,false,false,pace,stamina
-Jack Sanders,CB,R,27,ENG,4,true,false,false,stamina,tackling
-Charlie Waller,CB,L,21,ENG,5,false,false,false,stamina,pace
-Craig Macgillivray,GK,R,33,SCO,6,false,false,false,reflexes,penalty-saving
-Connal Trueman,GK,R,30,ENG,1,true,false,false,reflexes,rushing-out
-Tom Finch,GK,R,21,ENG,5,false,false,false,penalty-saving,positioning
+Craig Macgillivray,GK,R,34,SCO,6,true,false,false,reflexes,penalty-saving
+Will Dennis,GK,R,27,ENG,1,false,false,false,penalty-saving,reflexes
+Seb Stacey,GK,R,24,ENG,8,false,false,false,positioning,rushing-out
+Charlie Goode,CB,R,32,ENG,5,true,false,false,heading,marking
+Eli Campbell,CB,R,24,ENG,5,false,false,false,tackling,heading
+Marvin Ekpiteta,CB,R,32,ENG,7,false,false,false,marking,tackling
+Jack Sanders,CB,R,28,ENG,4,true,false,false,stamina,tackling
+Curtis Nelson,CB,R,34,ENG,5,false,false,false,stamina,heading
+Jack Burke,CB,R,24,ENG,5,false,false,false,marking,pace
+Gethin Jones,FB,L,31,AUS,7,true,false,false,stamina,pace
+Cohen Bramall,FB,L,31,ENG,2,false,false,false,pace,stamina
+Kane Wilson,FB,R,27,ENG,3,true,false,false,stamina,pace
+Ryan Barnett,FB,R,27,ENG,3,false,false,false,pace,stamina
+Daniel Barlaser,MF,R,30,ENG,6,true,false,false,stamina,passing
+Daniel Crowley,MF,R,30,ENG,6,true,false,false,stamina,pace
+Alex Gilbey,MF,L,32,ENG,5,true,false,false,stamina,pace
+Ibrahim Fullah,MF,R,20,ENG,1,true,false,false,pace,passing
+Ryan Wintle,MF,R,30,ENG,4,false,false,false,stamina,passing
+Ben Wiles,MF,R,28,ENG,2,false,false,false,stamina,passing
+Jay Matete,MF,R,26,ENG,6,false,false,false,stamina,pace
+Damerai Singh-Hurditt,MF,R,24,ENG,9,false,false,false,finishing,passing
+Callum Tripp,MF,R,21,WAL,8,false,false,false,pace,stamina
+Keon Lewis-Burgess,MF,R,24,ENG,8,false,false,false,playmaking,passing
+Rian Silver,MF,R,24,ENG,7,false,false,false,marking,stamina
+Elisha Boateng,MF,R,24,GHA,8,false,false,false,finishing,playmaking
+Simone Troso,MF,R,24,ENG,4,false,false,false,playmaking,passing
+Sam Nombe,FW,R,28,ENG,7,true,false,false,pace,stamina
+Aaron Collins,FW,R,30,WAL,5,true,false,false,stamina,pace
+Callum Paterson,FW,R,32,SCO,7,false,false,false,stamina,heading
+Sam Silvera,FW,R,24,AUS,5,false,false,false,pace,finishing
+Rushian Hepburn Murphy,FW,L,29,ENG,6,false,false,false,pace,dribbling
+Jack Perniskie,FW,R,24,NZL,7,false,false,false,finishing,heading

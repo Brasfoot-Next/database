@@ -1,27 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Maxime Bernauer,CB,R,28,FRA,5,false,false,false,passing,stamina
-Lucas Stassin,FW,R,21,BEL,6,true,false,false,finishing,dribbling
-Pierre Ekwah,MF,L,24,FRA,7,true,false,false,stamina,passing
-Irvin Cardona,FW,R,29,FRA,4,false,false,false,pace,stamina
-Florian Tardieu,MF,R,34,FRA,5,false,false,false,stamina,passing
-Yvann Macon,FB,L,27,FRA,6,true,false,false,pace,stamina
-Aimen Moueffek,MF,L,25,MAR,7,true,false,false,dribbling,playmaking
-Ben Old,FW,L,24,NZL,2,false,false,false,pace,stamina
-João Ferreira,FB,R,25,POR,5,true,false,false,pace,tackling
-Zuriko Davitashvili,FW,L,25,GEO,6,true,false,false,pace,dribbling
-Dennis Appiah,FB,R,34,FRA,6,false,false,false,stamina,tackling
-Chico Lamba,CB,R,23,POR,7,true,false,false,stamina,pace
-Augustine Boakye,FW,L,25,GHA,2,false,false,false,pace,dribbling
-Joshua Duffus,FW,R,21,ENG,5,false,false,false,pace,dribbling
-Dylan Batubinsika,CB,R,30,COD,6,false,false,false,heading,pace
-Mahmoud Jaber,MF,R,26,FRA,7,true,false,false,dribbling,passing
-Igor Miladinovic,MF,R,23,SRB,3,true,false,false,pace,passing
-Ebenezer Annan,FB,L,24,GHA,5,false,false,false,pace,tackling
-Nadir El Jamali,MF,R,19,FRA,6,false,false,false,passing,pace
-Luan Gadegbeku,MF,L,19,FRA,7,false,false,false,stamina,pace
-Djylian Nguessan,FW,R,18,FRA,2,false,false,false,pace,dribbling
-Mickael Nade,CB,L,27,FRA,5,true,false,false,stamina,tackling
-Lassana Traore,FB,L,19,SEN,6,false,false,false,stamina,pace
-Strahinja Stojkovic,FB,R,19,SRB,7,false,false,false,heading,stamina
-Gautier Larsonneur,GK,R,29,FRA,2,true,false,false,reflexes,positioning
-Brice Maubleu,GK,R,36,FRA,5,false,false,false,reflexes,positioning
+Mamour Ndiaye,GK,R,21,SEN,7,false,false,false,reflexes,penalty-saving
+Gautier Larsonneur,GK,R,30,FRA,2,true,false,false,reflexes,positioning
+Lucas Lavallée,GK,R,24,FRA,3,false,false,false,rushing-out,penalty-saving
+Maxime Bernauer,CB,R,29,FRA,5,true,false,false,passing,stamina
+Ben Old,CB,L,25,NZL,2,false,false,false,pace,stamina
+Chico Lamba,CB,R,24,POR,7,true,false,false,stamina,pace
+Sohaib Nair,CB,R,25,ALG,5,false,false,false,tackling,heading
+Kévin Pedro,CB,R,24,FRA,7,false,false,false,marking,pace
+Julien Le Cardinal,CB,L,30,FRA,7,false,false,false,tackling,stamina
+Strahinja Stojkovic,FB,L,20,SRB,7,true,false,false,heading,stamina
+Lassana Traore,FB,L,20,SEN,6,false,false,false,stamina,pace
+João Ferreira,FB,R,26,POR,5,true,false,false,pace,tackling
+Mahmoud Jaber,MF,R,27,ISR,7,true,false,false,dribbling,passing
+Jakob Breum,MF,R,23,DEN,7,true,false,false,stamina,dribbling
+Aron Csongvai,MF,L,26,HUN,6,true,false,false,stamina,tackling
+Tamar Svetlin,MF,R,26,SVN,8,true,false,false,pace,passing
+Paul Eymard,MF,R,24,FRA,6,false,false,false,dribbling,passing
+Nadir El Jamali,MF,R,20,FRA,6,false,false,false,passing,pace
+Adam Baallal,MF,R,24,MAR,5,false,false,false,finishing,playmaking
+Irvin Cardona,FW,R,30,MLT,4,true,false,false,pace,stamina
+Thierno Ballo,FW,L,25,AUT,1,false,false,false,pace,stamina
+Joshua Duffus,FW,R,22,ENG,5,false,false,false,pace,dribbling
+Augustine Boakye,FW,L,26,GHA,2,false,false,false,pace,dribbling
+Zuriko Davitashvili,FW,L,26,GEO,6,true,false,false,pace,dribbling
+Marten Paalberg,FW,R,24,EST,9,false,false,false,finishing,passing

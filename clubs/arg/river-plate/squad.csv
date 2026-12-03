@@ -1,35 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Marcos Acuna,FB,L,34,ARG,6,false,false,false,crossing,dribbling
-Giuliano Galoppo,MF,R,27,ARG,6,true,false,false,stamina,heading
-Maximiliano Meza,MF,R,33,ARG,7,true,false,false,dribbling,passing
-Milton Casco,FB,L,38,ARG,1,false,false,false,dribbling,passing
-Kevin Castano,MF,L,25,COL,6,true,false,false,passing,playmaking
-Gonzalo Montiel,FB,R,29,ARG,6,true,false,false,stamina,pace
-Fabricio Bustos,FB,R,30,ARG,7,true,false,false,stamina,pace
-Sebastian Driussi,FW,R,30,ARG,2,false,false,false,pace,dribbling
-Ignacio Fernandez,MF,L,36,ARG,6,false,false,false,playmaking,passing
-Maximiliano Salas,FW,L,28,ARG,6,true,false,false,stamina,pace
-Lucas Martinez Quarta,CB,R,30,ARG,5,true,false,false,heading,tackling
-Paulo Diaz,CB,L,32,CHI,6,false,false,false,stamina,heading
-Enzo Perez,MF,R,40,ARG,7,false,false,false,passing,stamina
-Facundo Colidio,FW,L,26,ARG,10,true,false,false,pace,dribbling
-Miguel Borja,FW,R,33,COL,5,false,false,false,finishing,pace
-Juan Portillo,CB,R,26,ARG,7,false,false,false,stamina,pace
-Juan Fernando Quintero,FW,L,33,COL,9,false,false,false,playmaking,dribbling
-Matias Galarza,MF,L,24,PAR,5,false,false,false,dribbling,finishing
-Sebastian Boselli,CB,R,22,URU,6,false,false,false,pace,stamina
-Gonzalo Martinez,FW,L,33,ARG,7,false,false,false,dribbling,playmaking
-Federico Gattoni,CB,R,27,ARG,5,false,false,false,marking,pace
-Giorgio Costantini,MF,L,20,BRA,6,false,false,false,passing,pace
-German Pezzella,CB,R,35,ARG,7,false,false,false,heading,tackling
-Lautaro Rivero,CB,L,22,ARG,9,true,false,false,heading,marking
-Ian Subiabre,FW,L,19,ARG,5,false,false,false,pace,dribbling
-Santiago Lencina,FW,L,21,ARG,6,false,false,false,dribbling,pace
-Bautista Dadin,FW,L,20,ARG,4,false,false,false,pace,finishing
-Juan Cruz Meza,MF,R,18,ARG,6,true,false,false,pace,dribbling
-Agustin De La Cuesta,MF,L,20,ARG,6,false,false,false,stamina,tackling
-Agustin Ruberto,FW,R,20,ARG,8,false,false,false,finishing,pace
-Ulises Gimenez,CB,R,20,ARG,6,false,false,false,pace,tackling
-Conan Ledesma,GK,R,33,ARG,6,false,false,false,reflexes,penalty-saving
-Franco Armani,GK,R,39,ARG,7,false,false,false,reflexes,positioning
-Santiago Beltran,GK,L,21,ARG,4,true,false,false,reflexes,penalty-saving
+Ezequiel Centurion,GK,R,30,ARG,5,false,false,false,penalty-saving,reflexes
+Santiago Beltran,GK,L,22,ARG,4,true,false,false,reflexes,penalty-saving
+Jeremías Martinet,GK,R,24,ARG,4,false,false,false,penalty-saving,reflexes
+Tobias Ramirez,CB,R,20,ARG,3,false,false,false,pace,stamina
+Juan Portillo,CB,R,27,ARG,7,false,false,false,stamina,pace
+Lautaro Rivero,CB,L,23,ARG,9,true,false,false,heading,marking
+Giovanni González,CB,R,24,URU,3,false,false,false,tackling,finishing
+Lucas Martinez Quarta,CB,R,31,ARG,5,true,false,false,heading,tackling
+Nicolas Otamendi,CB,L,39,ARG,5,false,false,false,stamina,heading
+Facundo González,CB,R,24,ARG,6,false,false,false,marking,pace
+Francisco Ortega,FB,L,28,ARG,5,true,false,false,pace,stamina
+Marcos Acuna,FB,L,35,ARG,6,false,false,false,crossing,dribbling
+Gonzalo Montiel,FB,R,30,ARG,6,true,false,false,stamina,pace
+Aníbal Moreno,MF,R,24,ARG,5,true,false,false,tackling,marking
+Mauro Arambarri,MF,L,31,URU,5,true,false,false,stamina,finishing
+Fausto Vera,MF,R,24,ARG,4,true,false,false,marking,pace
+Thiago Almada,MF,R,26,ARG,9,false,false,false,dribbling,playmaking
+Juan Cruz Meza,MF,R,19,ARG,6,true,false,false,pace,dribbling
+Lautaro Pereyra,MF,R,24,ARG,4,false,false,false,passing,finishing
+Tomas Galvan,MF,R,27,ARG,7,false,false,false,dribbling,pace
+Lucas Silva,MF,R,24,ARG,5,false,false,false,tackling,marking
+Tobias Andrada,MF,R,20,ARG,7,false,false,false,passing,pace
+Sebastian Driussi,FW,R,31,ARG,2,true,false,false,pace,dribbling
+Ángel Correa,FW,R,24,ARG,8,true,false,false,finishing,heading
+Lucas Beltran,FW,R,26,ARG,7,false,false,false,finishing,dribbling
+Rafael Santos Borré,FW,R,24,COL,4,false,false,false,finishing,heading
+Agustin Ruberto,FW,R,21,ARG,8,false,false,false,finishing,pace

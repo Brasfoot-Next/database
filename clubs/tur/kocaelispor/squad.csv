@@ -1,27 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Ahmet Oguz,FB,R,33,TUR,3,false,false,false,stamina,pace
-Bruno Petkovic,FW,R,31,CRO,5,true,false,false,playmaking,passing
-Massadio Haidara,FB,L,33,MLI,6,true,false,false,stamina,pace
-Karol Linetty,MF,R,31,POL,7,true,false,false,passing,playmaking
-Habib Keita,MF,L,24,MLI,4,true,false,false,stamina,dribbling
-Darko Churlinov,FW,L,26,TUR,5,true,false,false,pace,dribbling
-Tayfur Bingol,MF,R,33,TUR,7,false,false,false,pace,stamina
-Tarkan Serbest,CB,R,32,TUR,3,false,false,false,stamina,passing
-Serdar Dursun,FW,R,34,TUR,5,false,false,false,heading,stamina
-Joseph Nonge,MF,L,21,BEL,6,true,false,false,playmaking,dribbling
-Dan Agyei,FW,L,29,ENG,6,false,false,false,pace,stamina
-Can Keles,FW,L,25,TUR,7,false,false,false,pace,dribbling
-Anfernee Dijksteel,FB,R,29,SUR,1,true,false,false,tackling,pace
-Show,MF,R,27,ANG,5,true,false,false,tackling,passing
-Rigoberto Rivas,FW,R,28,TUR,6,false,false,false,pace,dribbling
-Mateusz Wieteska,CB,R,29,POL,7,false,false,false,heading,tackling
-Hrvoje Smolcic,CB,L,26,CRO,2,true,false,false,tackling,heading
-Samet Yalcin,MF,R,32,TUR,5,false,false,false,stamina,pace
-Muharrem Cinan,FB,L,28,TUR,6,false,false,false,pace,stamina
-Oleksandr Syrota,CB,L,26,UKR,7,false,false,false,stamina,passing
-Botond Balogh,CB,R,24,HUN,5,true,false,false,tackling,heading
-Furkan Gedik,FW,L,24,TUR,6,false,false,false,pace,dribbling
-Ahmet Sagat,FW,R,30,TUR,8,false,false,false,pace,heading
-Gokhan Degirmenci,GK,R,37,TUR,4,false,false,false,positioning,rushing-out
-Aleksandar Jovanovic,GK,R,33,SRB,5,false,false,false,positioning,penalty-saving
-Serhat Oztasdelen,GK,R,21,TUR,6,true,false,false,reflexes,penalty-saving
+Aleksandar Jovanovic,GK,R,34,SRB,5,false,false,false,positioning,penalty-saving
+Onurcan Piri,GK,R,32,TUR,6,false,false,false,reflexes,penalty-saving
+Serhat Oztasdelen,GK,R,22,TUR,6,true,false,false,reflexes,penalty-saving
+Talha Polat,GK,R,24,TUR,8,false,false,false,positioning,reflexes
+Tanguy Zoukrou,CB,R,24,FRA,7,true,false,false,heading,tackling
+Emir Ortakaya,CB,L,23,TUR,4,true,false,false,tackling,passing
+Matej Maglica,CB,L,28,CRO,8,false,false,false,heading,tackling
+Uğur Kaan Yıldız,CB,R,24,TUR,3,false,false,false,tackling,stamina
+Onur Öztonga,CB,R,24,TUR,9,false,false,false,tackling,marking
+Muharrem Cinan,FB,L,29,TUR,6,false,false,false,pace,stamina
+Massadio Haidara,FB,L,34,MLI,6,true,false,false,stamina,pace
+Anfernee Dijksteel,FB,R,30,SUR,1,true,false,false,tackling,pace
+Tobias Gulliksen,MF,R,24,NOR,7,true,false,false,stamina,pace
+Berkan Kutlu,MF,R,24,TUR,5,true,false,false,tackling,heading
+Show,MF,R,28,ANG,5,true,false,false,tackling,passing
+Hulusi Destici,MF,R,24,TUR,9,true,false,false,tackling,passing
+Haydar Karataş,MF,R,24,TUR,8,false,false,false,tackling,passing
+Mahamadou Susoho,MF,R,22,ESP,8,false,false,false,passing,playmaking
+Ege Bilim,MF,R,24,TUR,8,false,false,false,tackling,passing
+Makana Baku,MF,R,24,GER,9,false,false,false,marking,stamina
+Tayfur Bingol,MF,R,34,TUR,7,false,false,false,pace,stamina
+Bedirhan Yıldız,MF,R,24,TUR,9,false,false,false,marking,pace
+Dan Agyei,FW,L,30,GHA,6,true,false,false,pace,stamina
+Bruno Petkovic,FW,R,32,CRO,5,true,false,false,playmaking,passing
+Gonçalo Sousa,FW,R,24,POR,8,false,false,false,dribbling,finishing
+Arda Özyar,FW,R,24,TUR,6,false,false,false,finishing,stamina
+Metehan Altunbas,FW,R,24,TUR,5,false,false,false,pace,finishing
+Florian Aye,FW,R,30,FRA,1,false,false,false,pace,stamina
+Rigoberto Rivas,FW,R,29,HON,6,false,false,false,pace,dribbling

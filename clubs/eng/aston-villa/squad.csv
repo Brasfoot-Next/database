@@ -1,25 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-John Mcginn,FW,L,31,SCO,6,false,false,false,stamina,tackling
-Youri Tielemans,MF,R,29,BEL,8,true,true,false,playmaking,passing
-Lucas Digne,FB,L,33,FRA,4,false,false,false,crossing,stamina
-Morgan Rogers,FW,L,24,ENG,6,true,false,false,dribbling,playmaking
-Ollie Watkins,FW,R,30,ENG,6,false,false,false,stamina,heading
-Emiliano Buendia,MF,R,29,ARG,8,false,false,false,dribbling,passing
-Ian Maatsen,FB,L,24,NED,4,true,false,false,pace,dribbling
-Matty Cash,FB,R,29,POL,5,true,false,false,stamina,tackling
-Ross Barkley,MF,R,32,ENG,6,false,false,false,passing,playmaking
-Ezri Konsa,CB,R,28,ENG,7,true,false,false,tackling,marking
-Amadou Onana,MF,L,25,BEL,6,true,false,false,pace,tackling
-Boubacar Kamara,MF,R,26,FRA,7,true,false,false,tackling,marking
-Donyell Malen,FW,R,27,NED,9,true,false,false,pace,dribbling
-Pau Torres,CB,L,29,ESP,5,true,false,false,heading,marking
-Harvey Elliott,MF,L,23,ENG,6,true,false,false,dribbling,playmaking
-Jadon Sancho,FW,L,26,ENG,7,false,false,false,dribbling,playmaking
-Andrés García,FB,R,23,ESP,9,false,false,false,pace,dribbling
-Evann Guessand,FW,R,25,CIV,5,false,false,false,pace,dribbling
-Victor Lindelof,CB,R,32,SWE,6,false,false,false,marking,passing
-Lamare Bogarde,MF,R,22,NED,7,false,false,false,passing,tackling
-Tyrone Mings,CB,L,33,ENG,6,false,false,false,tackling,marking
-Bradley Burrowes,FW,R,18,ENG,6,false,false,false,pace,dribbling
-Emiliano Martinez,GK,R,34,ARG,8,true,true,false,positioning,reflexes
-Marco Bizot,GK,R,35,NED,5,false,false,false,positioning,reflexes
+Zion Suzuki,GK,R,25,JPN,4,true,false,false,reflexes,positioning
+Marco Bizot,GK,R,36,NED,5,false,false,false,positioning,reflexes
+James Wright,GK,R,24,ENG,6,false,false,false,rushing-out,penalty-saving
+Victor Lindelof,CB,R,33,SWE,6,false,false,false,marking,passing
+Taylor Harwood Bellis,CB,L,25,ENG,5,true,false,false,heading,passing
+Tyrone Mings,CB,L,34,ENG,6,false,false,false,tackling,marking
+Pau Torres,CB,L,30,ESP,5,true,false,false,heading,marking
+Modou Keba Cisse,CB,L,22,SEN,6,false,false,false,tackling,pace
+Matteo Ruggeri,FB,L,25,ITA,7,false,false,false,stamina,passing
+Ian Maatsen,FB,L,25,NED,4,true,false,false,pace,dribbling
+Matty Cash,FB,R,30,POL,5,true,false,false,stamina,tackling
+Aaron Wan Bissaka,FB,R,29,COD,4,false,false,false,tackling,pace
+Ross Barkley,MF,R,33,ENG,6,true,false,false,passing,playmaking
+John Mcginn,MF,L,32,SCO,6,true,false,false,stamina,tackling
+Boubacar Kamara,MF,R,27,FRA,7,true,false,false,tackling,marking
+Amadou Onana,MF,L,26,BEL,6,true,false,false,pace,tackling
+Lamare Bogarde,MF,R,23,NED,7,false,false,false,passing,tackling
+Leon Goretzka,MF,L,32,GER,8,false,false,false,passing,heading
+João Gomes,MF,L,26,BRA,7,false,false,false,tackling,passing
+Johan Manzambi,MF,L,21,SUI,6,false,false,false,dribbling,pace
+George Hemmings,MF,R,24,ENG,3,false,false,false,tackling,pace
+Emiliano Buendia,FW,R,30,ARG,8,true,false,false,dribbling,passing
+Nicolas Jackson,FW,R,26,SEN,10,true,false,false,pace,dribbling
+Alejandro Garnacho,FW,R,23,ARG,6,false,false,false,pace,dribbling
+Tammy Abraham,FW,R,29,ENG,6,false,false,false,heading,pace
+Ibrahim Mbaye,FW,R,24,SEN,6,false,false,false,finishing,heading
+Brian Madjo,FW,R,24,ENG,5,false,false,false,pace,dribbling
+Alysson,FW,R,24,BRA,4,false,false,false,finishing,passing

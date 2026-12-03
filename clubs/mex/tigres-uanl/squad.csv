@@ -1,21 +1,34 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Nahuel Guzmán,GK,L,36,ARG,2,false,false,false,reflexes,positioning
-Miguel Ortega,GK,R,27,MEX,7,true,false,false,positioning,penalty-saving
-Jesús Angulo,FB,L,24,MEX,2,true,false,false,finishing,passing
-Francisco Venegas,FB,R,24,MEX,5,true,false,false,crossing,pace
-Luis Rodríguez,FB,R,31,MEX,4,false,false,false,marking,pace
-Igor Lichnovsky,CB,L,28,CHI,4,true,false,false,tackling,stamina
-Diego Reyes,CB,R,29,MEX,6,true,false,false,tackling,stamina
-Hugo Ayala,CB,L,35,MEX,3,false,false,false,tackling,stamina
-Sebastián Córdova,MF,L,25,MEX,2,true,false,false,playmaking,finishing
-Guido Pizarro,MF,L,32,ARG,1,true,false,false,marking,finishing
-Rafael Carioca,MF,R,33,BRA,2,true,false,false,marking,pace
-Juan Vigón,MF,R,31,MEX,10,true,false,false,tackling,marking
-Yeferson Soteldo,FW,L,25,VEN,9,false,false,false,dribbling,finishing
-Javier Aquino,FW,R,32,MEX,2,true,false,false,finishing,dribbling
-Raymundo Fulgencio,FW,R,22,MEX,1,false,false,false,pace,finishing
-Florian Thauvin,FW,L,29,FRA,4,true,false,false,pace,finishing
-Vladimir Loroña,FB,L,23,MEX,2,false,false,false,marking,passing
-Eduardo Tercero,CB,R,26,MEX,1,false,false,false,tackling,heading
-Jesús Garza,MF,R,22,MEX,9,false,false,false,passing,finishing
-David Ayala,MF,R,22,MEX,3,false,false,false,finishing,passing
+Nahuel Guzmán,GK,L,37,ARG,2,true,false,false,reflexes,positioning
+Antonio Carrera,GK,R,24,USA,5,false,false,false,positioning,reflexes
+Carlos Felipe Rodríguez,GK,R,24,MEX,7,false,false,false,penalty-saving,reflexes
+Francisco Reyes,CB,R,24,MEX,8,true,false,false,tackling,stamina
+Marco Farfan,CB,R,24,USA,4,true,false,false,marking,pace
+Jesús Garza,CB,R,23,MEX,9,false,false,false,passing,finishing
+Alan Franco,CB,R,24,ARG,4,false,false,false,tackling,stamina
+Fernando Ordóñez,CB,R,24,MEX,8,false,false,false,tackling,finishing
+Jesús Alberto Angulo,CB,R,24,MEX,7,false,false,false,tackling,marking
+Joaquim,CB,R,24,BRA,9,false,false,false,tackling,finishing
+Vladimir Loroña,FB,L,24,MEX,2,true,false,false,marking,passing
+Rafael Guerrero,FB,R,20,MEX,4,false,false,false,heading,stamina
+Osvaldo Rodríguez,FB,R,26,MEX,1,true,false,false,finishing,pace
+Édgar Villavicencio,FB,R,24,MEX,5,false,false,false,tackling,marking
+Cesar Araujo,MF,R,26,URU,6,true,false,false,stamina,tackling
+Juan Vigón,MF,R,32,MEX,10,true,false,false,tackling,marking
+Fernando Gorriarán,MF,R,24,URU,4,true,false,false,finishing,passing
+Juan Brunetta,MF,R,24,ARG,4,true,false,false,tackling,marking
+Diego Lainez,MF,R,24,MEX,4,false,false,false,passing,pace
+Mauro Lainez,MF,R,24,MEX,8,false,false,false,finishing,playmaking
+Marcelo Flores,MF,R,24,CAN,9,false,false,false,tackling,finishing
+Rômulo,MF,R,24,BRA,4,false,false,false,passing,finishing
+Jaidyn Contreras,MF,R,24,USA,6,false,false,false,tackling,heading
+Diego Sánchez,MF,R,24,MEX,8,false,false,false,marking,pace
+Henrique Simeone,MF,R,24,MEX,7,false,false,false,finishing,playmaking
+Ozziel Herrera,MF,R,24,MEX,7,false,false,false,playmaking,dribbling
+Isac Galván,MF,R,24,MEX,9,false,false,false,tackling,passing
+Emiliano Gómez,FW,R,24,URU,9,true,false,false,finishing,pace
+Rodrigo Aguirre,FW,L,28,URU,8,true,false,false,pace,finishing
+Ricardo Monreal,FW,R,24,MEX,7,false,false,false,dribbling,passing
+Guillermo Martínez,FW,R,24,MEX,8,false,false,false,finishing,heading
+Diego Ramírez,FW,R,24,MEX,8,false,false,false,heading,pace
+Antonio de María y Campos,FW,R,24,MEX,7,false,false,false,pace,finishing

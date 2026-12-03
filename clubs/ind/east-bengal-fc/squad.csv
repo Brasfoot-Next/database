@@ -1,39 +1,34 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Saúl Crespo,MF,R,30,ESP,4,false,false,false,passing,heading
-Cleiton Silva,FW,R,39,BRA,5,false,false,false,stamina,pace
-Madih Talal,MF,R,29,FRA,6,true,false,false,stamina,dribbling
-Miguel Ferreira,MF,R,26,BRA,7,true,false,false,stamina,pace
-Hamid Ahadad,FW,R,31,MAR,4,false,false,false,pace,heading
-Bipin Singh,FW,L,31,IND,6,false,false,false,stamina,pace
-Mohammed Rashid,MF,R,31,IND,7,false,false,false,stamina,passing
-Jeakson,MF,L,25,IND,3,true,false,false,stamina,heading
-Naorem Mahesh Singh,FW,L,27,IND,5,true,false,false,pace,finishing
-Nandha Kumar Sekar,FW,R,30,IND,6,false,false,false,pace,stamina
-Kevin Sibille,CB,L,27,ARG,5,true,false,false,heading,passing
-Lalramsanga,MF,L,26,IND,6,true,false,false,pace,passing
-Souvik Chakrabarti,MF,R,35,IND,9,false,false,false,stamina,passing
-Anwar Ali,CB,R,26,IND,4,true,false,false,stamina,pace
-Muhammed Roshal Pp,FW,R,23,IND,6,false,false,false,pace,passing
-Hira Mondal,FB,L,30,IND,7,false,false,false,stamina,pace
-Provat Lakra,FB,R,29,IND,1,false,false,false,pace,stamina
-Nambrath Sundran,MF,R,21,IND,5,false,false,false,pace,passing
-Mark Zothanpuia,FB,L,24,IND,6,false,false,false,pace,stamina
-Lalchungnunga Lalchungnunga,FB,L,25,IND,7,false,false,false,pace,stamina
-Tanmay Das,MF,R,25,IND,5,false,false,false,stamina,pace
-Mohamad Rakip,FB,R,26,IND,6,true,false,false,pace,stamina
-Shyamal Besra,MF,R,21,IND,7,false,false,false,passing,tackling
-Jay Gupta,FB,L,24,IND,4,true,false,false,pace,stamina
-Jesin TK,FW,R,26,IND,5,false,false,false,finishing,passing
-Edmund Lalrindika,FW,R,27,IND,6,true,false,false,pace,dribbling
-David Lalhlansanga Hmar,FW,R,24,IND,7,false,false,false,dribbling,pace
-Aman Chama Kuzhiyil,FW,R,23,IND,4,false,false,false,finishing,pace
-Vishnu Puthiya Valappill,FW,R,24,IND,5,false,false,false,pace,finishing
-Sayan Banerjee,FW,L,20,IND,6,false,false,false,pace,dribbling
-Suman Dey,FB,R,23,IND,7,false,false,false,stamina,pace
-Martand Raina,CB,R,25,IND,4,false,false,false,tackling,pace
-Gursimrat Singh,CB,R,29,IND,5,false,false,false,stamina,marking
-Prabhsukhan Singh Gill,GK,L,25,IND,6,false,false,false,penalty-saving,rushing-out
-Debjit Majumder,GK,R,38,IND,7,false,false,false,reflexes,positioning
-Julfikar Gazi,GK,R,20,IND,4,false,false,false,penalty-saving,reflexes
-Gourab Shaw,GK,R,22,IND,5,false,false,false,penalty-saving,positioning
-Aditya Patra,GK,R,26,IND,6,true,false,false,penalty-saving,positioning
+Phurba Lachenpa,GK,R,29,IND,6,true,false,false,reflexes,penalty-saving
+Prabhsukhan Singh Gill,GK,L,26,IND,6,false,false,false,penalty-saving,rushing-out
+Gourab Shaw,GK,R,23,IND,5,false,false,false,penalty-saving,positioning
+Hardik Bhatt,CB,R,24,IND,4,true,false,false,tackling,pace
+Anwar Ali,CB,R,27,IND,4,true,false,false,stamina,pace
+Lalchungnunga,CB,R,24,IND,4,false,false,false,tackling,marking
+Mohammad Rakip,CB,R,24,IND,7,false,false,false,tackling,heading
+Martand Raina,CB,R,26,IND,4,false,false,false,tackling,pace
+Boris Singh Thangjam,CB,R,24,IND,5,false,false,false,tackling,stamina
+Narender Gehlot,CB,R,24,IND,3,false,false,false,tackling,marking
+Jay Gupta,FB,L,25,IND,4,true,false,false,pace,stamina
+Sandip Mandi,FB,R,24,IND,8,true,false,false,tackling,marking
+Sonam Tsewang Lhokham,FB,R,24,IND,8,false,false,false,tackling,heading
+Joseph Justin,FB,R,24,IND,5,false,false,false,tackling,marking
+Akshat Singh,MF,R,24,IND,5,true,false,false,tackling,marking
+Chris Ikonomidis,MF,R,24,AUS,8,true,false,false,playmaking,passing
+Dani Ramírez,MF,R,24,ESP,6,true,false,false,playmaking,finishing
+Rohit Danu,MF,L,25,IND,6,true,false,false,pace,stamina
+Raynier Fernandes,MF,R,24,IND,7,false,false,false,finishing,playmaking
+Diego Zivulic,MF,R,35,CRO,5,false,false,false,stamina,heading
+Souvik Chakrabarti,MF,R,36,IND,9,false,false,false,stamina,passing
+Jeakson Singh Thounaojam,MF,R,24,IND,8,false,false,false,playmaking,passing
+Bipin Singh Thounaojam,MF,R,24,IND,4,false,false,false,marking,stamina
+Mohammed Asif Khan,MF,R,24,IND,8,false,false,false,finishing,passing
+Mohammed Rashid,MF,R,32,PLE,7,false,false,false,stamina,passing
+Danish Farooq Bhat,MF,R,31,IND,2,false,false,false,pace,stamina
+Vishnu P. V.,FW,R,24,IND,8,true,false,false,finishing,dribbling
+Edmund Lalrindika,FW,R,28,IND,6,true,false,false,pace,dribbling
+David Lalhlansanga,FW,R,24,IND,5,false,false,false,finishing,heading
+Mahesh Singh Naorem,FW,R,24,IND,8,false,false,false,finishing,heading
+Jesin TK,FW,R,27,IND,5,false,false,false,finishing,passing
+Aké Loba,FW,R,24,CIV,6,false,false,false,finishing,heading
+Łukasz Zwoliński,FW,R,24,POL,8,false,false,false,finishing,heading

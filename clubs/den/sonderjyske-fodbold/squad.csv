@@ -1,26 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Sefer Emini,MF,R,26,DEN,5,true,false,false,stamina,passing
-Andreas Oggesen,MF,R,32,DEN,6,false,false,false,pace,stamina
-Tobias Klysner,FW,R,25,DEN,7,false,false,false,pace,stamina
-Kristall Mani Ingason,FW,R,24,ISL,1,true,false,false,pace,dribbling
-Daniel Leo Gretarsson,CB,L,30,ISL,5,false,false,false,stamina,pace
-Lirim Qamili,FW,L,28,DEN,6,false,false,false,pace,finishing
-Runar Thor Sigurgeirsson,FB,L,26,ISL,7,true,false,false,stamina,pace
-Ivan Nikolov,MF,R,24,DEN,2,false,false,false,pace,stamina
-Rasmus Vinderslev,MF,R,29,DEN,3,true,false,false,stamina,tackling
-Magnus Jensen,CB,R,29,DEN,5,true,false,false,stamina,heading
-Mads Agger,FW,L,26,DEN,7,false,false,false,pace,stamina
-Tobias Sommer,MF,L,24,DEN,3,true,false,false,passing,tackling
-Matthew Hoppe,FW,R,25,USA,5,false,false,false,pace,dribbling
-Mohamed Cherif,MF,R,20,GUI,6,false,false,false,tackling,pace
-Simon Waever,FB,R,30,DEN,7,true,false,false,pace,marking
-Albert Rrahmani,MF,R,19,DEN,4,false,false,false,pace,dribbling
-Ebube Duru,FW,L,27,NGA,5,false,false,false,pace,stamina
-Olti Hyseni,FW,L,19,DEN,6,true,false,false,pace,dribbling
-Alexander Lyng,MF,R,21,DEN,7,true,false,false,dribbling,pace
-Maxime Soulas,CB,R,27,FRA,1,true,false,false,stamina,pace
-Alberto Vogtmann,FB,L,20,DEN,7,false,false,false,pace,tackling
-Pachanga Kristensen,CB,L,19,DEN,2,false,false,false,stamina,pace
-Nicolai Flo,GK,L,30,DEN,5,false,false,false,rushing-out,reflexes
-Marcus Bundgaard,GK,R,25,DEN,6,true,false,false,positioning,penalty-saving
-Benicio Pena,GK,R,23,DEN,7,false,false,false,positioning,rushing-out
+Nicolai Flø,GK,R,24,DEN,3,false,false,false,reflexes,positioning
+Marcus Bundgaard,GK,R,26,DEN,6,true,false,false,positioning,penalty-saving
+Nick Shinton,GK,R,24,BEL,9,false,false,false,positioning,reflexes
+Berkant Bayrak,GK,R,24,TUR,4,false,false,false,positioning,penalty-saving
+Alexander Munksgaard,CB,R,24,DEN,8,true,false,false,tackling,marking
+Rúnar Þór Sigurgeirsson,CB,R,24,ISL,4,false,false,false,marking,pace
+Maxime Soulas,CB,R,28,FRA,1,true,false,false,stamina,pace
+Dalton Wilkins,CB,R,24,NZL,5,false,false,false,tackling,stamina
+Pachanga Kristensen,CB,L,20,DEN,2,false,false,false,stamina,pace
+Tobias Klysner,CB,R,26,DEN,7,false,false,false,pace,stamina
+Ebube Duru,FB,L,28,NGA,5,true,false,false,pace,stamina
+Brynjar Ingi Bjarnason,FB,L,27,ISL,6,false,false,false,stamina,pace
+Stefan Velkov,FB,R,30,BUL,6,true,false,false,stamina,marking
+Gustav Wagner,FB,R,24,DEN,6,false,false,false,tackling,stamina
+Rasmus Vinderslev,MF,R,30,DEN,3,true,false,false,stamina,tackling
+Sefer Emini,MF,R,27,MKD,5,true,false,false,stamina,passing
+Mohamed Cherif Haidara,MF,R,24,GUI,9,true,false,false,playmaking,finishing
+Mathias Olesen,MF,R,24,LUX,7,true,false,false,tackling,pace
+Anders Hoeg,MF,R,24,DEN,4,false,false,false,passing,finishing
+Andreas Oggesen,MF,R,33,DEN,6,false,false,false,pace,stamina
+Anders Bergholt,MF,R,24,DEN,8,false,false,false,dribbling,passing
+Jacob Steen Christensen,MF,R,24,DEN,8,false,false,false,tackling,marking
+Matthew Hoppe,FW,R,26,USA,5,true,false,false,pace,dribbling
+Osaze De Rosario,FW,R,26,GUY,6,true,false,false,finishing,heading
+Teodor Berg Haltvik,FW,R,27,NOR,7,false,false,false,pace,stamina
+Lirim Qamili,FW,L,29,MKD,6,false,false,false,pace,finishing
+Omran Khatar,FW,R,24,DEN,3,false,false,false,finishing,pace
+Bubacarr Tambedou,FW,R,24,GAM,4,false,false,false,finishing,dribbling
+Ismaïl Seydi,FW,R,24,FRA,8,false,false,false,heading,pace
+David Boison,FW,R,24,GHA,5,false,false,false,finishing,heading

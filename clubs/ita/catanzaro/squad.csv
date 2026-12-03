@@ -1,29 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Federico Di Francesco,FW,L,32,ITA,4,false,false,false,stamina,dribbling
-Simone Pontisso,MF,L,29,ITA,5,true,false,false,passing,playmaking
-Gianluca Di Chiara,FB,L,32,ITA,7,true,false,false,crossing,pace
-Marco Pompetti,MF,L,26,ITA,1,true,false,false,stamina,playmaking
-Marco Dalessandro,FW,L,35,ITA,4,false,false,false,pace,dribbling
-Remi Oudin,FW,L,29,FRA,5,true,false,false,stamina,dribbling
-Davide Buglio,MF,R,28,ITA,7,true,false,false,stamina,tackling
-Patrick Nuamah,FW,L,20,ITA,1,false,false,false,pace,passing
-Filippo Pittarello,FW,R,29,ITA,5,false,false,false,heading,stamina
-Jacopo Petriccione,MF,R,31,ITA,6,false,false,false,playmaking,passing
-Costantino Favasuli,FW,R,22,ITA,5,false,false,false,passing,playmaking
-Pietro Iemmello,FW,L,34,ITA,6,false,false,false,stamina,pace
-Matias Antonini,CB,L,28,BRA,8,true,false,false,heading,stamina
-Fabio Rispoli,MF,R,19,ITA,5,false,false,false,pace,passing
-Mattia Liberali,FW,L,19,ITA,6,false,false,false,stamina,passing
-Luca Pandolfi,FW,R,28,ITA,6,true,false,false,pace,finishing
-Tommaso Cassandro,FB,R,26,ITA,10,true,false,false,stamina,crossing
-Alphadjo Cisse,MF,R,19,ITA,3,true,false,false,pace,dribbling
-Nicolo Buso,FW,L,26,ITA,5,false,false,false,pace,playmaking
-Nicolo Brighenti,CB,R,37,ITA,6,false,false,false,stamina,pace
-Ervin Bashi,CB,R,21,ALB,5,false,false,false,heading,tackling
-Davide Bettella,CB,R,26,ITA,6,true,false,false,tackling,heading
-Ruggero Frosinini,FB,R,25,ITA,7,false,false,false,tackling,stamina
-Mirko Pigliacelli,GK,R,33,ITA,4,false,false,false,reflexes,penalty-saving
-Bruno Verrengia,CB,L,22,ITA,5,false,false,false,pace,stamina
-Gabriele Alesi,FW,R,22,ITA,6,false,false,false,pace,dribbling
-Christian Marietta,GK,R,24,ITA,7,true,false,false,positioning,rushing-out
-Edoardo Borrelli,GK,R,22,ITA,4,false,false,false,rushing-out,reflexes
+Christian Marietta,GK,R,25,ITA,7,true,false,false,positioning,rushing-out
+Mirko Pigliacelli,GK,R,34,ITA,4,false,false,false,reflexes,penalty-saving
+Edoardo Borrelli,GK,R,23,ITA,4,false,false,false,rushing-out,reflexes
+Marco Imperiale,CB,L,28,ITA,4,true,false,false,tackling,marking
+Matias Antonini,CB,L,29,BRA,8,true,false,false,heading,stamina
+Niccolò Postiglione,CB,R,24,ITA,7,false,false,false,tackling,heading
+Marco Ruggero,CB,R,27,ITA,6,false,false,false,marking,heading
+Bruno Verrengia,CB,L,23,ITA,5,false,false,false,pace,stamina
+Ruggero Frosinini,FB,L,26,ITA,7,true,false,false,tackling,stamina
+Mehdi Dorval,FB,L,26,ALG,5,false,false,false,stamina,pace
+Antonio Candela,FB,R,27,ITA,6,true,false,false,pace,stamina
+Nicolo Buso,MF,L,27,ITA,5,true,false,false,pace,playmaking
+Andrej Pogačar,MF,R,24,SVN,7,true,false,false,tackling,passing
+Jacopo Petriccione,MF,R,32,ITA,6,true,false,false,playmaking,passing
+Samuel Giovane,MF,L,24,ITA,4,true,false,false,pace,stamina
+Simone Pafundi,MF,L,21,ITA,7,false,false,false,dribbling,pace
+Federico Cassa,MF,R,24,ITA,8,false,false,false,tackling,finishing
+Franky Tchaouna,MF,R,24,CHA,4,false,false,false,playmaking,dribbling
+Gabriele Alesi,MF,R,23,ITA,6,false,false,false,pace,dribbling
+Francesco Reita,MF,R,24,ITA,5,false,false,false,marking,passing
+Nicola Mosti,MF,L,29,ITA,5,false,false,false,playmaking,dribbling
+Pietro Iemmello,FW,L,35,ITA,6,true,false,false,stamina,pace
+Alejo Garnica,FW,R,24,ARG,8,true,false,false,pace,finishing
+N'dri Philippe Koffi,FW,R,24,CIV,8,false,false,false,dribbling,finishing
+Franck Tchaouna,FW,R,24,CHA,6,false,false,false,finishing,stamina
+Federico Di Francesco,FW,L,33,ITA,4,false,false,false,stamina,dribbling
+Emanuele Pecorino,FW,L,26,ITA,8,false,false,false,heading,passing
+Solomon Loubao,FW,R,24,FRA,6,false,false,false,dribbling,finishing
+Marco D'Alessandro,FW,R,24,ITA,9,false,false,false,finishing,pace
+Gabriel Arditi,FW,R,24,ITA,4,false,false,false,finishing,pace

@@ -1,32 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Josh Sheehan,MF,R,31,WAL,6,true,false,false,stamina,pace
-Aaron Morley,MF,R,26,ENG,7,true,false,false,stamina,playmaking
-Ethan Erhahon,MF,L,25,SCO,4,true,false,false,stamina,pace
-Xavier Simons,MF,L,23,ENG,5,false,false,false,stamina,pace
-Kyle Dempsey,MF,R,30,ENG,6,false,false,false,stamina,pace
-Cyrus Christie,FB,R,33,IRL,8,false,false,false,pace,stamina
-Jordi Osei Tutu,FW,R,27,ENG,4,false,false,false,pace,dribbling
-Josh Dacres Cogley,FB,R,30,ENG,5,true,false,false,stamina,pace
-Marcus Forss,FW,R,27,FIN,6,false,false,false,finishing,pace
-John Mcatee,FW,R,27,ENG,7,false,false,false,pace,playmaking
-Ibrahim Cissoko,FW,L,23,NED,1,false,false,false,pace,dribbling
-Joel Randall,MF,R,26,ENG,5,true,false,false,pace,stamina
-Victor Adeboyejo,FW,R,28,NGA,6,false,false,false,pace,stamina
-Amario Cozier Duberry,FW,L,21,ENG,7,true,false,false,pace,dribbling
-George Johnston,CB,L,28,SCO,2,false,false,false,stamina,tackling
-Mason Burstow,FW,R,23,ENG,5,false,false,false,pace,dribbling
-Max Conway,FB,L,23,ENG,6,true,false,false,stamina,pace
-Sam Dalby,FW,L,26,ENG,7,true,false,false,heading,pace
-Thierry Gale,FW,L,24,BRB,2,false,false,false,pace,dribbling
-Charlie Warren,FW,L,22,ENG,5,false,false,false,pace,dribbling
-Richard Taylor,CB,L,25,ENG,8,true,false,false,pace,tackling
-Sonny Sharples Ahmed,MF,R,21,EGY,4,false,false,false,pace,passing
-Will Forrester,CB,R,25,ENG,5,false,false,false,stamina,heading
-Eoin Toal,CB,R,27,NIR,6,true,false,false,heading,marking
-Chris Forino,CB,R,26,LCA,9,false,false,false,pace,heading
-David Abimbola,FW,R,19,ENG,4,false,false,false,pace,finishing
-Daeshon Lawrence,FW,R,19,ENG,5,false,false,false,pace,finishing
-Sam Inwood,CB,R,20,ENG,7,false,false,false,pace,tackling
-Teddy Sharman Lowe,GK,R,23,ENG,1,true,false,false,reflexes,penalty-saving
-Tyler Miller,GK,R,33,USA,4,false,false,false,positioning,reflexes
-Nathan Broome,GK,R,24,ENG,7,false,false,false,rushing-out,reflexes
+Jack Bonham,GK,R,33,IRL,3,true,false,false,penalty-saving,reflexes
+David Harrington,GK,R,24,IRL,5,false,false,false,rushing-out,penalty-saving
+Gavin Bazunu,GK,R,25,IRL,2,false,false,false,reflexes,penalty-saving
+Chris Forino-Joseph,CB,R,24,LCA,5,true,false,false,tackling,marking
+Lewis Brunt,CB,L,26,ENG,7,true,false,false,stamina,pace
+Ben Davies,CB,L,32,ENG,7,false,false,false,marking,tackling
+Akin Famewo,CB,L,28,ENG,8,false,false,false,stamina,marking
+Max Conway,FB,L,24,ENG,6,true,false,false,stamina,pace
+Eoin Toal,FB,R,28,NIR,6,true,false,false,heading,marking
+Gaizka Larrazabal,FB,R,24,ESP,9,false,false,false,marking,pace
+Luca Stephenson,FB,R,23,ENG,6,false,false,false,stamina,pace
+Xavier Simons,MF,L,24,ENG,5,true,false,false,stamina,pace
+Kyliane Dong,MF,R,22,FRA,7,true,false,false,dribbling,pace
+Josh Sheehan,MF,R,32,WAL,6,true,false,false,stamina,pace
+David Watson,MF,R,22,SCO,4,false,false,false,stamina,playmaking
+Samuel Iling Junior,MF,L,23,ENG,6,false,false,false,pace,dribbling
+Atsuki Ito,MF,R,29,JPN,4,false,false,false,stamina,tackling
+Rúben Rodrigues,MF,R,24,POR,7,false,false,false,marking,pace
+Ethan Erhahon,MF,L,26,SCO,4,true,false,false,stamina,pace
+Jayden Nelson,MF,L,24,CAN,3,false,false,false,pace,dribbling
+Theo Bair,FW,R,28,CAN,6,true,false,false,pace,heading
+Sam Dalby,FW,L,27,ENG,7,true,false,false,heading,pace
+Thierry Gale,FW,L,25,BRB,2,false,false,false,pace,dribbling
+Ryan Hardie,FW,R,30,SCO,8,false,false,false,pace,stamina
+John Mcatee,FW,R,28,ENG,7,false,false,false,pace,playmaking

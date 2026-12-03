@@ -1,31 +1,33 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Liziero,MF,L,28,BRA,7,true,false,false,passing,dribbling
-André Sousa,MF,L,36,POR,3,false,false,false,playmaking,passing
-Lenny Vallier,FB,L,27,FRA,5,false,false,false,stamina,pace
-Filipe Soares,MF,R,27,POR,6,true,false,false,stamina,passing
-João Aurélio,FB,R,38,POR,7,false,false,false,playmaking,crossing
-Joel Silva,MF,R,23,POR,8,false,false,false,stamina,pace
-Witi,FW,L,30,MOZ,4,false,false,false,pace,stamina
-Jota,MF,R,33,POR,5,false,false,false,playmaking,dribbling
-Jesus Ramirez,FW,R,28,VEN,6,true,false,false,pace,stamina
-José Gomes,FB,L,30,POR,9,true,false,false,stamina,pace
-Miguel Baeza,MF,L,26,ESP,6,false,false,false,passing,crossing
-Deivison,MF,R,20,BRA,7,false,false,false,pace,tackling
-Matheus Dias,MF,R,24,BRA,1,true,false,false,tackling,stamina
-Chiheb Labidi,MF,L,25,TUN,5,true,false,false,tackling,passing
-Lucas João,FW,R,33,ANG,6,false,false,false,pace,finishing
-Léo Santos,CB,R,27,BRA,7,true,false,false,stamina,tackling
-Paulinho Bóia,FW,L,28,BRA,2,true,false,false,pace,dribbling
-Daniel Júnior,MF,L,24,BRA,5,false,false,false,dribbling,passing
-Alan Nunez,FB,R,21,PAR,6,true,false,false,pace,stamina
-Zé Vitor,CB,L,25,BRA,7,true,false,false,stamina,heading
-Pablo Ruan,FW,R,23,BRA,5,false,false,false,finishing,heading
-Martim Watts,FW,R,21,POR,6,false,false,false,pace,dribbling
-Josué Souza,MF,R,21,BRA,8,false,false,false,tackling,passing
-Motez Nourani,FW,L,24,TUN,4,false,false,false,pace,dribbling
-Ulisses Wilson,CB,R,26,BRA,5,false,false,false,stamina,tackling
-Ivanildo Fernandes,CB,L,30,CPV,6,false,false,false,stamina,heading
-Francisco Gonçalves,CB,R,22,POR,9,false,false,false,stamina,tackling
-Lucas França,GK,R,30,BRA,4,false,false,false,reflexes,positioning
-Kaique Pereira,GK,R,23,BRA,5,true,false,false,penalty-saving,reflexes
-Kevyn Vinícius,GK,L,21,BRA,7,false,false,false,reflexes,penalty-saving
+Renato Marin,GK,L,21,ITA,6,true,false,false,penalty-saving,rushing-out
+João Gonçalves,GK,R,26,POR,6,false,false,false,positioning,reflexes
+Kevyn,GK,R,24,BRA,7,false,false,false,rushing-out,penalty-saving
+Daniel de la Cruz,CB,R,24,ECU,4,true,false,false,tackling,stamina
+Ulisses,CB,R,24,BRA,7,true,false,false,tackling,heading
+Ivanildo Fernandes,CB,L,31,CPV,6,false,false,false,stamina,heading
+Francisco Gonçalves,CB,R,23,POR,9,false,false,false,stamina,tackling
+José Gomes,FB,L,31,POR,9,true,false,false,stamina,pace
+Zé Vitor,FB,L,26,BRA,7,false,false,false,stamina,heading
+Wesley Gasolina,FB,L,27,BRA,6,false,false,false,dribbling,pace
+Léo Santos,FB,R,28,BRA,7,true,false,false,stamina,tackling
+Matheus Dias,MF,R,25,BRA,1,true,false,false,tackling,stamina
+Markus Jensen,MF,L,22,DEN,7,true,false,false,pace,crossing
+Miguel Baeza,MF,L,27,ESP,6,false,false,false,passing,crossing
+Chiheb Labidi,MF,L,26,TUN,5,true,false,false,tackling,passing
+William Kokolo,MF,R,24,FRA,3,false,false,false,tackling,passing
+Filipe Soares,MF,R,28,POR,6,true,false,false,stamina,passing
+Mateus Iseppe,MF,R,24,BRA,3,false,false,false,passing,pace
+Joel Silva,MF,R,24,POR,8,false,false,false,stamina,pace
+Igor Liziero,MF,R,24,BRA,5,false,false,false,playmaking,passing
+Martim Watts,MF,R,22,POR,6,false,false,false,pace,dribbling
+Danel Dongmo,MF,R,26,CMR,6,false,false,false,pace,passing
+Deivison,MF,R,21,BRA,7,false,false,false,pace,tackling
+Josué,MF,R,24,BRA,5,false,false,false,passing,pace
+Allen Obando,FW,R,21,ECU,6,false,false,false,heading,stamina
+Daniel Júnior,FW,L,25,BRA,5,true,false,false,dribbling,passing
+Stavros Gavriil,FW,R,24,CYP,3,true,false,false,finishing,heading
+Song Min Kyu,FW,L,27,KOR,4,false,false,false,stamina,pace
+Fernando Nava,FW,R,23,BOL,3,false,false,false,heading,stamina
+Matchoi Djaló,FW,R,24,POR,8,false,false,false,pace,dribbling
+Njoya Abdel,FW,R,24,CMR,8,false,false,false,finishing,pace
+Pablo Ruan,FW,R,24,BRA,5,false,false,false,finishing,heading

@@ -1,31 +1,41 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Mohamed Ali,GK,L,28,UAE,7,true,false,false,reflexes,penalty-saving
-Suhail Abdulla,GK,L,26,UAE,1,false,false,false,reflexes,penalty-saving
-Abdullrahman Al-Ameri,GK,R,28,UAE,5,false,false,false,reflexes,rushing-out
-Yann Llahona,GK,R,19,FRA,6,false,false,false,positioning,rushing-out
-Yousuf Fahad Al-Rahma,GK,R,23,UAE,7,false,false,false,reflexes,positioning
-Adryelson,CB,R,28,BRA,2,true,false,false,stamina,heading
-Gabriel Vareta,CB,R,21,BRA,6,false,false,false,heading,marking
-Sasa Ivkovic,CB,R,33,UAE,6,true,false,false,marking,stamina
-Tarek Issaoui,CB,R,20,MAR,7,false,false,false,heading,tackling
-Hugo,FB,L,24,BRA,2,true,false,false,stamina,crossing
-Abdulrahman Saleh,FB,R,27,UAE,6,false,false,false,stamina,pace
-Pedro Malheiro,FB,R,25,POR,7,true,false,false,tackling,stamina
-Takashi Uchino,FB,R,25,JPN,2,false,false,false,dribbling,pace
-Rodrigo,FB,L,23,BRA,5,false,false,false,stamina,pace
-Salem Juma Awad,FB,R,33,UAE,6,false,false,false,marking,crossing
-Siaka Sidibe,MF,R,23,MLI,7,false,false,false,dribbling,pace
-Yahya Nader,MF,R,27,UAE,2,true,false,false,passing,playmaking
-Renato Tapia,MF,L,30,PER,5,true,false,false,passing,playmaking
-Ridwan Popoola,MF,R,19,NGA,6,false,false,false,marking,passing
-Malek Ganaer,MF,L,23,UAE,6,false,false,false,playmaking,dribbling
-João Alves,MF,R,21,BRA,2,false,false,false,passing,tackling
-Nicolás Giménez,MF,R,30,UAE,6,true,false,false,finishing,passing
-Tahnoon Al-Zaabi,MF,R,27,UAE,6,true,false,false,dribbling,passing
-Ali Saleh,FW,R,26,UAE,7,false,false,false,crossing,pace
-Serginho,FW,R,25,UAE,4,false,false,false,finishing,dribbling
-Brahian Palacios,FW,L,23,COL,6,false,false,false,playmaking,finishing
-Leandro Spadacio,FW,R,26,BRA,6,false,false,false,playmaking,finishing
-Matheus Saldanha,FW,R,26,BRA,7,false,false,false,pace,dribbling
-Miguel Borja,FW,R,33,COL,8,true,false,false,finishing,pace
-Renato Júnior,FW,R,24,BRA,5,true,false,false,finishing,stamina
+Abdullrahman Al-Ameri,GK,R,29,UAE,5,true,false,false,reflexes,rushing-out
+Suhail Abdulla,GK,L,27,UAE,1,false,false,false,reflexes,penalty-saving
+Dinko Horkas,GK,R,28,CRO,2,false,false,false,reflexes,penalty-saving
+Mohamed Qayoudhi,GK,R,24,UAE,5,false,false,false,positioning,rushing-out
+Soufiane Bouftini,CB,R,24,MAR,8,false,false,false,tackling,pace
+Ridwan Popoola,CB,R,20,NGA,6,false,false,false,marking,passing
+Sasa Ivkovic,CB,R,34,UAE,6,true,false,false,marking,stamina
+Gabriel Vareta,CB,R,22,BRA,6,false,false,false,heading,marking
+Adryelson,CB,R,29,BRA,2,true,false,false,stamina,heading
+Salem Al-Azizi,CB,R,24,UAE,6,false,false,false,tackling,stamina
+Omar Haikal,CB,R,24,UAE,4,false,false,false,tackling,marking
+Atiq Esam,CB,R,24,UAE,6,false,false,false,tackling,stamina
+Lucas Souza,CB,L,33,BRA,1,false,false,false,tackling,marking
+Rodrigo,FB,L,24,BRA,5,false,false,false,stamina,pace
+Hugo,FB,L,25,BRA,2,true,false,false,stamina,crossing
+Abdulrahman Saleh,FB,R,28,UAE,6,false,false,false,stamina,pace
+Pedro Malheiro,FB,R,26,POR,7,true,false,false,tackling,stamina
+Takashi Uchino,FB,R,26,JPN,2,false,false,false,dribbling,pace
+Siaka Sidibe,MF,R,24,MLI,7,true,false,false,dribbling,pace
+Yahia Nader,MF,R,24,UAE,5,true,false,false,passing,pace
+Renato Tapia,MF,L,31,PER,5,true,false,false,passing,playmaking
+Malek Janeer,MF,R,24,SYR,5,false,false,false,tackling,marking
+Serginho,MF,R,26,CPV,4,false,false,false,finishing,dribbling
+Roy Mbongui,MF,R,24,GAB,9,false,false,false,tackling,passing
+Brahian Palacios,MF,L,24,COL,6,false,false,false,playmaking,finishing
+Nicolás Giménez,MF,R,31,UAE,6,true,false,false,finishing,passing
+Mohammed Shaaban,MF,R,24,UAE,7,false,false,false,playmaking,passing
+Khaled Al-Hamoush,MF,R,24,SYR,8,false,false,false,playmaking,pace
+Abdulla Ahmed,MF,R,24,UAE,5,false,false,false,playmaking,passing
+Leandro Spadacio,MF,R,27,BRA,6,false,false,false,playmaking,finishing
+João Alves,MF,R,22,BRA,2,false,false,false,passing,tackling
+Abdulla Al-Shamsi,MF,R,24,UAE,3,false,false,false,playmaking,passing
+Cameron Puertas,MF,R,24,SUI,7,false,false,false,tackling,pace
+Ali Saleh,FW,R,27,UAE,7,true,false,false,crossing,pace
+Mehdi Taremi,FW,R,24,IRN,9,false,false,false,finishing,heading
+Fábio Lima,FW,R,24,UAE,5,false,false,false,finishing,heading
+Matheus Saldanha,FW,R,27,BRA,7,false,false,false,pace,dribbling
+Rabee Hassan,FW,R,24,UAE,4,false,false,false,finishing,dribbling
+Mohammed Al-Mehairi,FW,R,24,UAE,9,false,false,false,heading,pace
+Renato Júnior,FW,R,25,BRA,5,true,false,false,finishing,stamina

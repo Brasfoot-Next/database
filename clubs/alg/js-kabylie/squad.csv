@@ -1,28 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Gaya Merbah,GK,L,31,ALG,7,false,false,false,reflexes,penalty-saving
-Mohamed Idir Hadid,GK,R,24,ALG,4,true,false,false,rushing-out,positioning
-Seif Benrabah,GK,R,23,ALG,5,false,false,false,positioning,reflexes
-Imad Kesraoui,GK,L,19,ALG,6,false,false,false,positioning,penalty-saving
-Zineddine Belaid,CB,R,27,ALG,7,true,false,false,tackling,stamina
-Toufik Cherifi,CB,R,24,ALG,4,false,false,false,tackling,heading
-Reda Benchaa,CB,L,24,ALG,5,true,false,false,heading,stamina
-Idir Mokeddem,CB,R,32,ALG,6,false,false,false,marking,heading
-Mohamed Amine Madani,CB,R,33,ALG,8,false,false,false,heading,passing
-Chouaib Boulkaboul,FB,L,25,ALG,4,true,false,false,passing,crossing
-Abdellah Bendouma,FB,R,24,ALG,6,false,false,false,crossing,pace
-Abdelhak Cherir,FB,R,21,ALG,7,false,false,false,stamina,pace
-Mohamed Réda Hamidi,FB,R,25,ALG,2,true,false,false,crossing,pace
-Oussama Benattia,FB,R,20,ALG,4,false,false,false,dribbling,pace
-Messala Merbah,MF,R,31,ALG,5,true,false,false,tackling,passing
-Mostapha Rezkallah Bott,MF,R,21,ALG,6,true,false,false,passing,finishing
-Arthur Bada,MF,L,23,ALG,7,true,false,false,dribbling,playmaking
-Youcef Izem,MF,R,19,ALG,4,false,false,false,dribbling,passing
-Badis Bouamama,MF,R,22,ALG,5,true,false,false,pace,dribbling
-Billal Messaoudi,FW,R,28,ALG,6,true,false,false,playmaking,finishing
-Lahlou Akhrib,FW,R,21,ALG,2,false,false,false,pace,finishing
-Mustapha Djabril Soukkou,FW,R,23,ALG,5,false,false,false,finishing,dribbling
-Jaredi Teixeira,FW,R,27,ANG,6,true,false,false,finishing,pace
-Islam Eddine Slimane Tichtich,FW,R,19,ALG,7,false,false,false,finishing,pace
-Aimen Mahious,FW,R,28,ALG,7,false,false,false,finishing,dribbling
-Oualid Malki,FW,R,21,ALG,4,false,false,false,finishing,dribbling
-Massinissa Nezla,FW,R,27,ALG,5,false,false,false,finishing,stamina
+Alexis Guendouz,GK,R,31,ALG,8,true,false,false,positioning,reflexes
+Seif Benrabah,GK,R,24,ALG,5,false,false,false,positioning,reflexes
+Rami Bouaouiche,CB,R,24,ALG,5,true,false,false,heading,stamina
+Toufik Cherifi,CB,R,25,ALG,4,false,false,false,tackling,heading
+Aly Abeid,CB,R,24,MTN,8,false,false,false,tackling,heading
+Mohamed Amine Madani,CB,R,34,ALG,8,false,false,false,heading,passing
+Nouh Mohamed El Abd,CB,R,24,MTN,4,false,false,false,tackling,marking
+Reda Benchaa,CB,L,25,ALG,5,true,false,false,heading,stamina
+Chouaib Boulkaboul,FB,L,26,ALG,4,true,false,false,passing,crossing
+Ayoub Sadahine,FB,L,26,ALG,6,false,false,false,crossing,pace
+Mohamed Réda Hamidi,FB,R,26,ALG,2,true,false,false,crossing,pace
+Abdellah Bendouma,FB,R,25,ALG,6,false,false,false,crossing,pace
+Mostapha Bott,MF,R,24,ALG,5,true,false,false,playmaking,passing
+Messala Merbah,MF,R,32,ALG,5,true,false,false,tackling,passing
+Josaphat Arthur Bada,MF,R,24,CIV,9,true,false,false,marking,passing
+Badis Bouamama,MF,R,23,ALG,5,true,false,false,pace,dribbling
+Alphonce Msanga,MF,R,24,TAN,8,false,false,false,passing,finishing
+Youcef Izem,MF,R,20,ALG,4,false,false,false,dribbling,passing
+Samy Benchamma,MF,R,24,ALG,4,false,false,false,marking,stamina
+Mustapha Soukkou,FW,R,24,ALG,5,true,false,false,pace,dribbling
+Billel Messaoudi,FW,R,24,ALG,5,true,false,false,finishing,heading
+Lahlou Akhrib,FW,R,22,ALG,2,false,false,false,pace,finishing
+Yannis Lagha,FW,R,24,ALG,8,false,false,false,pace,finishing
+Aymen Mahious,FW,R,24,ALG,6,false,false,false,finishing,pace
+Abdennour Belhocini,FW,R,24,ALG,4,false,false,false,finishing,heading
+Islam Tichtich,FW,R,24,ALG,4,false,false,false,finishing,heading
+Oualid Malki,FW,R,22,ALG,4,false,false,false,finishing,dribbling

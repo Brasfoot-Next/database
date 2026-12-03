@@ -1,34 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Jose Florentin,MF,L,30,PAR,5,true,false,false,stamina,heading
-Braian Cufre,FB,L,29,ARG,6,true,false,false,stamina,pace
-Ivan Gomez,FW,R,29,ARG,6,true,false,false,stamina,passing
-Cristian Vega,MF,L,32,ARG,7,false,false,false,stamina,passing
-Leonardo Heredia,FW,R,30,ARG,2,true,false,false,stamina,playmaking
-Jonathan Galvan,CB,R,34,ARG,5,false,false,false,stamina,heading
-Ivan Pillud,FB,R,40,ARG,6,false,false,false,crossing,marking
-Gaston Veron,MF,R,25,ARG,7,true,false,false,dribbling,passing
-Sebastian Cristoforo,MF,R,33,URU,3,true,false,false,passing,tackling
-Matias Vera,MF,R,30,ARG,5,false,false,false,stamina,tackling
-David Zalazar,FW,R,24,ARG,1,false,false,false,pace,passing
-Matias Godoy,FW,L,24,ARG,5,false,false,false,pace,stamina
-Franco Alfonso,FW,R,24,ARG,6,false,false,false,pace,dribbling
-Leonardo Marchi,FB,L,29,ARG,7,false,false,false,pace,stamina
-Fernando Juarez,MF,R,28,ARG,2,true,false,false,passing,playmaking
-Matias Perello,FW,R,24,ARG,5,false,false,false,dribbling,finishing
-Juan Pablo Pignani,CB,R,25,ARG,6,false,false,false,stamina,passing
-Lucas Besozzi,FW,L,23,ARG,7,false,false,false,dribbling,pace
-Santiago Moyano,FB,R,28,ARG,2,true,false,false,pace,tackling
-Lucas Varaldo,FW,R,24,ARG,5,false,false,false,heading,finishing
-Facundo Mansilla,CB,L,27,ARG,7,true,false,false,tackling,marking
-Fernando Martinez,FB,R,26,ARG,4,false,false,false,tackling,dribbling
-Favio Cabral,FW,R,25,ARG,5,false,false,false,heading,finishing
-Diego Barrera,FW,R,22,ARG,6,false,false,false,dribbling,pace
-Gonzalo Trindade,FB,L,22,ARG,8,false,false,false,pace,crossing
-Lucas Abascia,CB,R,30,ARG,4,true,false,false,heading,tackling
-Nazareno Funez,FW,R,25,ARG,5,false,false,false,finishing,heading
-Ignacio Galvan Vittar,CB,R,22,ARG,6,false,false,false,tackling,marking
-Yuri Casermeiro,CB,R,24,ARG,10,false,false,false,marking,tackling
-Alan Aguerre,GK,R,36,ARG,4,true,false,false,reflexes,penalty-saving
-Juan Pablo Zozaya,GK,R,25,ARG,1,false,false,false,reflexes,positioning
-Javier Vallejos,GK,R,23,ARG,3,false,false,false,rushing-out,penalty-saving
-Lautaro Bursich,GK,R,23,ARG,5,false,false,false,penalty-saving,positioning
+Alan Aguerre,GK,R,37,ARG,4,true,false,false,reflexes,penalty-saving
+Máximo Alvarez,GK,R,24,ARG,6,false,false,false,positioning,penalty-saving
+Javier Vallejos,GK,R,24,ARG,3,false,false,false,rushing-out,penalty-saving
+Alejandro Maciel,CB,R,24,ARG,9,true,false,false,marking,pace
+Facundo Mansilla,CB,L,28,ARG,7,true,false,false,tackling,marking
+José Gómez,CB,R,24,ARG,5,false,false,false,tackling,heading
+Yuri Casermeiro,CB,R,25,ARG,10,false,false,false,marking,tackling
+Felipe Aguilar,CB,L,31,COL,6,false,false,false,tackling,stamina
+Darío Cáceres,CB,R,24,PAR,6,false,false,false,tackling,pace
+Lucas Bernabeu,CB,L,23,ARG,7,false,false,false,pace,tackling
+Juan Pablo Pignani,CB,R,26,ARG,6,false,false,false,stamina,passing
+Leonardo Marchi,FB,L,30,ARG,7,true,false,false,pace,stamina
+Fernando Martinez,FB,R,27,ARG,4,false,false,false,tackling,dribbling
+Santiago Moyano,FB,R,29,ARG,2,true,false,false,pace,tackling
+Tiago Cravero,MF,R,24,ARG,3,true,false,false,playmaking,passing
+Fernando Juarez,MF,R,29,ARG,2,true,false,false,passing,playmaking
+Marco Iacobellis,MF,L,27,ARG,5,true,false,false,pace,passing
+Horacio Tijanovich,MF,L,31,ARG,1,true,false,false,pace,finishing
+Lucas Gonzalez,MF,R,27,ARG,6,false,false,false,playmaking,passing
+Matias Vera,MF,R,31,ARG,5,false,false,false,stamina,tackling
+Juan Cardozo,MF,R,23,PAR,7,false,false,false,pace,playmaking
+Diego Barrera,FW,R,23,ARG,6,true,false,false,dribbling,pace
+Lucas Varaldo,FW,R,25,ARG,5,true,false,false,heading,finishing
+Ezequiel Naya,FW,R,24,ARG,6,false,false,false,finishing,heading
+Michael Santos,FW,R,34,URU,5,false,false,false,pace,dribbling
+Leonardo Sequeira,FW,R,32,ARG,6,false,false,false,heading,pace
+Joaquín Flores,FW,R,24,ARG,6,false,false,false,finishing,stamina
+Alan Daian Laprida,FW,R,24,ARG,9,false,false,false,heading,pace
+Martín Cuitiño,FW,R,24,ARG,6,false,false,false,finishing,passing

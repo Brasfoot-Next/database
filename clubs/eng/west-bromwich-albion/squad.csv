@@ -1,25 +1,23 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Alex Mowatt,MF,L,31,ENG,5,false,false,false,stamina,passing
-Samuel Iling Junior,FW,L,22,ENG,6,true,false,false,pace,dribbling
-Callum Styles,FB,L,26,HUN,7,true,false,false,stamina,tackling
-Isaac Price,MF,R,22,NIR,4,true,false,false,stamina,passing
-Jed Wallace,FW,R,32,ENG,5,false,false,false,pace,crossing
-Charlie Taylor,FB,L,32,ENG,6,true,false,false,tackling,crossing
-Karlan Grant,FW,L,28,ENG,8,false,false,false,pace,stamina
-Toby Collyer,MF,R,22,ENG,4,true,false,false,passing,playmaking
-Ousmane Diakite,MF,R,26,MLI,5,false,false,false,stamina,tackling
-Krystian Bielik,CB,R,28,POL,6,false,false,false,heading,marking
-Josh Maja,FW,R,27,NGA,5,false,false,false,pace,finishing
-Jayson Molumby,MF,R,27,IRL,6,true,false,false,passing,stamina
-Mikey Johnston,FW,L,27,IRL,7,true,false,false,pace,dribbling
-Alfie Gilchrist,FB,R,22,ENG,3,false,false,false,tackling,marking
-Aune Selland Heggebo,FW,R,25,NOR,5,false,false,false,stamina,pace
-Chris Mepham,CB,R,28,WAL,5,true,false,false,tackling,marking
-Daryl Dike,FW,R,26,USA,6,false,false,false,heading,finishing
-Tammer Bany,MF,R,22,DEN,8,true,false,false,pace,dribbling
-George Campbell,CB,L,25,USA,4,true,false,false,pace,stamina
-Nat Phillips,CB,R,29,ENG,5,false,false,false,heading,marking
-Alex Williams,FB,R,21,WAL,5,false,false,false,pace,stamina
-Joe Wildsmith,GK,R,30,ENG,6,false,false,false,positioning,rushing-out
-Josh Griffiths,GK,R,25,ENG,7,true,false,false,reflexes,penalty-saving
-Joe Wallis,GK,R,21,NZL,2,false,false,false,reflexes,penalty-saving
+Max O'Leary,GK,R,24,IRL,8,true,false,false,positioning,rushing-out
+Matt Ingram,GK,L,33,ENG,2,false,false,false,reflexes,penalty-saving
+Chris Mepham,CB,R,29,WAL,5,true,false,false,tackling,marking
+Nat Phillips,CB,R,30,ENG,5,false,false,false,heading,marking
+George Campbell,CB,L,26,USA,4,true,false,false,pace,stamina
+Brayann Pereira,CB,R,24,FRA,8,false,false,false,pace,tackling
+Callum Styles,FB,L,27,HUN,7,true,false,false,stamina,tackling
+Conor Townsend,FB,R,34,ENG,6,true,false,false,tackling,crossing
+Nolan Galves,FB,R,24,FRA,5,false,false,false,pace,stamina
+Felix Horn Myhre,MF,L,28,NOR,7,true,false,false,stamina,passing
+Jayson Molumby,MF,R,28,IRL,6,true,false,false,passing,stamina
+Toby Collyer,MF,R,23,ENG,4,true,false,false,passing,playmaking
+Ousmane Diakite,MF,R,27,MLI,5,false,false,false,stamina,tackling
+Rabby Nzingoula,MF,R,21,FRA,6,false,false,false,stamina,tackling
+Isaac Price,MF,R,23,NIR,4,true,false,false,stamina,passing
+Harry Whitwell,MF,R,24,ENG,7,false,false,false,marking,stamina
+Barney Stewart,FW,R,24,SCO,7,false,false,false,dribbling,finishing
+Mikey Johnston,FW,L,28,IRL,7,true,false,false,pace,dribbling
+Jimmy Jay Morgan,FW,R,21,ENG,7,false,false,false,pace,finishing
+Aune Heggebø,FW,R,24,NOR,3,false,false,false,heading,pace
+Tammer Bany,FW,R,23,JOR,8,true,false,false,pace,dribbling
+Kareem Tunde,FW,R,24,ESP,3,false,false,false,dribbling,passing

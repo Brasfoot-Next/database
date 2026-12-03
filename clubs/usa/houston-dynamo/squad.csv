@@ -1,31 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Ondrej Lingr,FW,L,27,CZE,5,false,false,false,heading,stamina
-Amine Bassi,MF,R,28,MAR,6,true,false,false,playmaking,passing
-Duane Holmes,MF,R,31,USA,7,true,false,false,stamina,dribbling
-Ezequiel Ponce,FW,R,29,ARG,1,true,false,false,heading,finishing
-Griffin Dorsey,FB,R,27,USA,5,true,false,false,stamina,pace
-Júnior Urso,MF,R,37,BRA,6,false,false,false,heading,passing
-Jack Mcglynn,FW,L,23,USA,7,true,false,false,stamina,passing
-Erik Sviatchenko,CB,R,34,DEN,2,false,false,false,stamina,heading
-Artur,MF,L,30,BRA,5,true,false,false,stamina,tackling
-Sebastian Kowalczyk,FW,R,28,POL,6,false,false,false,pace,stamina
-Franco Escobar,FB,L,31,ARG,4,false,false,false,pace,tackling
-Sergio Santos,FW,R,32,BRA,5,false,false,false,pace,dribbling
-Felipe Andrade,FB,L,24,BRA,6,true,false,false,pace,stamina
-Lawrence Ennali,FW,L,24,GER,7,false,false,false,pace,dribbling
-Daniel Steres,FB,L,35,USA,4,false,false,false,heading,passing
-Antônio Carlos,CB,R,33,BRA,5,true,false,false,heading,tackling
-Brooklyn Raines,MF,R,21,USA,6,true,false,false,pace,passing
-Nelson Quinones,FW,L,24,COL,8,false,false,false,pace,dribbling
-Stephen Annor Gyamfi,FW,R,23,GHA,4,false,false,false,pace,heading
-Erik Duenas,MF,R,21,MEX,5,false,false,false,pace,dribbling
-Pablo Ortiz,CB,L,26,COL,3,false,false,false,pace,heading
-Michael Halliday,FB,R,23,USA,5,false,false,false,pace,stamina
-Gabriel Segal,FW,R,25,USA,6,false,false,false,finishing,pace
-Exon Arzú,FW,R,22,USA,7,false,false,false,pace,dribbling
-Femi Awodesu,CB,L,25,USA,3,false,false,false,pace,marking
-Ethan Bartlow,CB,R,26,USA,5,true,false,false,marking,stamina
-Jonathan Bond,GK,R,33,ENG,6,true,false,false,positioning,penalty-saving
-Jimmy Maurer,GK,L,37,USA,7,false,false,false,positioning,reflexes
-Andrew Tarbell,GK,R,32,USA,3,false,false,false,reflexes,penalty-saving
-Blake Gillingham,GK,R,23,USA,5,false,false,false,positioning,rushing-out
+Jimmy Maurer,GK,L,38,USA,7,false,false,false,positioning,reflexes
+Blake Gillingham,GK,R,24,USA,5,false,false,false,positioning,rushing-out
+Jonathan Bond,GK,R,34,ENG,6,true,false,false,positioning,penalty-saving
+Antônio Carlos,CB,R,34,BRA,5,true,false,false,heading,tackling
+Lucas Halter,CB,R,24,BRA,8,true,false,false,tackling,marking
+Reese Miller,CB,R,24,USA,4,false,false,false,tackling,marking
+Agustin Resch,CB,R,24,ARG,7,false,false,false,tackling,stamina
+Franco Negri,FB,L,32,ARG,8,false,false,false,pace,stamina
+Felipe Andrade,FB,L,25,BRA,6,true,false,false,pace,stamina
+Marcelo Saracchi,FB,R,29,URU,7,true,false,false,pace,stamina
+Artur,MF,L,31,BRA,5,true,false,false,stamina,tackling
+Lawrence Ennali,MF,L,25,GER,7,true,false,false,pace,dribbling
+Duane Holmes,MF,R,32,USA,7,true,false,false,stamina,dribbling
+Héctor Herrera,MF,R,24,MEX,5,true,false,false,marking,pace
+Diadie Samassékou,MF,R,24,MLI,7,false,false,false,tackling,heading
+Mateusz Bogusz,MF,R,24,POL,8,false,false,false,dribbling,passing
+Matthew Arana,MF,R,24,MEX,8,false,false,false,marking,passing
+Ibrahim Aliyu,MF,R,25,NGA,5,false,false,false,pace,dribbling
+Agustin Bouzat,MF,L,33,ARG,6,false,false,false,stamina,pace
+Gilberto Rivera,MF,R,24,USA,6,false,false,false,tackling,finishing
+Andri Syahputra,MF,R,24,QAT,9,false,false,false,playmaking,passing
+Lyle Foster,FW,R,24,RSA,9,true,false,false,pace,dribbling
+Nick Markanich,FW,R,24,USA,3,true,false,false,heading,pace
+Guilherme,FW,R,24,BRA,8,false,false,false,pace,dribbling
+Duncan Mcguire,FW,R,26,USA,3,false,false,false,heading,finishing
+Mattheo Dimareli,FW,R,24,USA,3,false,false,false,finishing,heading

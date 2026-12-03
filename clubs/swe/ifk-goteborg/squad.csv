@@ -1,23 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Ramon Pascal Lundqvist,MF,R,29,SWE,5,true,false,false,stamina,playmaking
-Arbnor Mucolli,FW,L,26,ALB,6,false,false,false,pace,stamina
-David Kruse,MF,R,24,DEN,8,true,false,false,stamina,passing
-Imam Jagne,MF,L,22,SWE,4,true,false,false,pace,stamina
-Tobias Heintz,FW,L,28,NOR,6,true,false,false,stamina,pace
-Thomas Santos,FB,R,27,DEN,7,true,false,false,pace,stamina
-Kolbeinn Thordharson,MF,R,26,ISL,1,false,false,false,stamina,passing
-August Erlingmark,CB,L,28,SWE,5,true,false,false,stamina,pace
-Gustav Svensson,CB,R,39,SWE,6,false,false,false,stamina,tackling
-Saidou Alioum,FW,R,23,CMR,7,false,false,false,pace,playmaking
-Max Fenger,FW,R,25,DEN,6,true,false,false,stamina,pace
-Noah Tolf,FB,L,21,SWE,7,true,false,false,stamina,pace
-Lucas Kahed,MF,R,24,SWE,3,true,false,false,pace,dribbling
-Sebastian Clemmensen,FW,L,23,DEN,5,false,false,false,pace,finishing
-Jonas Bager,CB,R,30,DEN,6,true,false,false,stamina,pace
-Felix Eriksson,FB,R,22,SWE,7,false,false,false,stamina,pace
-Benjamin Brantlind,MF,R,18,SWE,3,false,false,false,stamina,playmaking
-Linus Carlstrand,FW,R,22,SWE,5,false,false,false,pace,finishing
-Rockson Yeboah,CB,R,22,GHA,6,false,false,false,pace,tackling
-Alfons Boren,FW,R,19,SWE,7,false,false,false,pace,playmaking
-Pontus Dahlberg,GK,R,27,SWE,6,false,false,false,reflexes,penalty-saving
-Elis Bishesari,GK,L,21,SWE,7,true,false,false,reflexes,positioning
+Jonathan Rasheed,GK,R,24,NOR,4,false,false,false,positioning,rushing-out
+Viktor Andersson,GK,R,23,SWE,6,false,false,false,reflexes,positioning
+Elis Bishesari,GK,L,22,SWE,7,true,false,false,reflexes,positioning
+August Erlingmark,CB,L,29,SWE,5,true,false,false,stamina,pace
+Jonas Bager,CB,R,31,DEN,6,true,false,false,stamina,pace
+Hjörtur Hermannsson,CB,R,24,ISL,6,false,false,false,tackling,pace
+Alexander Jallow,CB,R,24,SWE,5,false,false,false,marking,pace
+Gabriel Ersoy,CB,R,24,SWE,4,false,false,false,tackling,marking
+Emil Fasth,CB,R,24,SWE,5,false,false,false,heading,stamina
+Noah Tolf,FB,L,22,SWE,7,true,false,false,stamina,pace
+Issaka Seidu,FB,L,21,GHA,7,false,false,false,pace,crossing
+Felix Eriksson,FB,R,23,SWE,7,true,false,false,stamina,pace
+Kevin Ackermann,MF,L,26,SWE,5,true,false,false,stamina,passing
+Ramon Pascal Lundqvist,MF,R,30,SWE,5,true,false,false,stamina,playmaking
+David Kruse,MF,R,25,DEN,8,true,false,false,stamina,passing
+Leo Radaković,MF,R,24,SWE,8,true,false,false,tackling,passing
+Kolbeinn Þórðarson,MF,R,24,ISL,5,false,false,false,playmaking,pace
+Oliver Månsson,MF,R,24,SWE,4,false,false,false,marking,pace
+Alexander Simmelhack,FW,R,21,DEN,8,false,false,false,pace,finishing
+Sam Larsson,FW,R,34,SWE,4,false,false,false,pace,passing
+Max Fenger,FW,R,26,DEN,6,true,false,false,stamina,pace
+Nino Zugelj,FW,L,27,SVN,5,false,false,false,pace,stamina
+Tobias Heintz,FW,L,29,NOR,6,true,false,false,stamina,pace
+Arbnor Mucolli,FW,L,27,ALB,6,false,false,false,pace,stamina
+Alfons Boren,FW,R,20,SWE,7,false,false,false,pace,playmaking
+Adam Bergmark Wiberg,FW,R,24,SWE,6,false,false,false,finishing,heading
+Tiago Coimbra,FW,R,24,CAN,7,false,false,false,finishing,passing

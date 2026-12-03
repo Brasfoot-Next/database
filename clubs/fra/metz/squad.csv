@@ -1,27 +1,33 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Jessy Deminguet,MF,L,28,FRA,7,true,false,false,stamina,passing
-Gauthier Hein,MF,L,30,FRA,3,true,false,false,dribbling,passing
-Jean Philippe Gbamin,CB,L,30,CIV,5,false,false,false,pace,tackling
-Fode Ballo Toure,FB,L,29,SEN,6,true,false,false,pace,dribbling
-Boubacar Traore,MF,L,25,MLI,7,true,false,false,passing,dribbling
-Benjamin Stambouli,MF,R,36,FRA,3,false,false,false,passing,tackling
-Cheikh Sabaly,FW,R,27,SEN,5,true,false,false,pace,finishing
-Maxime Colin,FB,R,34,FRA,6,false,false,false,stamina,pace
-Habib Diallo,FW,R,31,SEN,7,true,false,false,heading,pace
-Koffi Kouao,FB,R,28,CIV,3,true,false,false,pace,stamina
-Joel Asoro,FW,R,27,SWE,8,false,false,false,pace,stamina
-Alpha Toure,MF,L,20,SEN,5,true,false,false,passing,tackling
-Giorgi Tsitaishvili,FW,L,25,GEO,6,false,false,false,pace,dribbling
-Yannis Lawson,FB,L,21,BEL,7,false,false,false,pace,stamina
-Malick Mbaye,FW,R,22,SEN,4,false,false,false,pace,finishing
-Giorgi Abuashvili,FW,L,23,GEO,5,false,false,false,dribbling,pace
-Sadibou Sane,CB,R,22,SEN,6,true,false,false,tackling,heading
-Terry Yegbe,CB,L,25,GHA,7,true,false,false,pace,heading
-Morgan Bokele,FW,L,22,CMR,4,false,false,false,dribbling,pace
-Ibou Sane,FW,R,21,SEN,5,false,false,false,pace,heading
-Cleo Melieres,FB,R,21,FRA,7,false,false,false,pace,tackling
-Ismael Guerti,MF,R,22,MAR,3,false,false,false,pace,passing
-Joseph Mangondo,FW,L,21,FRA,4,false,false,false,pace,dribbling
-Urie Michel Mboula,CB,L,23,FRA,5,false,false,false,tackling,marking
-Jonathan Fischer,GK,L,24,DEN,6,true,false,false,positioning,reflexes
-Pape Sy,GK,R,29,SEN,7,false,false,false,penalty-saving,reflexes
+Jonathan Fischer,GK,L,25,DEN,6,true,false,false,positioning,reflexes
+Vincent Gomis,GK,R,24,SEN,9,false,false,false,positioning,rushing-out
+Ousmane Ba,GK,R,26,SEN,6,false,false,false,passing,tackling
+Pape Sy,GK,R,30,SEN,7,false,false,false,penalty-saving,reflexes
+Urie Michel Mboula,CB,L,24,GAB,5,true,false,false,tackling,marking
+Jean Ruiz,CB,L,29,FRA,2,true,false,false,pace,stamina
+Abdoulaye Nassoko,CB,R,24,FRA,7,false,false,false,tackling,marking
+Tahirys dos Santos,CB,R,24,FRA,4,false,false,false,tackling,pace
+Adam Marchal,CB,R,24,FRA,3,false,false,false,tackling,heading
+Bryan Song,CB,R,24,CMR,4,false,false,false,tackling,stamina
+Cristian Devenish,CB,L,26,COL,6,false,false,false,tackling,marking
+Florian Miguel,FB,L,31,FRA,6,true,false,false,stamina,marking
+Maxime Colin,FB,R,35,FRA,6,true,false,false,stamina,pace
+Bouna Sarr,FB,R,24,SEN,4,false,false,false,tackling,heading
+Idris Mohamed,FB,R,24,COM,6,false,false,false,tackling,marking
+Nampalys Mendy,MF,R,35,SEN,6,true,false,false,passing,tackling
+Jessy Deminguet,MF,L,29,FRA,7,true,false,false,stamina,passing
+Teji Savanier,MF,R,35,FRA,4,true,false,false,passing,playmaking
+Alpha Toure,MF,L,21,SEN,5,true,false,false,passing,tackling
+Believe Munongo,MF,R,24,FRA,5,false,false,false,finishing,passing
+Jahyann Pandore,MF,R,24,FRA,4,false,false,false,tackling,heading
+Diego Duarte,MF,R,24,LUX,8,false,false,false,tackling,passing
+Alassane Sy,MF,R,22,SEN,3,false,false,false,dribbling,playmaking
+Ibou Sane,FW,R,22,SEN,5,true,false,false,pace,heading
+Giorgi Abuashvili,FW,L,24,GEO,5,true,false,false,dribbling,pace
+Pape Moussa Fall,FW,R,23,SEN,7,false,false,false,heading,stamina
+Joseph Mangondo,FW,L,22,FRA,4,false,false,false,pace,dribbling
+Morgan Bokele,FW,L,23,CMR,4,false,false,false,dribbling,pace
+Nathan Mbala,FW,R,24,FRA,8,false,false,false,finishing,pace
+Abdourahmane Mbodj,FW,R,24,SEN,7,false,false,false,finishing,dribbling
+Hamza Kadamani,FW,R,24,LUX,6,false,false,false,dribbling,finishing
+Abdoulaye Agne-Ba,FW,R,24,SEN,4,false,false,false,finishing,heading

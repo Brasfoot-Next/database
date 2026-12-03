@@ -1,22 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Chijioke Aniagboso,GK,L,22,NGA,6,true,false,false,positioning,reflexes
-Maksym Koval,GK,L,33,UKR,6,false,false,false,rushing-out,positioning
-Nazar Bayda,GK,L,24,UKR,1,false,false,false,positioning,rushing-out
-Moses Jarju,CB,R,22,UKR,5,true,false,false,heading,stamina
-Magomed Kratov,CB,R,22,UKR,6,true,false,false,heading,stamina
-Sergiy Korniychuk,FB,R,22,UKR,7,true,false,false,tackling,stamina
-Vasyl Kurko,MF,R,31,UKR,1,true,false,false,passing,finishing
-Muhammed Jobe,MF,L,22,UKR,5,false,false,false,marking,passing
-Dmytro Klyots,MF,R,30,UKR,6,true,false,false,tackling,marking
-Vladyslav Klymenko,MF,R,32,UKR,8,false,false,false,tackling,marking
-Giorgi Robakidze,MF,R,21,GEO,7,false,false,false,passing,tackling
-Artem Prysyazhnyuk,MF,R,21,UKR,4,false,false,false,passing,playmaking
-Vitaliy Faraseyenko,MF,R,23,UKR,5,false,false,false,pace,crossing
-Mykola Kogut,MF,R,27,UKR,6,true,false,false,pace,crossing
-Ivan Kogut,MF,L,27,UKR,8,true,false,false,pace,crossing
-Artur Avagimyan,MF,L,29,UKR,4,true,false,false,finishing,playmaking
-Oleksandr Pshenychnyuk,MF,L,20,UKR,5,false,false,false,passing,stamina
-Danyil Alefirenko,FW,R,26,UKR,6,true,false,false,pace,finishing
-Yevgeniy Ryazantsev,FW,L,24,UKR,8,false,false,false,dribbling,pace
-Andriy Khoma,FW,R,24,UKR,4,false,false,false,crossing,pace
-Kiril Popov,FW,R,23,UKR,7,true,false,false,heading,pace
+Chijioke Aniagboso,GK,L,23,NGA,6,true,false,false,positioning,reflexes
+,GK,R,24,UKR,8,false,false,false,positioning,rushing-out
+Maksym Koval,GK,L,34,UKR,6,false,false,false,rushing-out,positioning
+Maksym Nabyt,GK,R,24,UKR,7,false,false,false,positioning,penalty-saving
+Mahomed Kratov,CB,R,24,UKR,5,true,false,false,tackling,stamina
+Vasyl Kurko,CB,R,32,UKR,1,true,false,false,passing,finishing
+,CB,R,24,UKR,8,false,false,false,tackling,heading
+Oleksiy Husyev,FB,L,24,UKR,4,true,false,false,tackling,marking
+Maryan Faryna,FB,L,24,UKR,6,false,false,false,heading,pace
+Moses Jarju,FB,R,23,GAM,5,true,false,false,heading,stamina
+Stanislav Yarmola,FB,R,24,UKR,4,false,false,false,heading,stamina
+Dmytro Klyots,MF,R,31,UKR,6,true,false,false,tackling,marking
+Artur Avahimyan,MF,R,24,UKR,7,true,false,false,finishing,playmaking
+Vitaliy Farasyeyenko,MF,R,24,UKR,4,true,false,false,dribbling,passing
+Ivan Kohut,MF,R,24,UKR,4,true,false,false,dribbling,passing
+,MF,R,24,GEO,8,false,false,false,playmaking,passing
+Mykola Kohut,MF,R,24,UKR,5,false,false,false,playmaking,finishing
+Nikita Stepovyi,MF,R,24,UKR,8,false,false,false,passing,pace
+Vladyslav Klymenko,MF,R,33,UKR,8,false,false,false,tackling,marking
+,MF,R,24,GAM,8,false,false,false,playmaking,passing
+Maksym Melnychenko,MF,R,22,UKR,10,false,false,false,finishing,passing
+Christian Mba,MF,L,27,NGA,3,false,false,false,crossing,pace
+Danyil Alefirenko,FW,R,27,UKR,6,true,false,false,pace,finishing
+Andriy Khoma,FW,R,25,UKR,4,false,false,false,crossing,pace
+Kiril Popov,FW,R,24,UKR,7,true,false,false,heading,pace
+Oleh Pushkarov,FW,R,24,UKR,6,false,false,false,pace,finishing
+Timerlan Hryhorchuk,FW,R,24,UKR,4,false,false,false,finishing,pace
+,FW,R,24,CGO,8,false,false,false,finishing,dribbling
+Vladyslav Herych,FW,R,24,UKR,8,false,false,false,heading,pace

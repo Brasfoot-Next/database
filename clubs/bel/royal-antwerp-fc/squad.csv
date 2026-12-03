@@ -1,32 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Vincent Janssen,FW,L,32,NED,8,true,false,false,stamina,finishing
-Thibo Somers,MF,R,27,BEL,5,true,false,false,stamina,pace
-Dennis Praet,MF,R,32,BEL,6,false,false,false,passing,dribbling
-Daam Foulon,FW,L,27,BEL,6,false,false,false,stamina,crossing
-Gyrano Kerk,FW,R,30,SUR,1,true,false,false,pace,finishing
-Geoffry Hairemans,MF,L,34,BEL,5,false,false,false,crossing,passing
-Glenn Bijl,FB,R,31,NED,6,false,false,false,stamina,passing
-Anthony Valencia,FW,L,23,ECU,7,false,false,false,pace,dribbling
-Mahamadou Diawara,MF,L,21,FRA,4,false,false,false,passing,playmaking
-Kobe Corbanie,FB,R,21,BEL,5,true,false,false,pace,passing
-Mauricio Benitez,MF,R,22,ARG,3,true,false,false,passing,stamina
-Marwan Al Sahafi,FW,R,22,KSA,5,false,false,false,pace,dribbling
-Mukhammadali Urinboev,FW,L,21,UZB,6,false,false,false,dribbling,finishing
-Isaac Babadi,MF,R,21,NED,7,false,false,false,stamina,dribbling
-Christopher Scott,MF,R,24,GER,4,true,false,false,pace,dribbling
-Boubakar Kouyate,CB,R,29,MLI,5,false,false,false,heading,tackling
-Zeno Van Den Bosch,CB,R,23,BEL,6,true,false,false,heading,passing
-Andreas Verstraeten,CB,L,20,BEL,7,false,false,false,pace,stamina
-Farouck Adekami,MF,L,20,CIV,4,true,false,false,pace,passing
-Semm Renders,FB,R,18,BEL,5,true,false,false,pace,dribbling
-Youssef Hamdaoui,MF,R,18,MAR,6,false,false,false,pace,dribbling
-Milo Horemans,MF,R,20,BEL,7,false,false,false,pace,passing
-Rosen Bozhinov,CB,L,21,BUL,4,true,false,false,pace,heading
-Orseer Achihi,FW,L,19,NGA,5,false,false,false,pace,dribbling
-Yuto Tsunashima,CB,R,26,JPN,6,false,false,false,marking,pace
-Bjorn Engels,CB,R,31,BEL,7,false,false,false,heading,tackling
-Gerard Vandeplas,FW,R,20,BEL,4,false,false,false,pace,finishing
-Gabriel Jesus David,FW,R,19,NGA,5,false,false,false,pace,heading
-Yannick Thoelen,GK,R,36,BEL,6,false,false,false,positioning,rushing-out
-Taishi Brandon Nozawa,GK,R,23,JPN,7,true,false,false,penalty-saving,rushing-out
-Niels Devalckeneer,GK,R,22,BEL,6,false,false,false,reflexes,penalty-saving
+Yannick Thoelen,GK,R,37,BEL,6,true,false,false,positioning,rushing-out
+Taishi Nozawa,GK,R,24,JPN,7,false,false,false,penalty-saving,reflexes
+Niels Devalckeneer,GK,R,23,BEL,6,false,false,false,reflexes,penalty-saving
+Álvaro Cortés,CB,R,24,ESP,4,true,false,false,tackling,heading
+Yuto Tsunashima,CB,R,27,JPN,6,false,false,false,marking,pace
+Daam Foulon,CB,L,28,BEL,6,false,false,false,stamina,crossing
+Thibo Somers,CB,R,28,BEL,5,true,false,false,stamina,pace
+Eran Tuypens,CB,R,24,BEL,5,false,false,false,tackling,stamina
+Luca Schelfhout,CB,R,24,BEL,4,false,false,false,tackling,stamina
+Rein Van Helden,FB,L,25,BEL,6,true,false,false,stamina,passing
+Semm Renders,FB,R,19,BEL,5,true,false,false,pace,dribbling
+Maxime Busi,FB,R,27,BEL,4,false,false,false,stamina,heading
+Bahmed Deuff,MF,R,24,MTN,7,true,false,false,playmaking,passing
+Mauricio Benitez,MF,R,23,ARG,3,true,false,false,passing,stamina
+Christopher Scott,MF,R,25,GER,4,true,false,false,pace,dribbling
+Youssef Hamdaoui,MF,R,19,MAR,6,false,false,false,pace,dribbling
+Xander Dierckx,MF,R,24,BEL,7,false,false,false,marking,pace
+Louie Van Gelder,MF,R,24,BEL,3,false,false,false,playmaking,passing
+Farouck Adekami,MF,L,21,CIV,4,true,false,false,pace,passing
+Modibo Fofana,MF,R,24,CIV,7,false,false,false,tackling,passing
+Arthur Vermeeren,MF,R,22,BEL,7,false,false,false,passing,playmaking
+Ibrahim Salah,FW,L,26,MAR,10,true,false,false,pace,dribbling
+Michael Frey,FW,R,33,SUI,5,true,false,false,stamina,heading
+Mukhammadali Urinboev,FW,L,22,UZB,6,false,false,false,dribbling,finishing
+Koki Ando,FW,R,24,JPN,7,false,false,false,finishing,pace
+Jeff Godelaine,FW,R,24,BEL,5,false,false,false,heading,pace
+Snayder Porozo,FW,R,20,ECU,3,false,false,false,heading,pace
+Carlos Mejía,FW,R,24,ECU,8,false,false,false,dribbling,passing
+Luis Narh,FW,R,24,GHA,6,false,false,false,pace,dribbling

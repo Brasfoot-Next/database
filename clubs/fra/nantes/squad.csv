@@ -1,27 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Francis Coquelin,MF,R,35,FRA,6,false,false,false,passing,marking
-Hong Hyeon Seok,MF,L,27,KOR,7,false,false,false,passing,dribbling
-Johann Lepenant,MF,L,23,FRA,4,true,false,false,stamina,marking
-Matthis Abline,FW,R,23,FRA,6,true,false,false,pace,dribbling
-Kelvin Amian,FB,R,28,FRA,6,true,false,false,stamina,pace
-Fabien Centonze,FB,R,30,FRA,7,false,false,false,crossing,tackling
-Louis Leroux,MF,L,20,FRA,4,true,false,false,stamina,dribbling
-Youssef El Arabi,FW,R,39,MAR,5,false,false,false,finishing,heading
-Mostafa Mohamed,FW,R,28,EGY,6,true,false,false,heading,finishing
-Nicolas Cozza,FB,L,27,FRA,6,true,false,false,tackling,marking
-Junior Mwanga,MF,R,23,FRA,5,true,false,false,stamina,tackling
-Kwon Hyeok Kyu,MF,R,25,KOR,6,false,false,false,stamina,passing
-Dehmaine Tabibou,MF,L,21,FRA,7,true,false,false,dribbling,passing
-Chidozie Awaziem,CB,R,29,NGA,8,true,false,false,pace,stamina
-Bahmed Deuff,MF,R,20,FRA,5,false,false,false,passing,dribbling
-Mayckel Lahdo,FW,R,23,SWE,6,false,false,false,pace,dribbling
-Yassine Benhattab,FW,L,23,FRA,7,false,false,false,dribbling,pace
-Amady Camara,FW,L,21,MLI,8,false,false,false,pace,stamina
-Bahereba Guirassy,FW,L,20,FRA,5,false,false,false,dribbling,pace
-Tylel Tati,CB,L,18,FRA,6,true,false,false,tackling,pace
-Adel Mahamoud,FW,L,23,FRA,5,false,false,false,dribbling,pace
-Uros Radakovic,CB,R,32,SRB,6,false,false,false,tackling,heading
-Sekou Doucoure,CB,R,21,FRA,7,false,false,false,tackling,pace
-Anthony Lopes,GK,L,35,POR,4,true,false,false,reflexes,penalty-saving
-Patrik Carlgren,GK,R,34,SWE,6,false,false,false,reflexes,penalty-saving
-Alexis Mirbach,GK,R,21,FRA,6,false,false,false,penalty-saving,reflexes
+Maxime Dupe,GK,R,34,FRA,6,true,false,false,penalty-saving,reflexes
+Alexis Mirbach,GK,R,22,FRA,6,false,false,false,penalty-saving,reflexes
+Yanel Zézé,GK,R,24,FRA,8,false,false,false,positioning,rushing-out
+Saidou Sow,CB,R,25,GUI,10,true,false,false,tackling,heading
+Lucas Perrin,CB,L,28,FRA,2,false,false,false,stamina,heading
+Fode Doucoure,CB,R,26,MLI,6,false,false,false,pace,stamina
+Sekou Doucoure,CB,R,22,MLI,7,false,false,false,tackling,pace
+Amin Cherni,CB,L,26,TUN,7,false,false,false,stamina,pace
+Tylel Tati,CB,L,19,FRA,6,true,false,false,tackling,pace
+Fabien Centonze,FB,L,31,FRA,7,true,false,false,crossing,tackling
+Frederic Guilbert,FB,R,32,FRA,5,false,false,false,stamina,crossing
+Kelvin Amian,FB,R,29,FRA,6,true,false,false,stamina,pace
+Johann Lepenant,MF,L,24,FRA,4,true,false,false,stamina,marking
+Lamine Diack,MF,R,26,SEN,6,true,false,false,stamina,pace
+Dehmaine Tabibou,MF,L,22,FRA,7,true,false,false,dribbling,passing
+Louis Leroux,MF,L,21,FRA,4,true,false,false,stamina,dribbling
+Mathieu Cafaro,MF,L,30,FRA,6,false,false,false,stamina,dribbling
+Wilitty Younoussa,MF,R,25,CMR,3,false,false,false,stamina,pace
+Ryad Hachem,MF,L,29,FRA,5,false,false,false,stamina,dribbling
+Ibrahima Sissoko,MF,R,29,MLI,5,false,false,false,stamina,tackling
+Balthazar Pierret,MF,R,27,FRA,7,false,false,false,stamina,marking
+Malang Gomes,MF,R,22,FRA,5,false,false,false,passing,stamina
+Sacha Ziani,MF,R,24,FRA,4,false,false,false,tackling,heading
+Antoine Joujou,FW,L,24,FRA,7,true,false,false,dribbling,pace
+Killian Corredor,FW,L,26,FRA,5,true,false,false,stamina,pace
+Thomas Robinet,FW,R,31,FRA,5,false,false,false,stamina,pace
+Ignatius Ganago,FW,L,28,CMR,7,false,false,false,pace,dribbling

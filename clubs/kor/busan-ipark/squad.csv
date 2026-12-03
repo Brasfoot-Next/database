@@ -1,28 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Sang-min Koo,GK,R,34,KOR,6,false,false,false,positioning,rushing-out
-Ji-min Park,GK,R,26,KOR,9,true,false,false,reflexes,positioning
-Yoo-rae Kim,GK,R,19,KOR,5,false,false,false,rushing-out,positioning
-Anton Song,GK,R,18,KOR,6,false,false,false,reflexes,positioning
-Jin-hyuk Kim,CB,R,33,KOR,7,false,false,false,heading,stamina
-Hee-seung Kim,CB,L,23,KOR,1,true,false,false,heading,tackling
-Otabek Akhadov,CB,R,21,UZB,3,false,false,false,heading,marking
-Ju-seong Woo,CB,R,33,KOR,5,false,false,false,stamina,heading
-Dong-wook Kim,CB,L,23,KOR,6,true,false,false,marking,passing
-Dong-ryeol Choi,CB,R,21,KOR,7,false,false,false,heading,marking
-Jun-seong Kwon,CB,R,18,KOR,5,false,false,false,marking,heading
-Seong-jin Jeon,FB,L,24,KOR,6,true,false,false,tackling,pace
-Ye-hoon Choi,FB,L,22,KOR,7,false,false,false,stamina,pace
-Hyun-beom Ahn,FB,R,31,KOR,4,true,false,false,pace,stamina
-Ho-ik Jang,FB,L,32,KOR,5,false,false,false,passing,pace
-Se-hoon Kim,FB,L,22,KOR,6,false,false,false,tackling,pace
-Dong-su Lee,MF,L,32,KOR,7,true,false,false,passing,finishing
-Xavier,MF,R,25,BRA,4,true,false,false,stamina,tackling
-Jun-seok Son,MF,R,25,KOR,5,true,false,false,passing,playmaking
-Min-hyuk Kim,MF,R,34,KOR,6,false,false,false,stamina,passing
-Antonio Gutemberg,MF,R,25,BRA,5,true,false,false,playmaking,dribbling
-Hyun-min Kim,FW,L,19,KOR,6,false,false,false,pace,finishing
-Hwi Son,FW,R,22,KOR,7,false,false,false,dribbling,playmaking
-Gabriel Honório,FW,R,30,BRA,2,false,false,false,pace,dribbling
-Cristian Renato,FW,R,26,BRA,5,true,false,false,pace,crossing
-Chan Kim,FW,R,26,KOR,6,true,false,false,pace,stamina
-Ga-on Baek,FW,R,20,KOR,7,false,false,false,pace,finishing
+Koo Sang-min,GK,R,24,KOR,8,true,false,false,reflexes,positioning
+Kim Yu-rae,GK,R,24,KOR,9,false,false,false,rushing-out,penalty-saving
+Park Ji-min,GK,R,24,KOR,5,false,false,false,positioning,rushing-out
+Song An-ton,GK,R,24,KOR,4,false,false,false,positioning,penalty-saving
+Otabek Ahadov,CB,R,24,UZB,9,true,false,false,tackling,finishing
+Cho Dong-jae,CB,R,24,KOR,9,true,false,false,tackling,pace
+Kim Jin Hyuk,CB,R,34,KOR,6,false,false,false,heading,stamina
+Woo Joo-sung,CB,R,24,KOR,8,false,false,false,tackling,finishing
+Ahn Hyeon-beom,CB,R,24,KOR,4,false,false,false,heading,stamina
+Jeon Sung-jin,CB,R,24,KOR,7,false,false,false,tackling,stamina
+Kim Hee-seung,CB,R,24,KOR,9,false,false,false,tackling,heading
+Kwon Jun-seong,FB,L,24,KOR,6,true,false,false,tackling,heading
+Choi Dong-ryeol,FB,R,24,KOR,4,true,false,false,tackling,stamina
+Kim Se-hoon,FB,R,24,KOR,6,false,false,false,tackling,marking
+Jang Ho-ik,FB,R,24,KOR,3,false,false,false,tackling,heading
+Lee Dong-soo,MF,R,24,KOR,4,true,false,false,passing,finishing
+Xavier,MF,R,26,BRA,4,true,false,false,stamina,tackling
+Kim Min Hyeok,MF,R,35,KOR,6,true,false,false,stamina,passing
+Gabriel Honório,MF,R,31,BRA,2,true,false,false,pace,dribbling
+Kim Hyun-min,MF,R,24,KOR,5,false,false,false,tackling,passing
+Kim Dong-wook,MF,R,24,KOR,6,false,false,false,tackling,marking
+Son Hwi,MF,R,24,KOR,8,false,false,false,marking,pace
+Kim Dong-yoon,MF,R,24,KOR,3,false,false,false,playmaking,passing
+Park Hye-sung,MF,R,24,KOR,4,false,false,false,dribbling,passing
+Son Jun-seok,MF,R,24,KOR,7,false,false,false,passing,pace
+Kim Chan,FW,R,24,KOR,6,false,false,false,finishing,pace
+Baek Ga-on,FW,R,24,KOR,6,false,false,false,finishing,heading
+Lee Ho-jin,FW,R,24,KOR,5,false,false,false,finishing,stamina
+Antonio Gutemberg,FW,R,26,BRA,5,true,false,false,playmaking,dribbling
+Cristian Renato,FW,R,27,BRA,5,true,false,false,pace,crossing

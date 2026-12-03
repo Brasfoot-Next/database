@@ -1,32 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Hans Vanaken,MF,L,34,BEL,4,true,false,false,stamina,playmaking
-Hugo Vetlesen,FW,R,26,NOR,6,false,false,false,stamina,pace
-Christos Tzolis,FW,L,24,GRE,7,true,false,false,stamina,dribbling
-Raphael Onyedika,MF,R,25,NGA,1,true,false,false,stamina,marking
-Hugo Siquet,FW,R,24,BEL,5,false,false,false,crossing,pace
-Ludovit Reis,MF,R,26,NED,6,true,false,false,stamina,dribbling
-Bjorn Meijer,FB,L,23,NED,7,false,false,false,stamina,crossing
-Kyriani Sabbe,FB,R,21,BEL,2,true,false,false,stamina,crossing
-Cisse Sandra,FW,L,22,BEL,5,false,false,false,stamina,pace
-Joaquin Seys,FB,L,21,BEL,6,true,false,false,pace,passing
-Lynnt Audoor,MF,R,22,BEL,7,false,false,false,passing,stamina
-Gustaf Nilsson,FW,R,29,SWE,4,false,false,false,heading,finishing
-Carlos Forbs,FW,L,22,POR,6,false,false,false,pace,finishing
-Romeo Vermant,FW,R,22,BEL,6,false,false,false,pace,finishing
-Alejandro Granados,MF,L,20,ESP,7,false,false,false,passing,playmaking
-Mamadou Diakhon,FW,R,20,FRA,5,false,false,false,pace,dribbling
-Brandon Mechele,CB,L,33,BEL,6,true,false,false,tackling,marking
-Zaid Romero,CB,L,26,ARG,6,false,false,false,stamina,heading
-Joel Ordonez,CB,R,22,ECU,7,true,false,false,pace,tackling
-Aleksandar Stankovic,MF,R,21,SRB,5,true,false,false,stamina,marking
-Jorne Spileers,FB,R,21,BEL,7,false,false,false,pace,stamina
-Nicolo Tresoldi,FW,R,22,GER,10,true,false,false,stamina,pace
-Samuel Gomez Van Hoogen,CB,L,20,BEL,5,false,false,false,pace,heading
-Kaye Furo,FW,R,19,BEL,6,false,false,false,pace,heading
-Shandre Campbell,FW,L,21,BEL,7,false,false,false,pace,dribbling
-Vince Osuji,CB,R,20,NGA,2,false,false,false,pace,tackling
-Bi Abdoul Kader Yameogo,CB,R,21,CIV,5,false,false,false,tackling,pace
-Simon Mignolet,GK,R,38,BEL,6,false,false,false,positioning,reflexes
-Nordin Jackers,GK,R,29,BEL,7,true,false,false,reflexes,positioning
-Dani Van Den Heuvel,GK,R,23,NED,2,false,false,false,reflexes,penalty-saving
-Axl De Corte,GK,L,20,BEL,7,false,false,false,penalty-saving,reflexes
+Yann Sommer,GK,R,38,SUI,8,false,true,false,reflexes,positioning
+Nordin Jackers,GK,R,30,BEL,7,true,false,false,reflexes,positioning
+Argus Vanden Driessche,GK,R,24,BEL,4,false,false,false,penalty-saving,reflexes
+Lee Han Beom,CB,R,25,KOR,6,false,false,false,heading,marking
+Joel Ordonez,CB,R,23,ECU,7,true,false,false,pace,tackling
+Hugo Siquet,CB,R,25,BEL,5,false,false,false,crossing,pace
+Brandon Mechele,CB,L,34,BEL,6,true,false,false,tackling,marking
+Samba Coulibaly,CB,R,24,FRA,8,false,false,false,tackling,finishing
+Matteo Dams,FB,L,23,BEL,2,false,false,false,pace,stamina
+Joaquin Seys,FB,L,22,BEL,6,true,false,false,pace,passing
+Jorne Spileers,FB,R,22,BEL,7,false,false,false,pace,stamina
+Kyriani Sabbe,FB,R,22,BEL,2,true,false,false,stamina,crossing
+Freddie Potts,MF,R,23,ENG,6,true,false,false,stamina,passing
+Hugo Vetlesen,MF,R,27,NOR,6,true,false,false,stamina,pace
+Cheveyo Tsawa,MF,R,20,SUI,6,true,false,false,passing,stamina
+Hans Vanaken,MF,L,35,BEL,4,true,false,false,stamina,playmaking
+Lynnt Audoor,MF,R,23,BEL,7,false,false,false,passing,stamina
+Alejandro Granados,MF,L,21,ESP,7,false,false,false,passing,playmaking
+Felix Lemarechal,MF,R,24,FRA,7,false,false,false,dribbling,passing
+Tian Nai Koren,MF,R,24,BEL,5,false,false,false,finishing,playmaking
+Gianluca Okon,MF,R,24,ITA,3,false,false,false,playmaking,passing
+Nicolo Tresoldi,FW,R,23,GER,10,true,false,false,stamina,pace
+Carlos Forbs,FW,L,23,POR,6,true,false,false,pace,finishing
+Jan Virgili,FW,L,21,ESP,8,false,false,false,pace,dribbling
+Romeo Vermant,FW,R,23,BEL,6,false,false,false,pace,finishing
+Wisdom Mike,FW,R,24,GER,4,false,false,false,pace,dribbling
+Mamadou Diakhon,FW,R,21,SEN,5,false,false,false,pace,dribbling
+Andrej Vasovic,FW,R,19,SUI,6,false,false,false,finishing,heading

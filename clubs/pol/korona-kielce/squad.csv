@@ -1,27 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Nono,MF,R,35,ESP,6,true,false,false,pace,stamina
-Martin Remacle,MF,L,29,BEL,7,true,false,false,stamina,passing
-Marcel Pieczek,CB,L,25,POL,4,true,false,false,pace,crossing
-Dawid Blanik,MF,L,29,POL,5,false,false,false,pace,stamina
-Viktor Popov,FB,R,26,BUL,6,true,false,false,stamina,pace
-Tamar Svetlin,MF,R,25,SVN,8,true,false,false,pace,passing
-Wiktor Dlugosz,FW,R,26,POL,4,false,false,false,pace,stamina
-Konrad Matuszewski,FW,L,24,POL,6,true,false,false,pace,stamina
-Hubert Zwozny,FW,R,22,POL,6,false,false,false,pace,stamina
-Stjepan Davidovic,FW,L,21,CRO,10,true,false,false,pace,stamina
-Antoñín,FW,R,26,ESP,8,false,false,false,pace,stamina
-Nikodem Niski,FW,L,24,POL,4,false,false,false,stamina,pace
-Vladimir Nikolov,FW,R,25,BUL,5,false,false,false,heading,finishing
-Pau Resta,CB,L,25,ESP,6,true,false,false,stamina,heading
-Wojciech Kaminski,MF,R,25,POL,10,true,false,false,stamina,passing
-Milosz Strzebonski,MF,R,22,POL,4,false,false,false,playmaking,passing
-Konstantinos Soteriou,CB,R,30,CYP,5,false,false,false,tackling,marking
-Kacper Minuczyc,MF,R,18,POL,7,false,false,false,pace,passing
-Jakub Budnicki,CB,R,25,POL,4,false,false,false,heading,stamina
-Slobodan Rubezic,CB,R,26,MNE,5,false,false,false,heading,stamina
-Bartlomiej Smolarczyk,CB,R,23,POL,7,false,false,false,tackling,marking
-Konrad Ciszek,FB,L,18,POL,3,true,false,false,pace,dribbling
-Mateusz Glowinski,FW,R,20,POL,5,false,false,false,pace,finishing
-Xavier Dziekonski,GK,R,22,POL,6,true,false,false,reflexes,rushing-out
-Rafal Mamla,GK,R,22,POL,7,false,false,false,rushing-out,reflexes
-Michal Niedbala,GK,R,20,POL,4,false,false,false,reflexes,penalty-saving
+Xavier Dziekonski,GK,R,23,POL,6,true,false,false,reflexes,rushing-out
+Michał Mikielewicz,GK,R,24,POL,4,false,false,false,reflexes,positioning
+Rafał Mamla,GK,R,24,POL,4,false,false,false,penalty-saving,reflexes
+Franciszek Panek,GK,R,24,POL,5,false,false,false,rushing-out,penalty-saving
+Ariel Mosor,CB,R,24,POL,6,false,false,false,stamina,heading
+Marcel Pieczek,CB,L,26,POL,4,true,false,false,pace,crossing
+Konrad Matuszewski,CB,L,25,POL,6,true,false,false,pace,stamina
+Slobodan Rubezic,CB,R,27,MNE,5,false,false,false,heading,stamina
+Bartłomiej Smolarczyk,CB,R,24,POL,5,false,false,false,heading,stamina
+Igor Chmielewski,CB,R,24,POL,8,false,false,false,tackling,pace
+Konrad Ciszek,FB,L,19,POL,3,true,false,false,pace,dribbling
+Hubert Zwozny,FB,R,23,POL,6,true,false,false,pace,stamina
+Konstantinos Sotiriou,FB,R,24,CYP,5,false,false,false,tackling,finishing
+Norbert Barczak,FB,R,24,POL,4,false,false,false,marking,pace
+Dawid Błanik,MF,R,24,POL,4,true,false,false,finishing,playmaking
+Martin Remacle,MF,L,30,BEL,7,true,false,false,stamina,passing
+Nono,MF,R,36,ESP,6,true,false,false,pace,stamina
+Kornel Toboła,MF,R,24,POL,6,true,false,false,dribbling,passing
+Patrik Hellebrand,MF,L,28,CZE,6,false,false,false,stamina,passing
+Michael Ameyaw,MF,R,26,POL,6,false,false,false,pace,stamina
+Kacper Minuczyc,MF,R,19,POL,7,false,false,false,pace,passing
+Morgan Faßbender,MF,R,24,GER,3,false,false,false,tackling,passing
+Camilo Mena,MF,R,24,COL,5,false,false,false,pace,stamina
+Ondrej Lingr,MF,L,28,CZE,5,false,false,false,heading,stamina
+Kamil Jakubczyk,MF,R,23,POL,5,false,false,false,playmaking,pace
+Wiktor Długosz,MF,R,24,POL,5,false,false,false,tackling,pace
+Simon Gustafson,MF,L,32,SWE,5,false,false,false,stamina,passing
+Stjepan Davidovic,FW,L,22,CRO,10,true,false,false,pace,stamina
+Mariusz Stępiński,FW,R,24,POL,3,true,false,false,finishing,dribbling
+Daniel Bąk,FW,R,24,POL,6,false,false,false,dribbling,passing

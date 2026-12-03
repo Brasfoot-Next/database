@@ -1,24 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Ali Nader Mahmoud,GK,R,24,QAT,9,true,false,false,reflexes,penalty-saving
-Satea Al-Abbasi,GK,R,32,QAT,5,false,false,false,positioning,penalty-saving
-Adnan Ali,GK,R,21,QAT,6,false,false,false,reflexes,positioning
-Fallou Diouf,CB,R,19,SEN,7,false,false,false,marking,tackling
-Ali Saoudi,CB,L,22,TUN,1,false,false,false,stamina,heading
-Niall Mason,CB,R,29,QAT,3,true,false,false,stamina,heading
-Abdullah Al-Muftah,CB,R,28,QAT,5,true,false,false,marking,stamina
-Eisa Palangi,FB,L,27,QAT,6,true,false,false,pace,crossing
-Mus'ab Al-Batat,FB,R,32,QAT,7,false,false,false,crossing,pace
-Nasir Baksh,FB,L,27,QAT,3,true,false,false,crossing,passing
-Lukas Kalvach,MF,R,30,QAT,7,true,false,false,passing,stamina
-Raoul Danzabe Sanda,MF,R,21,CMR,3,false,false,false,passing,stamina
-Ataa Jaber,MF,R,31,QAT,5,true,false,false,passing,playmaking
-Abdullah Al-Ahrak,MF,R,29,QAT,6,true,false,false,finishing,playmaking
-Youssef Mohamed Ali,MF,R,23,QAT,7,true,false,false,passing,playmaking
-Faïz Selemani,FW,L,32,QAT,3,true,false,false,pace,finishing
-Ali Awad,FW,R,31,QAT,5,false,false,false,dribbling,pace
-Said Brahmi,FW,R,31,QAT,6,false,false,false,finishing,dribbling
-Yan Matheus,FW,R,27,BRA,7,true,false,false,playmaking,finishing
-Ibrahim Abdelhalim,FW,R,28,QAT,3,false,false,false,dribbling,playmaking
-Abdulrasheed Ibrahim,FW,L,26,QAT,6,false,false,false,dribbling,finishing
-João Pedro,FW,L,33,BRA,1,false,false,false,heading,finishing
-Sebastián Soria,FW,R,30,QAT,5,false,false,false,heading,stamina
+Ali Nader,GK,R,24,QAT,7,true,false,false,positioning,rushing-out
+Adnan Ali,GK,R,22,QAT,6,false,false,false,reflexes,positioning
+Satea Abdelnasser,GK,R,24,QAT,9,false,false,false,penalty-saving,reflexes
+Ali Saoudi,CB,L,23,TUN,1,true,false,false,stamina,heading
+Khalid Al-Obaidly,CB,R,24,QAT,8,false,false,false,tackling,pace
+Niall Mason,CB,R,30,ENG,3,true,false,false,stamina,heading
+Akwasi Addai,CB,R,24,GHA,5,false,false,false,tackling,pace
+Fallou Diouf,CB,R,20,SEN,7,false,false,false,marking,tackling
+Yacine Lafrid,CB,R,24,QAT,7,false,false,false,tackling,heading
+Anas Hanfy,CB,R,24,QAT,9,false,false,false,tackling,finishing
+Abu Al-Qasim Ayman,CB,R,24,QAT,7,false,false,false,tackling,heading
+Nasir Baksh,FB,L,28,QAT,3,true,false,false,crossing,passing
+Abdullah Maarafiya,FB,L,35,QAT,7,false,false,false,passing,crossing
+Eisa Palangi,FB,R,28,QAT,6,true,false,false,pace,crossing
+Aron Gunnarsson,MF,R,24,ISL,7,true,false,false,tackling,finishing
+Pau Prim,MF,R,21,ESP,5,true,false,false,dribbling,passing
+Faïz Selemani,MF,L,33,COM,3,true,false,false,pace,finishing
+Lukas Kalvach,MF,R,31,CZE,7,true,false,false,passing,stamina
+Ibrahim Masoud,MF,R,24,QAT,7,false,false,false,playmaking,passing
+Said Brahmi,MF,R,32,QAT,6,false,false,false,finishing,dribbling
+Abdulrahman Mohsin,MF,R,24,QAT,4,false,false,false,marking,passing
+Mohamed Mushrinn,MF,R,24,QAT,5,false,false,false,tackling,pace
+Abdulrasheed Umaru,MF,R,24,QAT,4,false,false,false,passing,pace
+João Pedro,FW,L,34,BRA,1,true,false,false,heading,finishing
+Bruno Tabata,FW,R,30,BRA,7,true,false,false,finishing,heading
+Yohan Boli,FW,R,33,CIV,5,false,false,false,heading,pace
+Albert Luque,FW,R,24,ESP,9,false,false,false,finishing,passing
+Sebastián Soria,FW,R,31,QAT,5,false,false,false,heading,stamina

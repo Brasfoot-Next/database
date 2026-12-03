@@ -1,23 +1,35 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Moisés Ramírez,GK,L,25,ECU,6,true,false,false,rushing-out,positioning
-Alexandros Anagnostopoulos,GK,R,31,GRE,7,false,false,false,rushing-out,positioning
-Loukas Stamellos,GK,R,18,GRE,8,false,false,false,positioning,penalty-saving
-Alex Petkov,CB,R,26,BUL,4,true,false,false,heading,stamina
-Jon de Luis,CB,R,22,ESP,5,true,false,false,heading,passing
-Fotis Chachoulis,CB,R,22,GRE,6,false,false,false,heading,passing
-Nektarios Kaloskamis,CB,R,19,GRE,10,false,false,false,tackling,heading
-Konstantinos Polykratis,FB,R,20,GRE,5,false,false,false,tackling,pace
-Tiago Manso,FB,R,26,POR,5,true,false,false,crossing,tackling
-Konstantinos Apostolakis,FB,L,27,GRE,6,true,false,false,tackling,stamina
-Timipere Johnson Eboh,MF,R,24,NGA,6,true,false,false,passing,stamina
-Konstantinos Roukounakis,MF,R,25,GRE,7,false,false,false,playmaking,passing
-Pavlos Mavroudis,MF,R,25,GRE,3,false,false,false,finishing,passing
-Imam Jagne,MF,L,22,SWE,5,true,false,false,pace,stamina
-Benny,MF,L,28,POR,6,true,false,false,pace,playmaking
-Jorge Pombo,MF,R,32,ESP,7,true,false,false,dribbling,playmaking
-Christos Ligdas,MF,R,19,GRE,4,false,false,false,tackling,passing
-Jeremy Antonisse,FW,L,24,CUW,5,true,false,false,heading,finishing
-Gerson Sousa,FW,R,24,POR,6,true,false,false,heading,stamina
-Michalis Patiras,FW,R,22,GRE,7,false,false,false,crossing,pace
-Apostolos Christopoulos,FW,R,23,GRE,6,false,false,false,finishing,dribbling
-Dimitrios Theodoridis,FW,R,23,GRE,7,false,false,false,playmaking,finishing
+Filippos Roberts,GK,R,24,GRE,5,false,false,false,reflexes,positioning
+Alexandros Anagnostopoulos,GK,R,32,GRE,7,false,false,false,rushing-out,positioning
+Loukas Stamellos,GK,R,19,GRE,8,false,false,false,positioning,penalty-saving
+Moisés Ramírez,GK,L,26,ECU,6,true,false,false,rushing-out,positioning
+Jon de Luis,CB,R,23,ESP,5,true,false,false,heading,passing
+Aleks Petkov,CB,R,24,BUL,3,true,false,false,heading,stamina
+Nektarios Kaloskamis,CB,R,20,GRE,10,false,false,false,tackling,heading
+Roshon van Eijma,CB,R,24,CUW,7,false,false,false,tackling,marking
+Georgios Zygouras,CB,R,24,GRE,9,false,false,false,tackling,marking
+Hugo Sousa,CB,R,24,POR,3,false,false,false,tackling,finishing
+Clement Jolibois,CB,R,30,FRA,6,false,false,false,tackling,heading
+Konstantinos Lampsias,CB,R,24,GRE,9,false,false,false,tackling,pace
+Konstantinos Apostolakis,FB,L,28,GRE,6,true,false,false,tackling,stamina
+Leroy Abanda,FB,L,27,FRA,3,false,false,false,pace,stamina
+Konstantinos Polykratis,FB,R,21,GRE,5,false,false,false,tackling,pace
+Tiago Manso,FB,R,27,POR,5,true,false,false,crossing,tackling
+Giannis Doiranlis,MF,L,24,GRE,6,false,false,false,passing,tackling
+Jorge Pombo,MF,R,33,ESP,7,true,false,false,dribbling,playmaking
+Jeremy Antonisse,MF,L,25,CUW,5,true,false,false,heading,finishing
+Benny,MF,L,29,POR,6,true,false,false,pace,playmaking
+Gerson Sousa,MF,R,25,POR,6,true,false,false,heading,stamina
+Jordi Mboula,MF,R,24,CGO,8,false,false,false,tackling,pace
+Alexandros Pothas,MF,R,24,GRE,8,false,false,false,tackling,marking
+Konstantinos Roukounakis,MF,R,26,GRE,7,false,false,false,playmaking,passing
+Giorgos Kyriopoulos,MF,R,24,GRE,8,false,false,false,tackling,heading
+Imam Jagne,MF,L,23,SWE,5,false,false,false,pace,stamina
+Ángelo Sagal,MF,R,24,CHI,5,false,false,false,tackling,marking
+Ioannis Kousoulos,MF,R,24,CYP,3,false,false,false,tackling,passing
+Pavlos Mavroudis,MF,R,26,GRE,3,false,false,false,finishing,passing
+Vangelis Manganas,MF,R,24,GRE,6,false,false,false,passing,pace
+Dimitrios Theodoridis,FW,R,24,GRE,7,true,false,false,playmaking,finishing
+Michalis Patiras,FW,R,23,GRE,7,true,false,false,crossing,pace
+Lefteris Klimathianos,FW,R,24,GRE,5,false,false,false,finishing,heading
+Apostolos Christopoulos,FW,R,24,GRE,6,false,false,false,finishing,dribbling

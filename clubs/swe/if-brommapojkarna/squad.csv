@@ -1,34 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Serge Junior Martinsson Ngouali,MF,R,34,SWE,1,false,false,false,stamina,marking
-Alex Timossi Andersson,FB,R,25,SWE,5,true,false,false,pace,stamina
-Victor Lind,FW,L,23,DEN,5,true,false,false,pace,stamina
-Lukas Bjorklund,MF,R,22,SWE,6,true,false,false,stamina,pace
-Rasmus Orqvist,MF,R,27,SWE,1,false,false,false,stamina,pace
-Kevin Ackermann,MF,L,25,SWE,5,true,false,false,stamina,passing
-Isak Ssewankambo,CB,R,30,SWE,6,false,false,false,pace,stamina
-Nabil Bahoui,FW,R,35,SWE,7,false,false,false,stamina,pace
-Issiaga Camara,MF,R,21,GUI,2,true,false,false,dribbling,passing
-Daleho Irandust,FW,L,28,SWE,5,false,false,false,stamina,pace
-Oliver Zanden,FB,L,25,SWE,6,true,false,false,pace,passing
-Love Arrhov,MF,R,18,SWE,6,true,false,false,pace,stamina
-Hlynur Freyr Karlsson,CB,R,22,ISL,8,true,false,false,stamina,pace
-Eric Bjorkander,CB,L,30,SWE,4,true,false,false,pace,heading
-Ezekiel Alladoh,FW,L,20,GHA,5,true,false,false,pace,finishing
-Oskar Jarde,MF,R,18,SWE,6,false,false,false,pace,stamina
-Charlie Nilden,MF,R,19,SWE,9,false,false,false,stamina,passing
-Faye El Hadji Fallou,MF,R,20,SEN,4,false,false,false,pace,stamina
-Kaare Barslund,CB,R,22,DEN,5,false,false,false,tackling,passing
-Liam Tahwildaran,FB,L,22,SWE,7,false,false,false,pace,stamina
-Evans Botchway,FW,R,20,GHA,6,false,false,false,pace,dribbling
-Andre Calisir,CB,R,36,SWE,7,false,false,false,marking,tackling
-Alfons Lohake,MF,R,20,SWE,7,false,false,false,stamina,passing
-Baba Salifu Apiiga,FB,L,19,GHA,3,false,false,false,pace,dribbling
-Courage Otokwefor,FW,R,19,NGA,5,false,false,false,pace,heading
-Adam Stroud,FW,R,21,SWE,6,false,false,false,pace,dribbling
-Elton Hedstrom,FW,R,23,SWE,7,false,false,false,pace,dribbling
-Kamilcan Sever,FW,R,20,SWE,4,false,false,false,pace,stamina
-Even Hovland,CB,R,37,NOR,5,false,false,false,heading,stamina
-David Isso,FW,R,19,SWE,6,false,false,false,pace,finishing
-Oskar Cotton,CB,R,20,SWE,5,false,false,false,stamina,heading
-Davor Blazevic,GK,R,33,SWE,6,false,false,false,reflexes,penalty-saving
-Leo Cavallius,GK,R,21,SWE,8,true,false,false,reflexes,rushing-out
+Leo Cavallius,GK,R,22,SWE,8,true,false,false,reflexes,rushing-out
+Davor Blazevic,GK,R,34,SWE,6,false,false,false,reflexes,penalty-saving
+John-Oliver Lacayo,GK,R,24,SWE,5,false,false,false,positioning,reflexes
+Pavle Vagic,CB,L,27,SWE,10,true,false,false,stamina,tackling
+Andreas Troelsen,CB,R,24,DEN,9,true,false,false,tackling,finishing
+Oskar Cotton,CB,R,21,SWE,5,false,false,false,stamina,heading
+Emir El-Kathemi,CB,R,24,SWE,7,false,false,false,tackling,stamina
+Rasmus Bergvall,CB,R,24,SWE,9,false,false,false,marking,pace
+Jordan Simpson,CB,R,24,SWE,8,false,false,false,tackling,stamina
+Kaare Barslund,CB,R,23,DEN,5,false,false,false,tackling,passing
+Oliver Zanden,FB,L,26,SWE,6,true,false,false,pace,passing
+Baba Salifu Apiiga,FB,L,20,GHA,3,false,false,false,pace,dribbling
+Simon Strand,FB,R,34,SWE,5,true,false,false,stamina,pace
+Serge Junior Martinsson Ngouali,MF,R,35,GAB,1,true,false,false,stamina,marking
+Oliver Berg,MF,R,34,NOR,5,true,false,false,stamina,playmaking
+Rasmus Orqvist,MF,R,28,SWE,1,true,false,false,stamina,pace
+Wilmer Odefalk,MF,R,24,SWE,9,false,false,false,finishing,playmaking
+Wael Derbali,MF,R,24,TUN,6,false,false,false,tackling,marking
+Lukas Bjorklund,MF,R,23,SWE,6,true,false,false,stamina,pace
+Atle Wahlund,MF,R,24,SWE,4,false,false,false,tackling,passing
+Obilor Okeke,FW,R,24,NOR,5,true,false,false,finishing,stamina
+Mads Hansen,FW,L,25,DEN,7,true,false,false,pace,dribbling
+Bidemi Amole,FW,R,24,NGA,4,false,false,false,finishing,heading
+Kamilcan Sever,FW,R,21,TUR,4,false,false,false,pace,stamina
+Luka Petrović,FW,R,24,CRO,4,false,false,false,finishing,stamina
+Anton Kurochkin,FW,L,24,SWE,3,false,false,false,pace,playmaking
+Courage Otokwefor,FW,R,20,NGA,5,false,false,false,pace,heading
+Evans Botchway,FW,R,21,GHA,6,false,false,false,pace,dribbling
+David Isso,FW,R,20,SWE,6,false,false,false,pace,finishing
+Abdul Daramy,FW,R,24,DEN,6,false,false,false,pace,dribbling

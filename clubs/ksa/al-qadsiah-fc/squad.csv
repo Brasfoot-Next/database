@@ -1,32 +1,34 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Otávio,MF,R,31,POR,6,true,false,false,dribbling,stamina
-Nahitan Nandez,FW,R,30,URU,7,false,false,false,stamina,passing
-Julian Quinones,FW,L,29,MEX,9,true,false,false,pace,stamina
-Julian Weigl,MF,R,31,GER,6,true,false,false,passing,stamina
-Musab Al Juwair,MF,L,23,KSA,7,false,false,false,playmaking,crossing
-Mateo Retegui,FW,R,27,ITA,8,true,false,false,finishing,heading
-Nacho Fernández,CB,R,36,ESP,5,true,false,false,tackling,marking
-Abdullah Al Salem,FW,R,33,KSA,6,false,false,false,stamina,finishing
-Yasser Al Shahrani,FB,L,34,KSA,7,false,false,false,stamina,pace
-Christopher Bonsu Baah,FW,L,21,GHA,9,false,false,false,pace,dribbling
-Turki Al Ammar,FB,L,26,KSA,7,true,false,false,pace,tackling
-Hussain Al Qahtani,MF,R,31,KSA,4,false,false,false,stamina,passing
-Ali Hazazi,MF,L,32,KSA,6,true,false,false,stamina,passing
-Mohammed Qasem,FB,L,31,KSA,6,false,false,false,pace,stamina
-Mohammed Abu Al Shamat,FB,R,24,KSA,8,true,false,false,stamina,pace
-Gaston Alvarez,CB,L,26,URU,4,true,false,false,pace,marking
-Mohammad Al Thani,FB,L,29,KSA,6,false,false,false,pace,stamina
-Ibrahim Mahnashi,MF,R,26,KSA,7,true,false,false,pace,tackling
-Jehad Thekri,CB,R,25,KSA,8,false,false,false,stamina,pace
-Khalid Hazazi,MF,R,21,KSA,4,false,false,false,heading,pace
-Qasem Lajami,CB,R,30,KSA,7,false,false,false,stamina,pace
-Haitham Asiri,FW,R,25,KSA,9,false,false,false,pace,dribbling
-Mohammed Al Shanqeeti,FB,L,27,KSA,5,false,false,false,pace,stamina
-Saif Rajab,FW,L,21,KSA,6,false,false,false,pace,dribbling
-Alejandro Vergaz,CB,L,20,ESP,7,false,false,false,heading,tackling
-Koen Casteels,GK,L,34,BEL,10,true,false,false,reflexes,positioning
-Gabriel Carvalho,FW,R,19,BRA,6,false,false,false,pace,dribbling
-Mohammed Al Shammari,FB,L,20,KSA,6,false,false,false,pace,stamina
-Ahmed Kaabi,CB,L,21,KSA,7,false,false,false,pace,stamina
-Ahmed Al Kassar,GK,R,35,KSA,1,false,false,false,reflexes,rushing-out
-Meshari Sanyour,GK,R,24,KSA,8,false,false,false,reflexes,penalty-saving
+Koen Casteels,GK,L,35,BEL,10,true,false,false,reflexes,positioning
+Ahmed Al Kassar,GK,R,36,KSA,1,false,false,false,reflexes,rushing-out
+Abdullah Al-Muhaysin,GK,R,24,KSA,9,false,false,false,positioning,penalty-saving
+Meshari Sunyur,GK,R,24,KSA,7,false,false,false,positioning,reflexes
+Wafi Al-Aklabi,GK,R,24,KSA,9,false,false,false,positioning,rushing-out
+Jehad Thakri,CB,R,24,KSA,3,true,false,false,tackling,marking
+Nacho,CB,R,24,ESP,7,false,false,false,tackling,heading
+Abdulelah Al-Ghwayzan,CB,R,24,KSA,3,false,false,false,heading,stamina
+Gaston Alvarez,CB,L,27,URU,4,true,false,false,pace,marking
+Waleed Al Ahmed,CB,L,28,KSA,7,false,false,false,heading,tackling
+Mohammed Qassem,CB,R,24,KSA,6,false,false,false,tackling,heading
+Ali Badra Diabaté,CB,R,24,CIV,5,false,false,false,tackling,stamina
+Yasser Al Shahrani,FB,L,35,KSA,7,true,false,false,stamina,pace
+Mohammed Abu Al Shamat,FB,R,25,KSA,8,true,false,false,stamina,pace
+Ahmed Al-Siyahi,FB,R,24,KSA,8,false,false,false,tackling,pace
+Abdulaziz Al-Qarawi,FB,R,24,KSA,5,false,false,false,tackling,marking
+Julian Weigl,MF,R,32,GER,6,true,false,false,passing,stamina
+Turki Al Ammar,MF,L,27,KSA,7,true,false,false,pace,tackling
+Nahitan Nandez,MF,R,31,URU,7,false,false,false,stamina,passing
+Musab Al-Juwayr,MF,R,24,KSA,7,false,false,false,passing,pace
+Ali Hazazi,MF,L,33,KSA,6,true,false,false,stamina,passing
+Tijjani Reijnders,MF,L,29,NED,7,true,true,false,stamina,passing
+Mohammed Al Qahtani,MF,L,25,KSA,5,false,false,false,pace,dribbling
+Abdulmalik Al Jaber,MF,R,23,KSA,6,false,false,false,stamina,pace
+Christopher Bonsu Baah,MF,L,22,GHA,9,false,false,false,pace,dribbling
+Eyad Housa,MF,R,24,KSA,3,false,false,false,passing,pace
+Abdulaziz Al-Aliwa,MF,R,24,KSA,7,false,false,false,playmaking,dribbling
+Abdullah Al Salem,FW,R,34,KSA,6,false,false,false,stamina,finishing
+Haitham Asiri,FW,R,26,KSA,9,false,false,false,pace,dribbling
+Mahamadou Sangaré,FW,R,24,FRA,3,false,false,false,heading,pace
+Mateo Retegui,FW,R,28,ITA,8,true,false,false,finishing,heading
+Julian Quinones,FW,L,30,MEX,9,true,false,false,pace,stamina
+Suleman Sani,FW,R,24,KSA,5,false,false,false,dribbling,finishing

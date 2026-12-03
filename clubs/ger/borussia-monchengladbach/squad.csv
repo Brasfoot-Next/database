@@ -1,29 +1,33 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Rocco Reitz,MF,R,24,GER,5,true,false,false,stamina,passing
-Franck Honorat,FW,R,30,FRA,6,false,false,false,crossing,pace
-Kevin Stoger,MF,L,33,AUT,6,false,false,false,playmaking,passing
-Florian Neuhaus,MF,R,29,GER,7,false,false,false,playmaking,pace
-Kevin Diks,CB,R,29,IDN,5,true,false,false,stamina,tackling
-Philipp Sander,MF,L,28,GER,6,true,false,false,passing,playmaking
-Shuto Machino,FW,R,26,JPN,6,false,false,false,pace,stamina
-Tim Kleindienst,FW,L,31,GER,7,true,false,false,stamina,heading
-Giovanni Reyna,FW,R,23,USA,5,false,false,false,dribbling,playmaking
-Jens Castrop,MF,R,23,KOR,6,true,false,false,pace,stamina
-Robin Hack,FW,L,28,GER,6,true,false,false,stamina,dribbling
-Oscar Luigi Fraulo,MF,R,22,DEN,7,false,false,false,stamina,passing
-Lukas Ullrich,FB,L,22,GER,5,false,false,false,stamina,tackling
-Luca Netz,FB,L,23,GER,6,true,false,false,crossing,dribbling
-Joe Scally,FB,R,23,USA,6,true,false,false,stamina,pace
-Nico Elvedi,CB,L,29,SUI,4,true,false,false,tackling,marking
-Nathan Ngoumou,FW,R,26,CMR,6,false,false,false,pace,dribbling
-Yannik Engelhardt,MF,R,25,GER,6,true,false,false,stamina,passing
-Haris Tabakovic,FW,R,32,BIH,7,false,false,false,heading,finishing
-Niklas Swider,MF,R,19,GER,4,false,false,false,passing,tackling
-Marvin Friedrich,CB,R,30,GER,6,false,false,false,heading,tackling
-Charles Herrmann,FW,L,20,GER,7,false,false,false,pace,dribbling
-Grant Leon Ranos,FW,R,23,GER,4,false,false,false,finishing,dribbling
-Fabio Chiarodia,CB,L,21,ITA,6,false,false,false,tackling,marking
-Jonas Omlin,GK,R,32,SUI,6,false,false,false,reflexes,penalty-saving
-Tobias Sippel,GK,R,38,GER,7,false,false,false,positioning,reflexes
-Moritz Nicolas,GK,R,28,GER,7,true,false,false,reflexes,penalty-saving
-Tiago Pereira Cardoso,GK,R,20,GER,4,false,false,false,penalty-saving,reflexes
+Moritz Nicolas,GK,R,29,GER,7,true,false,false,reflexes,penalty-saving
+Tobias Sippel,GK,R,39,GER,7,false,false,false,positioning,reflexes
+Jan Olschowsky,GK,R,25,GER,3,false,false,false,penalty-saving,positioning
+Daniel Batz,GK,R,36,GER,6,false,false,false,positioning,reflexes
+Fabio Chiarodia,CB,L,22,ITA,6,true,false,false,tackling,marking
+Kevin Diks,CB,R,30,IDN,5,true,false,false,stamina,tackling
+Jan Leszczyński,CB,R,24,POL,7,false,false,false,tackling,heading
+Ko Itakura,CB,R,30,JPN,6,false,false,false,passing,tackling
+Yukhym Konoplya,CB,R,24,UKR,9,false,false,false,tackling,marking
+Lion Schweers,CB,R,24,GER,9,false,false,false,tackling,finishing
+Daiki Hashioka,FB,L,28,JPN,6,true,false,false,stamina,pace
+David Herold,FB,L,24,GER,1,false,false,false,stamina,tackling
+Lukas Ullrich,FB,L,23,GER,5,false,false,false,stamina,tackling
+Joe Scally,FB,R,24,USA,6,true,false,false,stamina,pace
+Kevin Stoger,MF,L,34,AUT,6,false,false,false,playmaking,passing
+Enzo Leopold,MF,R,27,GER,4,true,false,false,stamina,passing
+Florian Neuhaus,MF,R,30,GER,7,true,false,false,playmaking,pace
+Philipp Sander,MF,L,29,GER,6,true,false,false,passing,playmaking
+Jens Castrop,MF,R,24,KOR,6,true,false,false,pace,stamina
+Fritz Fleck,MF,R,24,GER,6,false,false,false,marking,stamina
+Mathieu Nguefack,MF,R,24,GER,5,false,false,false,marking,passing
+Wael Mohya,MF,R,24,GER,9,false,false,false,tackling,passing
+Zento Uno,MF,R,24,JPN,8,false,false,false,tackling,passing
+Isac Lidberg,FW,R,29,SWE,5,false,false,false,stamina,pace
+Franck Honorat,FW,R,31,FRA,6,false,false,false,crossing,pace
+Tim Kleindienst,FW,L,32,GER,7,true,false,false,stamina,heading
+Shuto Machino,FW,R,27,JPN,6,false,false,false,pace,stamina
+Nicolas Kuhn,FW,L,27,GER,8,false,false,false,pace,stamina
+Robin Hack,FW,L,29,GER,6,true,false,false,stamina,dribbling
+Josiah Uwakhonye,FW,R,24,GER,3,false,false,false,finishing,pace
+Hugo Bolin,FW,L,24,SWE,5,false,false,false,stamina,pace
+Iaia Manco Danfa,FW,R,24,GNB,8,false,false,false,heading,pace

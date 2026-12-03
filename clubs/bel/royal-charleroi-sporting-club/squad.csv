@@ -1,26 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Kevin Van Den Kerkhof,FB,R,30,ALG,7,true,false,false,stamina,pace
-Patrick Pflucke,FW,L,29,GER,4,false,false,false,stamina,passing
-Antoine Bernier,FW,R,28,BEL,5,false,false,false,stamina,pace
-Isaac Mbenza,FW,L,30,BEL,6,false,false,false,pace,dribbling
-Jules Gaudin,FB,L,26,FRA,8,false,false,false,stamina,pace
-Yacine Titraoui,MF,R,23,ALG,4,false,false,false,passing,dribbling
-Parfait Guiagon,FW,L,25,CIV,5,true,false,false,dribbling,playmaking
-Aiham Ousou,CB,R,26,BEL,6,true,false,false,pace,heading
-Etienne Camara,MF,L,23,FRA,9,true,false,false,tackling,passing
-Lewin Blum,FB,R,25,SUI,4,true,false,false,stamina,pace
-Aurelien Scheidler,FW,R,28,FRA,7,true,false,false,stamina,heading
-Jakob Napoleon Romsaas,MF,R,22,NOR,3,true,false,false,pace,playmaking
-Filip Szymczak,FW,R,24,POL,6,false,false,false,pace,dribbling
-Mardochee Nzita,FB,L,26,BEL,7,false,false,false,crossing,dribbling
-Antoine Colassin,MF,R,25,BEL,2,true,false,false,pace,dribbling
-Check Keita,CB,L,23,FRA,5,true,false,false,heading,tackling
-Amine Boukamir,MF,R,19,MAR,6,true,false,false,marking,tackling
-Massamba Sow,CB,R,22,FRA,7,false,false,false,marking,tackling
-Raymond Asante,FW,R,22,GHA,3,false,false,false,pace,dribbling
-Mehdi Boukamir,CB,R,22,MAR,5,false,false,false,pace,tackling
-Quentin Benaets,FW,R,23,BEL,7,false,false,false,pace,dribbling
-Martin Delavallee,GK,R,22,BEL,2,false,false,false,penalty-saving,rushing-out
-Theo Defourny,GK,R,34,BEL,5,false,false,false,penalty-saving,positioning
-Mohamed Kone,GK,R,24,CIV,6,true,false,false,reflexes,rushing-out
-Nicolas Closset,GK,R,22,BEL,1,false,false,false,reflexes,positioning
+Martin Delavallee,GK,R,23,BEL,2,false,false,false,penalty-saving,rushing-out
+Arthur Cremer,GK,R,24,BEL,6,false,false,false,positioning,penalty-saving
+Mohamed Kone,GK,R,25,CIV,6,true,false,false,reflexes,rushing-out
+Aiham Ousou,CB,R,27,SYR,6,true,false,false,pace,heading
+Noah Solheid,CB,R,24,BEL,9,true,false,false,tackling,marking
+Massamba Sow,CB,R,23,FRA,7,false,false,false,marking,tackling
+Naël Piron,CB,R,24,BEL,7,false,false,false,tackling,heading
+Rafaël Teugels,CB,R,24,BEL,8,false,false,false,tackling,pace
+Cheick Keita,CB,R,24,MLI,6,false,false,false,heading,stamina
+Triston Rowe,FB,L,20,ENG,1,true,false,false,tackling,pace
+Mardochee Nzita,FB,L,27,BEL,7,false,false,false,crossing,dribbling
+Kevin Van Den Kerkhof,FB,R,31,ALG,7,true,false,false,stamina,pace
+Amine Boukamir,MF,R,20,MAR,6,true,false,false,marking,tackling
+Jakob Napoleon Romsaas,MF,R,23,NOR,3,true,false,false,pace,playmaking
+Patrick Pflucke,MF,L,30,GER,4,true,false,false,stamina,passing
+Yassine Khalifi,MF,R,24,MAR,9,false,false,false,playmaking,pace
+Isaac Cissé,MF,R,24,CIV,7,false,false,false,passing,pace
+Boubakar Dembaga,MF,R,24,FRA,5,false,false,false,tackling,marking
+Antoine Colassin,MF,R,26,BEL,2,true,false,false,pace,dribbling
+Mory Kera,MF,R,24,BEL,5,false,false,false,tackling,heading
+Adama Bojang,FW,R,23,GAM,6,true,false,false,pace,heading
+Gaku Nawata,FW,R,20,JPN,6,false,false,false,finishing,dribbling
+Antoine Bernier,FW,R,29,BEL,5,false,false,false,stamina,pace
+Freddy Mbemba,FW,R,24,CGO,9,false,false,false,finishing,passing
+Aurelien Scheidler,FW,R,29,FRA,7,true,false,false,stamina,heading

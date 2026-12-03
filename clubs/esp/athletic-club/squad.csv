@@ -1,28 +1,32 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Sancet,MF,R,26,ESP,8,true,false,false,stamina,dribbling
-Berenguer,FW,L,31,ESP,5,false,false,false,dribbling,pace
-Yuri Berchiche,FB,L,36,ESP,5,true,false,false,stamina,tackling
-Iñaki Williams,FW,R,32,GHA,6,true,false,false,pace,stamina
-Ruiz de Galarreta,MF,R,33,ESP,7,false,false,false,stamina,tackling
-Nico Williams,FW,L,24,ESP,10,true,true,false,pace,dribbling
-Jauregizar,MF,L,22,ESP,6,false,false,false,stamina,passing
-Guruzeta,FW,R,29,ESP,6,false,false,false,heading,finishing
-Beñat Prados,MF,R,25,ESP,7,true,false,false,stamina,tackling
-Lekue,FB,R,33,ESP,1,false,false,false,stamina,pace
-Vivian,CB,L,27,ESP,6,false,false,false,tackling,marking
-Aymeric Laporte,CB,L,32,ESP,7,true,false,false,tackling,heading
-Vesga,MF,L,33,ESP,8,false,false,false,stamina,finishing
-Gorosabel,FB,R,30,ESP,5,false,false,false,pace,tackling
-Areso,FB,R,27,ESP,6,false,false,false,stamina,crossing
-Adama Boiro,FB,L,24,SEN,7,true,false,false,stamina,pace
-Robert Navarro,FW,R,24,ESP,9,false,false,false,dribbling,passing
-Unai Gómez,MF,L,23,ESP,5,true,false,false,playmaking,passing
-Izeta,FW,R,26,ESP,6,false,false,false,heading,finishing
-Maroan,FW,R,25,MAR,7,false,false,false,heading,finishing
-Aitor Paredes,CB,R,26,ESP,9,true,false,false,tackling,marking
-Rego,MF,R,23,ESP,5,true,false,false,stamina,passing
-Nico Serrano,FW,L,23,ESP,6,false,false,false,pace,dribbling
-Egiluz,CB,R,24,ESP,7,false,false,false,tackling,marking
-Unai Simón,GK,R,29,ESP,9,true,true,false,reflexes,positioning
-Mikel Santos,GK,L,21,ESP,5,false,false,false,positioning,penalty-saving
-Álex Padilla,GK,R,23,MEX,6,false,false,false,reflexes,penalty-saving
+Unai Simón,GK,R,30,ESP,9,true,true,false,reflexes,positioning
+Álex Padilla,GK,R,24,MEX,6,false,false,false,reflexes,penalty-saving
+Dani Vivian,CB,R,24,ESP,7,false,false,false,tackling,marking
+Aitor Paredes,CB,R,27,ESP,9,true,false,false,tackling,marking
+Yeray Álvarez,CB,R,24,ESP,6,false,false,false,tackling,finishing
+Jesús Areso,CB,R,24,ESP,7,false,false,false,tackling,pace
+Aymeric Laporte,CB,L,33,ESP,7,true,false,false,tackling,heading
+Unai Egiluz,CB,R,24,ESP,8,false,false,false,marking,pace
+Yuri Berchiche,FB,L,37,ESP,5,true,false,false,stamina,tackling
+Hugo Rincón,FB,R,24,ESP,5,true,false,false,stamina,pace
+Iker Monreal,FB,R,24,ESP,5,false,false,false,tackling,marking
+Johaneko Louis-Jean,FB,R,24,FRA,6,false,false,false,tackling,marking
+Beñat Prados,MF,R,26,ESP,7,true,false,false,stamina,tackling
+Oihan Sancet,MF,R,24,ESP,5,true,false,false,tackling,heading
+Iñigo Ruiz de Galarreta,MF,R,24,ESP,6,true,false,false,marking,passing
+Mikel Jauregizar,MF,R,24,ESP,7,true,false,false,marking,stamina
+Alejandro Rego,MF,R,24,ESP,5,false,false,false,passing,pace
+Beñat Gerenabarrena,MF,R,24,ESP,7,false,false,false,playmaking,passing
+Peio Canales,MF,R,22,ESP,5,false,false,false,passing,playmaking
+Selton Sánchez,MF,R,24,ESP,6,false,false,false,playmaking,pace
+Álex Berenguer,FW,R,24,ESP,5,false,false,false,dribbling,finishing
+Iñaki Williams,FW,R,33,GHA,6,true,false,false,pace,stamina
+Nico Williams,FW,L,25,ESP,10,true,true,false,pace,dribbling
+Gorka Guruzeta,FW,R,24,ESP,6,false,false,false,dribbling,passing
+Maroan Sannadi,FW,R,24,MAR,4,false,false,false,dribbling,passing
+Nico Serrano,FW,L,24,ESP,6,false,false,false,pace,dribbling
+Robert Navarro,FW,R,25,ESP,9,false,false,false,dribbling,passing
+Álvaro Djaló,FW,R,24,GNB,9,false,false,false,pace,finishing
+Christian Imga,FW,R,24,ESP,3,false,false,false,finishing,pace
+Txus Vizcay,FW,R,24,ESP,6,false,false,false,finishing,pace
+Aritz Conde,FW,R,24,ESP,3,false,false,false,finishing,dribbling

@@ -1,31 +1,37 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Dae-han Park,GK,R,30,KOR,6,true,false,false,positioning,rushing-out
-Ju-won Park,GK,R,35,KOR,7,false,false,false,rushing-out,positioning
-Seung-kyu Lee,GK,R,33,KOR,3,false,false,false,rushing-out,positioning
-Kyu-baek Choi,CB,L,32,KOR,5,false,false,false,stamina,pace
-Seong-ju Kim,CB,R,27,KOR,6,true,false,false,heading,marking
-Tae-won Ko,CB,R,33,KOR,7,false,false,false,heading,passing
-Yong-seung Kwon,CB,R,22,KOR,3,false,false,false,heading,tackling
-Chang-min Ahn,CB,R,25,KOR,5,true,false,false,passing,marking
-Sang-yong Lee,CB,R,32,KOR,6,false,false,false,pace,stamina
-Kwang-jun Lee,CB,R,30,KOR,7,false,false,false,passing,marking
-Jae-min Ha,CB,R,23,KOR,5,false,false,false,heading,tackling
-Dong-hyeop Lee,FB,L,23,KOR,6,true,false,false,pace,tackling
-Eun-gyul Eo,FB,R,19,KOR,7,false,false,false,crossing,passing
-Chang-woo Park,FB,R,23,KOR,3,false,false,false,marking,pace
-Seung-hyeon Cha,FB,L,26,KOR,5,true,false,false,marking,crossing
-Jun-hyeok Choi,MF,R,31,KOR,6,true,false,false,stamina,passing
-Dong-min Her,MF,R,22,KOR,6,false,false,false,pace,passing
-Ji-seung Lee,MF,R,27,KOR,8,true,false,false,passing,stamina
-Ui-jun Jin,MF,R,23,KOR,4,false,false,false,pace,dribbling
-Kyo-hun Kang,MF,R,23,KOR,5,false,false,false,finishing,playmaking
-Aboubacar Toungara,MF,R,31,MLI,5,false,false,false,tackling,marking
-Bruno Lamas,MF,L,32,BRA,6,true,false,false,stamina,pace
-Ji-hoon Lee,MF,R,24,KOR,7,true,false,false,finishing,playmaking
-Jong-uk Koo,FW,R,30,KOR,1,false,false,false,dribbling,playmaking
-Kyu-min Lee,FW,L,20,KOR,5,false,false,false,pace,dribbling
-Sang-jun Lee,FW,R,26,KOR,6,true,false,false,dribbling,finishing
-Gustavo Sarjani,FW,R,22,BRA,7,false,false,false,finishing,dribbling
-Joon-ho Lee,FW,R,23,KOR,7,false,false,false,finishing,heading
-Jeong-yeon Wu,FW,R,19,KOR,3,false,false,false,dribbling,finishing
-Ivanildo,FW,R,29,GNB,5,true,false,false,dribbling,pace
+Park Ju-won,GK,R,24,KOR,7,true,false,false,reflexes,positioning
+Park Dae-han,GK,R,24,KOR,4,false,false,false,positioning,penalty-saving
+Kim Dong-ha,GK,R,24,KOR,4,false,false,false,penalty-saving,reflexes
+Lee Seung-gyu,GK,R,24,KOR,7,false,false,false,reflexes,positioning
+Shin Han-gyeol,CB,R,24,KOR,6,true,false,false,tackling,pace
+Lee Kwang-jun,CB,R,24,KOR,6,true,false,false,heading,stamina
+Ko Tae-won,CB,R,24,KOR,5,false,false,false,tackling,marking
+Choi Kyu Baek,CB,L,33,KOR,7,false,false,false,stamina,pace
+Jang Hyun-do,CB,R,24,KOR,7,false,false,false,tackling,stamina
+Kim Sung-joo,CB,R,24,KOR,6,false,false,false,marking,pace
+Lee Sang Yong,CB,R,33,KOR,7,false,false,false,pace,stamina
+Eo Eun-kyul,CB,R,24,KOR,4,false,false,false,tackling,stamina
+Kwon Yong-seung,CB,R,24,KOR,8,false,false,false,heading,stamina
+Park Chang-woo,CB,R,24,KOR,7,false,false,false,tackling,stamina
+Lee Dong Hyeop,FB,L,24,KOR,6,true,false,false,pace,tackling
+Kang Kyo-hoon,FB,R,24,KOR,4,true,false,false,tackling,finishing
+Oh Seong-min,FB,R,24,KOR,9,false,false,false,tackling,heading
+Jeong Ji-hwang,FB,R,24,KOR,4,false,false,false,tackling,heading
+Choi Jun-hyeok,MF,R,24,KOR,3,true,false,false,tackling,marking
+Heo Dong Min,MF,R,23,KOR,6,true,false,false,pace,passing
+Aboubacar Toungara,MF,R,32,MLI,5,true,false,false,tackling,marking
+Koo Jong-uk,MF,R,24,KOR,6,false,false,false,marking,stamina
+Lee Ji-seung,MF,R,24,KOR,7,false,false,false,dribbling,passing
+Jin Ui-jun,MF,R,24,KOR,3,false,false,false,tackling,finishing
+Ha Jae-min,MF,R,24,KOR,8,false,false,false,tackling,passing
+Yoon Yong-ho,MF,R,24,KOR,7,false,false,false,finishing,playmaking
+Bruno Lamas,MF,L,33,BRA,6,true,false,false,stamina,pace
+Lee Sang-jun,FW,R,24,KOR,9,true,false,false,finishing,heading
+Lee Jun Ho,FW,R,24,KOR,5,false,false,false,finishing,heading
+Lee Ji-hoon,FW,R,24,KOR,4,false,false,false,dribbling,passing
+Ahn Chang-min,FW,R,24,KOR,5,false,false,false,pace,dribbling
+Woo Jeong-yeon,FW,R,24,KOR,8,false,false,false,pace,dribbling
+Gustavo Sarjani,FW,R,23,BRA,7,false,false,false,finishing,dribbling
+Lee Kyu-min,FW,R,24,KOR,7,false,false,false,heading,pace
+Willyan,FW,R,24,BRA,3,false,false,false,finishing,heading
+Ivanildo,FW,R,30,GNB,5,true,false,false,dribbling,pace

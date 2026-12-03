@@ -1,28 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Otar Kiteishvili,MF,R,30,GEO,7,true,false,false,stamina,dribbling
-Tomi Horvat,MF,L,27,SVN,1,false,false,false,stamina,dribbling
-Tochi Chukwuani,MF,L,23,DEN,5,true,false,false,stamina,pace
-Stefan Hierlander,MF,R,35,AUT,6,false,false,false,passing,stamina
-Maurice Malone,FW,L,26,GER,7,false,false,false,pace,finishing
-Dimitri Lavalee,CB,L,29,BEL,2,false,false,false,stamina,pace
-Jon Gorenc Stankovic,MF,R,30,SVN,5,true,false,false,stamina,marking
-Emir Karic,FB,L,29,AUT,6,true,false,false,stamina,pace
-Julius Beck,MF,R,21,DEN,7,false,false,false,pace,dribbling
-Tim Oermann,CB,R,22,GER,2,true,false,false,pace,tackling
-Emanuel Aiwu,CB,R,25,AUT,7,false,false,false,stamina,pace
-Seedy Jatta,FW,R,23,NOR,1,false,false,false,pace,heading
-Jacob Peter Hodl,MF,L,19,AUT,5,true,false,false,tackling,passing
-Filip Rozga,FW,L,20,POL,6,true,false,false,pace,dribbling
-Alexandar Borkovic,CB,L,27,AUT,7,false,false,false,heading,marking
-Leon Grgic,FW,L,20,CRO,2,true,false,false,pace,finishing
-Axel Kayombo,FW,L,20,FRA,5,false,false,false,pace,dribbling
-Kristjan Bendra,FB,R,20,SVN,6,false,false,false,pace,tackling
-Niklas Geyrhofer,CB,R,26,AUT,7,false,false,false,stamina,tackling
-Jeyland Mitchell,CB,R,21,AUT,2,true,false,false,pace,heading
-Arjan Malic,FB,R,21,BIH,7,true,false,false,stamina,pace
-Belmin Beganovic,FW,L,21,BIH,3,false,false,false,pace,dribbling
-Gabriel Haider,CB,R,24,AUT,4,false,false,false,stamina,tackling
-Oliver Christensen,GK,R,27,DEN,5,false,false,false,reflexes,penalty-saving
-Matteo Bignetti,GK,R,22,AUT,6,false,false,false,penalty-saving,reflexes
-Daniil Khudyakov,GK,R,22,RUS,8,true,false,false,reflexes,positioning
-Elias Lorenz,GK,R,20,AUT,4,false,false,false,penalty-saving,positioning
+Adam Stejskal,GK,R,25,CZE,5,false,false,false,penalty-saving,reflexes
+Ammar Helac,GK,R,29,AUT,1,false,false,false,reflexes,penalty-saving
+Elias Lorenz,GK,R,21,AUT,4,false,false,false,penalty-saving,positioning
+Daniil Khudyakov,GK,R,23,RUS,8,true,false,false,reflexes,positioning
+Joshua Quarshie,CB,R,23,GER,6,true,false,false,pace,tackling
+Albert Vallci,CB,L,32,AUT,8,true,false,false,heading,stamina
+Petar Petrović,CB,R,24,SRB,6,false,false,false,tackling,marking
+Luis Balbo,CB,R,24,VEN,7,false,false,false,marking,pace
+Paul Koller,CB,L,25,AUT,5,false,false,false,stamina,marking
+Niklas Geyrhofer,CB,R,27,AUT,7,false,false,false,stamina,tackling
+Emran Soglo,FB,L,22,ENG,2,true,false,false,pace,dribbling
+Arjan Malic,FB,R,22,BIH,7,true,false,false,stamina,pace
+Jurgen Heil,FB,R,30,AUT,6,false,false,false,stamina,marking
+Jon Gorenc Stankovic,MF,R,31,SVN,5,true,false,false,stamina,marking
+Filip Rozga,MF,L,21,POL,6,true,false,false,pace,dribbling
+Otar Kiteishvili,MF,R,31,GEO,7,true,false,false,stamina,dribbling
+Gizo Mamageishvili,MF,R,20,GEO,3,false,false,false,playmaking,finishing
+Simon Seidl,MF,R,25,AUT,6,true,false,false,stamina,pace
+Luca Weinhandl,MF,R,24,AUT,8,false,false,false,playmaking,finishing
+Jacob Hödl,MF,R,24,AUT,8,false,false,false,marking,passing
+Valmir Matoshi,MF,R,24,KVX,6,false,false,false,playmaking,dribbling
+Leon Grgic,FW,L,21,CRO,2,true,false,false,pace,finishing
+Axel Kayombo,FW,L,21,FRA,5,true,false,false,pace,dribbling
+Oumar Diakite,FW,R,23,CIV,7,false,false,false,pace,finishing
+Szymon Włodarczyk,FW,R,24,POL,6,false,false,false,finishing,dribbling
+Seedy Jatta,FW,R,24,NOR,1,false,false,false,pace,heading
+Belmin Beganovic,FW,L,22,AUT,3,false,false,false,pace,dribbling
+Nelson Weiper,FW,R,22,GER,7,false,false,false,pace,heading

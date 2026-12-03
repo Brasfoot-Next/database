@@ -1,31 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Callum Slattery,MF,R,27,ENG,4,true,false,false,stamina,passing
-Elliot Watt,MF,L,26,SCO,5,true,false,false,stamina,pace
-Andy Halliday,MF,L,34,SCO,6,false,false,false,stamina,passing
-Apostolos Stamatelopoulos,FW,R,27,AUS,1,false,false,false,stamina,pace
-Regan Charles Cook,FW,L,29,GRN,5,false,false,false,stamina,pace
-Lukas Fadinger,MF,R,25,AUT,5,true,false,false,stamina,playmaking
-Emmanuel Longelo,FB,L,25,ENG,7,true,false,false,pace,stamina
-Jordan Mcghee,FB,R,30,SCO,1,false,false,false,stamina,heading
-Elijah Just,FW,L,26,NZL,5,true,false,false,pace,dribbling
-Paul Mcginn,CB,L,35,SCO,6,false,false,false,stamina,tackling
-Sam Nicholson,FW,L,31,SCO,4,false,false,false,pace,stamina
-Tawanda Maswanhise,FW,R,23,ZIM,5,true,false,false,pace,dribbling
-Callum Hendry,FW,R,28,SCO,6,false,false,false,stamina,pace
-Oscar Priestman,MF,R,23,AUS,7,true,false,false,stamina,pace
-Tom Sparrow,FW,R,23,WAL,1,false,false,false,pace,stamina
-Filip Stuparevic,FW,L,26,SRB,5,false,false,false,heading,pace
-Stephen Welsh,CB,R,26,SCO,6,true,false,false,heading,passing
-Stephen Odonnell,FB,R,34,SCO,7,false,false,false,stamina,marking
-John Koutroumbis,FB,R,28,AUS,1,true,false,false,stamina,pace
-Ibrahim Said,FW,R,24,NGA,5,false,false,false,pace,dribbling
-Zach Robinson,FW,R,24,ENG,3,false,false,false,pace,dribbling
-Kofi Balmer,CB,R,25,NIR,5,true,false,false,stamina,pace
-Dylan Wells,FW,R,20,SCO,6,false,false,false,pace,stamina
-Eseosa Sule,FW,R,20,SCO,6,false,false,false,pace,finishing
-Liam Gordon,CB,R,30,SCO,7,false,false,false,stamina,heading
-Luca Ross,FW,R,20,SCO,4,false,false,false,pace,dribbling
-Detlef Esapa Osong,FW,R,21,ENG,5,false,false,false,finishing,pace
-Aston Oxborough,GK,R,28,ENG,6,false,false,false,penalty-saving,reflexes
-Calum Ward,GK,R,25,ENG,8,true,false,false,reflexes,penalty-saving
-Matthew Connelly,GK,R,23,SCO,4,false,false,false,reflexes,positioning
+Alex Paulsen,GK,R,25,NZL,5,true,false,false,reflexes,penalty-saving
+Matthew Connelly,GK,R,24,SCO,4,false,false,false,reflexes,positioning
+Stephen O'Donnell,CB,R,24,SCO,8,true,false,false,tackling,stamina
+Jake Girdwood Reich,CB,R,23,AUS,6,true,false,false,stamina,passing
+Jamie Knight Lebel,CB,R,22,CAN,4,false,false,false,stamina,tackling
+Martin Moormann,CB,L,26,AUT,2,false,false,false,stamina,pace
+Paul Mcginn,CB,L,36,SCO,6,false,false,false,stamina,tackling
+Ewan Wilson,CB,R,24,SCO,5,false,false,false,tackling,marking
+Dylan Williams,FB,L,23,ENG,6,false,false,false,pace,stamina
+Emmanuel Longelo,FB,L,26,ENG,7,true,false,false,pace,stamina
+Jordan Mcghee,FB,R,31,SCO,1,false,false,false,stamina,heading
+John Koutroumbis,FB,R,29,AUS,1,true,false,false,stamina,pace
+Tom Sparrow,MF,R,24,WAL,1,true,false,false,pace,stamina
+Lukas Fadinger,MF,R,26,AUT,5,true,false,false,stamina,playmaking
+Alex Lowry,MF,L,24,SCO,5,true,false,false,dribbling,playmaking
+Oscar Priestman,MF,R,24,AUS,7,true,false,false,stamina,pace
+Dylan Levitt,MF,L,26,WAL,4,false,false,false,playmaking,passing
+Joe Hodge,MF,R,24,IRL,3,false,false,false,stamina,pace
+Jardell Kanga,FW,R,24,SWE,5,true,false,false,finishing,pace
+Callum Hendry,FW,R,29,SCO,6,false,false,false,stamina,pace
+Eythor Bjørgolfsson,FW,R,24,NOR,6,false,false,false,heading,pace
+Regan Charles Cook,FW,L,30,GRN,5,false,false,false,stamina,pace
+Tawanda Maswanhise,FW,R,24,ZIM,5,true,false,false,pace,dribbling
+Ibrahim Said,FW,R,25,NGA,5,false,false,false,pace,dribbling
+Seb Palmer Houlden,FW,R,23,ENG,6,false,false,false,pace,stamina
+Willy Vogt,FW,R,24,SUI,4,false,false,false,pace,finishing

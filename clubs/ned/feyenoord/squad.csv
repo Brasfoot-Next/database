@@ -1,34 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Quinten Timber,MF,L,25,NED,7,true,false,false,passing,dribbling
-Sem Steijn,MF,R,24,NED,5,true,false,false,stamina,finishing
-Jakub Moder,MF,R,27,POL,6,false,false,false,stamina,passing
-Hwang In Beom,MF,R,29,KOR,6,false,false,false,stamina,passing
-Bart Nieuwkoop,FB,R,30,NED,7,false,false,false,stamina,crossing
-Gijs Smal,FB,L,29,NED,10,false,false,false,crossing,stamina
-Givairo Read,FB,R,20,NED,5,true,false,false,pace,stamina
-Jordan Lotomba,FB,R,27,SUI,6,false,false,false,stamina,pace
-Jordan Bos,FB,L,23,AUS,7,true,false,false,pace,stamina
-Casper Tengstedt,FW,R,26,DEN,1,false,false,false,pace,finishing
-Gernot Trauner,CB,R,34,AUT,7,false,false,false,heading,tackling
-Thomas Beelen,CB,R,25,NED,10,false,false,false,pace,tackling
-Oussama Targhalline,MF,R,24,MAR,5,true,false,false,passing,playmaking
-Luciano Valente,MF,R,22,NED,6,true,false,false,stamina,playmaking
-Cyle Larin,FW,R,31,CAN,7,false,false,false,finishing,heading
-Shiloh T Zand,MF,R,23,SUR,2,false,false,false,dribbling,stamina
-Ayase Ueda,FW,R,28,JPN,5,true,false,false,heading,finishing
-Anis Hadj Moussa,FW,L,24,ALG,6,true,false,false,dribbling,pace
-Leo Sauer,FW,L,20,SVK,7,false,false,false,pace,dribbling
-Gaoussou Diarra,FW,L,23,MLI,2,false,false,false,pace,dribbling
-Ezequiel Bullaude,MF,R,25,ARG,6,false,false,false,stamina,dribbling
-Anel Ahmedhodzic,CB,R,27,BIH,8,true,false,false,pace,stamina
-Tsuyoshi Watanabe,CB,L,29,JPN,5,true,false,false,marking,tackling
-Gonçalo Borges,FW,R,25,POR,6,false,false,false,pace,dribbling
-Thijs Kraaijeveld,MF,R,19,NED,7,false,false,false,pace,passing
-Jan Plug,CB,L,21,NED,8,false,false,false,pace,stamina
-Malcolm Jeng,CB,L,21,SWE,5,false,false,false,pace,stamina
-Jaden Slory,FW,R,21,NED,6,false,false,false,pace,dribbling
-Aymen Sliti,FW,L,20,NED,7,false,false,false,pace,dribbling
-Timon Wellenreuther,GK,R,30,GER,9,true,false,false,penalty-saving,reflexes
-Liam Bossin,GK,R,30,IRL,5,false,false,false,penalty-saving,reflexes
-Justin Bijlow,GK,R,28,NED,6,false,false,false,penalty-saving,reflexes
-Mannou Berger,GK,R,21,NED,7,false,false,false,reflexes,penalty-saving
+Tjark Ernst,GK,R,24,GER,5,true,false,false,penalty-saving,reflexes
+Florian Kastenmeier,GK,R,30,GER,7,false,false,false,reflexes,penalty-saving
+,GK,R,24,SUR,8,false,false,false,positioning,rushing-out
+Liam Bossin,GK,R,31,IRL,5,false,false,false,penalty-saving,reflexes
+Thomas Beelen,CB,R,26,NED,10,true,false,false,pace,tackling
+Tsuyoshi Watanabe,CB,L,30,JPN,5,true,false,false,marking,tackling
+Jerry St. Juste,CB,R,24,NED,8,false,false,false,tackling,marking
+Thijs Kraaijeveld,CB,R,20,NED,7,false,false,false,pace,passing
+Tijme Wessels,CB,R,24,NED,3,false,false,false,tackling,stamina
+Mika Mármol,CB,L,26,ESP,5,false,false,false,pace,stamina
+Gijs Smal,FB,L,30,NED,10,false,false,false,crossing,stamina
+Jordan Bos,FB,L,24,AUS,7,true,false,false,pace,stamina
+Javi López,FB,L,25,ESP,6,false,false,false,stamina,tackling
+Bart Nieuwkoop,FB,R,31,NED,7,false,false,false,stamina,crossing
+Mats Deijl,FB,R,30,NED,6,false,false,false,stamina,marking
+Givairo Read,FB,R,21,NED,5,true,false,false,pace,stamina
+Jakub Moder,MF,R,28,POL,6,true,false,false,stamina,passing
+Gjivai Zechiel,MF,L,23,NED,6,false,false,false,passing,dribbling
+Luciano Valente,MF,R,23,NED,6,true,false,false,stamina,playmaking
+Sem Steijn,MF,R,25,NED,5,true,false,false,stamina,finishing
+Tobias van den Elshout,MF,R,24,NED,8,false,false,false,playmaking,pace
+Oussama Targhalline,MF,R,25,MAR,5,true,false,false,passing,playmaking
+Charles Vanhoutte,MF,L,28,BEL,5,false,false,false,stamina,passing
+Gonçalo Borges,FW,R,26,POR,6,true,false,false,pace,dribbling
+Reiss Nelson,FW,R,27,ENG,8,false,false,false,dribbling,pace
+Nacho Ferri,FW,R,22,ESP,4,false,false,false,finishing,pace
+Anis Hadj Moussa,FW,L,25,ALG,6,true,false,false,dribbling,pace
+Gaoussou Diarra,FW,L,24,MLI,2,false,false,false,pace,dribbling
+Shaqueel van Persie,FW,R,24,NED,4,false,false,false,finishing,heading
+Jerayno Schaken,FW,R,24,NED,5,false,false,false,finishing,stamina

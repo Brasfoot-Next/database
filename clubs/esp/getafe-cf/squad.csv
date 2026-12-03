@@ -1,24 +1,25 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Mauro Arambarri,MF,L,30,URU,5,true,false,false,stamina,finishing
-Luis Milla,MF,R,31,ESP,6,true,false,false,passing,stamina
-Diego Rico,FB,L,33,ESP,6,true,false,false,crossing,playmaking
-Yvan Neyou,MF,R,29,CMR,8,true,false,false,dribbling,passing
-Javi Muñoz,MF,R,31,ESP,5,false,false,false,stamina,passing
-Kiko Femenía,FB,R,35,ESP,6,false,false,false,passing,crossing
-Borja Mayoral,FW,L,29,ESP,7,true,false,false,heading,finishing
-Dakonam Djene,CB,L,34,ESP,8,true,false,false,tackling,marking
-Juanmi,FW,R,33,ESP,5,false,false,false,heading,dribbling
-Mario Martín,MF,R,22,ESP,6,true,false,false,passing,playmaking
-Juan Iglesias,FB,R,28,ESP,5,true,false,false,pace,stamina
-Abu Kamara,FW,L,23,ENG,6,false,false,false,pace,dribbling
-Álex Sancris,FW,R,29,ESP,7,false,false,false,pace,stamina
-Adrián Liso,FW,L,21,ESP,5,true,false,false,pace,dribbling
-Coba da Costa,FW,L,24,ESP,6,false,false,false,pace,dribbling
-Davinchi,FB,L,18,ESP,6,false,false,false,pace,stamina
-Domingos Duarte,CB,R,31,POR,7,true,false,false,heading,tackling
-Alberto Risco,MF,L,21,ESP,5,false,false,false,passing,playmaking
-Ismael Bekhoucha,FB,R,21,MAR,6,false,false,false,pace,stamina
-Abdelkabir Abqar,CB,R,27,MAR,6,false,false,false,tackling,marking
-David Soria,GK,R,33,ESP,5,true,false,false,reflexes,penalty-saving
-Jiri Letacek,GK,R,27,CZE,6,false,false,false,reflexes,penalty-saving
-Jorge Benito,GK,R,20,ESP,6,false,false,false,penalty-saving,rushing-out
+Jiri Letacek,GK,R,28,CZE,6,false,false,false,reflexes,penalty-saving
+David Soria,GK,R,34,ESP,5,true,false,false,reflexes,penalty-saving
+Dakonam Djene,CB,L,35,TOG,8,true,false,false,tackling,marking
+Saba Sazonov,CB,R,25,GEO,6,true,false,false,heading,tackling
+Abdel Abqar,CB,R,24,MAR,8,false,false,false,tackling,pace
+Dani Carvajal,CB,R,24,ESP,4,false,false,false,heading,stamina
+Sebastian Boselli,CB,R,23,URU,6,false,false,false,pace,stamina
+Zaid Romero,CB,L,27,ARG,6,false,false,false,stamina,heading
+Jean Ives Valou,CB,R,24,CIV,8,false,false,false,tackling,pace
+Davinchi,FB,L,19,ESP,6,true,false,false,pace,stamina
+Johan Mojica,FB,L,35,COL,9,false,false,false,pace,crossing
+Kiko Femenía,FB,R,36,ESP,6,false,false,false,passing,crossing
+Andrés García,FB,R,24,ESP,9,true,false,false,pace,dribbling
+Mario Martín,MF,R,23,ESP,6,true,false,false,passing,playmaking
+Nemanja Gudelj,MF,L,35,SRB,7,true,false,false,passing,stamina
+Ramon Terrats,MF,R,24,ESP,7,true,false,false,marking,passing
+Francho Serrano,MF,L,25,ESP,5,true,false,false,stamina,tackling
+Christantus Uche,MF,R,24,NGA,7,false,false,false,stamina,heading
+Orel Mangala,MF,R,29,BEL,5,false,false,false,dribbling,passing
+Juanmi,FW,R,34,ESP,5,false,false,false,heading,dribbling
+Borja Mayoral,FW,L,30,ESP,7,true,false,false,heading,finishing
+Martin Satriano,FW,R,26,URU,6,true,false,false,finishing,dribbling
+Enes Unal,FW,R,30,TUR,6,false,false,false,heading,finishing
+Iván Azón,FW,R,24,ESP,7,false,false,false,heading,stamina

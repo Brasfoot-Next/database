@@ -1,26 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Rasmus Falk,MF,L,34,DEN,2,true,false,false,stamina,dribbling
-Leeroy Owusu,FB,R,30,NED,5,true,false,false,pace,stamina
-Jakob Bonde,MF,L,32,DEN,6,true,false,false,stamina,passing
-Jay Roy Grot,FW,R,28,NED,7,true,false,false,pace,stamina
-Adam Sorensen,FB,L,25,DEN,3,false,false,false,pace,stamina
-Jann Fiete Arp,FW,L,26,GER,5,false,false,false,pace,dribbling
-Jona Niemiec,FW,R,24,GER,6,false,false,false,pace,stamina
-Tom Trybull,MF,R,33,GER,7,false,false,false,stamina,marking
-Bjorn Paulsen,CB,R,35,DEN,3,false,false,false,stamina,heading
-Ismahila Ouedraogo,MF,R,26,BFA,5,true,false,false,stamina,pace
-Max Ejdum,MF,L,21,DEN,5,true,false,false,pace,playmaking
-James Gomez,CB,L,24,GAM,6,true,false,false,pace,stamina
-Noah Ganaus,FW,R,25,GER,7,true,false,false,pace,stamina
-Gustav Grubbe,FB,R,23,DEN,3,false,false,false,pace,crossing
-Nicolas Burgy,CB,R,31,SUI,5,false,false,false,heading,marking
-Marcus Mccoy,FB,R,21,DEN,6,true,false,false,pace,heading
-Magnus Andersen,FW,L,20,DEN,7,false,false,false,pace,stamina
-William Martin,FW,R,19,DEN,7,false,false,false,pace,finishing
-Elias Hansborg Sorensen,FW,R,21,DEN,4,false,false,false,pace,finishing
-Yaya Bojang,CB,R,21,GAM,5,false,false,false,pace,tackling
-Julius Berthel Askou,CB,R,20,DEN,4,true,false,false,stamina,pace
-Viljar Myhra,GK,R,30,NOR,5,false,false,false,reflexes,penalty-saving
-Theo Sander,GK,R,21,DEN,6,true,false,false,reflexes,penalty-saving
-Martin Hansen,GK,R,36,DEN,8,false,false,false,reflexes,positioning
-Marcus Eskildsen,GK,R,18,DEN,5,false,false,false,penalty-saving,reflexes
+Martin Hansen,GK,R,37,DEN,8,true,false,false,reflexes,positioning
+Viljar Myhra,GK,R,31,NOR,5,false,false,false,reflexes,penalty-saving
+Marcus Eskildsen,GK,R,19,DEN,5,false,false,false,penalty-saving,reflexes
+Peter Therkildsen,CB,R,24,DEN,7,false,false,false,tackling,stamina
+Adam Sørensen,CB,R,24,DEN,6,false,false,false,tackling,stamina
+Julian Pauli,CB,R,22,GER,7,false,false,false,tackling,heading
+Julius Berthel Askou,CB,R,21,DEN,4,true,false,false,stamina,pace
+Adam Amrani,CB,R,24,DEN,8,false,false,false,tackling,marking
+James Gomez,CB,L,25,GAM,6,true,false,false,pace,stamina
+Ulrik Yttergard Jenssen,FB,L,31,NOR,6,true,false,false,stamina,passing
+Mikkel Rakneberg,FB,L,25,NOR,4,false,false,false,pace,tackling
+Marcus Mccoy,FB,R,22,DEN,6,true,false,false,pace,heading
+Rasmus Falk,MF,L,35,DEN,2,true,false,false,stamina,dribbling
+Anssi Suhonen,MF,L,26,FIN,5,true,false,false,dribbling,passing
+Christian Gammelgaard,MF,L,24,DEN,3,true,false,false,pace,crossing
+Nikolaj Juul-Sandberg,MF,R,24,DEN,7,false,false,false,marking,passing
+Vitus Friis,MF,R,24,DEN,6,false,false,false,playmaking,passing
+Ismahila Ouedraogo,MF,R,27,BFA,5,true,false,false,stamina,pace
+William Martin,MF,R,20,DEN,7,false,false,false,pace,finishing
+Fiete Arp,FW,R,24,GER,5,false,false,false,finishing,passing
+Topi Keskinen,FW,R,24,FIN,6,false,false,false,pace,dribbling
+Jona Niemiec,FW,R,25,GER,6,false,false,false,pace,stamina
+Noah Ganaus,FW,R,26,GER,7,true,false,false,pace,stamina
+Lasse Legolas,FW,R,24,DEN,3,false,false,false,finishing,heading
+Magnus Andersen,FW,L,21,DEN,7,false,false,false,pace,stamina
+Jay Roy Grot,FW,R,29,SUR,7,true,false,false,pace,stamina

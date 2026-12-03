@@ -1,32 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Cryzan,FW,R,30,BRA,5,false,false,false,pace,heading
-Vako,FW,L,33,GEO,6,false,false,false,stamina,pace
-Guilherme Madruga,MF,R,25,BRA,7,true,false,false,stamina,pace
-Li Yuanyi,MF,L,33,CHN,4,true,false,false,stamina,pace
-Gao Zhunyi,FB,R,31,CHN,5,true,false,false,pace,stamina
-Zeca,FW,L,29,BRA,6,true,false,false,pace,stamina
-Liu Yang,FB,L,31,CHN,7,true,false,false,pace,stamina
-Wu Xinghan,FB,R,33,CHN,4,false,false,false,pace,stamina
-Zheng Zheng,CB,L,37,CHN,5,false,false,false,playmaking,tackling
-Huang Zhengyu,MF,R,29,CHN,6,true,false,false,stamina,pace
-Xie Wenneng,FW,R,25,CHN,7,false,false,false,pace,stamina
-Liu Binbin,FW,R,33,CHN,2,false,false,false,pace,playmaking
-Lluís López,CB,R,29,ESP,5,true,false,false,stamina,tackling
-Wang Tong,FB,R,33,CHN,6,false,false,false,pace,playmaking
-Chen Pu,FW,L,29,CHN,7,false,false,false,pace,stamina
-Shi Ke,CB,L,33,CHN,2,false,false,false,stamina,pace
-Zhao Jianfei,CB,R,27,CHN,6,true,false,false,pace,heading
-Shemshidin Yusupjan,FW,R,21,CHN,7,false,false,false,pace,stamina
-Chen Zeshi,MF,R,21,CHN,1,true,false,false,pace,stamina
-Wang Dalei,GK,R,37,CHN,5,false,false,false,rushing-out,reflexes
-Raphael Merkies,FW,L,24,CHN,6,true,false,false,pace,dribbling
-Imran Memet,MF,R,21,CHN,8,false,false,false,passing,pace
-Wang Haobin,FW,L,20,CHN,4,false,false,false,pace,dribbling
-Mei Shuaijun,FW,R,20,CHN,6,false,false,false,pace,stamina
-Peng Yixiang,FW,R,21,CHN,7,false,false,false,stamina,heading
-Qi Qiancheng,CB,R,20,CHN,10,false,false,false,pace,stamina
-Shi Songchen,CB,R,20,CHN,5,false,false,false,tackling,marking
-Peng Xiao,CB,R,21,CHN,5,false,false,false,tackling,marking
-Yu Jinyong,GK,R,22,CHN,6,false,false,false,reflexes,penalty-saving
-Sun Qihang,GK,R,25,CHN,7,true,false,false,rushing-out,reflexes
-Liu Qiwei,GK,R,20,CHN,5,false,false,false,reflexes,penalty-saving
+Yu Jinyong,GK,R,23,CHN,6,false,false,false,reflexes,penalty-saving
+Wang Dalei,GK,R,38,CHN,5,false,false,false,rushing-out,reflexes
+Sun Qihang,GK,R,26,CHN,7,true,false,false,rushing-out,reflexes
+Liu Qiwei,GK,R,21,CHN,5,false,false,false,reflexes,penalty-saving
+Yang Ruiqi,CB,R,23,CHN,5,true,false,false,tackling,playmaking
+Peng Xiao,CB,R,22,CHN,5,false,false,false,tackling,marking
+Zheng Zheng,CB,L,38,CHN,5,false,false,false,playmaking,tackling
+Shi Songchen,CB,R,21,CHN,5,false,false,false,tackling,marking
+Pedro Álvaro,CB,R,24,POR,5,false,false,false,tackling,stamina
+Huang Zhengyu,CB,R,30,CHN,6,true,false,false,stamina,pace
+Qi Qiancheng,CB,R,21,CHN,10,false,false,false,pace,stamina
+Hao Fubo,CB,R,24,CHN,9,false,false,false,tackling,pace
+Liu Yang,FB,L,32,CHN,7,true,false,false,pace,stamina
+Wang Tong,FB,R,34,CHN,6,false,false,false,pace,playmaking
+Gao Zhunyi,FB,R,32,CHN,5,true,false,false,pace,stamina
+Xie Wenneng,MF,R,26,CHN,7,true,false,false,pace,stamina
+Guilherme Madruga,MF,R,26,BRA,7,true,false,false,stamina,pace
+Valeri Qazaishvili,MF,R,24,GEO,6,false,false,false,playmaking,dribbling
+Li Yuanyi,MF,L,34,CHN,4,true,false,false,stamina,pace
+Mewlan Mijit,MF,R,24,CHN,5,false,false,false,passing,finishing
+Yin Jiaxi,MF,R,24,CHN,3,false,false,false,marking,stamina
+Chen Zeshi,MF,R,22,CHN,1,true,false,false,pace,stamina
+Imran Memet,MF,R,22,CHN,8,false,false,false,passing,pace
+Cryzan,FW,R,31,BRA,5,false,false,false,pace,heading
+Raphael Merkies,FW,L,25,HKG,6,true,false,false,pace,dribbling
+Zeca,FW,L,30,BRA,6,true,false,false,pace,stamina
+Chen Pu,FW,L,30,CHN,7,false,false,false,pace,stamina
+Mei Shuaijun,FW,R,21,CHN,6,false,false,false,pace,stamina
+Lu Junwei,FW,R,24,CHN,7,false,false,false,finishing,dribbling
+Peng Yixiang,FW,R,22,CHN,7,false,false,false,stamina,heading

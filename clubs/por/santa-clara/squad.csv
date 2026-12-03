@@ -1,27 +1,26 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Matheus Araújo,FB,L,25,BRA,5,false,false,false,stamina,crossing
-Matheus Pereira,FW,L,25,BRA,6,false,false,false,pace,stamina
-Gabriel Silva,FW,L,24,BRA,8,true,false,false,pace,dribbling
-Luquinhas,FW,L,29,BRA,4,false,false,false,pace,stamina
-Adriano Firmino,MF,R,26,BRA,5,true,false,false,tackling,marking
-Serginho,MF,L,26,POR,6,true,false,false,passing,playmaking
-Vinícius Lopes,FW,R,27,BRA,9,true,false,false,pace,dribbling
-Pedro Ferreira,MF,R,28,POR,4,true,false,false,stamina,tackling
-Diogo Calila,FB,R,27,MOZ,5,true,false,false,pace,crossing
-Paulo Victor,FB,L,25,BRA,7,true,false,false,stamina,pace
-Lucas Soares,FW,R,28,BRA,6,false,false,false,pace,stamina
-Brenner,FW,L,24,BRA,10,false,false,false,pace,stamina
-Wendel Silva,FW,R,26,BRA,4,false,false,false,pace,finishing
-Anthony Carter,FW,R,32,AUS,5,false,false,false,heading,finishing
-Elias Manoel,FW,R,24,BRA,6,false,false,false,pace,stamina
-Sidney Lima,CB,R,29,BRA,7,true,false,false,tackling,heading
-Frederico Venâncio,CB,L,33,POR,2,false,false,false,heading,tackling
-João Costa,FW,R,26,POR,5,false,false,false,finishing,heading
-Pedro Pacheco,CB,R,29,POR,6,true,false,false,heading,tackling
-Djé Tavares,MF,R,23,CPV,7,true,false,false,pace,dribbling
-Rodrigo Mendes,CB,R,21,POR,6,false,false,false,tackling,marking
-Luís Rocha,CB,R,40,POR,7,false,false,false,heading,marking
-Gabriel Batista,GK,R,28,BRA,4,true,false,false,positioning,reflexes
-Neneca,GK,R,23,BRA,5,false,false,false,reflexes,rushing-out
-João Afonso,GK,R,19,POR,6,false,false,false,penalty-saving,rushing-out
-Cristian,GK,R,24,BRA,7,false,false,false,reflexes,penalty-saving
+Lucas França,GK,R,31,BRA,4,true,false,false,reflexes,positioning
+Neneca,GK,R,24,BRA,5,false,false,false,reflexes,rushing-out
+Henrique Silva,CB,R,24,BRA,4,true,false,false,tackling,marking
+Pedro Pacheco,CB,R,30,POR,6,true,false,false,heading,tackling
+Ythallo,CB,R,24,BRA,4,false,false,false,tackling,stamina
+Emanuel Moreira,CB,R,24,POR,4,false,false,false,tackling,marking
+Guilherme Romão,FB,L,29,BRA,7,true,false,false,stamina,pace
+MT,FB,R,24,BRA,3,true,false,false,tackling,heading
+Lucas Soares,FB,R,29,BRA,6,false,false,false,pace,stamina
+Kamika,FB,R,24,POR,4,false,false,false,tackling,stamina
+Pedro Ferreira,MF,R,29,POR,4,true,false,false,stamina,tackling
+Djé Tavares,MF,R,24,CPV,7,true,false,false,pace,dribbling
+João Vasconcelos,MF,R,24,POR,4,true,false,false,passing,pace
+Tiago Ribeiro,MF,R,24,POR,8,true,false,false,marking,stamina
+Vitinho,MF,R,24,BRA,8,false,false,false,tackling,heading
+Fredy,MF,R,24,POR,5,false,false,false,passing,pace
+Dani Borges,MF,R,24,BRA,9,false,false,false,finishing,passing
+Fernando,FW,R,24,BRA,6,true,false,false,dribbling,finishing
+Gonçalo Paciência,FW,R,24,POR,7,false,false,false,finishing,dribbling
+Brenner Lucas,FW,R,24,BRA,4,false,false,false,finishing,passing
+Welinton Torrão,FW,R,24,BRA,9,false,false,false,pace,finishing
+Afonso Duarte,FW,R,24,POR,4,false,false,false,dribbling,finishing
+Vinícius Lopes,FW,R,28,BRA,9,true,false,false,pace,dribbling
+Léo Jacó,FW,R,22,BRA,5,false,false,false,dribbling,pace
+Sorriso,FW,R,24,BRA,4,false,false,false,finishing,dribbling

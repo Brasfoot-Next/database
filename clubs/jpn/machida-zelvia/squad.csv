@@ -1,29 +1,28 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Kosei Tani,GK,R,25,JPN,1,true,false,false,positioning,penalty-saving
-Aki Koch,GK,R,22,GER,5,false,false,false,reflexes,penalty-saving
-Tatsuya Morita,GK,R,35,JPN,6,false,false,false,rushing-out,reflexes
-Nicholas Guimarães,GK,L,19,JPN,7,false,false,false,positioning,reflexes
-Yuta Nakayama,CB,R,29,JPN,7,true,false,false,heading,marking
-Ibrahim Dresevic,CB,R,29,JPN,3,true,false,false,tackling,heading
-Daihachi Okamura,CB,R,29,JPN,5,false,false,false,marking,heading
-Min-tae Kim,CB,R,32,JPN,6,false,false,false,heading,tackling
-Gen Shoji,CB,R,33,JPN,7,false,false,false,marking,passing
-Ryuho Kikuchi,CB,L,29,JPN,4,false,false,false,heading,passing
-Takahiro Akimoto,FB,L,28,JPN,5,true,false,false,stamina,pace
-Henry Heroki Mochizuki,FB,L,24,JPN,6,true,false,false,pace,crossing
-Hotaka Nakamura,FB,R,28,JPN,7,false,false,false,tackling,stamina
-Hiroyuki Mae,MF,R,30,JPN,3,true,false,false,passing,tackling
-Neta Lavi,MF,R,29,JPN,5,true,false,false,stamina,passing
-Hokuto Shimoda,MF,R,34,JPN,6,false,false,false,finishing,passing
-Je-hoon Cha,MF,L,20,JPN,7,false,false,false,passing,finishing
-Keiya Sento,MF,R,31,JPN,4,false,false,false,pace,dribbling
-Asahi Masuyama,MF,R,29,JPN,5,true,false,false,pace,crossing
-Yusuke Matsuo,MF,L,28,JPN,6,true,false,false,pace,crossing
-Futa Tokumura,MF,R,18,JPN,5,false,false,false,passing,playmaking
-Ryohei Shirasaki,MF,R,33,JPN,6,false,false,false,playmaking,passing
-Yuki Soma,FW,R,29,JPN,7,true,false,false,heading,pace
-Erik,FW,L,31,BRA,2,true,false,false,dribbling,finishing
-Takuma Nishimura,FW,R,29,JPN,5,false,false,false,finishing,dribbling
-Shota Fujio,FW,R,25,JPN,6,false,false,false,dribbling,finishing
-Tete Yengi,FW,R,25,AUS,7,false,false,false,pace,stamina
-Mitchell Duke,FW,R,35,AUS,3,false,false,false,heading,stamina
+Kosei Tani,GK,R,26,JPN,1,true,false,false,positioning,penalty-saving
+Tatsuya Morita,GK,R,36,JPN,6,false,false,false,rushing-out,reflexes
+Aki Koch-Kobayashi,GK,R,24,JPN,5,false,false,false,penalty-saving,reflexes
+Nicholas Guimarães,GK,L,20,PHI,7,false,false,false,positioning,reflexes
+Gen Shoji,CB,R,34,JPN,7,false,false,false,marking,passing
+Ryuho Kikuchi,CB,L,30,JPN,4,true,false,false,heading,passing
+Ibrahim Dresevic,CB,R,30,KVX,3,true,false,false,tackling,heading
+Kim Min-tae,CB,R,24,KOR,5,false,false,false,tackling,finishing
+Futo Nishikawa DSP,CB,R,24,JPN,7,false,false,false,tackling,marking
+Daihachi Okamura,CB,R,30,JPN,5,false,false,false,marking,heading
+Henry Heroki Mochizuki,FB,L,25,JPN,6,true,false,false,pace,crossing
+Thomas Ouwejan,FB,R,30,NED,7,true,false,false,crossing,playmaking
+Hotaka Nakamura,FB,R,29,JPN,7,false,false,false,tackling,stamina
+Keiya Sento,MF,R,32,JPN,4,false,false,false,pace,dribbling
+Yusuke Matsuo,MF,L,29,JPN,6,true,false,false,pace,crossing
+Hiroyuki Mae,MF,R,31,JPN,3,true,false,false,passing,tackling
+Hokuto Shimoda,MF,R,35,JPN,6,false,false,false,finishing,passing
+Ryohei Shirasaki,MF,R,34,JPN,6,false,false,false,playmaking,passing
+Cha Je-hoon,MF,R,24,KOR,7,false,false,false,playmaking,dribbling
+Neta Lavi,MF,R,30,ISR,5,true,false,false,stamina,passing
+Takahiro Akimoto,MF,L,29,JPN,5,true,false,false,stamina,pace
+Yuki Soma,FW,R,30,JPN,7,true,false,false,heading,pace
+Koki Ogawa,FW,R,30,JPN,5,true,false,false,heading,finishing
+Mitch Duke,FW,R,24,AUS,3,false,false,false,finishing,heading
+Takuma Nishimura,FW,R,30,JPN,5,false,false,false,finishing,dribbling
+Futa Tokumura,FW,R,19,JPN,5,false,false,false,passing,playmaking
+Tete Yengi,FW,R,26,AUS,7,false,false,false,pace,stamina

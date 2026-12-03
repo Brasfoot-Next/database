@@ -1,34 +1,30 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Badreddine Abyir,GK,R,27,MAR,7,true,false,false,positioning,penalty-saving
-Amine El Ouaad,GK,R,30,MAR,4,false,false,false,rushing-out,reflexes
-Malcolm Barcola,GK,R,27,MAR,6,false,false,false,reflexes,penalty-saving
-Youssef Laghzal,GK,R,25,MAR,7,false,false,false,positioning,reflexes
-Ahmed Azmi,GK,L,23,MAR,3,false,false,false,rushing-out,positioning
-Bilal El Ouadghiri,CB,L,24,MAR,5,true,false,false,heading,marking
-Mohamed Saoud,CB,R,30,MAR,6,false,false,false,marking,stamina
-Oussama Al Aiz,CB,R,25,MAR,7,true,false,false,tackling,heading
-Akram El Wahabi,CB,L,22,ESP,3,false,false,false,heading,marking
-Badr Gaddarine,FB,R,28,MAR,5,true,false,false,stamina,pace
-Anass Lamrabat,FB,R,33,MAR,6,false,false,false,tackling,pace
-Louay El Moussaoui,FB,L,22,MAR,7,false,false,false,pace,tackling
-Zakaria Kiani,FB,R,29,MAR,2,true,false,false,pace,tackling
-Reda El Meliani,FB,L,21,MAR,5,false,false,false,passing,pace
-Babacar Sarr,MF,R,28,SEN,6,true,false,false,passing,playmaking
-Ennaama El Bellali,MF,R,28,MAR,7,true,false,false,tackling,passing
-Faouzi Abdoul Mutalib,MF,R,32,MAR,3,false,false,false,tackling,passing
-Gape Edwin Mohutsiwa,MF,R,29,MAR,5,true,false,false,tackling,passing
-Adam Darazi,MF,R,21,FRA,6,false,false,false,finishing,passing
-Mohamed El Arouch,MF,R,22,FRA,7,false,false,false,playmaking,finishing
-Siriky Sanogo,MF,R,24,MAR,6,true,false,false,tackling,marking
-Hamza El Moudene,MF,L,30,MAR,7,false,false,false,playmaking,dribbling
-Zakaria Bakkali,FW,R,30,BEL,10,false,false,false,finishing,stamina
-Dylan Saint-Louis,FW,R,31,CGO,5,false,false,false,dribbling,finishing
-Abdelhamid Maali,FW,R,20,MAR,6,false,false,false,dribbling,playmaking
-Ousama Siddiki,FW,R,28,MAR,7,true,false,false,pace,finishing
-Haytham El Bahja,FW,R,32,MAR,1,false,false,false,finishing,pace
-Senad Jarovic,FW,R,28,GER,5,true,false,false,pace,dribbling
-Papa Magueye Gaye,FW,R,20,SEN,6,false,false,false,finishing,stamina
-Karim Lagrouch,FW,R,26,MAR,7,false,false,false,dribbling,finishing
-Livty Kpolo,FW,R,24,FRA,6,false,false,false,heading,pace
-Moussa Koté,FW,R,20,SEN,6,false,false,false,finishing,heading
-Nawfal Chninak,FW,R,20,MAR,7,false,false,false,dribbling,finishing
+Malcolm Barcola,GK,R,28,TOG,6,false,false,false,reflexes,penalty-saving
+Aymane Douieb,GK,R,24,MAR,6,false,false,false,positioning,rushing-out
+Ahmed Azmi,GK,L,24,MAR,3,false,false,false,rushing-out,positioning
+Badreddine Abyir,GK,R,28,MAR,7,true,false,false,positioning,penalty-saving
+Mohamed Saoud,CB,R,31,MAR,6,true,false,false,marking,stamina
+Bilal El Ouadghiri,CB,L,25,MAR,5,true,false,false,heading,marking
+Akram El Wahabi,CB,L,23,ESP,3,false,false,false,heading,marking
+Saad Ait Khorsa,CB,R,33,MAR,4,false,false,false,tackling,heading
+Saad Karouat,CB,R,24,MAR,5,false,false,false,tackling,marking
+Yassine Karmadi,CB,R,24,MAR,7,false,false,false,tackling,heading
+Reda El Meliani,FB,L,22,MAR,5,true,false,false,passing,pace
+Achraf Laaziri,FB,L,24,MAR,6,false,false,false,pace,crossing
+Zakaria Kiani,FB,R,30,MAR,2,true,false,false,pace,tackling
+Anass Lamrabat,FB,R,34,MAR,6,false,false,false,tackling,pace
+Gape Mohutsiwa,MF,R,24,BOT,8,true,false,false,passing,finishing
+Mohamed El Arouch,MF,R,23,FRA,7,true,false,false,playmaking,finishing
+Soufyan Ahannach,MF,R,24,NED,5,false,false,false,marking,pace
+Ennaama El Bellali,MF,R,29,MAR,7,true,false,false,tackling,passing
+Hamza El Moudene,MF,L,31,MAR,7,false,false,false,playmaking,dribbling
+Babacar Sarr,MF,R,29,SEN,6,true,false,false,passing,playmaking
+Mohamed El Guartit,MF,R,24,MAR,4,false,false,false,playmaking,dribbling
+Achraf El Quaraoui,MF,R,24,MAR,9,false,false,false,playmaking,dribbling
+Younes Najari,FW,R,24,MAR,9,false,false,false,finishing,heading
+Akram Tali,FW,R,24,MAR,5,false,false,false,dribbling,passing
+Abdelhamid Maali,FW,R,21,MAR,6,false,false,false,dribbling,playmaking
+Ibrahima Dieng,FW,R,26,SEN,7,false,false,false,reflexes,penalty-saving
+Haytham Bakhlakh,FW,R,24,ENG,5,false,false,false,dribbling,passing
+Ousama Siddiki,FW,R,29,MAR,7,true,false,false,pace,finishing
+Senad Jarovic,FW,R,29,GER,5,true,false,false,pace,dribbling

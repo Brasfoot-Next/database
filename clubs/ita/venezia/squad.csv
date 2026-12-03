@@ -1,28 +1,36 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Gianluca Busio,MF,R,24,USA,5,true,false,false,stamina,passing
-Alfred Duncan,MF,L,33,GHA,6,true,false,false,passing,tackling
-Emil Bohinen,MF,L,27,NOR,8,true,false,false,stamina,passing
-Cheick Conde,MF,R,26,GUI,4,false,false,false,tackling,playmaking
-Kike Pérez,MF,L,29,ESP,5,true,false,false,dribbling,passing
-Ridgeciano Haps,FB,L,33,SUR,6,true,false,false,pace,crossing
-Bartol Franjic,CB,L,26,CRO,7,true,false,false,stamina,heading
-Nunzio Lella,MF,R,26,ITA,2,false,false,false,stamina,pace
-Casas,FW,R,26,ESP,5,false,false,false,pace,finishing
-Issa Doumbia,MF,L,22,ITA,6,false,false,false,pace,passing
-Andrea Adorante,FW,L,26,ITA,3,false,false,false,finishing,heading
-John Yeboah,FW,L,26,ECU,5,false,false,false,pace,stamina
-Antoine Hainaut,FB,R,24,FRA,6,true,false,false,marking,passing
-Alessandro Pietrelli,FW,R,23,ITA,7,false,false,false,pace,dribbling
-Richie Sagrado,FW,R,22,BEL,4,true,false,false,pace,dribbling
-Daniel Fila,FW,L,24,CZE,5,true,false,false,finishing,pace
-Bjarki Steinn Bjarkason,FB,L,26,ISL,6,false,false,false,dribbling,passing
-Marin Sverko,CB,L,28,CRO,7,false,false,false,stamina,tackling
-Mattia Compagnon,FW,L,24,ITA,4,false,false,false,dribbling,finishing
-Michael Venturi,CB,R,27,ITA,5,false,false,false,marking,tackling
-Michael Svoboda,CB,R,27,AUT,6,false,false,false,stamina,tackling
-Joel Schingtienne,CB,R,24,BEL,7,true,false,false,stamina,tackling
-Ahmed Sidibe,CB,L,24,FRA,4,false,false,false,tackling,heading
-Seid Korac,CB,R,24,ITA,5,false,false,false,tackling,stamina
-Matteo Grandi,GK,R,33,ITA,6,false,false,false,positioning,rushing-out
-Filip Stankovic,GK,R,24,SRB,7,true,false,false,reflexes,penalty-saving
-Alessandro Plizzari,GK,R,26,ITA,4,false,false,false,reflexes,rushing-out
+Filip Stankovic,GK,R,25,SRB,7,true,false,false,reflexes,penalty-saving
+Matteo Grandi,GK,R,34,ITA,6,false,false,false,positioning,rushing-out
+Alessio Pozzi,GK,R,24,ITA,5,false,false,false,positioning,penalty-saving
+Lorenzo Montipo,GK,R,31,ITA,6,false,false,false,reflexes,penalty-saving
+Matias Moreno,CB,R,23,ARG,4,false,false,false,heading,tackling
+Joel Schingtienne,CB,R,25,BEL,7,true,false,false,stamina,tackling
+Bartol Franjic,CB,L,27,CRO,7,true,false,false,stamina,heading
+Juan Jesus,CB,L,36,BRA,6,false,false,false,marking,tackling
+Rufai Mohammed,CB,R,21,GHA,8,false,false,false,pace,tackling
+Armel Bella Kotchap,CB,R,25,GER,7,false,false,false,pace,tackling
+Richie Sagrado,CB,R,23,BEL,4,false,false,false,pace,dribbling
+Redouane Halhal,CB,R,24,MAR,6,false,false,false,tackling,marking
+Marin Sverko,CB,L,29,CRO,7,false,false,false,stamina,tackling
+Ale Gomes,CB,R,24,ESP,6,false,false,false,tackling,marking
+Ridgeciano Haps,FB,L,34,SUR,6,true,false,false,pace,crossing
+Thierry Correia,FB,R,28,POR,9,false,false,false,pace,dribbling
+Antoine Hainaut,FB,R,25,FRA,6,true,false,false,marking,passing
+Pasquale Mazzocchi,FB,R,32,ITA,6,false,false,false,pace,crossing
+Gianluca Busio,MF,R,25,USA,5,true,false,false,stamina,passing
+Lamine Fanne,MF,R,23,ESP,3,true,false,false,pace,passing
+Simon Sohm,MF,R,26,SUI,7,false,false,false,stamina,passing
+Þórir Jóhann Helgason,MF,R,24,ISL,3,false,false,false,tackling,pace
+Toma Basic,MF,R,30,CRO,7,false,false,false,heading,passing
+Matteo Dagasso,MF,L,23,ITA,7,false,false,false,passing,playmaking
+Alfred Duncan,MF,L,34,GHA,6,true,false,false,passing,tackling
+Lorenzo Berardi,MF,L,22,ITA,5,false,false,false,pace,stamina
+Simone Panada,MF,R,24,ITA,8,false,false,false,tackling,passing
+Kornel Lisman,MF,L,21,POL,7,false,false,false,pace,dribbling
+Kike Pérez,MF,L,30,ESP,5,true,false,false,dribbling,passing
+Toni Fernández,MF,L,19,ESP,6,false,false,false,pace,dribbling
+Albion Rrahmani,FW,R,24,KVX,7,true,false,false,finishing,pace
+Andrea Adorante,FW,L,27,ITA,3,true,false,false,finishing,heading
+John Yeboah,FW,L,27,ECU,5,false,false,false,pace,stamina
+Lion Lauberbach,FW,R,29,GER,6,false,false,false,pace,stamina
+Akor Adams,FW,R,24,NGA,5,false,false,false,finishing,pace

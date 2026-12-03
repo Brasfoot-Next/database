@@ -1,33 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Miro Muheim,FB,L,28,SUI,5,true,false,false,stamina,passing
-Nicolas Capaldo,MF,R,27,ARG,6,true,false,false,stamina,pace
-Fábio Vieira,MF,L,26,POR,7,true,false,false,playmaking,passing
-Albert Sambi Lokonga,MF,R,26,BEL,1,true,false,false,passing,dribbling
-Yussuf Poulsen,FW,R,32,DEN,5,false,false,false,heading,stamina
-Nicolai Remberg,MF,L,26,GER,6,true,false,false,stamina,tackling
-Jean Luc Dompe,FW,L,31,FRA,8,false,false,false,dribbling,crossing
-Emir Sahiti,FW,R,27,GER,5,false,false,false,dribbling,pace
-Giorgi Gocholeishvili,FB,R,25,GEO,6,false,false,false,pace,stamina
-Levin Oztunali,FW,R,30,GER,7,false,false,false,pace,dribbling
-Ransford Yeboah Konigsdorffer,FW,R,24,GHA,6,false,false,false,pace,dribbling
-Bakery Jatta,FW,R,28,GAM,7,false,false,false,stamina,pace
-Silvan Hefti,FB,R,28,SUI,9,false,false,false,marking,heading
-Daniel Elfadli,CB,R,29,GER,5,false,false,false,stamina,marking
-Jordan Torunarigha,CB,L,29,NGA,6,false,false,false,pace,heading
-Jonas Meffert,MF,R,32,GER,7,false,false,false,stamina,passing
-Luka Vuskovic,CB,R,19,CRO,10,true,false,false,heading,passing
-Rayan Philippe,FW,L,25,FRA,5,true,false,false,pace,stamina
-Immanuel Pherai,MF,R,25,SUR,6,false,false,false,pace,dribbling
-William Mikelbrencis,FB,R,22,FRA,7,true,false,false,pace,stamina
-Noah Katterbach,FB,L,25,GER,10,false,false,false,dribbling,tackling
-Robert Glatzel,FW,R,32,GER,5,false,false,false,heading,finishing
-Warmed Omari,CB,R,26,GER,6,true,false,false,tackling,heading
-Fabio Balde,FW,L,21,GER,7,true,false,false,pace,dribbling
-Guilherme Ramos,CB,R,29,POR,1,false,false,false,heading,tackling
-Aboubaka Soumahoro,CB,L,21,FRA,5,false,false,false,pace,tackling
-Bilal Yalcinkaya,MF,R,20,GER,6,false,false,false,pace,dribbling
-Alexander Rossing Lelesiit,FW,L,19,NOR,7,false,false,false,pace,dribbling
-Daniel Heuer Fernandes,GK,R,33,POR,2,false,false,false,reflexes,penalty-saving
-Daniel Peretz,GK,R,26,GER,5,true,false,false,reflexes,rushing-out
-Fernando Dickes,GK,L,18,GER,7,false,false,false,penalty-saving,reflexes
-Hannes Hermann,GK,R,21,GER,5,false,false,false,reflexes,positioning
+Daniel Heuer Fernandes,GK,R,34,POR,2,true,false,false,reflexes,penalty-saving
+Sander Tangvik,GK,R,24,NOR,4,false,false,false,penalty-saving,rushing-out
+Elias Lahti,GK,R,24,FIN,6,false,false,false,positioning,penalty-saving
+Fernando Dickes,GK,L,19,GER,7,false,false,false,penalty-saving,reflexes
+David Møller Wolfe,CB,R,24,NOR,5,true,false,false,tackling,heading
+Warmed Omari,CB,R,27,COM,6,true,false,false,tackling,heading
+Jordan Torunarigha,CB,L,30,NGA,6,false,false,false,pace,heading
+Sebastiaan Bornauw,CB,R,28,BEL,6,false,false,false,heading,marking
+Louis Lemke,CB,R,24,GER,6,false,false,false,tackling,heading
+Miro Muheim,FB,L,29,SUI,5,true,false,false,stamina,passing
+Joel Agyekum,FB,L,22,GER,9,false,false,false,stamina,tackling
+Zakaria El Ouahdi,FB,R,25,MAR,7,true,false,false,stamina,dribbling
+Shafiq Nandja,FB,R,24,GER,4,false,false,false,tackling,stamina
+Bilal Nadir,MF,L,23,MAR,6,false,false,false,passing,playmaking
+Martin Adeline,MF,R,23,FRA,6,false,false,false,stamina,dribbling
+Albert Sambi Lokonga,MF,R,27,BEL,1,true,false,false,passing,dribbling
+Immanuel Pherai,MF,R,26,SUR,6,false,false,false,pace,dribbling
+Albert Grønbæk,MF,R,24,DEN,5,false,false,false,marking,passing
+Fábio Vieira,MF,L,27,POR,7,true,false,false,playmaking,passing
+Nicolai Remberg,MF,L,27,GER,6,true,false,false,stamina,tackling
+Kofi Amoako,MF,R,24,GER,5,false,false,false,tackling,passing
+Nicolas Capaldo,MF,R,28,ARG,6,true,false,false,stamina,pace
+Terem Moffi,FW,L,28,NGA,9,true,false,false,pace,dribbling
+Yussuf Poulsen,FW,R,33,DEN,5,false,false,false,heading,stamina
+Bakery Jatta,FW,R,29,GAM,7,true,false,false,stamina,pace
+Otto Stange,FW,R,20,GER,5,false,false,false,finishing,pace
+Patson Daka,FW,R,28,ZAM,5,false,false,false,pace,dribbling
+Alexander Røssing-Lelesiit,FW,R,24,NOR,6,false,false,false,finishing,pace

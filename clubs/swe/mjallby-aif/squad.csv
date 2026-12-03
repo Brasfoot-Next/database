@@ -1,28 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Elliot Stroud,FB,L,24,SWE,6,true,false,false,stamina,pace
-Jesper Gustavsson,MF,R,31,SWE,8,true,false,false,stamina,tackling
-Herman Johansson,FB,R,28,SWE,4,true,false,false,pace,stamina
-Viktor Gustafson,FW,R,31,SWE,6,true,false,false,stamina,passing
-Abdoulie Manneh,FW,L,21,GAM,6,true,false,false,pace,stamina
-Alexander Johansson,FW,L,30,SWE,10,false,false,false,stamina,pace
-Uba Charles,FB,R,23,NGA,5,false,false,false,pace,stamina
-Jeppe Kjaer,MF,L,22,DEN,6,false,false,false,pace,stamina
-Ludwig Malachowski Thorell,MF,L,21,SWE,7,true,false,false,passing,pace
-Tom Pettersson,CB,L,36,SWE,1,false,false,false,stamina,heading
-Timo Stavitski,FW,L,27,FIN,3,false,false,false,pace,crossing
-Adam Petersson,MF,R,26,SWE,5,false,false,false,pace,passing
-Manasse Kusu,MF,R,24,SWE,6,false,false,false,pace,stamina
-Jacob Bergstrom,FW,R,31,SWE,7,false,false,false,heading,stamina
-Silas Nwankwo,FW,R,22,NGA,3,false,false,false,pace,finishing
-Abdullah Iqbal,CB,L,24,SWE,5,true,false,false,tackling,pace
-Axel Noren,CB,R,27,SWE,6,true,false,false,tackling,heading
-Bork Bang Kittilsen,FW,L,21,NOR,3,false,false,false,pace,finishing
-Ludvig Tidstrand,MF,L,21,SWE,5,true,false,false,pace,passing
-Romeo Leandersson,MF,R,18,SWE,6,false,false,false,pace,passing
-Mans Isaksson,MF,R,19,SWE,2,true,false,false,pace,stamina
-Tony Miettinen,CB,R,23,FIN,5,false,false,false,tackling,marking
-Christian Tchouante,CB,R,20,CMR,6,false,false,false,pace,heading
-Olle Nilsson Lov,FW,R,18,SWE,7,false,false,false,pace,stamina
-Ludvig Svanberg,CB,L,23,SWE,2,false,false,false,pace,heading
-Noel Tornqvist,GK,L,24,SWE,5,true,false,false,rushing-out,positioning
-Alexander Lundin,GK,R,33,SWE,6,false,false,false,rushing-out,positioning
+Sebastian Hansen,GK,R,24,NOR,3,true,false,false,rushing-out,penalty-saving
+Robin Wallinder,GK,R,28,SWE,7,false,false,false,reflexes,positioning
+Alexander Lundin,GK,R,34,SWE,6,false,false,false,rushing-out,positioning
+Ludvig Svanberg,CB,L,24,SWE,2,false,false,false,pace,heading
+Martin Agnarsson,CB,L,19,FRO,8,false,false,false,finishing,dribbling
+Axel Noren,CB,R,28,SWE,6,true,false,false,tackling,heading
+Abdullah Iqbal,CB,L,25,PAK,5,true,false,false,tackling,pace
+Tom Pettersson,FB,L,37,SWE,1,false,false,false,stamina,heading
+Dani Hodžić,FB,L,24,SWE,6,true,false,false,tackling,heading
+Ian Hoffmann,FB,R,26,USA,7,true,false,false,pace,stamina
+Tony Miettinen,FB,R,24,FIN,5,false,false,false,tackling,marking
+Mads Enggard,MF,R,23,DEN,5,false,false,false,passing,playmaking
+Viktor Gustafson,MF,R,32,SWE,6,true,false,false,stamina,passing
+Teo Helge,MF,R,24,SWE,8,false,false,false,passing,pace
+Jeppe Kjær,MF,R,24,DEN,5,false,false,false,playmaking,dribbling
+Villiam Granath,MF,R,28,SWE,7,false,false,false,stamina,pace
+Mans Isaksson,MF,R,20,SWE,2,true,false,false,pace,stamina
+Jesper Gustavsson,MF,R,32,SWE,8,true,false,false,stamina,tackling
+Max Nielsen,MF,R,24,DEN,7,false,false,false,tackling,marking
+Ludvig Tidstrand,MF,L,22,SWE,5,true,false,false,pace,passing
+Olle Lindberg,MF,R,24,SWE,9,false,false,false,passing,pace
+Romeo Leandersson,MF,R,19,SWE,6,false,false,false,pace,passing
+Ali Youssef,FW,R,24,TUN,3,true,false,false,finishing,stamina
+Timo Stavitski,FW,L,28,FIN,3,true,false,false,pace,crossing
+Jacob Bergstrom,FW,R,32,SWE,7,false,false,false,heading,stamina
+Paul Colley,FW,R,24,GAM,3,false,false,false,finishing,heading
+Villum Dalsgaard,FW,R,24,DEN,5,false,false,false,finishing,pace
+Áki Samuelsen,FW,R,24,FRO,7,false,false,false,finishing,passing

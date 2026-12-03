@@ -1,35 +1,34 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Lincoln,MF,L,27,BRA,5,true,false,false,crossing,dribbling
-Chissumba,FB,L,21,POR,6,true,false,false,pace,stamina
-Chiquinho,FW,L,26,POR,7,true,false,false,pace,dribbling
-Sergi Gómez,CB,R,34,ESP,4,false,false,false,heading,tackling
-Stephane Diarra,FW,L,27,CIV,5,false,false,false,pace,dribbling
-Gonçalo Esteves,FB,R,22,POR,6,false,false,false,pace,dribbling
-Nabil Touaizi,FB,R,25,MAR,8,true,false,false,pace,dribbling
-Gian Franco Cabezas,MF,R,23,COL,4,false,false,false,pace,stamina
-Figueiredo,FW,L,25,BRA,5,true,false,false,dribbling,finishing
-Diogo Martins,MF,R,30,POR,6,false,false,false,dribbling,passing
-Sabit Abdulai,MF,R,27,GHA,3,true,false,false,passing,tackling
-Davy Gui,MF,R,20,CIV,5,true,false,false,stamina,passing
-Sandro Lima,FW,R,35,BRA,6,false,false,false,heading,finishing
-Alex Amorim,MF,R,21,BRA,2,false,false,false,dribbling,passing
-Léo Chú,FW,L,26,BRA,5,false,false,false,pace,dribbling
-Isaac James,FB,L,22,NGA,6,false,false,false,pace,crossing
-Marko Milovanovic,FW,R,23,SRB,7,false,false,false,dribbling,finishing
-Cedric Nuozzi,FW,R,20,BEL,2,false,false,false,pace,dribbling
-Tomás Mendes,MF,L,21,ESP,5,true,false,false,playmaking,pace
-Abderrahmane Soumare,MF,R,19,POR,6,false,false,false,tackling,passing
-Julian Martinez,CB,L,22,POR,1,false,false,false,tackling,marking
-Kauan Gomes,FB,R,21,BRA,5,false,false,false,pace,stamina
-Tiago Leite,FW,R,26,POR,6,false,false,false,heading,finishing
-Felipe Lima,FW,R,20,BRA,7,false,false,false,pace,finishing
-Naves,CB,R,24,BRA,4,false,false,false,tackling,marking
-Ikker Julian,FB,L,21,BEL,5,false,false,false,pace,stamina
-Bastien Meupiyou,CB,L,20,FRA,6,true,false,false,tackling,marking
-Mouhamed Ndiaye,CB,R,21,SEN,8,false,false,false,tackling,pace
-Steven Baseya,CB,R,21,FRA,4,false,false,false,tackling,heading
-Talisca,CB,L,23,BRA,6,true,false,false,tackling,pace
-André Gomes,GK,L,21,POR,7,true,false,false,reflexes,penalty-saving
-André Paulo,GK,R,29,POR,4,false,false,false,reflexes,positioning
-Matheus Mendes,GK,R,27,BRA,5,false,false,false,reflexes,penalty-saving
-Mateus,GK,R,24,BRA,6,false,false,false,positioning,rushing-out
+Noah Raveyre,GK,R,22,FRA,5,true,false,false,reflexes,positioning
+André Paulo,GK,R,30,POR,4,false,false,false,reflexes,positioning
+Matheus Mendes,GK,R,28,BRA,5,false,false,false,reflexes,penalty-saving
+Jhonatan,GK,R,24,BRA,6,false,false,false,penalty-saving,reflexes
+Julian Martinez,CB,L,23,HON,1,true,false,false,tackling,marking
+Yaya Bojang,CB,R,22,GAM,5,false,false,false,pace,tackling
+Steven Baseya,CB,R,22,FRA,4,false,false,false,tackling,heading
+Diogo Spencer,CB,R,23,POR,7,false,false,false,stamina,pace
+Sergi Gómez,CB,R,35,ESP,4,false,false,false,heading,tackling
+Mofe Jemide,CB,R,24,ENG,4,false,false,false,tackling,stamina
+Toni Tamarit,CB,R,21,ESP,6,false,false,false,pace,dribbling
+Bastien Meupiyou,CB,L,21,FRA,6,true,false,false,tackling,marking
+Francisco Chissumba,CB,R,24,POR,9,false,false,false,heading,stamina
+Óscar Torrellas,CB,R,24,ESP,8,false,false,false,tackling,finishing
+Isaac James,FB,L,23,NGA,6,true,false,false,pace,crossing
+Ikker Julian,FB,L,22,BEL,5,false,false,false,pace,stamina
+Nabil Touaizi,FB,R,26,MAR,8,true,false,false,pace,dribbling
+Sabit Abdulai,MF,R,28,GHA,3,true,false,false,passing,tackling
+Davy Gui,MF,R,21,CIV,5,true,false,false,stamina,passing
+André Vidigal,MF,L,29,ANG,7,true,false,false,pace,dribbling
+Vasco Moreira,MF,R,24,POR,6,true,false,false,tackling,marking
+Cedric Nuozzi,MF,R,21,BEL,2,false,false,false,pace,dribbling
+Zakaria Kassary,MF,R,24,MAR,8,false,false,false,passing,pace
+Ian Luccas,MF,R,24,BRA,6,false,false,false,passing,pace
+Matheus França,MF,R,24,BRA,8,false,false,false,marking,stamina
+Rayan Lucas,MF,R,24,BRA,7,false,false,false,tackling,passing
+Tiago Octávio,MF,R,24,POR,8,false,false,false,passing,pace
+Zé Rafael,MF,R,34,BRA,6,false,false,false,passing,stamina
+Vivaldo Semedo,FW,R,24,POR,6,false,false,false,finishing,heading
+Chiquinho,FW,L,27,POR,7,true,false,false,pace,dribbling
+Samy Merheg,FW,R,24,LBN,7,false,false,false,finishing,heading
+Dawda Camara,FW,R,24,MTN,8,false,false,false,dribbling,finishing
+Figueiredo,FW,L,26,BRA,5,true,false,false,dribbling,finishing

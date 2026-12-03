@@ -1,27 +1,31 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Maxim De Cuyper,FB,L,25,BEL,6,true,false,false,stamina,crossing
-Carlos Baleba,MF,L,22,CMR,7,true,false,false,tackling,dribbling
-Ferdi Kadioglu,FB,R,26,TUR,8,false,false,false,dribbling,stamina
-Georginio Rutter,MF,L,24,FRA,2,true,false,false,dribbling,stamina
-Kaoru Mitoma,FW,L,29,JPN,6,false,false,false,dribbling,pace
-Mats Wieffer,MF,R,26,NED,6,false,false,false,passing,tackling
-Jack Hinshelwood,MF,R,21,ENG,7,false,false,false,passing,tackling
-Yasin Ayari,MF,L,22,SWE,4,true,false,false,dribbling,passing
-Danny Welbeck,FW,R,35,ENG,6,false,false,false,finishing,heading
-Olivier Boscagli,CB,L,28,FRA,6,false,false,false,passing,tackling
-Diego Gomez,MF,R,23,PAR,6,false,false,false,dribbling,passing
-James Milner,MF,R,40,ENG,7,false,false,false,passing,crossing
-Solly March,FW,L,32,ENG,9,false,false,false,crossing,dribbling
-Jan Paul Van Hecke,CB,R,26,NED,5,true,false,false,tackling,marking
-Yankuba Minteh,FW,L,22,GAM,6,true,false,false,pace,dribbling
-Joel Veltman,FB,R,34,NED,7,true,false,false,tackling,marking
-Brajan Gruda,MF,L,22,GER,9,true,false,false,dribbling,playmaking
-Charalampos Kostoulas,FW,R,19,GRE,5,true,false,false,pace,stamina
-Lewis Dunk,CB,L,34,ENG,6,false,false,false,heading,tackling
-Stefanos Tzimas,FW,R,20,GRE,7,false,false,false,pace,finishing
-Tom Watson,FW,L,20,ENG,2,false,false,false,pace,dribbling
-Diego Coppola,CB,R,22,ITA,6,true,false,false,marking,tackling
-Adam Webster,CB,R,31,ENG,6,false,false,false,heading,tackling
-Jason Steele,GK,R,36,ENG,8,false,false,false,penalty-saving,positioning
-Bart Verbruggen,GK,R,24,NED,4,true,false,false,reflexes,penalty-saving
-Tom Mcgill,GK,R,26,CAN,6,false,false,false,reflexes,penalty-saving
+Bart Verbruggen,GK,R,25,NED,4,true,false,false,reflexes,penalty-saving
+Jason Steele,GK,R,37,ENG,8,false,false,false,penalty-saving,positioning
+Tom Mcgill,GK,R,27,CAN,6,false,false,false,reflexes,penalty-saving
+Pascal Struijk,CB,L,28,NED,8,true,false,false,heading,stamina
+Lewis Dunk,CB,L,35,ENG,6,true,false,false,heading,tackling
+Costinha,CB,R,24,POR,7,false,false,false,tackling,pace
+Olivier Boscagli,CB,L,29,FRA,6,false,false,false,passing,tackling
+Ferdi Kadıoğlu,CB,R,24,TUR,9,false,false,false,heading,stamina
+Mats Wieffer,CB,R,27,NED,6,false,false,false,passing,tackling
+Maxim De Cuyper,FB,L,26,BEL,6,true,false,false,stamina,crossing
+Jaouen Hadjam,FB,R,24,ALG,4,true,false,false,pace,stamina
+Michael Svoboda,FB,R,28,AUT,6,false,false,false,stamina,tackling
+Luka Vuskovic,FB,R,20,CRO,10,false,false,false,heading,passing
+Kaoru Mitoma,MF,L,30,JPN,6,true,false,false,dribbling,pace
+Jack Hinshelwood,MF,R,22,ENG,7,true,false,false,passing,tackling
+Yankuba Minteh,MF,L,23,GAM,6,true,false,false,pace,dribbling
+Pascal Groß,MF,R,24,GER,9,false,false,false,playmaking,passing
+Chema Andrés,MF,R,22,ESP,6,false,false,false,passing,heading
+Ibrahim Osman,MF,L,22,GHA,5,false,false,false,pace,dribbling
+Diego Gomez,MF,R,24,PAR,6,false,false,false,dribbling,passing
+Yasin Ayari,MF,L,23,SWE,4,true,false,false,dribbling,passing
+Matt O'Riley,MF,R,24,DEN,6,false,false,false,playmaking,finishing
+Malick Yalcouyé,MF,R,24,CIV,4,false,false,false,passing,finishing
+Zadok Yohanna,MF,L,20,NGA,7,false,false,false,pace,dribbling
+Femi Azeez,MF,R,24,NGA,9,false,false,false,tackling,passing
+Stefanos Tzimas,FW,R,21,GRE,7,false,false,false,pace,finishing
+Georginio Rutter,FW,L,25,FRA,2,true,false,false,dribbling,stamina
+Promise David,FW,R,26,CAN,6,false,false,false,finishing,heading
+Charalampos Kostoulas,FW,R,20,GRE,5,true,false,false,pace,stamina
+Evan Ferguson,FW,R,22,IRL,7,false,false,false,finishing,heading
