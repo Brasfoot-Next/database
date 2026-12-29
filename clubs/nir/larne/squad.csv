@@ -6,7 +6,6 @@ Logan Wallace,CB,R,24,NIR,4,true,false,false,tackling,heading
 Matt Ridley,CB,R,24,ENG,7,true,false,false,tackling,heading
 Sam McClelland,CB,R,24,NIR,4,false,false,false,tackling,pace
 Sean Graham,CB,R,24,NIR,5,false,false,false,tackling,heading
-Aaron Donnelly,FB,L,24,NIR,7,true,false,false,stamina,heading
 Tomas Cosgrove,FB,R,30,NIR,8,true,false,false,marking,passing
 James Simpson,FB,R,24,NIR,5,false,false,false,marking,pace
 Alex Wilkie,FB,R,20,ENG,7,false,false,false,tackling,heading
@@ -22,7 +21,7 @@ Conor McKendry,FW,R,24,NIR,7,true,false,false,marking,finishing
 Paul O'Neill,FW,R,24,NIR,4,false,false,false,dribbling,passing
 Tiarnan O'Connor,FW,R,24,NIR,6,false,false,false,dribbling,finishing
 Benji Magee,FW,R,24,NIR,6,false,false,false,dribbling,passing
-Josh Ukek,FW,R,24,IRL,8,false,false,false,finishing,passing
+Josh Ukek,FW,R,24,IRL,8,true,false,false,finishing,passing
 Kevin O'Hara,FW,R,28,SCO,5,false,false,false,finishing,heading
 Matthew Lusty,FW,R,20,NIR,10,true,false,false,finishing,dribbling
 Montel Gibson,FW,R,29,ENG,6,false,false,false,finishing,heading

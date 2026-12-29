@@ -2,7 +2,6 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Thomas Muller,MF,R,36,GER,3,true,false,false,playmaking,crossing
 Ryan Gauld,FW,L,30,SCO,5,true,false,false,stamina,pace
 Andres Cubas,MF,L,30,PAR,7,true,false,false,stamina,tackling
-Ali Ahmed,MF,R,25,CAN,3,false,false,false,pace,stamina
 Brian White,FW,R,30,USA,5,true,false,false,finishing,stamina
 Emmanuel Sabbi,FW,R,28,USA,6,false,false,false,pace,dribbling
 Tristan Blackmon,CB,L,30,USA,7,true,false,false,pace,stamina
@@ -11,7 +10,7 @@ Sam Adekugbe,FB,L,31,CAN,5,false,false,false,stamina,pace
 Kenji Cabrera,MF,R,23,PER,4,true,false,false,stamina,dribbling
 Mathias Laborda,FB,R,26,URU,6,true,false,false,pace,heading
 Edier Ocampo,FB,R,22,COL,7,true,false,false,pace,stamina
-Jean Claude Ngando,MF,R,26,CMR,10,false,false,false,dribbling,passing
+Jean Claude Ngando,MF,R,26,CMR,10,true,false,false,dribbling,passing
 Giuseppe Bovalina,FB,R,21,AUS,4,false,false,false,stamina,pace
 Tate Johnson,FB,L,21,USA,6,false,false,false,pace,stamina
 Ranko Veselinovic,CB,R,27,SRB,8,true,false,false,stamina,pace

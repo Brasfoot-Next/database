@@ -6,7 +6,6 @@ Jenson Seelt,CB,R,23,NED,5,false,false,false,heading,tackling
 Ben Cabango,CB,R,26,WAL,7,true,false,false,tackling,marking
 Cameron Burgess,CB,L,31,AUS,7,true,false,false,tackling,marking
 Josh Tymon,FB,L,27,ENG,7,true,false,false,stamina,pace
-Tiago Parente,FB,R,23,POR,7,true,false,false,tackling,pace
 Stephen Welsh,FB,R,26,SCO,6,false,false,false,heading,passing
 Filip Lissah,FB,R,22,CZE,6,false,false,false,tackling,pace
 Joshua Key,MF,R,27,ENG,6,true,false,false,tackling,finishing
@@ -16,7 +15,7 @@ Melker Widell,MF,R,24,SWE,5,true,false,false,stamina,passing
 Elijah Just,MF,L,26,NZL,5,false,false,false,pace,dribbling
 Tom Iorpenda,MF,L,21,ENG,4,false,false,false,pace,stamina
 Gonçalo Franco,MF,R,26,POR,5,false,false,false,stamina,passing
-Stephen Eustaquio,MF,R,30,CAN,7,false,false,false,stamina,passing
+Stephen Eustaquio,MF,R,30,CAN,7,true,false,false,stamina,passing
 Moussa Yeo,MF,L,22,MLI,5,false,false,false,pace,dribbling
 Žan Vipotnik,FW,R,24,SVN,7,true,false,false,finishing,pace
 Eom Ji Sung,FW,L,24,KOR,7,false,false,false,pace,stamina

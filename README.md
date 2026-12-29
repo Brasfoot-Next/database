@@ -40,9 +40,19 @@ Abra um pull request. Cada PR é validado automaticamente (campos obrigatórios,
 Para validar antes de enviar:
 
 ```sh
+# Testes programáticos de integridade e zero duplicados (não exige dependências externas)
+python3 .checks/run.py
+
+# Validador oficial do formato (brasfoot-datapack)
 git clone https://github.com/Brasfoot-Next/brasfoot-next
 cd brasfoot-next
 cargo run --release -p brasfoot-datapack --bin brasfoot-data -- validate ../database
+```
+
+Para movimentar contratações sem risco de duplicar jogadores nem quebrar titulares:
+
+```sh
+python3 .checks/transfer.py move "Nome do Jogador" --from bra/clube-antigo --to bra/clube-novo
 ```
 
 ## Fazendo o seu patch

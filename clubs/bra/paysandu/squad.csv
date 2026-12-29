@@ -1,23 +1,25 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Marcão,GK,R,24,BRA,7,true,false,false,rushing-out,penalty-saving
+Marcão,GK,R,24,BRA,8,true,false,false,positioning,rushing-out
+Matheus Nogueira,GK,R,24,BRA,7,false,false,false,positioning,penalty-saving
 Rafael Santos,GK,R,37,BRA,7,false,false,false,penalty-saving,reflexes
-Raphael Borges,CB,R,27,BRA,3,true,false,false,marking,pace
-Renan Castro,CB,R,24,BRA,5,true,false,false,tackling,stamina
-Castro,FB,R,31,BRA,4,true,false,false,tackling,stamina
+Alysson Dutra,CB,L,27,BRA,6,true,false,false,tackling,pace
+Libonati,CB,R,24,BRA,6,false,false,false,tackling,marking
+Iarley,CB,R,24,BRA,8,true,false,false,heading,stamina
+Raphael Rodrigues,CB,R,24,BRA,4,false,false,false,tackling,pace
+Renan Castro,CB,R,31,BRA,5,false,false,false,tackling,stamina
+Castro,FB,R,31,BRA,4,false,false,false,tackling,stamina
 Edílson,FB,R,31,BRA,9,true,false,false,tackling,heading
-Eduardo Biazus,FB,R,25,BRA,6,false,false,false,tackling,marking
-Iarley,FB,R,24,BRA,9,false,false,false,tackling,heading
-Brian,MF,R,24,BRA,4,true,false,false,finishing,playmaking
-Henrico,MF,R,24,BRA,3,true,false,false,playmaking,pace
-Lucas Mila,MF,R,23,BRA,6,true,false,false,passing,finishing
+Eduardo Biazus,FB,R,25,BRA,6,true,false,false,tackling,marking
+Brian,MF,L,24,BRA,4,true,false,false,tackling,passing
+Caio Mello,MF,R,24,BRA,6,true,false,false,marking,stamina
+Henrico,MF,R,24,BRA,9,true,false,false,finishing,passing
+Mila,MF,R,24,BRA,7,true,false,false,tackling,passing
+Marcinho,MF,R,24,BRA,4,false,false,false,finishing,playmaking
 Matheus Vargas,MF,R,30,BRA,4,false,false,false,finishing,passing
-Riquelmy,MF,R,24,BRA,4,false,false,false,playmaking,pace
-Juninho,FW,R,24,BRA,6,true,false,false,finishing,heading
-Nicolás Schiappacasse,FW,R,27,URU,9,false,false,false,finishing,heading
-Thalyson,FW,R,24,BRA,6,false,false,false,pace,dribbling
-,GK,L,29,BRA,3,false,false,false,positioning,rushing-out
-,CB,R,29,BRA,8,false,false,false,tackling,heading
-,CB,L,24,BRA,7,false,false,false,tackling,pace
-,MF,L,31,BRA,5,false,false,false,playmaking,dribbling
-,MF,R,21,BRA,7,false,false,false,passing,finishing
-,FW,L,19,BRA,3,false,false,false,finishing,dribbling
+Natan Costa,MF,R,24,BRA,4,false,false,false,marking,passing
+Riquelmy,MF,R,24,BRA,4,false,false,false,marking,passing
+Alex Silva,FW,R,24,BRA,6,false,false,false,finishing,dribbling
+Igor Torres,FW,R,26,BRA,7,false,false,false,finishing,stamina
+Juninho,FW,R,24,BRA,8,false,false,false,finishing,stamina
+Nicolás Schiappacasse,FW,R,27,URU,9,true,false,false,finishing,heading
+Thalyson,FW,R,24,BRA,9,true,false,false,finishing,dribbling

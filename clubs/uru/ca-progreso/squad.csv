@@ -1,5 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Andrés Mehring,GK,L,32,ARG,3,true,false,false,reflexes,rushing-out
+Ángel Bustamante,GK,R,23,URU,5,false,false,false,positioning,reflexes
 Sebastián Cardozo,CB,R,31,URU,3,false,false,false,tackling,heading
 Marcos Paolini,CB,L,26,URU,5,false,false,false,marking,heading
 Federico Andueza,CB,R,29,URU,5,true,false,false,marking,heading
@@ -23,4 +24,4 @@ Juan Rivero,FW,R,25,URU,7,false,false,false,dribbling,passing
 Matteo Copelotti,FW,L,24,URU,4,false,false,false,dribbling,playmaking
 Jonathan Dos Santos,FW,R,34,URU,6,true,false,false,heading,finishing
 Nicolás Fernández,FW,R,23,URU,6,false,false,false,finishing,dribbling
-Federico Ruiz,FW,R,25,URU,9,false,false,false,dribbling,finishing
+Federico Ruiz,FW,R,25,URU,9,true,false,false,dribbling,finishing

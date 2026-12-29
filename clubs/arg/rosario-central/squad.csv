@@ -1,5 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Axel Werner,GK,R,30,ARG,8,false,false,false,penalty-saving,reflexes
+Axel Werner,GK,R,30,ARG,8,true,false,false,penalty-saving,reflexes
 Conan Ledesma,GK,R,33,ARG,6,false,false,false,reflexes,penalty-saving
 Sebastián Zaracho,CB,R,25,PAR,6,false,false,false,tackling,marking
 Ulises Ciccioli,CB,R,23,ARG,8,false,false,false,heading,stamina

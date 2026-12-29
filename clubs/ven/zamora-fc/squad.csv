@@ -6,7 +6,6 @@ Italo Sulbarán,GK,R,23,VEN,4,true,false,false,positioning,reflexes
 Stiven Valencia,CB,R,25,COL,6,false,false,false,tackling,pace
 Brayan Rodríguez,CB,R,32,VEN,1,true,false,false,stamina,tackling
 Anthony Matos,CB,R,33,COL,7,false,false,false,heading,tackling
-Juan Mosquera,CB,R,26,COL,6,true,false,false,tackling,stamina
 Hermes Rodríguez,CB,R,25,VEN,6,false,false,false,tackling,marking
 Gabriel Benítez,FB,L,33,VEN,5,true,false,false,stamina,pace
 Isai Valladares,FB,L,23,VEN,6,false,false,false,tackling,marking
@@ -25,7 +24,7 @@ Mario Álvarez,FW,R,34,COL,3,false,false,false,finishing,pace
 Richard Celis,FW,R,30,VEN,6,false,false,false,heading,pace
 José Sequera,FW,R,24,VEN,6,false,false,false,finishing,dribbling
 Ronald Acuña,FW,R,25,PAR,4,false,false,false,finishing,stamina
-Raudy Guerrero,FW,R,25,VEN,9,false,false,false,pace,finishing
+Raudy Guerrero,FW,R,25,VEN,9,true,false,false,pace,finishing
 José Barragán,FW,L,28,VEN,5,false,false,false,finishing,stamina
 José Flores,FW,R,20,VEN,7,true,false,false,finishing,dribbling
 Freddy Espinal,FW,R,30,COL,6,false,false,false,finishing,dribbling

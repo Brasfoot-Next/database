@@ -9,9 +9,13 @@ Anderson,CB,R,31,BRA,5,true,false,false,stamina,pace
 Jonathan Costa,CB,R,32,BRA,5,false,false,false,tackling,heading
 Breno Bora,CB,R,25,BRA,7,false,false,false,marking,heading
 Samuel Lucas,CB,R,24,BRA,6,false,false,false,heading,stamina
+César Martins,CB,L,34,BRA,7,false,false,false,tackling,heading
+Lucas Rodrigues,CB,R,24,BRA,7,false,false,false,tackling,stamina
 Willian Formiga,FB,L,31,BRA,5,false,false,false,tackling,stamina
 Hayner,FB,L,31,BRA,5,true,false,false,tackling,pace
 Igor Cariús,FB,R,33,BRA,6,true,false,false,crossing,pace
+Eduardo Ribeiro,FB,R,25,BRA,5,false,false,false,crossing,pace
+Rafael Santos,FB,L,28,BRA,4,false,false,false,pace,crossing
 João Vieira,MF,L,29,BRA,1,true,false,false,passing,stamina
 Willian Maranhão,MF,L,31,BRA,7,true,false,false,tackling,marking
 Marquinhos Gabriel,MF,R,36,BRA,6,false,false,false,pace,dribbling
@@ -20,6 +24,7 @@ Enzo,MF,R,24,BRA,7,false,false,false,passing,stamina
 Nathan Camargo,MF,L,21,BRA,6,false,false,false,stamina,tackling
 Higor Meritão,MF,R,32,BRA,6,true,false,false,pace,dribbling
 Dodô,MF,L,32,BRA,6,true,false,false,finishing,pace
+Lourenço,MF,R,29,BRA,6,false,false,false,passing,playmaking
 André Luis,FW,R,29,BRA,4,false,false,false,pace,finishing
 Lincoln,FW,R,26,BRA,5,false,false,false,pace,finishing
 Ryan,FW,R,26,BRA,4,false,false,false,pace,dribbling
@@ -29,3 +34,4 @@ Dellatorre,FW,R,34,BRA,5,false,false,false,heading,stamina
 Emerson Urso,FW,R,25,BRA,5,false,false,false,dribbling,playmaking
 Janderson,FW,L,27,BRA,7,true,false,false,heading,finishing
 Gustavo Puskas,FW,R,19,BRA,6,false,false,false,crossing,pace
+Fabinho,FW,R,27,BRA,7,false,false,false,finishing,stamina

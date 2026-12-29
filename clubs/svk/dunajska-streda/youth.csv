@@ -1,7 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Krisztian Benes,GK,L,19,SVK,3,true,false,false,positioning,penalty-saving
 Nicolas Bajnoczi,GK,L,18,SVK,9,true,false,false,reflexes,positioning
-Krisztian Bari,FB,L,19,SVK,8,true,false,false,finishing,passing
 Dominik Frtala,FB,R,18,SVK,5,true,false,false,pace,marking
 Mate Vass,FB,R,18,SVK,5,true,false,false,marking,finishing
 Denis Richnavsky,CB,R,19,SVK,10,true,false,false,tackling,stamina

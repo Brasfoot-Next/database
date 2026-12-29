@@ -5,7 +5,7 @@ reputation = 2
 colors = ["#000000", "#F0F0F0"]
 
 [stadium]
-name = "Municipal"
+name = "Stadionul Municipal Sibiu"
 capacity = 12363
 
 [coach]

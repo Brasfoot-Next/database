@@ -9,7 +9,7 @@ Tomas Ostrak,FW,R,26,CZE,5,false,false,false,dribbling,passing
 Akil Watts,FB,R,26,USA,8,true,false,false,pace,stamina
 Jeong Sang Bin,FW,R,24,KOR,4,false,false,false,pace,dribbling
 Miguel Perez,MF,R,21,USA,5,false,false,false,dribbling,passing
-Célio Pompeu,FW,L,26,BRA,8,false,false,false,dribbling,pace
+Célio Pompeu,FW,L,26,BRA,8,true,false,false,dribbling,pace
 Tomas Totland,FW,R,27,NOR,4,true,false,false,pace,stamina
 Timo Baumgartl,CB,R,30,GER,5,false,false,false,heading,tackling
 Fallou Fall,CB,L,22,SEN,8,true,false,false,tackling,marking
@@ -18,7 +18,7 @@ Jayden Reid,FB,L,25,USA,5,true,false,false,pace,stamina
 Kyle Hiebert,CB,L,29,CAN,3,false,false,false,stamina,tackling
 Joseph Zalinsky,FB,R,23,USA,5,false,false,false,pace,stamina
 Devin Padelford,CB,L,23,USA,6,false,false,false,marking,tackling
-Simon Becher,FW,R,27,USA,7,false,false,false,finishing,dribbling
+Simon Becher,FW,R,27,USA,7,true,false,false,finishing,dribbling
 Tyson Pearce,MF,R,19,USA,3,false,false,false,pace,passing
 Mykhi Joyner,FW,L,20,USA,5,false,false,false,pace,crossing
 Michael Wentzel,CB,R,24,USA,6,false,false,false,stamina,tackling

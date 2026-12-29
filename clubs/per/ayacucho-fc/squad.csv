@@ -7,9 +7,8 @@ Manuel Ganoza,CB,R,25,PER,7,true,false,false,tackling,heading
 Alonso Yovera,CB,R,25,PER,3,true,false,false,tackling,stamina
 Alonso Tamariz,CB,R,25,PER,4,false,false,false,marking,pace
 Dylan Caro,CB,R,25,PER,5,false,false,false,tackling,finishing
-Jonathan Bilbao,CB,R,27,VEN,9,false,false,false,tackling,marking
+Jonathan Bilbao,CB,R,27,VEN,9,true,false,false,tackling,marking
 José Ataupillco,CB,R,25,PER,4,false,false,false,tackling,stamina
-Jean Franco Falconí,FB,L,25,PER,8,true,false,false,tackling,finishing
 Hans Aquino,FB,R,25,PER,6,true,false,false,heading,stamina
 Brackson León,FB,R,25,PER,6,false,false,false,tackling,pace
 Sthefano Muñoz,FB,R,25,PER,3,false,false,false,tackling,marking
@@ -30,4 +29,3 @@ Kenyi Barrios,FW,R,25,PER,5,false,false,false,finishing,heading
 Royer Salcedo,FW,R,25,PER,3,false,false,false,pace,finishing
 Kevin Ferreyra,FW,R,25,PER,5,false,false,false,finishing,pace
 Juan Lucumí,FW,R,25,COL,7,false,false,false,dribbling,passing
-Franco Caballero,FW,R,25,ARG,7,false,false,false,finishing,pace

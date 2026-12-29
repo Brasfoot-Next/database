@@ -3,7 +3,6 @@ Gaspar Servio,GK,R,34,ARG,7,false,false,false,reflexes,penalty-saving
 Aldo Pérez,GK,R,27,PAR,6,true,false,false,rushing-out,reflexes
 Imanol Segovia,CB,R,27,ARG,8,true,false,false,stamina,heading
 Alcides Barbotte,CB,R,26,PAR,5,true,false,false,passing,stamina
-Sebastián Zaracho,CB,R,26,PAR,6,false,false,false,tackling,marking
 Thiago Servín,CB,L,25,PAR,5,false,false,false,tackling,heading
 César Ramírez,CB,R,24,PAR,3,false,false,false,marking,tackling
 Mariano Ramos,FB,L,24,ARG,10,true,false,false,tackling,marking
@@ -15,7 +14,7 @@ Agustín Manzur,MF,R,26,PLE,4,false,false,false,passing,finishing
 Matías López,MF,L,24,PAR,5,false,false,false,dribbling,pace
 Ricardo Quiñónez,MF,R,27,PAR,5,true,false,false,passing,stamina
 Giovanni Gómez,MF,L,20,PAR,6,false,false,false,playmaking,passing
-Diego Fernández,MF,L,26,PAR,7,false,false,false,passing,pace
+Diego Fernández,MF,L,26,PAR,7,true,false,false,passing,pace
 Marcos Gómez,MF,R,26,PAR,7,false,false,false,passing,tackling
 Jesús Llano,MF,L,27,PAR,7,true,false,false,dribbling,pace
 Luis Martínez,MF,R,28,PAR,7,true,false,false,passing,pace

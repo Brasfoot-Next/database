@@ -7,14 +7,13 @@ O'Farril,CB,R,24,CUB,3,false,false,false,tackling,heading
 Hayr Zayas,CB,R,24,CUB,6,false,false,false,tackling,pace
 Arnaldy Ramírez,MF,R,24,CUB,8,true,false,false,dribbling,passing
 José Luis Rodríguez,MF,R,24,CUB,4,true,false,false,tackling,passing
-Dairon D. Reyes,MF,R,24,CUB,3,true,false,false,marking,passing
 Alex Luis Sarmiento,MF,R,24,CUB,8,true,false,false,finishing,playmaking
 Enzo Viamontes,MF,R,24,CUB,7,false,false,false,finishing,playmaking
 Daniel Marín,FW,R,24,CUB,7,true,false,false,heading,pace
 Cristian Rodriguez,FW,R,24,CUB,8,true,false,false,dribbling,passing
 Yoandir Puga,FW,R,38,CUB,3,true,false,false,dribbling,finishing
-Alexander Grave de Peralta,FW,R,24,CUB,9,false,false,false,finishing,heading
-Yankarlos Iglesias,FW,R,24,CUB,8,false,false,false,finishing,pace
+Alexander Grave de Peralta,FW,R,24,CUB,9,true,false,false,finishing,heading
+Yankarlos Iglesias,FW,R,24,CUB,8,true,false,false,finishing,pace
 Brian Romero,FW,R,24,CUB,6,false,false,false,finishing,heading
 ,GK,L,25,CUB,8,false,false,false,rushing-out,penalty-saving
 ,FB,L,33,CUB,5,false,false,false,marking,finishing

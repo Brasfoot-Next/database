@@ -1,6 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Kevin Dawson,GK,R,34,URU,5,false,false,false,reflexes,positioning
-Bruno Simone,GK,L,24,URU,6,false,false,false,penalty-saving,reflexes
+Bruno Simone,GK,L,24,URU,6,true,false,false,penalty-saving,reflexes
 Daniel Martínez,CB,R,21,URU,7,false,false,false,marking,stamina
 Guillermo de los Santos,CB,R,34,URU,6,true,false,false,tackling,heading
 Geanfranco Rodríguez,CB,R,21,URU,5,true,false,false,tackling,heading
@@ -8,9 +8,8 @@ Francisco Sorondo,CB,R,19,URU,4,false,false,false,heading,stamina
 Axel Frugone,FB,L,23,URU,4,true,false,false,tackling,pace
 Valentín Rodríguez,FB,R,25,URU,5,true,false,false,tackling,pace
 Mateo Caballero,FB,R,20,URU,7,false,false,false,tackling,marking
-Marco Saravia,FB,R,27,PER,7,false,false,false,heading,stamina
+Marco Saravia,FB,R,27,PER,7,true,false,false,heading,stamina
 Germán Barrios,MF,R,24,URU,6,true,false,false,passing,tackling
-Mauricio Amaro,MF,L,24,URU,5,true,false,false,playmaking,finishing
 Nicolás Wunsch,MF,R,25,URU,8,true,false,false,pace,dribbling
 Xavier Biscayzacú,MF,R,21,MEX,8,true,false,false,playmaking,passing
 Lucas de los Santos,MF,R,25,URU,4,false,false,false,tackling,marking

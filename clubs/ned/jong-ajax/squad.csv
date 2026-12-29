@@ -11,7 +11,7 @@ Fouad Zahouani,CB,R,20,MAR,4,false,false,false,tackling,finishing
 Avery Appiah,FB,L,20,NED,4,true,false,false,tackling,pace
 Jahyendrow Amour,FB,R,25,NED,7,true,false,false,heading,stamina
 Luuk Beekman,FB,R,25,NED,7,false,false,false,tackling,finishing
-Sinclair de Falco,FB,R,25,NED,8,false,false,false,tackling,finishing
+Sinclair de Falco,FB,R,25,NED,8,true,false,false,tackling,finishing
 Mohamed Abdalla,MF,R,17,NED,5,true,false,false,tackling,passing
 Levi Acheampong,MF,R,25,NED,5,true,false,false,playmaking,passing
 Abdoulaye Camara,MF,R,18,FRA,6,true,false,false,playmaking,passing
@@ -25,7 +25,7 @@ Jan Faberski,FW,R,20,POL,6,true,false,false,pace,finishing
 David Kalokoh,FW,R,21,SLE,4,false,false,false,dribbling,passing
 Elias Mechrouh,FW,R,25,MAR,4,false,false,false,pace,finishing
 Luca Messori,FW,R,19,NED,3,false,false,false,pace,finishing
-Anass Moumane,FW,R,25,MAR,9,false,false,false,heading,pace
+Anass Moumane,FW,R,25,MAR,9,true,false,false,heading,pace
 Pharell Nash,FW,R,18,NED,8,false,false,false,dribbling,finishing
 Diego Pugno,FW,R,20,ITA,7,false,false,false,finishing,heading
 Leo Salazar,FW,R,25,NED,4,false,false,false,pace,finishing

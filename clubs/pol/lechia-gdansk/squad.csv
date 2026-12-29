@@ -2,21 +2,20 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Rifet Kapic,MF,L,31,BIH,7,true,false,false,stamina,passing
 Tomasz Neugebauer,MF,R,23,POL,5,true,false,false,stamina,passing
 Alvis Jaunzems,FB,R,27,POL,6,true,false,false,stamina,pace
-Aleksandar Cirkovic,FW,L,24,SRB,7,false,false,false,finishing,pace
+Aleksandar Cirkovic,FW,L,24,SRB,7,true,false,false,finishing,pace
 Camilo Mena,FW,R,23,COL,5,true,false,false,pace,stamina
-Bartlomiej Kludka,FB,R,24,POL,7,false,false,false,pace,stamina
+Bartlomiej Kludka,FB,R,24,POL,7,true,false,false,pace,stamina
 Bohdan Viunnyk,MF,R,24,UKR,2,false,false,false,stamina,pace
 Tomasz Wojtowicz,FW,L,22,POL,6,false,false,false,pace,passing
-Matus Vojtko,FB,L,25,SVK,4,true,false,false,pace,stamina
 Anton Tsarenko,MF,R,22,UKR,5,true,false,false,pace,dribbling
-Milosz Kalahur,FB,L,27,POL,7,false,false,false,stamina,pace
+Milosz Kalahur,FB,L,27,POL,7,true,false,false,stamina,pace
 Mohamed Awad Alla,FW,R,24,ERI,4,false,false,false,pace,finishing
 Michal Glogowski,FW,R,21,POL,5,false,false,false,pace,heading
 Bujar Pllana,CB,R,24,POL,6,true,false,false,stamina,pace
-Matej Rodin,CB,R,30,CRO,7,false,false,false,heading,stamina
+Matej Rodin,CB,R,30,CRO,7,true,false,false,heading,stamina
 Bogdan Sarnavskyi,GK,R,31,UKR,3,false,false,false,reflexes,positioning
 Szymon Weirauch,GK,R,22,POL,5,false,false,false,reflexes,penalty-saving
-,GK,R,23,POL,7,false,false,false,reflexes,positioning
+,GK,R,23,POL,7,true,false,false,reflexes,positioning
 ,CB,L,32,POL,3,false,false,false,tackling,marking
 ,CB,R,19,POL,6,false,false,false,tackling,heading
 ,MF,R,28,POL,5,false,false,false,marking,passing

@@ -1,7 +1,7 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Yang Hyung-mo,GK,R,35,KOR,6,false,false,false,positioning,reflexes
 Kim Joon Hong,GK,R,27,KOR,5,false,false,false,reflexes,penalty-saving
-Lee Gyeong-jun,GK,R,26,KOR,8,false,false,false,penalty-saving,reflexes
+Lee Gyeong-jun,GK,R,26,KOR,8,true,false,false,penalty-saving,reflexes
 Mo Gyeong-bin,CB,R,26,KOR,5,true,false,false,tackling,pace
 Song Ju-hun,CB,R,32,KOR,6,true,false,false,heading,stamina
 Ko Jong-hyun,CB,R,26,KOR,7,false,false,false,tackling,heading

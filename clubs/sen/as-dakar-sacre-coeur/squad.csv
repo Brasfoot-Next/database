@@ -1,7 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Seydou Ba,GK,R,25,SEN,7,true,false,false,reflexes,penalty-saving
 El Hadji Diouf,GK,L,18,SEN,4,false,false,false,rushing-out,reflexes
-Alioune Sarr Ndao,GK,R,25,SEN,5,false,false,false,reflexes,rushing-out
 Mor Ka,CB,R,25,SEN,6,true,false,false,heading,tackling
 Boubacar Sané,CB,R,25,SEN,7,true,false,false,heading,tackling
 Abdoulaye Diouf,CB,L,32,SEN,4,false,false,false,passing,marking

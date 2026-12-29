@@ -1,6 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Ángelo Campos,GK,R,33,PER,7,false,false,false,reflexes,positioning
-Ricardo Bettocchi,GK,R,27,PER,5,true,false,false,positioning,reflexes
+Ángelo Campos,GK,R,33,PER,7,true,false,false,reflexes,positioning
 Ignacio Barrios,GK,R,36,URU,4,false,false,false,positioning,rushing-out
 Bruno Duarte,CB,R,31,ARG,4,true,false,false,stamina,heading
 Manuel Ganoza,CB,R,30,PER,6,true,false,false,marking,passing

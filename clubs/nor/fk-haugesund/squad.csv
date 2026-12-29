@@ -20,8 +20,7 @@ Lars Tanggaard Eide,MF,R,19,NOR,5,false,false,false,pace,stamina
 Ismael Petcho Camara,FW,R,19,CIV,6,false,false,false,pace,dribbling
 Havard Vatland Karlsen,FW,L,24,NOR,7,false,false,false,pace,finishing
 Ismael Seone,FW,R,21,BFA,7,false,false,false,pace,finishing
-Mathias Bakken Myklebust,FB,L,20,NOR,10,false,false,false,stamina,pace
-Ilir Kukleci,CB,R,27,NOR,4,true,false,false,tackling,stamina
+Mathias Bakken Myklebust,FB,L,20,NOR,10,true,false,false,stamina,pace
 Mikkel Fischer,CB,L,22,DEN,5,true,false,false,pace,tackling
 Miika Koskela,CB,R,23,FIN,6,false,false,false,pace,tackling
 Amund Wichne,GK,R,29,NOR,1,true,false,false,reflexes,positioning

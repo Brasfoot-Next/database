@@ -1,7 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Ederson Cabezas,GK,R,25,COL,4,true,false,false,reflexes,positioning
 Geovanni Banguera,GK,R,31,COL,9,false,false,false,positioning,reflexes
-Luis Marquinez,GK,L,25,COL,7,false,false,false,reflexes,penalty-saving
 Fáiner Torijano,CB,L,37,COL,4,false,false,false,marking,passing
 Joyce Ossa,CB,R,25,COL,3,true,false,false,tackling,stamina
 Derik Osede,CB,R,33,ESP,7,false,false,false,marking,pace
@@ -20,7 +19,7 @@ Yeison Tolosa,MF,R,27,COL,7,true,false,false,tackling,passing
 Yéiler Góez,MF,R,27,COL,7,false,false,false,playmaking,passing
 David Guerrero,MF,R,25,COL,6,false,false,false,marking,stamina
 Matías Pisano,MF,R,35,ARG,5,false,false,false,playmaking,dribbling
-Frank Martínez,MF,R,25,COL,9,false,false,false,playmaking,finishing
+Frank Martínez,MF,R,25,COL,9,true,false,false,playmaking,finishing
 Gian Cabezas,MF,L,20,COL,7,false,false,false,passing,stamina
 Willian Ordóñez,MF,R,21,COL,6,false,false,false,tackling,passing
 Jorge Obregón,FW,R,29,COL,3,true,false,false,finishing,pace

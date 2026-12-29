@@ -1,5 +1,4 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Hugo Gaona,GK,R,21,PAR,7,false,false,false,rushing-out,positioning
 Alejandro Machuca,GK,R,27,PAR,1,true,false,false,rushing-out,reflexes
 Marcos Giménez,GK,R,22,PAR,5,false,false,false,rushing-out,reflexes
 Jose Arias,CB,R,25,PAR,6,true,false,false,heading,tackling

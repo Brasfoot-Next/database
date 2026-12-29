@@ -8,7 +8,7 @@ Alex Custodio,CB,L,25,VEN,6,false,false,false,heading,tackling
 Álvaro Ampuero,CB,L,34,PER,7,false,false,false,stamina,heading
 Gu-rum Choi,CB,R,28,PER,3,true,false,false,marking,tackling
 Ricardo Lagos,FB,L,33,PER,7,false,false,false,stamina,passing
-José Bolívar,FB,L,26,PER,8,false,false,false,stamina,pace
+José Bolívar,FB,L,26,PER,8,true,false,false,stamina,pace
 Marlon Ruidías,FB,L,30,PER,4,true,false,false,passing,crossing
 José Zevallos,FB,R,27,PER,5,true,false,false,dribbling,pace
 Miguel Aucca,MF,R,28,PER,8,true,false,false,finishing,passing

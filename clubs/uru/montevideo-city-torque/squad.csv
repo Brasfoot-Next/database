@@ -6,14 +6,13 @@ Eduardo Agüero,CB,L,24,URU,7,true,false,false,heading,passing
 Gary Kagelmacher,CB,R,38,URU,6,false,false,false,marking,tackling
 José Tarán,CB,R,23,URU,2,false,false,false,marking,heading
 Fabricio Silveira,CB,R,23,URU,5,false,false,false,marking,passing
-Valentino Würth,FB,L,21,URU,7,false,false,false,pace,tackling
+Valentino Würth,FB,L,21,URU,7,true,false,false,pace,tackling
 Franco Pizzichillo,FB,L,30,URU,5,false,false,false,tackling,marking
 Nahuel Leivas,FB,L,22,URU,4,false,false,false,stamina,pace
 Ezequiel Busquets,FB,L,26,URU,5,false,false,false,tackling,pace
 Juan Quintana,FB,L,26,URU,6,true,false,false,pace,crossing
 Facundo Silvera,FB,R,29,URU,7,true,false,false,crossing,passing
 Pablo Siles,MF,L,29,URU,3,true,false,false,playmaking,dribbling
-Bautista Kociubinski,MF,R,27,ARG,8,true,false,false,marking,passing
 Ramiro Lecchini,MF,L,20,URU,7,false,false,false,finishing,stamina
 Gonzalo Montes,MF,L,32,URU,7,true,false,false,stamina,tackling
 Lucas Duré,MF,L,22,URU,4,false,false,false,passing,playmaking
@@ -21,6 +20,6 @@ Luka Andrade,FW,R,19,ARG,6,true,false,false,playmaking,finishing
 Salomón Rodríguez,FW,L,26,URU,3,true,false,false,heading,finishing
 Nahuel Da Silva,FW,R,21,URU,5,false,false,false,dribbling,pace
 Ignacio Molina,FW,R,19,URU,5,false,false,false,finishing,heading
-Diogo Guzmán,FW,R,22,ARG,6,false,false,false,finishing,heading
+Diogo Guzmán,FW,R,22,ARG,6,true,false,false,finishing,heading
 Facundo Martínez,FW,L,20,ARG,5,false,false,false,pace,finishing
 Andrés Muñoz,FW,R,21,URU,7,false,false,false,dribbling,finishing

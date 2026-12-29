@@ -1,12 +1,13 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Alcides Benítez,GK,R,25,PAR,3,false,false,false,tackling,pace
+Alcides Benítez,GK,R,25,PAR,3,true,false,false,tackling,pace
+Raúl Carreras,GK,R,25,PAR,5,false,false,false,positioning,reflexes
 Diego Menghi,CB,R,41,ARG,4,false,false,false,tackling,finishing
 Gustavo Noguera,CB,R,39,PAR,7,false,false,false,tackling,stamina
 Néstor González,CB,R,24,PAR,9,true,false,false,tackling,marking
 Julio Irrazábal,CB,R,33,ARG,6,false,false,false,tackling,marking
 Cristhian Aguada,CB,R,24,PAR,4,false,false,false,heading,stamina
 Jorge Paredes,CB,R,24,PAR,6,false,false,false,tackling,stamina
-Kevin Agüero,CB,R,24,PAR,8,false,false,false,tackling,stamina
+Kevin Agüero,CB,R,24,PAR,8,true,false,false,tackling,stamina
 Isidro Saldívar,FB,L,24,PAR,5,true,false,false,tackling,pace
 Sergio Vergara,FB,R,37,PAR,7,true,false,false,marking,pace
 Ariel Coronel,FB,R,24,PAR,5,false,false,false,tackling,marking
@@ -15,10 +16,9 @@ Luis Cáceres,MF,R,38,PAR,6,true,false,false,tackling,marking
 Rolando Villagra,MF,R,24,PAR,9,true,false,false,marking,passing
 Eduardo Aranda,MF,R,41,PAR,8,false,false,false,playmaking,pace
 Cristian Sosa,MF,R,24,PAR,6,true,false,false,playmaking,finishing
-Walter Rodríguez,MF,R,31,PAR,2,true,false,false,passing,stamina
 Fernando Bracho,MF,R,24,PAR,5,false,false,false,marking,stamina
 Osmar Molinas,MF,R,39,PAR,7,false,false,false,finishing,passing
-Juan Acosta,MF,R,24,PAR,9,false,false,false,tackling,marking
+Juan Acosta,MF,R,24,PAR,9,true,false,false,tackling,marking
 Iván Saldívar,MF,R,24,PAR,6,false,false,false,marking,stamina
 Ramiro Bernal,MF,R,24,PAR,7,false,false,false,tackling,passing
 Roger Rojas,MF,R,24,PAR,4,false,false,false,marking,passing
@@ -29,7 +29,6 @@ Santiago Salcedo,FW,R,33,PAR,6,true,false,false,finishing,pace
 Dionisio Pérez,FW,R,24,PAR,9,true,false,false,finishing,dribbling
 Edsson Riveros,FW,R,24,PAR,7,false,false,false,dribbling,passing
 Oliver Matessich,FW,R,24,PAR,6,false,false,false,heading,pace
-Junior Marabel,FW,R,29,PAR,7,false,false,false,finishing,stamina
 Maicol Fernández,FW,R,24,PAR,6,false,false,false,finishing,pace
 Fabio Escobar,FW,R,44,PAR,8,false,false,false,dribbling,finishing
 Cristian López,FW,R,24,PAR,7,false,false,false,pace,finishing

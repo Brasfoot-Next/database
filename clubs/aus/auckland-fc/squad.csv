@@ -14,9 +14,8 @@ Dan Hall,CB,R,27,AUS,5,false,false,false,pace,stamina
 Marlee Francois,FW,L,23,AUS,6,false,false,false,pace,dribbling
 Sam Cosgrove,FW,R,29,ENG,8,false,false,false,stamina,heading
 Adama Coulibaly,CB,R,21,NZL,4,true,false,false,pace,passing
-Liam Gillion,FW,L,23,NZL,5,false,false,false,pace,dribbling
 Finn Mckenlay,MF,R,21,NZL,6,true,false,false,playmaking,passing
-Oliver Middleton,MF,R,20,NZL,10,false,false,false,pace,playmaking
+Oliver Middleton,MF,R,20,NZL,10,true,false,false,pace,playmaking
 Jonty Bidois,FW,R,21,NZL,5,false,false,false,pace,stamina
 Oliver Sail,GK,R,30,NZL,7,false,false,false,penalty-saving,reflexes
 Michael Woud,GK,L,27,NZL,3,true,false,false,penalty-saving,reflexes

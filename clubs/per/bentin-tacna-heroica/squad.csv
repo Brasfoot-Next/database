@@ -1,12 +1,10 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Luis Pretel,GK,R,25,PER,8,true,false,false,positioning,rushing-out
 Michael Sotillo,GK,R,42,PER,5,false,false,false,positioning,rushing-out
-Elliot Chipana,GK,R,25,PER,7,false,false,false,rushing-out,penalty-saving
+Elliot Chipana,GK,R,25,PER,7,true,false,false,rushing-out,penalty-saving
 Oscar Sainz,CB,R,25,ARG,6,true,false,false,tackling,pace
 Renato Suárez,CB,R,25,PER,7,true,false,false,marking,pace
 Kevin Flores,FB,L,25,PER,8,true,false,false,tackling,marking
 John Fajardo,FB,R,25,PER,5,true,false,false,tackling,pace
-Michael Kaufman,FB,R,25,PER,4,false,false,false,tackling,pace
 José Manzaneda,FB,R,32,PER,4,false,false,false,tackling,marking
 Félix Banega,MF,R,30,ARG,3,true,false,false,marking,passing
 Jeremi Escate,MF,R,24,PER,8,true,false,false,playmaking,pace

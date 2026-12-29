@@ -21,7 +21,7 @@ Horacio Orzán,MF,R,38,ARG,5,false,false,false,pace,stamina
 Cristian Bordacahar,FW,R,35,ARG,7,false,false,false,pace,dribbling
 Lautaro Guzmán,FW,L,26,ARG,2,false,false,false,pace,playmaking
 Bernardo Cuesta,FW,R,38,ARG,8,false,false,false,heading,finishing
-Patricio Núñez,FW,R,22,PER,10,false,false,false,finishing,heading
+Patricio Núñez,FW,R,22,PER,10,true,false,false,finishing,heading
 Ryu Yabiku,FW,R,22,PER,4,false,false,false,finishing,stamina
 Matias Zegarra,FW,R,22,PER,5,false,false,false,finishing,heading
 Franco Zanelatto,FW,L,26,PER,6,true,false,false,finishing,dribbling

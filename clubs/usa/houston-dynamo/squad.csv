@@ -6,7 +6,7 @@ Antônio Carlos,CB,R,33,BRA,5,true,false,false,heading,tackling
 Lucas Halter,CB,R,26,BRA,8,true,false,false,tackling,marking
 Reese Miller,CB,R,26,USA,4,false,false,false,tackling,marking
 Agustin Resch,CB,R,26,ARG,7,false,false,false,tackling,stamina
-Franco Negri,FB,L,31,ARG,8,false,false,false,pace,stamina
+Franco Negri,FB,L,31,ARG,8,true,false,false,pace,stamina
 Felipe Andrade,FB,L,24,BRA,6,true,false,false,pace,stamina
 Marcelo Saracchi,FB,R,28,URU,7,true,false,false,pace,stamina
 Artur,MF,L,30,BRA,5,true,false,false,stamina,tackling

@@ -1,14 +1,13 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Gabriel Werner,GK,R,23,BRA,5,false,false,false,penalty-saving,reflexes
 Matheus Aurélio,GK,R,27,BRA,4,false,false,false,reflexes,positioning
-Kainã,GK,R,24,BRA,7,false,false,false,positioning,rushing-out
+Kainã,GK,R,24,BRA,7,true,false,false,positioning,rushing-out
 Eduardo Doma,CB,R,28,BRA,6,true,false,false,marking,passing
 Heitor,CB,R,26,BRA,8,false,false,false,tackling,heading
 Rafael Thyere,CB,R,33,BRA,6,false,false,false,heading,marking
 Kauan Faria,CB,R,24,BRA,6,false,false,false,heading,marking
 Victor Caetano,CB,R,29,BRA,7,true,false,false,heading,stamina
 Vinicius Eduardo,CB,R,22,BRA,7,false,false,false,marking,stamina
-Everton,FB,L,31,BRA,6,true,false,false,pace,tackling
 Bruno Pacheco,FB,L,35,BRA,8,false,false,false,crossing,pace
 Mancha,FB,R,25,BRA,7,true,false,false,passing,pace
 Robert Santos,MF,R,23,BRA,6,true,false,false,dribbling,playmaking
@@ -16,7 +15,7 @@ Giovanni Augusto,MF,R,37,BRA,9,true,false,false,stamina,tackling
 Bruno Matias,MF,R,27,BRA,7,true,false,false,passing,stamina
 Vinicius Balieiro,MF,R,27,BRA,6,false,false,false,playmaking,dribbling
 David Antunes,MF,R,21,BRA,5,false,false,false,dribbling,playmaking
-Bruno Tubarão,MF,R,31,BRA,9,false,false,false,finishing,playmaking
+Bruno Tubarão,MF,R,31,BRA,9,true,false,false,finishing,playmaking
 Max Alves,MF,R,25,BRA,9,false,false,false,playmaking,passing
 Camilo,MF,R,27,BRA,5,true,false,false,marking,passing
 Rosivan,MF,R,24,BRA,7,false,false,false,marking,pace

@@ -10,7 +10,6 @@ Mamadou Diatta,CB,R,20,SEN,7,false,false,false,tackling,pace
 Balla Guissé,CB,R,25,SEN,3,false,false,false,heading,stamina
 Kabinet Kouyaté,CB,R,23,GUI,5,false,false,false,heading,stamina
 Madieng Ndiaye,CB,R,28,SEN,5,true,false,false,marking,passing
-Falilou Fall,FB,R,23,SEN,6,true,false,false,tackling,marking
 Papa Gaye,FB,R,22,SEN,7,false,false,false,crossing,pace
 Adama Barry,FB,R,23,SEN,2,true,false,false,marking,crossing
 Youssoupha Camara,MF,R,20,SEN,5,false,false,false,tackling,passing
@@ -30,6 +29,6 @@ Abdoulaye Faty,FW,R,21,SEN,9,false,false,false,finishing,heading
 Saliou Guèye,FW,R,24,SEN,5,false,false,false,dribbling,playmaking
 Souleymane Coly,FW,R,25,SEN,6,true,false,false,finishing,stamina
 Sadraque Monteiro,FW,R,20,GNB,7,false,false,false,heading,finishing
-Almamy Fall,FW,R,23,SEN,10,false,false,false,pace,finishing
+Almamy Fall,FW,R,23,SEN,10,true,false,false,pace,finishing
 Mamadou Soumaré,FW,L,20,SEN,4,false,false,false,finishing,dribbling
 Mandione Mbaye,FW,R,23,SEN,5,false,false,false,pace,dribbling

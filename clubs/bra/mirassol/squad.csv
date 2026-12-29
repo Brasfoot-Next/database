@@ -6,7 +6,7 @@ Thomazella,GK,R,36,BRA,9,true,false,false,rushing-out,reflexes
 Lucas Oliveira,CB,L,30,BRA,7,true,false,false,tackling,marking
 Willian Machado,CB,R,30,BRA,5,true,false,false,heading,tackling
 João Victor,CB,R,29,BRA,6,false,false,false,pace,dribbling
-Gabriel,CB,L,23,BRA,10,false,false,false,passing,marking
+Gabriel,CB,L,23,BRA,10,true,false,false,passing,marking
 Marcelinho,CB,R,24,BRA,6,false,false,false,tackling,stamina
 Reinaldo,FB,L,37,BRA,5,true,false,false,tackling,pace
 Victor Luís,FB,L,33,BRA,6,false,false,false,pace,tackling
@@ -18,8 +18,6 @@ Shaylon,MF,R,29,BRA,6,true,false,false,stamina,passing
 Denilson,MF,L,25,BRA,6,true,false,false,pace,dribbling
 Chico Kim,MF,R,35,BRA,5,false,false,false,stamina,tackling
 José Aldo,MF,R,28,BRA,7,true,false,false,pace,dribbling
-Neto Moura,MF,L,30,BRA,5,true,false,false,passing,stamina
-Eduardo,MF,L,37,BRA,1,false,false,false,playmaking,passing
 Gustavo Cazonatti,MF,L,30,BRA,6,false,false,false,playmaking,passing
 Wallisson,MF,R,29,BRA,4,false,false,false,playmaking,passing
 Zé Roberto,FW,R,33,BRA,7,true,false,false,finishing,heading
@@ -29,5 +27,4 @@ Fernandinho,FW,R,29,BRA,7,false,false,false,finishing,heading
 Bruno Santos,FW,R,30,BRA,7,false,false,false,heading,stamina
 Alesson,FW,R,27,BRA,6,false,false,false,dribbling,playmaking
 Edson Carioca,FW,R,29,BRA,6,false,false,false,finishing,heading
-Carlos Eduardo,FW,R,30,BRA,7,false,false,false,dribbling,pace
 André Luis,FW,R,32,BRA,5,false,false,false,pace,finishing

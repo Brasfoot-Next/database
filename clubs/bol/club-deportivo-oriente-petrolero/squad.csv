@@ -1,5 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Alejandro Torres,GK,R,28,BOL,6,true,false,false,reflexes,rushing-out
+Abraham Mendoza,GK,R,23,BOL,5,false,false,false,positioning,reflexes
 Sebastián Álvarez,CB,L,24,BOL,7,true,false,false,heading,stamina
 Andrés Ariza,CB,R,28,COL,3,true,false,false,heading,passing
 Danco,CB,R,33,BOL,5,false,false,false,tackling,marking

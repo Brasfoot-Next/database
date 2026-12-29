@@ -2,7 +2,7 @@ name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Carlos González,GK,R,28,VEN,6,false,false,false,positioning,rushing-out
 Giancarlo Schiavone,GK,R,34,VEN,5,false,false,false,positioning,penalty-saving
 Diego Ochoa,GK,R,21,VEN,7,true,false,false,positioning,penalty-saving
-Rubén Ramírez,CB,R,31,VEN,8,false,false,false,tackling,marking
+Rubén Ramírez,CB,R,31,VEN,8,true,false,false,tackling,marking
 Williams Velásquez,CB,R,29,VEN,4,true,false,false,tackling,marking
 Adrián Martínez,CB,L,33,VEN,4,true,false,false,tackling,heading
 Diego Rinaldi,CB,R,23,VEN,5,false,false,false,stamina,heading

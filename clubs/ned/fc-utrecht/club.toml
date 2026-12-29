@@ -9,5 +9,5 @@ name = "Stadion Galgenwaard"
 capacity = 23750
 
 [coach]
-name = "Mark Otten (a.i.)"
+name = "Mark Otten"
 country = "NED"

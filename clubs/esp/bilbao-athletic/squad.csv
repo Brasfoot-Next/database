@@ -7,12 +7,12 @@ Ander Izagirre,CB,R,24,ESP,4,false,false,false,heading,stamina
 Beñat Larrea,CB,R,24,ESP,7,false,false,false,heading,stamina
 Danel Belategi,FB,R,24,ESP,5,true,false,false,tackling,finishing
 Telmo Zarandona,FB,R,24,ESP,7,false,false,false,tackling,stamina
-Ilyas El Youbi,FB,R,24,MAR,9,false,false,false,tackling,marking
+Ilyas El Youbi,FB,R,24,MAR,9,true,false,false,tackling,marking
 Eñaut Lete,MF,R,24,ESP,7,true,false,false,marking,stamina
 Efe Korkut,MF,R,20,TUR,7,true,false,false,playmaking,passing
 Beñat García,MF,R,24,ESP,7,true,false,false,marking,pace
-Javi Sola,MF,R,24,ESP,9,false,false,false,playmaking,dribbling
-Eneko Ellakuria,MF,R,24,ESP,9,false,false,false,finishing,passing
+Javi Sola,MF,R,24,ESP,9,true,false,false,playmaking,dribbling
+Eneko Ellakuria,MF,R,24,ESP,9,true,false,false,finishing,passing
 Peio Huestamendia,FW,R,24,ESP,6,true,false,false,finishing,stamina
 Asier Hierro,FW,R,21,ESP,8,false,false,false,heading,pace
 Ander Peciña,FW,R,24,ESP,5,false,false,false,dribbling,finishing

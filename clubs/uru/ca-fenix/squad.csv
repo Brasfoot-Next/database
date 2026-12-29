@@ -5,7 +5,7 @@ Emiliano Márquez,GK,R,24,URU,7,false,false,false,rushing-out,reflexes
 Agustín Requena,GK,L,29,URU,5,false,false,false,penalty-saving,reflexes
 Maximiliano Perg,CB,R,35,URU,5,true,false,false,tackling,heading
 Guillermo Pereira,CB,R,25,URU,6,true,false,false,tackling,pace
-Agustín Chopitea,CB,R,27,URU,8,false,false,false,heading,stamina
+Agustín Chopitea,CB,R,27,URU,8,true,false,false,heading,stamina
 Adrián Argachá,CB,R,40,URU,4,false,false,false,marking,pace
 Facundo Rodríguez,FB,L,32,URU,1,true,false,false,pace,finishing
 Santiago Franca,FB,R,25,URU,4,true,false,false,crossing,passing
@@ -16,10 +16,9 @@ Diego Vicente,MF,R,28,URU,5,false,false,false,finishing,passing
 Fabián Estoyanoff,MF,R,44,URU,4,false,false,false,playmaking,finishing
 Agustín Alfaro,MF,R,24,URU,7,false,false,false,marking,pace
 Braulio Guisolfo,MF,R,24,URU,3,false,false,false,playmaking,dribbling
-Santiago Viera,MF,L,28,URU,8,false,false,false,playmaking,finishing
+Santiago Viera,MF,L,28,URU,8,true,false,false,playmaking,finishing
 Matías Cabrera,MF,R,25,URU,3,true,false,false,dribbling,passing
 Santiago Scotto,MF,R,29,URU,6,false,false,false,tackling,finishing
-Sebastián da Silva,FW,L,26,URU,4,true,false,false,finishing,stamina
 Sergio Cortelezzi,FW,R,32,URU,7,false,false,false,finishing,passing
 Axel Pérez,FW,L,24,URU,5,false,false,false,heading,finishing
 Maximiliano Juambeltz,FW,R,24,URU,6,false,false,false,finishing,passing

@@ -5,7 +5,7 @@ reputation = 2
 colors = ["#F0F0F0", "#B00000"]
 
 [stadium]
-name = "Estádio Municipal"
+name = "Estadio Sierra Nevada"
 capacity = 20000
 
 [coach]

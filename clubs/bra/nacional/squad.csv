@@ -1,23 +1,29 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-,GK,R,32,BRA,4,true,false,false,positioning,reflexes
-,GK,R,29,BRA,6,false,false,false,positioning,penalty-saving
-,GK,R,31,BRA,5,false,false,false,rushing-out,penalty-saving
-,CB,R,28,BRA,4,true,false,false,tackling,pace
-,CB,L,19,BRA,4,true,false,false,tackling,pace
-,CB,R,24,BRA,7,false,false,false,tackling,marking
-,CB,R,23,BRA,8,false,false,false,tackling,marking
-,FB,L,20,BRA,5,true,false,false,marking,finishing
-,FB,R,18,BRA,3,true,false,false,marking,pace
-,FB,L,31,BRA,6,false,false,false,marking,passing
-,FB,R,23,BRA,7,false,false,false,crossing,marking
-,MF,R,24,BRA,3,true,false,false,finishing,passing
-,MF,R,24,BRA,4,true,false,false,playmaking,passing
-,MF,L,32,BRA,3,true,false,false,tackling,finishing
-,MF,R,26,BRA,4,true,false,false,dribbling,passing
-,MF,R,27,BRA,8,false,false,false,playmaking,passing
-,MF,R,23,BRA,4,false,false,false,tackling,passing
-,MF,R,28,BRA,4,false,false,false,tackling,finishing
-,FW,R,31,BRA,6,true,false,false,finishing,heading
-,FW,L,22,BRA,5,true,false,false,finishing,pace
-,FW,L,32,BRA,3,false,false,false,dribbling,passing
-,FW,R,29,BRA,3,false,false,false,finishing,dribbling
+Eugênio Neto,GK,R,25,BRA,6,false,false,false,positioning,penalty-saving
+Matheus Emiliano,GK,R,22,BRA,7,true,false,false,rushing-out,penalty-saving
+Lucas Rhuan,GK,R,20,BRA,6,false,false,false,reflexes,positioning
+Danrlei Santos,CB,R,27,BRA,6,false,false,false,tackling,heading
+Tibúrcio,CB,R,28,BRA,4,false,false,false,tackling,marking
+Helder,CB,R,29,BRA,7,true,false,false,tackling,marking
+Alison,CB,R,26,BRA,7,true,false,false,tackling,marking
+Thiago Lopes,CB,R,25,BRA,6,false,false,false,tackling,pace
+Coppetti,CB,R,26,BRA,5,false,false,false,tackling,marking
+Yuri Ferraz,FB,R,28,BRA,8,true,false,false,marking,crossing
+Lucas Marques,FB,R,27,BRA,7,true,false,false,marking,passing
+Miliano,FB,L,25,BRA,6,false,false,false,crossing,pace
+Erick Varão,MF,R,29,BRA,6,true,false,false,playmaking,dribbling
+Gabriel Henrique,MF,R,25,BRA,4,false,false,false,finishing,passing
+Guilherme Nunes,MF,R,28,BRA,4,false,false,false,tackling,marking
+Wendel Nery,MF,R,24,BRA,5,true,false,false,playmaking,passing
+Diego Torres,MF,R,26,BRA,6,true,false,false,tackling,marking
+Hiago Mendes,MF,R,24,BRA,4,false,false,false,playmaking,finishing
+Nadson,MF,R,35,BRA,4,false,false,false,playmaking,finishing
+Luis Navea,MF,R,24,PER,5,true,false,false,passing,finishing
+Sassá,FW,R,32,BRA,3,false,false,false,dribbling,passing
+Max Nóbrega,FW,R,24,BRA,4,false,false,false,pace,finishing
+Luciano Henrique,FW,R,25,BRA,4,false,false,false,finishing,dribbling
+Gustavo Henrique,FW,R,23,BRA,6,true,false,false,dribbling,passing
+Carlos Cunha,FW,R,24,BRA,5,false,false,false,finishing,pace
+Matheus Souza,FW,R,23,BRA,5,false,false,false,pace,finishing
+Luan Silva,FW,R,27,BRA,7,true,false,false,finishing,dribbling
+Adrien Graffin,FW,R,24,FRA,3,false,false,false,finishing,pace

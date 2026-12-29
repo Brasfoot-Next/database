@@ -1,5 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Emilio Di Fulvio,GK,R,31,ARG,8,true,false,false,rushing-out,penalty-saving
+Moisés Domínguez,GK,R,22,ARG,5,false,false,false,positioning,reflexes
 Joaquín Barro,CB,R,25,ARG,6,true,false,false,tackling,heading
 Guillermo Cosaro,CB,R,24,ARG,6,true,false,false,tackling,pace
 Matías Rapetti,CB,R,24,ARG,4,false,false,false,tackling,marking
@@ -11,7 +12,7 @@ Gastón Yabale,FB,R,32,ARG,5,false,false,false,tackling,marking
 Leonardo López,MF,R,24,ARG,7,true,false,false,marking,passing
 Lautaro Belleggia,MF,R,29,ARG,8,true,false,false,passing,pace
 Esteban González,MF,R,35,URU,4,true,false,false,playmaking,passing
-Matías Palavecino,MF,R,28,ARG,9,false,false,false,dribbling,passing
+Matías Palavecino,MF,R,28,ARG,9,true,false,false,dribbling,passing
 Santiago Rosa,MF,R,29,ARG,5,false,false,false,playmaking,passing
 Francisco Maidana,MF,R,24,ARG,7,false,false,false,tackling,finishing
 Ulises Virreyra,MF,R,29,ARG,7,false,false,false,tackling,finishing

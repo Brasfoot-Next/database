@@ -1,5 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Juan Vergara,GK,R,21,VEN,7,true,false,false,reflexes,penalty-saving
+Angel Moreno,GK,R,25,VEN,5,false,false,false,positioning,reflexes
 Yeferson Escudero,CB,R,28,VEN,3,true,false,false,heading,marking
 Enyerver Bravo,CB,R,19,VEN,5,false,false,false,stamina,heading
 Karim Maaz,CB,R,20,VEN,6,true,false,false,tackling,heading

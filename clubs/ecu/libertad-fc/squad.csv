@@ -5,7 +5,7 @@ Johan Estacio,GK,R,23,ECU,6,false,false,false,dribbling,pace
 Carlos Gruezo,CB,R,28,ECU,6,true,false,false,passing,marking
 Manuel Lucas,CB,R,35,ECU,7,false,false,false,heading,tackling
 Ariel García,CB,R,28,ECU,5,false,false,false,tackling,heading
-Wagner Bardales,CB,R,25,ECU,7,false,false,false,tackling,marking
+Wagner Bardales,CB,R,25,ECU,7,true,false,false,tackling,marking
 Jackson Rodríguez,FB,L,29,ECU,5,true,false,false,pace,crossing
 Stick Castro,FB,R,29,ECU,3,true,false,false,pace,stamina
 Rody Zambrano,FB,R,35,ECU,6,false,false,false,crossing,pace
@@ -15,7 +15,7 @@ Bryan Corozo,MF,L,27,ECU,5,false,false,false,finishing,playmaking
 Jawer Guisamano,MF,R,31,ECU,4,true,false,false,tackling,passing
 Sander Bueno,MF,R,23,ECU,3,false,false,false,pace,dribbling
 Jostin Bravo,MF,R,27,ECU,4,true,false,false,passing,playmaking
-Cristian Valencia,MF,R,25,ECU,7,false,false,false,playmaking,passing
+Cristian Valencia,MF,R,25,ECU,7,true,false,false,playmaking,passing
 Enrique Caicedo,FW,R,25,ECU,4,false,false,false,finishing,heading
 Hancel Batalla,FW,R,30,ECU,1,true,false,false,dribbling,playmaking
 Jhon Cifuente,FW,L,34,ECU,7,false,false,false,playmaking,finishing

@@ -1,5 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Muhamed Madani,GK,R,24,SDN,7,false,false,false,positioning,reflexes
+Muhamed Madani,GK,R,24,SDN,7,true,false,false,positioning,reflexes
 Mohamed Mustafa,GK,R,30,SDN,4,false,false,false,positioning,penalty-saving
 Yaser Awad,CB,R,24,SDN,3,true,false,false,tackling,pace
 Mamudu Kamaradin,CB,R,24,GHA,5,true,false,false,tackling,finishing
@@ -9,7 +9,7 @@ Muhamed Ering,CB,R,24,SDN,5,false,false,false,tackling,heading
 Omar Tamba,CB,R,24,GAM,7,false,false,false,tackling,pace
 Mustafa Karshoum,CB,R,34,SDN,6,false,false,false,heading,stamina
 Bema Sanogo,FB,L,24,BFA,8,true,false,false,tackling,heading
-Steven Ebuela,FB,R,24,COD,9,false,false,false,tackling,marking
+Steven Ebuela,FB,R,24,COD,9,true,false,false,tackling,marking
 Babe Diarra,FB,R,24,MLI,4,false,false,false,heading,stamina
 Abdel Raouf,MF,R,33,SDN,9,true,false,false,tackling,finishing
 Aprocius Petrus,MF,R,27,NAM,5,true,false,false,finishing,passing

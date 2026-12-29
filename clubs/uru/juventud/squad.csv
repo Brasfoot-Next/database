@@ -4,7 +4,7 @@ Nicolás Rossi,GK,R,25,URU,6,false,false,false,finishing,heading
 Nicolás Ruotola,GK,R,25,URU,7,false,false,false,positioning,rushing-out
 Patricio Pernicone,CB,R,25,ARG,4,true,false,false,tackling,pace
 Axel Prado,CB,L,25,URU,7,true,false,false,heading,marking
-David Morosini,CB,R,25,URU,9,false,false,false,tackling,pace
+David Morosini,CB,R,25,URU,9,true,false,false,tackling,pace
 Agustín Pérez,CB,R,30,URU,6,false,false,false,stamina,tackling
 Renzo Rabino,CB,R,25,URU,6,false,false,false,tackling,marking
 Mauricio Rodríguez,CB,R,25,URU,7,false,false,false,tackling,pace
@@ -12,7 +12,7 @@ Federico Barrandeguy,CB,R,30,URU,4,false,false,false,tackling,pace
 Emmanuel Mas,FB,L,37,ARG,6,true,false,false,marking,crossing
 Martín Cáceres,FB,R,39,URU,3,true,false,false,marking,pace
 Ignacio Mujica,FB,R,25,URU,4,false,false,false,tackling,finishing
-Franco Risso,FB,R,25,URU,8,false,false,false,tackling,pace
+Franco Risso,FB,R,25,URU,8,true,false,false,tackling,pace
 Mateo Izaguirre,MF,R,25,URU,8,true,false,false,marking,passing
 Leonel Roldan,MF,R,25,ARG,4,true,false,false,playmaking,finishing
 Emanuel Cecchini,MF,R,30,ARG,7,true,false,false,tackling,heading

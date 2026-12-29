@@ -9,7 +9,7 @@ Uche Obiogumu,FW,L,22,GER,4,false,false,false,pace,stamina
 Martin Thomann,FW,L,32,GER,5,false,false,false,pace,stamina
 Erik Shuranov,FW,R,24,GER,6,false,false,false,pace,heading
 Leonard Langhans,FB,R,27,GER,7,true,false,false,pace,crossing
-Joshua Endres,FW,L,29,GER,7,false,false,false,passing,pace
+Joshua Endres,FW,L,29,GER,7,true,false,false,passing,pace
 Nils Piwernetz,FB,L,26,GER,3,true,false,false,pace,tackling
 Altin Ibisi,MF,L,20,GER,5,false,false,false,pace,marking
 Sebastian Muller,FW,R,25,GER,6,false,false,false,pace,dribbling
@@ -21,10 +21,8 @@ Thomas Meissner,CB,R,35,GER,7,false,false,false,heading,tackling
 Fabio Luque Notaro,FW,R,21,GER,6,false,false,false,pace,heading
 Nico Grimbs,FW,R,22,GER,5,false,false,false,pace,finishing
 Valentin Schmitt,FW,L,20,GER,5,false,false,false,pace,playmaking
-Lucas Zeller,FB,R,26,GER,6,false,false,false,pace,tackling
 Luka Trslic,CB,L,25,GER,1,true,false,false,tackling,pace
 Kevin Frisorger,CB,R,26,GER,5,true,false,false,stamina,pace
 Nick Doktorczyk,CB,R,20,GER,6,false,false,false,tackling,marking
-Maximilian Weisbacker,GK,L,25,GER,7,false,false,false,reflexes,rushing-out
-Toni Stahl,GK,R,26,GER,7,true,false,false,reflexes,penalty-saving
+Maximilian Weisbacker,GK,L,25,GER,7,true,false,false,reflexes,rushing-out
 Emil Zorn,GK,R,20,GER,4,false,false,false,rushing-out,positioning

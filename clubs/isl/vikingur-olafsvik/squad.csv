@@ -1,5 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Jón Kristinn Elíasson,GK,R,24,ISL,9,true,false,false,positioning,rushing-out
+Baldur Olsen,GK,R,19,ISL,5,false,false,false,positioning,reflexes
 Kristófer Áki Hlinason,CB,R,24,ISL,4,true,false,false,tackling,stamina
 Daði Kárason,CB,R,24,ISL,8,true,false,false,tackling,stamina
 Ivan López Cristobal,CB,R,24,ESP,4,true,false,false,tackling,marking

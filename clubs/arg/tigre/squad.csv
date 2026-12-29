@@ -5,10 +5,10 @@ Joaquin Laso,CB,R,36,ARG,6,false,false,false,heading,stamina
 Alan Barrionuevo,CB,L,29,ARG,6,true,false,false,tackling,stamina
 Gonzalo Requena,CB,R,23,ARG,2,false,false,false,tackling,stamina
 Juan Villalba,CB,L,22,ARG,5,false,false,false,stamina,pace
-Tomas Fernandez,CB,R,30,ARG,7,false,false,false,dribbling,stamina
+Tomas Fernandez,CB,R,30,ARG,7,true,false,false,dribbling,stamina
 Luciano Minniti,CB,R,25,ARG,5,false,false,false,tackling,finishing
 Ramon Arias,CB,R,34,URU,5,true,false,false,heading,tackling
-Valentin Moreno,FB,L,25,ARG,7,false,false,false,stamina,pace
+Valentin Moreno,FB,L,25,ARG,7,true,false,false,stamina,pace
 Angelo Marchese,FB,L,24,ARG,4,false,false,false,stamina,pace
 Federico Alvarez,FB,L,32,ARG,7,false,false,false,stamina,pace
 Martin Garay,FB,R,27,ARG,3,true,false,false,pace,stamina

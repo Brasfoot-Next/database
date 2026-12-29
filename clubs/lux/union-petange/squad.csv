@@ -1,5 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Max Komes,GK,R,24,LUX,4,false,false,false,positioning,rushing-out
+Max Komes,GK,R,24,LUX,4,true,false,false,positioning,rushing-out
+Arnold Poos,GK,R,22,LUX,5,false,false,false,positioning,reflexes
 Ayoub Erraji,CB,R,24,GER,8,true,false,false,tackling,marking
 Noé Vechviroon,CB,R,24,GER,6,true,false,false,tackling,finishing
 Steve Noode,CB,R,21,CMR,8,false,false,false,tackling,finishing

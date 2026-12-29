@@ -1,21 +1,27 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Lukas González,GK,R,24,URU,4,true,false,false,positioning,penalty-saving
+Juan Moreno,GK,R,24,COL,6,false,false,false,positioning,reflexes
 Sebastián Diana,CB,R,36,URU,3,false,false,false,marking,heading
 Pablo López,CB,R,25,URU,7,true,false,false,tackling,marking
 Santiago Corbo,CB,R,25,URU,5,true,false,false,tackling,heading
 Camilo Sánchez,CB,R,25,URU,4,false,false,false,tackling,pace
 Federico Alonso,CB,R,35,URU,3,false,false,false,heading,stamina
 Andrés Olivera,CB,R,25,URU,5,false,false,false,tackling,pace
+Jorge Ayala,CB,L,24,URU,6,false,false,false,tackling,pace
 Mauricio Gómez,FB,L,36,URU,5,true,false,false,pace,tackling
 Ayrton Castro,FB,R,25,URU,5,true,false,false,tackling,pace
 Silvio López,FB,R,25,URU,6,false,false,false,marking,pace
-Gastón Ramírez,MF,R,36,URU,6,true,false,false,dribbling,passing
-Guzmán Pereira,MF,R,35,URU,4,false,false,false,marking,passing
-Fabricio Tirado,MF,R,25,ARG,3,true,false,false,playmaking,passing
+Gastón Ramírez,MF,R,36,URU,7,true,false,false,playmaking,dribbling
+Anthony Sosa,MF,R,30,URU,4,true,false,false,marking,pace
+Guzmán Pereira,MF,R,35,URU,4,true,false,false,marking,passing
+Fabricio Tirado,MF,R,25,ARG,3,false,false,false,playmaking,passing
 Oscar Díaz,MF,R,25,URU,5,true,false,false,playmaking,dribbling
 Diego Núñez,MF,R,25,URU,4,false,false,false,tackling,pace
 Ignacio Yepez,FW,R,28,COL,7,true,false,false,finishing,passing
+Axel Pandiani,FW,R,24,URU,7,true,false,false,finishing,dribbling
 Emiliano Saliadarre,FW,R,25,ARG,6,false,false,false,finishing,heading
 Agustín Rodríguez,FW,R,30,URU,6,false,false,false,stamina,tackling
 Facundo Silvera,FW,R,31,URU,7,false,false,false,crossing,passing
 Denis Olivera,FW,R,27,URU,7,false,false,false,finishing,heading
 Juan Facundo Crisafi,FW,R,25,ARG,6,false,false,false,dribbling,finishing
+Sebastián da Silva,FW,R,24,URU,4,false,false,false,pace,dribbling

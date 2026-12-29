@@ -5,7 +5,6 @@ Haris Alic,GK,R,19,SRB,5,false,false,false,rushing-out,positioning
 Aleksandar Miljkovic,CB,L,36,SRB,5,false,false,false,tackling,heading
 Ahmed Hadzimujovic,CB,L,19,SRB,6,true,false,false,tackling,pace
 Stefan Melentijevic,CB,R,22,MNE,1,false,false,false,marking,passing
-Nikola Stankovic,CB,R,25,SRB,7,true,false,false,stamina,passing
 Jovan Marinkovic,CB,R,30,SRB,7,false,false,false,marking,stamina
 Hamad Sacirovic,CB,R,19,SRB,6,false,false,false,heading,tackling
 Max Bilać,CB,R,25,SRB,6,false,false,false,tackling,marking
@@ -23,7 +22,7 @@ Ersan Mavric,MF,R,21,SRB,2,false,false,false,dribbling,playmaking
 Mihajlo Petrovic,MF,R,22,SRB,7,false,false,false,playmaking,passing
 Adem Ljajić,MF,R,35,SRB,5,false,false,false,tackling,finishing
 Ivan Davidovic,MF,L,32,SRB,7,false,false,false,finishing,stamina
-Johnson Dauda,MF,L,21,NGA,10,false,false,false,heading,stamina
+Johnson Dauda,MF,L,21,NGA,10,true,false,false,heading,stamina
 Faris Redžović,MF,R,25,SRB,4,false,false,false,playmaking,finishing
 Hamza Doljanac,MF,R,25,SRB,7,false,false,false,tackling,passing
 Dimitrije Jankovic,MF,R,22,SRB,2,false,false,false,stamina,tackling

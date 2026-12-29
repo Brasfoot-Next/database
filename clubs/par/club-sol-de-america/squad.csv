@@ -1,13 +1,13 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Mathias Bordón,GK,R,23,PAR,4,false,false,false,positioning,rushing-out
-Diego Aranda,GK,R,24,PAR,9,false,false,false,positioning,reflexes
+Diego Aranda,GK,R,24,PAR,9,true,false,false,positioning,reflexes
 Bernardo Medina,GK,R,38,PAR,4,false,false,false,penalty-saving,reflexes
 Gustavo Giménez,CB,R,24,PAR,3,true,false,false,tackling,stamina
 Rodrigo Delvalle (on loan from Club Cerro Porteño),CB,R,25,PAR,6,true,false,false,heading,stamina
 Aquilino Giménez,FB,L,34,PAR,4,true,false,false,crossing,pace
 Víctor Barrios,FB,R,30,PAR,5,true,false,false,crossing,pace
 Ever Cáceres,FB,R,24,PAR,7,false,false,false,tackling,stamina
-Matias Castro,FB,R,24,PAR,9,false,false,false,tackling,pace
+Matias Castro,FB,R,24,PAR,9,true,false,false,tackling,pace
 Ángel Aguayo,MF,R,20,PAR,6,true,false,false,playmaking,finishing
 Jorge Jara,MF,R,35,PAR,9,true,false,false,playmaking,passing
 Mudo Valdez,MF,R,33,PAR,7,true,false,false,finishing,playmaking
@@ -20,7 +20,6 @@ Marcelo Acosta,MF,R,27,PAR,5,false,false,false,tackling,marking
 David Fernández,FW,R,24,PAR,6,true,false,false,finishing,dribbling
 Juan Ojeda,FW,R,28,PAR,5,false,false,false,marking,stamina
 Ronald Roa,FW,R,27,PAR,5,false,false,false,dribbling,playmaking
-Óscar Coronel,FW,R,26,PAR,8,false,false,false,dribbling,finishing
 Fernando Ruiz Díaz,FW,R,25,PAR,2,false,false,false,pace,crossing
 Anthony Graterol,FW,L,32,VEN,7,false,false,false,stamina,pace
 Lisandro Cabrera,FW,R,28,ARG,6,false,false,false,finishing,passing

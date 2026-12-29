@@ -1,5 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Hugo Marques,GK,R,40,ANG,4,true,false,false,reflexes,positioning
+Mário Johnson,GK,R,20,ANG,5,false,false,false,positioning,reflexes
 Núrio Fortuna,CB,R,31,ANG,6,true,false,false,tackling,heading
 Rúben Adérito,CB,R,24,ANG,4,true,false,false,marking,pace
 Léo Bolgado,CB,R,28,BRA,6,false,false,false,tackling,pace

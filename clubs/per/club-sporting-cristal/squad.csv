@@ -3,7 +3,7 @@ Diego Enríquez,GK,R,24,PER,3,true,false,false,penalty-saving,rushing-out
 Renato Solís,GK,R,28,PER,5,false,false,false,penalty-saving,rushing-out
 César Bautista,GK,R,22,PER,6,false,false,false,reflexes,penalty-saving
 Tomás Dulanto,GK,R,21,PER,7,false,false,false,positioning,penalty-saving
-Anderson Villacorta,CB,R,26,PER,9,false,false,false,tackling,stamina
+Anderson Villacorta,CB,R,26,PER,9,true,false,false,tackling,stamina
 Rafael Lutiger,CB,L,25,PER,5,false,false,false,stamina,tackling
 Carlos Salgado,CB,L,21,PER,3,false,false,false,marking,tackling
 Miguel Araujo,CB,R,32,PER,6,true,false,false,stamina,heading

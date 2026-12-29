@@ -7,7 +7,7 @@ Omar Murillo,CB,R,24,PAN,3,false,false,false,heading,stamina
 Carlos Batista,FB,L,24,PAN,6,true,false,false,tackling,marking
 Jan Carlos Vargas,FB,R,31,PAN,8,true,false,false,tackling,marking
 Perea,FB,R,24,PAN,3,false,false,false,heading,stamina
-Molina,FB,R,24,PAN,8,false,false,false,tackling,pace
+Molina,FB,R,24,PAN,8,true,false,false,tackling,pace
 Jerónimo Rodríguez,MF,R,24,COL,7,true,false,false,tackling,marking
 Nicholas Anderson,MF,R,24,PAN,4,true,false,false,playmaking,finishing
 Rudy Yearwood,MF,R,24,PAN,7,true,false,false,passing,pace
@@ -19,4 +19,3 @@ Víctor Medina,FW,R,22,PAN,2,true,false,false,passing,finishing
 Cristian Quintero,FW,R,24,PAN,6,false,false,false,heading,pace
 Jhojan Amaya,FW,R,24,COL,6,false,false,false,finishing,dribbling
 Juan Pablo Muñoz,FW,R,24,COL,3,false,false,false,dribbling,finishing
-Josué Vergara,FW,R,20,PAN,7,false,false,false,heading,pace

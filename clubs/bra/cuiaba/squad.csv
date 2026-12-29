@@ -5,9 +5,8 @@ Marcelo Carné,GK,R,36,BRA,1,false,false,false,rushing-out,reflexes
 Jean Carlos,GK,L,31,BRA,4,false,false,false,pace,stamina
 Vitor Mendes,CB,R,27,BRA,7,false,false,false,tackling,marking
 João Basso,CB,R,29,BRA,4,true,false,false,tackling,pace
-Alan Empereur,CB,L,32,BRA,6,true,false,false,tackling,heading
 Raylan,CB,R,26,BRA,5,false,false,false,tackling,finishing
-Luis Soares,CB,R,22,BRA,10,false,false,false,marking,stamina
+Luis Soares,CB,R,22,BRA,10,true,false,false,marking,stamina
 Igor Inocêncio,FB,L,28,BRA,8,true,false,false,marking,passing
 Tarcísio,FB,L,23,BRA,3,false,false,false,crossing,pace
 Eric,FB,R,26,BRA,6,true,false,false,dribbling,pace

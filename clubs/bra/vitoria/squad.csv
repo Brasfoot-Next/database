@@ -4,12 +4,11 @@ Fintelman,GK,R,25,BRA,5,false,false,false,positioning,reflexes
 Yuri Sena,GK,R,25,BRA,6,false,false,false,positioning,penalty-saving
 Emanuel Brítez,CB,R,34,ARG,7,false,false,false,heading,passing
 Camutanga,CB,R,33,BRA,2,false,false,false,marking,heading
-Kauan Coutinho,CB,R,24,BRA,7,false,false,false,tackling,stamina
+Kauan Coutinho,CB,R,24,BRA,7,true,false,false,tackling,stamina
 Cacá,CB,R,27,BRA,1,true,false,false,heading,marking
 Edenilson,CB,R,24,BRA,6,false,false,false,heading,stamina
 Edu Ribeiro,CB,L,26,BRA,6,false,false,false,tackling,marking
-Luan Cândido,FB,L,25,BRA,5,true,false,false,tackling,marking
-Nathan Mendes,FB,L,24,BRA,8,false,false,false,crossing,passing
+Nathan Mendes,FB,L,24,BRA,8,true,false,false,crossing,passing
 Fabiano,FB,L,26,BRA,5,false,false,false,stamina,crossing
 Mateus Silva,FB,L,28,BRA,6,false,false,false,passing,pace
 Ramon,FB,R,25,BRA,6,true,false,false,marking,pace
@@ -32,6 +31,6 @@ Diego Tarzia,FW,L,23,ARG,7,true,false,false,pace,finishing
 Lucas Silva,FW,R,27,BRA,7,false,false,false,heading,pace
 Fabri,FW,R,26,BRA,7,false,false,false,finishing,heading
 Anderson Pato,FW,L,24,BRA,5,false,false,false,finishing,pace
-Ignacio Laquintana,FW,L,27,URU,9,false,false,false,pace,crossing
+Ignacio Laquintana,FW,L,27,URU,9,true,false,false,pace,crossing
 Renato Kayzer,FW,R,30,BRA,6,false,false,false,finishing,stamina
 Renê,FW,R,23,BRA,6,false,false,false,pace,crossing

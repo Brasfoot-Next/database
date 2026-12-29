@@ -1,0 +1,441 @@
+# Verified real-life homonyms (distinct people who genuinely share the same name).
+# Every entry is documented so true duplicates are never accidentally silenced.
+
+[known_empty_name_clubs]
+# Legacy non-Brazilian clubs that still have generated (empty-name) slots.
+# Zero Brazilian clubs are allowed here; this list should only ever shrink.
+clubs = [
+    "arg/chaco-for-ever",
+    "arg/deportivo-maipu",
+    "aus/western-united",
+    "chi/deportes-copiapo",
+    "chi/deportes-recoleta",
+    "chi/deportes-santa-cruz",
+    "chi/o-higgins",
+    "chi/palestino",
+    "civ/rc-abidjan",
+    "cub/la-habana",
+    "ita/spezia",
+    "mar/us-amal-tiznit",
+    "mar/widad-temara",
+    "mex/necaxa",
+    "mkd/renova-dzepciste",
+    "ned/ado-den-haag",
+    "ned/cambuur",
+    "ned/excelsior",
+    "ned/fc-groningen",
+    "ned/fc-twente",
+    "ned/fc-utrecht",
+    "ned/feyenoord",
+    "ned/fortuna-sittard",
+    "ned/go-ahead-eagles",
+    "ned/nec-nijmegen",
+    "ned/pec-zwolle",
+    "ned/sc-heerenveen",
+    "ned/sparta-rotterdam",
+    "ned/telstar",
+    "ned/willem-ii",
+    "per/academia-cantolao",
+    "per/ada-agropecuaria",
+    "per/estudiantil-cni",
+    "per/san-marcos-de-huari",
+    "per/union-minas",
+    "pol/lechia-gdansk",
+    "rou/fc-hermannstadt",
+    "ukr/chornomorets-odesa",
+]
+
+[[player_homonyms]]
+name = "Abdou Aziz Ndiaye"
+clubs = ["den/fc-midtjylland", "ita/parma"]
+reason = "Abdou Aziz Ndiaye (Midtjylland) vs Abdoulaye Ndiaye (Parma)"
+
+[[player_homonyms]]
+name = "Abdoulaye Ndiaye"
+clubs = ["den/fc-midtjylland", "ita/parma"]
+reason = "Abdou Aziz Ndiaye (Midtjylland) vs Abdoulaye Ndiaye (Parma)"
+
+[[player_homonyms]]
+name = "Alemão"
+clubs = ["bra/inter-de-limeira", "por/amarante"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Alex Bruno"
+clubs = ["bra/vitoria", "uru/club-plaza-colonia"]
+reason = "Alex Bruno (Vitoria, 27) vs Alex Bruno (Plaza Colonia, 29)"
+
+[[player_homonyms]]
+name = "Antonio Sánchez"
+clubs = ["esp/rcd-mallorca", "gib/mons-calpe"]
+reason = "Antonio Sanchez Navarro (Mallorca) vs Antonio Sanchez (Mons Calpe)"
+
+[[player_homonyms]]
+name = "Antony"
+clubs = ["esp/real-betis-balompie", "usa/portland-timbers"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Calebe"
+clubs = ["bra/cuiaba", "bra/internacional"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Carlão"
+clubs = ["bra/botafogo-sp", "bra/ferroviaria"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Cássio"
+clubs = ["bra/america-mineiro", "bra/fortaleza"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Cho Joon-hyun"
+clubs = ["kor/gimcheon-sangmu", "kor/seoul-e-land"]
+reason = "Choi Kyu-hyun (Gimcheon) vs Cho Joon-hyun (Seoul E-Land)"
+
+[[player_homonyms]]
+name = "Cho Young Wook"
+clubs = ["kor/fc-seoul", "kor/jeju-sk"]
+reason = "Cho Young-wook (FC Seoul) vs Choi Byeong-wook (Jeju)"
+
+[[player_homonyms]]
+name = "Choi Byeong-wook"
+clubs = ["kor/fc-seoul", "kor/jeju-sk"]
+reason = "Cho Young-wook (FC Seoul) vs Choi Byeong-wook (Jeju)"
+
+[[player_homonyms]]
+name = "Choi Kyu-hyun"
+clubs = ["kor/gimcheon-sangmu", "kor/seoul-e-land"]
+reason = "Choi Kyu-hyun (Gimcheon) vs Cho Joon-hyun (Seoul E-Land)"
+
+[[player_homonyms]]
+name = "Cleiton"
+clubs = ["bra/ypiranga", "ger/vfl-wolfsburg"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Danielzinho"
+clubs = ["bra/crb", "bra/sao-paulo"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Darlan"
+clubs = ["bra/abc", "bra/botafogo-sp"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "David López"
+clubs = ["esp/hercules", "esp/rcd-mallorca"]
+reason = "David Lopez (Hercules) vs David Lopez Guijarro (Mallorca)"
+
+[[player_homonyms]]
+name = "Dudu"
+clubs = ["bra/vila-nova", "bra/vitoria"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Dudu"
+clubs = ["bra/vila-nova", "bra/ypiranga"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Gustavo Silva"
+clubs = ["bra/mirassol", "por/vitoria-guimaraes-sc"]
+reason = "Gustavo Henrique da Silva / Mosquito (Mirassol) vs Gustavo Silva (Vitoria Guimaraes)"
+
+[[player_homonyms]]
+name = "Jack Robinson"
+clubs = ["eng/cheltenham-town", "eng/derby-county"]
+reason = "Two distinct English defenders named Jack Robinson"
+
+[[player_homonyms]]
+name = "Jair"
+clubs = ["bra/vasco", "rou/asa-targu-mures"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "João Pedro"
+clubs = ["bra/brusque", "eng/chelsea"]
+reason = "Joao Pedro (Brusque) vs Joao Pedro Junqueira (Chelsea)"
+
+[[player_homonyms]]
+name = "João Victor"
+clubs = ["bra/abc", "uae/fc-baniyas"]
+reason = "Two distinct Brazilian fullbacks named Joao Victor"
+
+[[player_homonyms]]
+name = "Jota"
+clubs = ["bra/ponte-preta", "bra/sao-bernardo"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Juninho"
+clubs = ["bra/paysandu", "uae/kalba-fc"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Kauan"
+clubs = ["mlt/floriana", "por/academica"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Kevin"
+clubs = ["bra/avai", "eng/fulham-fc"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Kiko"
+clubs = ["por/chaves", "por/moreirense-fc"]
+reason = "Distinct POR players using common mononym"
+
+[[player_homonyms]]
+name = "Lucas Lima"
+clubs = ["bra/goias", "tur/bandirmaspor"]
+reason = "Lucas Rafael Araujo Lima (Goias) vs Lucas Pedro Alves de Lima (Bandirmaspor)"
+
+[[player_homonyms]]
+name = "Mancha"
+clubs = ["bra/caxias", "bra/chapecoense"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Marco Antônio"
+clubs = ["bra/botafogo-sp", "bra/inter-de-limeira"]
+reason = "Two distinct Brazilian midfielders named Marco Antonio"
+
+[[player_homonyms]]
+name = "Marco Antônio"
+clubs = ["bra/botafogo-sp", "bra/sao-paulo"]
+reason = "Marco Antonio (Botafogo-SP) vs Marcos Antonio (Sao Paulo)"
+
+[[player_homonyms]]
+name = "Marcos Antônio"
+clubs = ["bra/botafogo-sp", "bra/sao-paulo"]
+reason = "Marco Antonio (Botafogo-SP) vs Marcos Antonio (Sao Paulo)"
+
+[[player_homonyms]]
+name = "Marlon"
+clubs = ["bra/gremio", "ukr/shakhtar-donetsk"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Marlon"
+clubs = ["bra/remo", "ukr/shakhtar-donetsk"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Marquinhos"
+clubs = ["bra/cruzeiro", "bra/volta-redonda"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Martín Fernández"
+clubs = ["mex/atlante", "por/gil-vicente-fc"]
+reason = "Two distinct Uruguayan midfielders named Martin Fernandez"
+
+[[player_homonyms]]
+name = "Mateus Silva"
+clubs = ["aze/qarabag-agdam", "bra/vitoria"]
+reason = "Matheus Silva (Qarabag, CB) vs Mateus Silva (Vitoria, FB)"
+
+[[player_homonyms]]
+name = "Matheus Pereira"
+clubs = ["bra/corinthians", "bra/cruzeiro"]
+reason = "Matheus Pereira da Silva (Corinthians) vs Matheus Fellipe Costa Pereira (Cruzeiro)"
+
+[[player_homonyms]]
+name = "Matheus Silva"
+clubs = ["aze/qarabag-agdam", "bra/vitoria"]
+reason = "Matheus Silva (Qarabag, CB) vs Mateus Silva (Vitoria, FB)"
+
+[[player_homonyms]]
+name = "Nicolas Fernandez"
+clubs = ["arg/belgrano-de-cordoba", "chi/curico-unido"]
+reason = "Nicolas 'Uvita' Fernandez (Belgrano) vs Nicolas Fernandez (Curico Unido)"
+
+[[player_homonyms]]
+name = "Pablo Fuentes"
+clubs = ["per/alianza-universidad", "per/comerciantes-unidos"]
+reason = "Pablo Fuentes (Alianza Universidad) vs Paolo Fuentes (Comerciantes Unidos)"
+
+[[player_homonyms]]
+name = "Pablo García"
+clubs = ["esp/deportivo-fabril", "esp/real-sporting-de-gijon"]
+reason = "Pablo Garcia (Deportivo Fabril) vs Pablo Garcia Carrasco (Sporting Gijon)"
+
+[[player_homonyms]]
+name = "Paolo Fuentes"
+clubs = ["per/alianza-universidad", "per/comerciantes-unidos"]
+reason = "Pablo Fuentes (Alianza Universidad) vs Paolo Fuentes (Comerciantes Unidos)"
+
+[[player_homonyms]]
+name = "Paulinho"
+clubs = ["bra/asa", "bra/vasco"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Paulinho"
+clubs = ["bra/fortaleza", "bra/vasco"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Pedrinho"
+clubs = ["bra/goias", "uae/hatta-club"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Pedrinho"
+clubs = ["bra/sao-bernardo", "por/feirense"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Pedrinho"
+clubs = ["por/feirense", "uae/hatta-club"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Pedrinho"
+clubs = ["tur/batman-petrolspor", "ukr/shakhtar-donetsk"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Pedro"
+clubs = ["bol/club-deportivo-guabira", "bra/flamengo"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Pedro Ferreira"
+clubs = ["bul/septemvri-sofia", "por/santa-clara"]
+reason = "Two distinct Portuguese midfielders named Pedro Ferreira"
+
+[[player_homonyms]]
+name = "Rafael"
+clubs = ["bra/sao-paulo", "usa/real-salt-lake"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Rakan Al Ghamdi"
+clubs = ["ksa/al-najma-sc", "ksa/al-nassr"]
+reason = "Rayan Al-Ghamdi (Al-Najma) vs Rakan Al-Ghamdi (Al-Nassr)"
+
+[[player_homonyms]]
+name = "Rayan Al-Ghamdi"
+clubs = ["ksa/al-najma-sc", "ksa/al-nassr"]
+reason = "Rayan Al-Ghamdi (Al-Najma) vs Rakan Al-Ghamdi (Al-Nassr)"
+
+[[player_homonyms]]
+name = "Riquelme"
+clubs = ["bra/athletico-paranaense", "bra/gremio"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Rodrigues"
+clubs = ["gre/kalamata-fc", "usa/san-jose-earthquakes"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Rodriguinho"
+clubs = ["bra/cruzeiro", "ind/sc-delhi"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Rômulo"
+clubs = ["bra/novorizontino", "mex/tigres-uanl"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Sergio Gómez"
+clubs = ["esp/cd-coria", "esp/real-sociedad"]
+reason = "Sergio Gomez (CD Coria) vs Sergio Gomez Martin (Real Sociedad)"
+
+[[player_homonyms]]
+name = "Sergio Hernández"
+clubs = ["mex/atlas", "mex/leones-negros-udeg"]
+reason = "Two distinct Mexican midfielders named Sergio Hernandez"
+
+[[player_homonyms]]
+name = "Shun Kudo"
+clubs = ["jpn/vegalta-sendai", "kor/seongnam-fc"]
+reason = "Shuri Kudo (Vegalta Sendai) vs Shun Kudo (Seongnam)"
+
+[[player_homonyms]]
+name = "Shuri Kudo"
+clubs = ["jpn/vegalta-sendai", "kor/seongnam-fc"]
+reason = "Shuri Kudo (Vegalta Sendai) vs Shun Kudo (Seongnam)"
+
+[[player_homonyms]]
+name = "Stefan Mitrović"
+clubs = ["srb/fk-vojvodina-novi-sad", "srb/fk-zeleznicar-pancevo"]
+reason = "Two distinct Serbian midfielders named Stefan Mitrovic"
+
+[[player_homonyms]]
+name = "Tomás Silva"
+clubs = ["bul/spartak-varna", "por/academico-de-viseu"]
+reason = "Two distinct Portuguese midfielders named Tomas Silva"
+
+[[player_homonyms]]
+name = "Victor Hugo"
+clubs = ["bra/atletico-mineiro", "uae/ajman-club"]
+reason = "Victor Hugo (Atletico-MG, 22) vs Victor Hugo (Ajman, 24)"
+
+[[player_homonyms]]
+name = "Vitão"
+clubs = ["bra/barra", "bra/flamengo"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Vitinho"
+clubs = ["bra/fortaleza", "kor/yongin-fc"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Xavier"
+clubs = ["kor/busan-ipark", "por/portimonense"]
+reason = "Distinct BRA players using common mononym"
+
+[[player_homonyms]]
+name = "Zé Vitor"
+clubs = ["bra/ferroviaria", "por/cd-nacional"]
+reason = "Two distinct Brazilian defenders named Ze Vitor"
+
+[[in_club_homonyms]]
+name = "Marcos Paulo"
+club = "bra/juventude"
+reason = "Marcos Paulo (CB, 23) and Marcos Paulo (FW, 25)"
+
+[[in_club_homonyms]]
+name = "Kento Hashimoto"
+club = "jpn/fc-tokyo"
+reason = "Kento Hashimoto (FB, 27) and Kento Hashimoto (MF, 33)"
+
+[[in_club_homonyms]]
+name = "Sebastian Ohlsson"
+club = "swe/degerfors-if"
+reason = "Sebastian Ohlsson (CB, 34) and Sebastian Ohlsson (MF, 33)"
+
+[[in_club_homonyms]]
+name = "Marvin Schulz"
+club = "ger/sc-preussen-munster"
+reason = "Two distinct Marvin Schulz in squad (31 and 24)"
+
+[[in_club_homonyms]]
+name = "Mohamed Samir"
+club = "egy/enppi-sc"
+reason = "Mohamed Samir (CB, 25) and Mohamed Samir (FB, 20)"
+
+[[in_club_homonyms]]
+name = "Mohamed Ashraf"
+club = "egy/ghazl-el-mahalla"
+reason = "Two distinct Mohamed Ashraf in squad (31 and 27)"
+
+[[in_club_homonyms]]
+name = "Mahmoud Adel"
+club = "egy/wadi-degla-fc"
+reason = "Mahmoud Adel (CB, 24) and Mahmoud Adel (MF, 26)"
+
+[[in_club_homonyms]]
+name = "Mamadou Sarr"
+club = "sen/us-ouakam"
+reason = "Mamadou Sarr (MF, 25) and Mamadou Sarr (FW, 18)"

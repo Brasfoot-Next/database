@@ -8,7 +8,7 @@ Fernando Aguilar,CB,R,29,BOL,7,true,false,false,heading,stamina
 Joaquín Lencinas,CB,R,38,ARG,3,false,false,false,marking,stamina
 Sebastian Villarroel,FB,L,19,BOL,5,false,false,false,pace,stamina
 Jhoni Ramallo,FB,R,23,BOL,6,true,false,false,pace,stamina
-Gonzalo Vaca,FB,L,23,BOL,7,false,false,false,passing,crossing
+Gonzalo Vaca,FB,L,23,BOL,7,true,false,false,passing,crossing
 Edwin Tumiri,FB,L,20,BOL,4,false,false,false,stamina,pace
 Miguel Paredes,FB,L,28,BOL,5,true,false,false,pace,tackling
 Luis Serrano,MF,R,28,BOL,6,true,false,false,stamina,pace
@@ -20,7 +20,6 @@ Walter Araujo,MF,R,30,PAR,4,true,false,false,dribbling,pace
 Fabricio Vasquez,FW,L,23,BOL,5,false,false,false,pace,finishing
 Alex Cáceres,FW,R,30,PAR,6,false,false,false,crossing,pace
 David Ribera,FW,R,25,BOL,4,false,false,false,finishing,dribbling
-Roler Ferrufino,FW,R,25,BOL,5,true,false,false,finishing,dribbling
 Sebastián Galindo,FW,R,25,BOL,6,false,false,false,pace,crossing
 Juan Ignacio Goyeneche,FW,R,25,ARG,7,false,false,false,heading,stamina
 Moisés Calero,FW,R,27,BOL,4,true,false,false,stamina,pace

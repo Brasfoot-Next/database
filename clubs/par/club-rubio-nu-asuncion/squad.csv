@@ -4,7 +4,7 @@ Táles Wastowski,GK,R,25,BRA,3,false,false,false,reflexes,positioning
 Franco Fragueda,GK,R,27,ARG,5,true,false,false,positioning,rushing-out
 Javier Vallejos,CB,R,24,PAR,5,true,false,false,tackling,stamina
 Jorge González,CB,R,31,PAR,6,true,false,false,stamina,heading
-Pedro Álvarez,CB,R,27,PAR,9,false,false,false,tackling,stamina
+Pedro Álvarez,CB,R,27,PAR,9,true,false,false,tackling,stamina
 Renzo Arzamendia,CB,R,24,ARG,7,false,false,false,tackling,stamina
 Diego Velázquez,CB,R,25,PAR,7,false,false,false,tackling,stamina
 Brian Blasi,CB,R,30,ARG,5,false,false,false,marking,stamina
@@ -22,7 +22,6 @@ Octavio Alfonso,MF,L,22,PAR,2,false,false,false,passing,dribbling
 Pablo Ayala,MF,L,33,PAR,7,false,false,false,stamina,tackling
 Gustavo Manzur,MF,L,32,PAR,2,false,false,false,stamina,tackling
 Pedro Báez,FW,R,29,PAR,4,true,false,false,finishing,stamina
-Juan Giménez,FW,L,27,PAR,7,true,false,false,finishing,stamina
 César Villagra,FW,L,39,PAR,6,false,false,false,finishing,dribbling
 Elías Sarquis,FW,R,37,PAR,9,false,false,false,heading,stamina
 Sebastián Ruíz Díaz,FW,R,24,PAR,6,false,false,false,heading,pace

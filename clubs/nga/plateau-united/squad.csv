@@ -1,5 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 John Amah,GK,R,24,NGA,7,true,false,false,reflexes,positioning
+Chinedu Anozie,GK,R,19,NGA,5,false,false,false,positioning,reflexes
 Raymond Aniako,CB,R,24,NGA,3,true,false,false,tackling,pace
 Amietimi Enewarikpemi,CB,R,24,NGA,4,true,false,false,tackling,pace
 Mustapha Abdullahi,CB,R,24,NGA,4,false,false,false,tackling,marking

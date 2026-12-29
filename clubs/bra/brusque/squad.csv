@@ -1,7 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Matheus Nogueira,GK,R,24,BRA,6,true,false,false,penalty-saving,reflexes
 Paulo Gianezini,GK,R,24,BRA,6,false,false,false,rushing-out,penalty-saving
-José Vinicius,GK,R,24,BRA,7,false,false,false,rushing-out,penalty-saving
+José Vinicius,GK,R,24,BRA,7,true,false,false,rushing-out,penalty-saving
 Lucas Moura,GK,R,24,BRA,7,false,false,false,positioning,reflexes
 Jeferson,CB,R,30,BRA,9,true,false,false,tackling,marking
 João Maistro,CB,R,24,BRA,4,true,false,false,tackling,finishing

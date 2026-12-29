@@ -10,16 +10,15 @@ Cameron Harper,MF,R,24,USA,6,false,false,false,pace,dribbling
 Dylan Nealis,FB,R,28,USA,7,true,false,false,pace,marking
 Wikelman Carmona,FW,L,23,VEN,5,true,false,false,pace,dribbling
 Mohammed Sofo,FW,L,21,GHA,6,false,false,false,pace,dribbling
-Dennis Gjengaar,FW,R,22,NOR,7,false,false,false,pace,stamina
+Dennis Gjengaar,FW,R,22,NOR,7,true,false,false,pace,stamina
 Juan Jose Mina,FB,R,22,COL,6,false,false,false,pace,crossing
 Ronald Donkor,MF,L,21,GHA,2,true,false,false,dribbling,passing
 Serge Ngoma,FW,R,21,USA,7,false,false,false,pace,dribbling
 Tim Parker,CB,R,33,USA,5,false,false,false,heading,stamina
 Rafael Mosquera,FW,L,21,PAN,6,false,false,false,pace,dribbling
-Curtis Ofori,FB,L,20,USA,8,false,false,false,pace,stamina
+Curtis Ofori,FB,L,20,USA,8,true,false,false,pace,stamina
 Julian Hall,FW,L,18,USA,5,true,false,false,pace,dribbling
-Carlos Miguel Coronel,GK,R,29,PAR,6,false,false,false,reflexes,positioning
-Roald Mitchell,FW,R,23,USA,9,false,false,false,pace,finishing
+Roald Mitchell,FW,R,23,USA,9,true,false,false,pace,finishing
 John Mccarthy,GK,R,34,USA,4,true,false,false,reflexes,rushing-out
 AJ Marcucci,GK,R,27,USA,6,false,false,false,rushing-out,reflexes
 Aidan Stokes,GK,R,18,ENG,3,false,false,false,penalty-saving,reflexes

@@ -5,7 +5,7 @@ reputation = 2
 colors = ["#D02020", "#FFFFFF"]
 
 [stadium]
-name = "Municipal"
+name = "Stadionul Municipal Botoșani"
 capacity = 7782
 
 [coach]

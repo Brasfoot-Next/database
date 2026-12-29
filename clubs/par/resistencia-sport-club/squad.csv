@@ -6,7 +6,7 @@ Franco Lo Tártaro,GK,R,24,ARG,6,false,false,false,positioning,penalty-saving
 Tobías Castellano,CB,R,27,PAR,7,true,false,false,heading,tackling
 Oscar Brizuela,CB,R,24,ARG,9,true,false,false,tackling,pace
 Fabricio Romero,CB,R,24,PAR,3,false,false,false,tackling,finishing
-Renato Mencía,CB,R,24,PAR,8,false,false,false,tackling,stamina
+Renato Mencía,CB,R,24,PAR,8,true,false,false,tackling,stamina
 Adrián Vargas,CB,R,24,PAR,6,false,false,false,tackling,marking
 Bruno Sierich,CB,R,24,PAR,6,false,false,false,tackling,marking
 Eduardo Duarte,CB,R,24,PAR,7,false,false,false,tackling,stamina
@@ -16,7 +16,7 @@ Adrián Portillo,CB,L,28,PAR,5,false,false,false,marking,heading
 Nelson Ruiz,FB,L,24,PAR,7,true,false,false,tackling,marking
 Gilberto Pérez,FB,R,24,PAR,7,true,false,false,tackling,marking
 Edson Acevedo,FB,R,24,COL,7,false,false,false,tackling,stamina
-Juan Recalde,FB,R,24,PAR,8,false,false,false,marking,pace
+Juan Recalde,FB,R,24,PAR,8,true,false,false,marking,pace
 Rodrigo Vera,MF,R,31,PAR,5,true,false,false,playmaking,passing
 Carlos Romero,MF,R,26,PAR,6,true,false,false,heading,pace
 Jorge Giménez,MF,R,24,PAR,4,false,false,false,tackling,marking

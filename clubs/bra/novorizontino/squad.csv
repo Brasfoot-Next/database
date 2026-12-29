@@ -11,10 +11,12 @@ Alexis Alvariño,CB,R,26,ARG,5,false,false,false,marking,heading
 Gabriel Bahia,CB,R,28,BRA,7,false,false,false,heading,tackling
 Renato Palm,CB,R,35,BRA,4,false,false,false,marking,passing
 Arthur Barbosa,CB,R,24,BRA,5,false,false,false,tackling,heading
+Jefferson Maciel,CB,R,24,BRA,6,false,false,false,marking,tackling
 Madson,FB,L,34,BRA,3,true,false,false,marking,crossing
 Sander,FB,L,36,BRA,6,false,false,false,stamina,crossing
 Maykon Jesus,FB,L,21,BRA,5,false,false,false,marking,crossing
 Jhilmar Lora,FB,R,26,PER,8,true,false,false,stamina,pace
+Marcelo Hermes,FB,L,31,BRA,5,false,false,false,dribbling,pace
 Luís Oyama,MF,R,29,BRA,6,true,false,false,stamina,passing
 Rômulo,MF,R,25,BRA,4,false,false,false,pace,heading
 Tavinho,MF,L,22,BRA,6,false,false,false,tackling,passing
@@ -25,6 +27,8 @@ Marlon,MF,L,36,BRA,8,false,false,false,finishing,passing
 Hector,MF,R,24,BRA,4,false,false,false,playmaking,dribbling
 Miguel Contiero,MF,R,24,BRA,4,false,false,false,passing,pace
 Juninho,MF,R,25,BRA,5,true,false,false,dribbling,passing
+Neto Moura,MF,L,30,BRA,5,false,false,false,passing,stamina
+Eduardo,MF,L,37,BRA,1,false,false,false,playmaking,passing
 Ronald Barcellos,FW,R,24,BRA,5,false,false,false,finishing,stamina
 Christian Ortíz,FW,R,34,ARG,6,false,false,false,playmaking,passing
 Carlão,FW,L,34,BRA,7,false,false,false,finishing,pace
@@ -35,3 +39,5 @@ Nicolas Careca,FW,R,29,BRA,5,false,false,false,pace,crossing
 Jardiel,FW,R,21,BRA,6,false,false,false,playmaking,finishing
 Reidiney,FW,R,24,BRA,3,false,false,false,pace,dribbling
 Hélio Borges,FW,R,26,BRA,6,true,false,false,pace,crossing
+Carlos Eduardo,FW,R,30,BRA,7,false,false,false,dribbling,pace
+Perotti,FW,R,29,BRA,5,false,false,false,dribbling,passing

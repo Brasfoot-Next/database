@@ -1,23 +1,24 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-,GK,R,21,BRA,7,true,false,false,positioning,reflexes
-,GK,L,28,BRA,6,false,false,false,positioning,rushing-out
-,GK,R,31,BRA,4,false,false,false,reflexes,positioning
-,CB,R,18,BRA,3,true,false,false,tackling,heading
-,CB,L,19,BRA,4,true,false,false,tackling,heading
-,CB,R,24,BRA,7,false,false,false,tackling,finishing
-,CB,R,27,BRA,5,false,false,false,tackling,marking
-,FB,L,19,BRA,5,true,false,false,marking,finishing
-,FB,R,21,BRA,8,true,false,false,crossing,marking
-,FB,L,22,BRA,5,false,false,false,marking,crossing
-,FB,L,26,BRA,6,false,false,false,marking,passing
-,MF,R,18,BRA,3,true,false,false,passing,finishing
-,MF,R,31,BRA,6,true,false,false,tackling,pace
-,MF,R,31,BRA,7,true,false,false,playmaking,passing
-,MF,L,33,BRA,8,true,false,false,finishing,passing
-,MF,L,25,BRA,8,false,false,false,tackling,pace
-,MF,L,21,BRA,7,false,false,false,tackling,pace
-,MF,L,24,BRA,7,false,false,false,passing,finishing
-,FW,L,24,BRA,8,true,false,false,dribbling,finishing
-,FW,R,19,BRA,6,true,false,false,finishing,heading
-,FW,R,22,BRA,6,false,false,false,finishing,heading
-,FW,L,30,BRA,5,false,false,false,finishing,pace
+Dheimison Martins,GK,R,35,BRA,6,false,false,false,positioning,penalty-saving
+Giovanni Tiepo,GK,R,27,BRA,8,true,false,false,positioning,rushing-out
+Afonso,CB,R,28,BRA,5,false,false,false,tackling,heading
+Islan,CB,R,26,BRA,7,true,false,false,tackling,heading
+Valdo,CB,R,33,BRA,5,false,false,false,tackling,heading
+Thomas Kayck,CB,R,29,BRA,7,true,false,false,tackling,heading
+Zulu,CB,R,25,BRA,5,false,false,false,tackling,marking
+Cedric,FB,R,28,BRA,8,true,false,false,marking,crossing
+Kelvyn Ramos,FB,L,26,BRA,6,true,false,false,crossing,marking
+Caíque,FB,L,24,BRA,3,false,false,false,marking,passing
+Jhony Douglas,MF,R,28,BRA,6,true,false,false,playmaking,finishing
+Randerson,MF,R,25,BRA,4,false,false,false,tackling,marking
+Giva,MF,R,29,BRA,4,false,false,false,finishing,passing
+Rafinha Potiguar,MF,R,25,BRA,8,true,false,false,tackling,marking
+Bismark Ferreira,MF,R,27,BRA,6,true,false,false,playmaking,finishing
+Danrley,MF,R,24,BRA,6,true,false,false,playmaking,passing
+Guilherme Borges,MF,R,25,BRA,3,false,false,false,tackling,marking
+Garraty,MF,R,23,BRA,4,false,false,false,playmaking,passing
+Thálisson,MF,R,22,BRA,5,false,false,false,playmaking,finishing
+Buga,MF,R,24,BRA,4,false,false,false,playmaking,dribbling
+Rafinha,FW,R,27,BRA,4,true,false,false,pace,finishing
+Rafa Marcos,FW,R,25,BRA,8,true,false,false,dribbling,passing
+Calyson,FW,R,24,BRA,7,false,false,false,finishing,passing

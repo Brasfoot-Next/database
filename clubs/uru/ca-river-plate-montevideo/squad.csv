@@ -1,10 +1,11 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Damián Frascarelli,GK,L,41,URU,10,true,false,false,positioning,penalty-saving
+Ricardo Mello,GK,R,25,URU,5,false,false,false,positioning,reflexes
 Facundo Pérez,CB,L,24,URU,5,true,false,false,tackling,stamina
 Dylan Gissi,CB,R,35,SUI,3,false,false,false,tackling,marking
 Lautaro Pertusatti,CB,R,25,URU,3,true,false,false,tackling,stamina
 Christian Almeida,CB,R,37,URU,7,false,false,false,marking,pace
-Emilio Crespo,CB,R,31,URU,7,false,false,false,marking,heading
+Emilio Crespo,CB,R,31,URU,7,true,false,false,marking,heading
 Lorenzo González,CB,L,23,URU,1,false,false,false,marking,passing
 Franco Cabrera,FB,L,23,URU,6,true,false,false,dribbling,pace
 Lucas Camejo,FB,L,21,URU,7,false,false,false,marking,pace
@@ -18,4 +19,3 @@ Tiziano Correa,FW,R,23,URU,6,true,false,false,heading,stamina
 Agustín Vera,FW,R,24,URU,6,false,false,false,finishing,stamina
 Inti López,FW,R,22,ITA,5,false,false,false,finishing,stamina
 Matías Mier,FW,R,33,URU,7,false,false,false,dribbling,finishing
-Diego Sánchez,FW,R,26,URU,5,true,false,false,heading,pace

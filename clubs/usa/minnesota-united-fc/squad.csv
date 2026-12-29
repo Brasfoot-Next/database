@@ -12,8 +12,9 @@ Michael Boxall,CB,R,38,NZL,7,false,false,false,tackling,marking
 Nicolas Romero,CB,L,22,ARG,1,true,false,false,tackling,marking
 Anthony Markanich Jr,FW,L,26,USA,5,true,false,false,pace,tackling
 Jefferson Diaz,CB,L,25,COL,6,false,false,false,stamina,marking
-Carlos Harvey,CB,R,26,PAN,7,false,false,false,tackling,passing
+Carlos Harvey,CB,R,26,PAN,7,true,false,false,tackling,passing
 DJ Taylor,FB,R,29,USA,2,false,false,false,pace,stamina
 Morris Duggan,CB,L,25,GER,5,true,false,false,tackling,pace
 Loic Mesanvi,FW,L,23,USA,6,false,false,false,pace,finishing
-Alec Smir,GK,R,27,USA,5,false,false,false,penalty-saving,rushing-out
+Alec Smir,GK,R,27,USA,5,true,false,false,penalty-saving,rushing-out
+Drake Callender,GK,R,22,USA,5,false,false,false,reflexes,positioning

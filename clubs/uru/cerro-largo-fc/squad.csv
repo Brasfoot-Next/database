@@ -1,5 +1,6 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Lukas González,GK,R,26,URU,5,false,false,false,reflexes,penalty-saving
+Adolfo Flores,GK,R,25,URU,5,false,false,false,positioning,reflexes
+Federico Pintado,GK,R,22,URU,6,true,false,false,reflexes,positioning
 Gabriel Chocobar,CB,R,28,ARG,6,true,false,false,marking,tackling
 Alexis Piegas,CB,R,26,URU,6,true,false,false,stamina,heading
 Lucas Correa,CB,R,42,URU,7,false,false,false,tackling,marking
@@ -14,9 +15,9 @@ Sebastián Assís,MF,R,33,URU,8,true,false,false,passing,playmaking
 Nicolás Bertocchi,MF,R,37,ARG,5,false,false,false,stamina,passing
 Bruno Hernández,MF,L,23,URU,4,false,false,false,pace,dribbling
 Gustavo Viera,FW,R,26,URU,7,true,false,false,pace,stamina
-Maximiliano Añasco,FW,R,25,URU,7,false,false,false,finishing,heading
+Maximiliano Añasco,FW,R,25,URU,7,true,false,false,finishing,heading
 Borys Barone,FW,L,34,URU,3,false,false,false,pace,finishing
-Alexander Hernández,FW,R,23,URU,7,false,false,false,crossing,passing
+Alexander Hernández,FW,R,23,URU,7,true,false,false,crossing,passing
 Diego Daguerre,FW,R,23,URU,5,false,false,false,crossing,pace
 Federico Sellecchia,FW,R,34,URU,3,false,false,false,dribbling,pace
 Thomas González,FW,R,24,URU,6,false,false,false,tackling,pace

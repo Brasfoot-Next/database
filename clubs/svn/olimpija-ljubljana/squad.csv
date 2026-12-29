@@ -8,7 +8,7 @@ Marko Ristić,CB,R,24,SVN,4,false,false,false,heading,stamina
 Davit Kobouri,CB,R,28,GEO,7,false,false,false,heading,stamina
 Jan Gorenc,FB,L,27,SVN,8,true,false,false,tackling,finishing
 Diogo Almeida,FB,R,28,POR,5,true,false,false,tackling,stamina
-Jordi Govea,FB,R,27,ECU,9,false,false,false,tackling,marking
+Jordi Govea,FB,R,27,ECU,9,true,false,false,tackling,marking
 Matej Henjak,FB,R,24,SVN,9,false,false,false,tackling,pace
 Agustín Doffo,MF,L,31,ARG,1,true,false,false,passing,finishing
 Jan Jurgec,MF,R,24,SVN,4,true,false,false,tackling,pace
@@ -21,7 +21,7 @@ Marvin Çuni,FW,R,25,ALB,7,false,false,false,pace,dribbling
 Marko Brest,FW,R,24,SVN,8,false,false,false,pace,finishing
 Indrit Tuci,FW,R,26,ALB,5,false,false,false,heading,pace
 Nemanja Motika,FW,R,23,SRB,8,false,false,false,dribbling,finishing
-Alex Tamm,FW,L,25,EST,10,false,false,false,dribbling,finishing
+Alex Tamm,FW,L,25,EST,10,true,false,false,dribbling,finishing
 Xande,FW,R,25,BRA,9,false,false,false,finishing,pace
 Yayah Kallon,FW,R,25,SLE,7,false,false,false,finishing,heading
 Antonio Marin,FW,R,25,CRO,3,false,false,false,finishing,passing

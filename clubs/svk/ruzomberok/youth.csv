@@ -1,7 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Tomas Fruhwald,GK,L,17,SVK,9,true,false,false,positioning,penalty-saving
 Nicolas Jan Cilik,GK,R,18,SVK,5,true,false,false,positioning,rushing-out
-Alexander Selecky,FB,L,17,SVK,3,true,false,false,finishing,passing
 Vladimir Bajtos,FB,R,19,SVK,7,true,false,false,finishing,passing
 Alex Holub,CB,R,20,SVK,2,true,false,false,tackling,heading
 Thomas Salvan,CB,R,18,SVK,3,true,false,false,marking,pace
