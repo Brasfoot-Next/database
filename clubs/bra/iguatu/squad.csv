@@ -1,0 +1,19 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Geferson,GK,R,29,BRA,3,false,false,false,penalty-saving,reflexes
+Zé Rafael,GK,R,24,BRA,5,true,false,false,positioning,penalty-saving
+Diguinho,CB,R,25,BRA,6,true,false,false,marking,pace
+Luis Fernando,CB,R,36,BRA,3,false,false,false,tackling,marking
+Renée Girão,CB,R,23,BRA,4,true,false,false,tackling,heading
+Talys,FB,L,31,BRA,4,false,false,false,marking,crossing
+Tafinha,FB,L,23,BRA,3,false,false,false,marking,pace
+Talisson Calcinha,FB,R,31,BRA,6,true,false,false,marking,passing
+Marquinhos,FB,R,22,BRA,5,true,false,false,crossing,marking
+Marcos Vinicius,FB,R,22,BRA,6,true,false,false,crossing,marking
+Jerônimo Benjamin,FB,L,27,BRA,4,false,false,false,marking,crossing
+Hudson,MF,R,22,BRA,6,true,false,false,passing,finishing
+Uchoa,MF,R,25,BRA,6,true,false,false,playmaking,finishing
+Alex Pindoretama,MF,R,26,BRA,3,false,false,false,passing,finishing
+Klaivert,MF,R,23,BRA,6,true,false,false,playmaking,dribbling
+Aslen Kevin,MF,R,28,BRA,3,false,false,false,playmaking,passing
+Jean-Claude Passos,MF,R,23,BRA,4,true,false,false,playmaking,dribbling
+Pedro Kauan,FW,R,19,BRA,3,true,false,false,dribbling,passing

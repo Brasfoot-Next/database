@@ -1,0 +1,14 @@
+name = "Aparecidense"
+country = "BRA"
+state = "GO"
+level = 8
+reputation = 2
+colors = ["#0D2450", "#FFFFFF"]
+
+[stadium]
+name = "Anníbal Batista de Toledo"
+capacity = 4800
+
+[coach]
+name = "Zé Carlos"
+country = "BRA"

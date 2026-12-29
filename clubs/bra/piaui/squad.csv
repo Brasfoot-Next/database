@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Pedro Paulo,GK,R,28,BRA,3,false,false,false,reflexes,positioning
+Alan Alves,GK,R,29,BRA,6,true,false,false,positioning,rushing-out
+Luis Eduardo,GK,R,20,BRA,3,false,false,false,positioning,reflexes
+João Ramos,CB,R,23,BRA,3,false,false,false,marking,pace
+Eduardo Thuram,CB,L,28,BRA,5,true,false,false,tackling,stamina
+Gustavo Brandão,CB,R,25,BRA,6,true,false,false,tackling,heading
+Leandro Amorim,CB,R,36,BRA,3,false,false,false,marking,pace
+Gomes,CB,R,27,BRA,4,false,false,false,tackling,heading
+Matheus Marques,FB,L,24,BRA,5,true,false,false,marking,passing
+Tenório,FB,L,25,BRA,3,false,false,false,marking,pace
+Williams Bahia,FB,R,26,BRA,5,true,false,false,marking,pace
+Dudu,FB,R,23,BRA,6,true,false,false,crossing,marking
+Igor Rangel,MF,L,20,BRA,4,false,false,false,playmaking,finishing
+Adsson,MF,R,26,BRA,5,true,false,false,passing,finishing
+Felipe Jacaré,MF,R,29,BRA,5,false,false,false,playmaking,finishing
+Otávio,MF,R,27,BRA,3,false,false,false,playmaking,dribbling
+Matheus Prado,MF,R,25,BRA,6,true,false,false,playmaking,passing
+Danillo,MF,R,22,BRA,3,false,false,false,finishing,passing
+Toró,MF,R,22,BRA,3,false,false,false,finishing,passing
+Pablo Henrique,MF,L,18,BRA,6,false,false,false,playmaking,passing
+Gustavo China,MF,R,18,BRA,4,false,false,false,playmaking,finishing
+João Parrião,MF,R,17,BRA,5,false,false,false,playmaking,dribbling
+Erick Nicolas,MF,R,17,BRA,6,false,false,false,playmaking,finishing
+Rayanderson,MF,R,29,BRA,5,false,false,false,passing,finishing
+Reinaldo,MF,R,30,BRA,5,false,false,false,playmaking,dribbling
+Breno Alan,MF,R,22,BRA,6,true,false,false,finishing,passing
+Guilherme Beléa,MF,R,24,BRA,6,true,false,false,playmaking,passing
+Gabriel Henrique,MF,R,30,BRA,6,true,false,false,finishing,passing

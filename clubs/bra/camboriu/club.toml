@@ -1,0 +1,14 @@
+name = "Camboriú"
+country = "BRA"
+state = "SC"
+level = 6
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Robertão"
+capacity = 3500
+
+[coach]
+name = "Terry Prata"
+country = "BRA"

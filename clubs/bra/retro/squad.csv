@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Darley,GK,R,37,BRA,3,false,false,false,rushing-out,penalty-saving
+Paulo Ricardo,GK,R,30,BRA,6,true,false,false,reflexes,positioning
+Jefferson Paulino,GK,R,35,BRA,5,false,false,false,rushing-out,penalty-saving
+David Lucas,GK,R,21,BRA,3,false,false,false,positioning,rushing-out
+Dankler,CB,R,34,BRA,5,false,false,false,marking,pace
+Denílson,CB,R,31,BRA,5,true,false,false,tackling,marking
+Rayan Ribeiro,CB,R,30,BRA,5,true,false,false,tackling,pace
+João Rafael,CB,L,24,BRA,3,false,false,false,marking,pace
+Guilherme Marques,CB,R,24,BRA,5,false,false,false,tackling,marking
+Lucas Sampaio,FB,L,31,BRA,3,false,false,false,marking,pace
+Renilson,FB,L,23,BRA,5,true,false,false,marking,crossing
+David Junio,FB,R,32,BRA,4,true,false,false,crossing,pace
+Israel,FB,R,33,BRA,4,false,false,false,marking,passing
+Kadi,MF,R,31,BRA,6,true,false,false,tackling,marking
+Kevin Rivas,MF,R,22,COL,4,false,false,false,finishing,passing
+Gustavo Oliveira,MF,R,26,BRA,6,true,false,false,finishing,passing
+Murilo,MF,R,21,BRA,5,true,false,false,tackling,marking
+Jhonn Jhonn,MF,R,21,BRA,4,false,false,false,passing,finishing
+Diego Guerra,MF,R,20,BRA,5,true,false,false,passing,finishing
+Fernandinho,MF,L,41,BRA,3,false,false,false,playmaking,passing
+Jean Uba,MF,R,22,BRA,3,false,false,false,playmaking,dribbling
+Abner,FW,R,29,BRA,4,true,false,false,finishing,heading
+Bruno Marques,FW,L,27,BRA,4,true,false,false,finishing,dribbling

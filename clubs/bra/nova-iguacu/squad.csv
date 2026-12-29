@@ -1,0 +1,22 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Mota,GK,R,41,BRA,3,false,false,false,penalty-saving,reflexes
+Matheus Miranda,GK,R,28,BRA,5,true,false,false,positioning,rushing-out
+Guilherme Kayron,CB,R,23,BRA,3,false,false,false,tackling,marking
+Zé Gabriel,CB,R,23,BRA,5,true,false,false,tackling,heading
+Kauã Leite,CB,R,21,BRA,6,true,false,false,tackling,marking
+Wender,FB,L,28,BRA,4,true,false,false,marking,crossing
+Lucas Cirilo,FB,L,21,BRA,3,false,false,false,crossing,marking
+Gabriel Saulo,FB,R,25,BRA,4,false,false,false,crossing,pace
+Miguel,FB,R,21,BRA,3,false,false,false,marking,pace
+Augusto,FB,R,25,BRA,6,true,false,false,marking,pace
+Pedro Thomaz,MF,R,26,BRA,5,true,false,false,finishing,passing
+João Paulo,MF,R,33,BRA,3,false,false,false,playmaking,dribbling
+Alexandre,MF,L,21,BRA,3,false,false,false,finishing,passing
+Pedro Silva,MF,L,22,BRA,6,true,false,false,playmaking,passing
+Bill,MF,R,27,BRA,3,false,false,false,tackling,marking
+Andrey Dias,MF,R,25,BRA,4,true,false,false,playmaking,passing
+Xandinho,MF,R,29,BRA,6,true,false,false,tackling,marking
+Lucas Cruz,MF,R,22,BRA,3,false,false,false,playmaking,dribbling
+Weverton,FW,L,24,BRA,3,false,false,false,finishing,pace
+Léo Muchacho,FW,R,26,BRA,5,true,false,false,dribbling,passing
+Isaque,FW,R,22,BRA,4,true,false,false,finishing,pace

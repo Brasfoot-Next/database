@@ -1,0 +1,14 @@
+name = "Castanhal"
+country = "BRA"
+state = "PA"
+level = 6
+reputation = 1
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Estádio maxmino Porpino"
+capacity = 7000
+
+[coach]
+name = "Guilherme Furtado"
+country = "BRA"

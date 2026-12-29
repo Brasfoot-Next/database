@@ -1,0 +1,21 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Claudyson,GK,R,20,BRA,4,false,false,false,rushing-out,penalty-saving
+Morris Friedrich,GK,R,24,BRA,4,true,false,false,reflexes,positioning
+Yan Mafra,CB,R,32,BRA,3,true,false,false,tackling,pace
+Emerson,CB,R,21,BRA,3,true,false,false,tackling,pace
+Vitor Maranhão,FB,L,31,BRA,3,false,false,false,crossing,pace
+Michael Heberth,FB,L,32,BRA,4,true,false,false,marking,passing
+George,FB,L,21,BRA,4,false,false,false,marking,pace
+Icaro,FB,R,21,BRA,5,true,false,false,marking,pace
+Rômulo,MF,R,35,BRA,5,true,false,false,tackling,marking
+Luann Douglas,MF,R,22,BRA,5,true,false,false,tackling,marking
+Esquerdinha,MF,L,20,BRA,5,true,false,false,tackling,marking
+Ezequiel,MF,R,21,BRA,4,false,false,false,tackling,marking
+Deydson,MF,R,19,BRA,4,false,false,false,tackling,marking
+Marcos Vinícius,MF,R,32,BRA,4,false,false,false,tackling,marking
+Tagarela,MF,R,22,BRA,5,true,false,false,tackling,marking
+Alexandre,MF,R,26,BRA,3,false,false,false,finishing,passing
+Ronald Makalysten,MF,R,26,BRA,3,false,false,false,passing,finishing
+Lúcio Maranhão,FW,R,38,BRA,5,true,false,false,dribbling,finishing
+Vinicius Almeida,FW,L,25,BRA,4,false,false,false,dribbling,passing
+Sérgio Gomes,FW,R,21,BRA,5,true,false,false,finishing,dribbling

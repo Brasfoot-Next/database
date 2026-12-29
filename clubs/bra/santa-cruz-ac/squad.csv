@@ -1,0 +1,19 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+João Pedro,GK,L,28,BRA,4,false,false,false,positioning,rushing-out
+Vitor,GK,R,22,BRA,6,true,false,false,positioning,penalty-saving
+Alan Serna,GK,R,21,COL,6,false,false,false,rushing-out,penalty-saving
+Vitor Salvador,CB,R,32,BRA,3,true,false,false,tackling,heading
+Geremia Nava,CB,R,22,BRA,4,true,false,false,marking,pace
+Railan,FB,R,32,BRA,3,true,false,false,marking,pace
+Joaquim,FB,R,22,BRA,4,true,false,false,marking,pace
+Claudiano,MF,R,22,BRA,4,false,false,false,finishing,passing
+Banguelê,MF,R,30,BRA,6,true,false,false,playmaking,dribbling
+Gabriel Souza,MF,R,20,BRA,5,false,false,false,playmaking,dribbling
+Hubeny,MF,R,27,BRA,6,true,false,false,playmaking,finishing
+Neném,MF,R,25,BRA,6,true,false,false,playmaking,passing
+Julius,MF,R,20,CMR,4,false,false,false,playmaking,finishing
+Guilherme Santos,MF,R,21,BRA,5,false,false,false,playmaking,finishing
+Pedro Lico,MF,R,24,BRA,6,true,false,false,playmaking,finishing
+Júlio César,FW,R,24,BRA,6,true,false,false,dribbling,finishing
+Cleilson,FW,R,21,BRA,3,false,false,false,dribbling,passing
+Willian Ricardo,FW,R,20,BRA,6,true,false,false,dribbling,passing

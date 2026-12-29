@@ -1,0 +1,14 @@
+name = "Cianorte"
+country = "BRA"
+state = "PR"
+level = 7
+reputation = 1
+colors = ["#1C52BD", "#FFFFFF"]
+
+[stadium]
+name = "Albino Turbay"
+capacity = 2500
+
+[coach]
+name = "Rafael Ferro"
+country = "BRA"

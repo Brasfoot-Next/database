@@ -1,0 +1,14 @@
+name = "Sergipe"
+country = "BRA"
+state = "SE"
+level = 7
+reputation = 1
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "João Hora"
+capacity = 6000
+
+[coach]
+name = "Giorgio Malta"
+country = "BRA"

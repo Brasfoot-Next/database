@@ -1,0 +1,19 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Paulo Vitor,GK,R,35,BRA,3,false,false,false,positioning,reflexes
+Léo Steffen,GK,R,26,BRA,3,true,false,false,positioning,reflexes
+Sérgio Raphael,CB,R,34,BRA,3,false,false,false,marking,pace
+Carlos Henrique,CB,R,23,BRA,6,true,false,false,tackling,stamina
+Thiago Timbó,CB,R,21,BRA,5,true,false,false,marking,pace
+Maciel Girão,CB,R,26,BRA,4,false,false,false,tackling,heading
+Ruan Souza,FB,L,28,BRA,3,true,false,false,marking,crossing
+Felipe Pacajus,FB,R,34,BRA,5,true,false,false,crossing,pace
+Mateus Norton,MF,R,30,BRA,6,true,false,false,finishing,passing
+Anderson Recife,MF,L,29,BRA,6,true,false,false,playmaking,dribbling
+Vitor,MF,L,23,BRA,6,true,false,false,playmaking,finishing
+João Igor,MF,R,30,BRA,5,false,false,false,passing,finishing
+Léo Machado,MF,R,25,BRA,4,false,false,false,finishing,passing
+Sillas,MF,R,31,BRA,5,false,false,false,finishing,passing
+Rodrigo Alves,MF,R,31,BRA,6,true,false,false,tackling,marking
+Flávio Souza,FW,R,25,BRA,5,true,false,false,finishing,pace
+Lucas Duni,FW,R,30,BRA,4,false,false,false,finishing,heading
+David Lima,FW,R,26,BRA,5,true,false,false,dribbling,finishing

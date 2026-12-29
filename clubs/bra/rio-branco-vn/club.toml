@@ -1,0 +1,14 @@
+name = "Rio Branco-VN"
+country = "BRA"
+state = "ES"
+level = 5
+reputation = 1
+colors = ["#006F00", "#FFFFFF"]
+
+[stadium]
+name = "Olímpio Perim"
+capacity = 2100
+
+[coach]
+name = "Cleiton Marcelino"
+country = "BRA"

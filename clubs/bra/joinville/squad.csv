@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Thiago Rodrigues,GK,R,30,BRA,4,false,false,false,rushing-out,penalty-saving
+João Lazzari,GK,L,26,BRA,5,true,false,false,positioning,reflexes
+Borges,GK,R,21,BRA,5,false,false,false,positioning,rushing-out
+Victor Gabriel,GK,R,20,BRA,3,false,false,false,positioning,penalty-saving
+Pedro Botelho,CB,L,37,BRA,5,true,false,false,tackling,stamina
+Nuno,CB,R,28,BRA,6,true,false,false,marking,pace
+Alyson Rodrigues,CB,R,22,BRA,3,false,false,false,tackling,stamina
+Natanael,FB,L,36,BRA,3,false,false,false,marking,crossing
+Xavier,FB,L,22,BRA,6,true,false,false,marking,pace
+Guilherme Moura,FB,L,21,BRA,5,false,false,false,crossing,marking
+Toty,FB,R,35,BRA,5,false,false,false,crossing,marking
+Breno Santos,FB,R,30,BRA,3,false,false,false,marking,crossing
+Ronei,FB,R,28,BRA,6,true,false,false,marking,crossing
+André Rosa,FB,R,25,BRA,3,false,false,false,crossing,pace
+Bruno Camilo,MF,R,28,BRA,6,true,false,false,passing,finishing
+Erick Crispim,MF,R,20,BRA,5,false,false,false,tackling,marking
+Fernando Neto,MF,L,33,BRA,4,false,false,false,finishing,passing
+Lucas Bessa,MF,R,27,BRA,6,true,false,false,playmaking,finishing
+Gabriel Terra,MF,L,29,BRA,4,true,false,false,finishing,passing
+Felipe Pará,MF,R,24,BRA,3,false,false,false,finishing,passing
+Ítalo Melo,MF,R,33,BRA,5,false,false,false,passing,finishing
+Yann Rolim,MF,R,31,BRA,3,false,false,false,finishing,passing
+Pedro Arthur,MF,R,24,BRA,4,true,false,false,finishing,passing
+Kennedy,MF,L,22,BRA,3,false,false,false,tackling,marking
+Elié Joël,MF,R,20,CIV,6,true,false,false,playmaking,dribbling
+Allison Gabriel,MF,R,21,BRA,4,false,false,false,finishing,passing
+Mike,MF,L,33,BRA,6,true,false,false,playmaking,passing
+Iago Dias,MF,L,33,BRA,4,false,false,false,finishing,passing

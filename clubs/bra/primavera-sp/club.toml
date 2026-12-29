@@ -1,0 +1,14 @@
+name = "Primavera-SP"
+country = "BRA"
+state = "SP"
+level = 5
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Estádio Ítalo Mário Limongi"
+capacity = 10000
+
+[coach]
+name = "Ramon Menezes"
+country = "BRA"

@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Vinícius,GK,R,22,BRA,5,true,false,false,positioning,rushing-out
+Dênis,GK,R,22,BRA,5,false,false,false,positioning,rushing-out
+Kayke Angola,GK,R,20,BRA,4,false,false,false,positioning,rushing-out
+Thiago Jesus,CB,R,24,BRA,4,true,false,false,tackling,pace
+Renan,CB,R,21,BRA,3,false,false,false,tackling,marking
+Eduardo Castro,CB,R,28,BRA,6,true,false,false,tackling,stamina
+Bruno,FB,L,25,BRA,5,true,false,false,crossing,pace
+Anderson,FB,L,24,BRA,3,false,false,false,crossing,marking
+Adilson,FB,R,24,BRA,6,true,false,false,marking,pace
+Marcos Sérgio,MF,R,23,BRA,5,false,false,false,finishing,passing
+Luciano,MF,R,24,BRA,4,false,false,false,playmaking,dribbling
+Eduardo Simioni,MF,R,23,BRA,3,false,false,false,playmaking,passing
+Ryan Vieira,MF,R,19,BRA,6,true,false,false,passing,finishing
+Daniel Lopes,MF,R,20,BRA,6,true,false,false,playmaking,finishing
+Paulo,MF,R,31,BRA,3,false,false,false,finishing,passing
+Thomas,MF,R,21,BRA,5,false,false,false,playmaking,passing
+Zé Fernando,MF,R,17,BRA,6,true,false,false,playmaking,dribbling
+Danilo Pires,MF,L,34,BRA,5,false,false,false,playmaking,finishing
+Guilherme Barrozo,MF,L,23,BRA,5,false,false,false,passing,finishing
+Deco,MF,R,24,BRA,3,false,false,false,tackling,marking
+Kakim,MF,R,26,BRA,4,false,false,false,playmaking,passing
+Carlinhos Souza,MF,R,27,BRA,3,false,false,false,playmaking,passing
+Anthony Jeff,MF,L,21,BRA,5,false,false,false,finishing,passing
+Kauan Muniz,MF,R,22,BRA,6,true,false,false,finishing,passing
+Peu,FW,R,25,BRA,6,true,false,false,finishing,pace
+Mayco Félix,FW,R,28,BRA,4,true,false,false,dribbling,passing
+Julisson,FW,R,22,BRA,4,false,false,false,dribbling,finishing

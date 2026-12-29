@@ -1,0 +1,14 @@
+name = "Nova Iguaçu"
+country = "BRA"
+state = "RJ"
+level = 8
+reputation = 2
+colors = ["#FF6600", "#FFFFFF"]
+
+[stadium]
+name = "Laranjão"
+capacity = 4700
+
+[coach]
+name = "Éder Toledo"
+country = "BRA"

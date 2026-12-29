@@ -1,0 +1,19 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Sidnei Barra,GK,R,26,BRA,4,true,false,false,reflexes,positioning
+Dimitri Villar,GK,R,23,BRA,4,false,false,false,reflexes,positioning
+Felipe Félix,CB,R,27,BRA,4,true,false,false,tackling,stamina
+Vitorino,CB,R,21,BRA,3,false,false,false,tackling,marking
+Igor Lemos,CB,R,23,BRA,4,true,false,false,tackling,heading
+Jobert,CB,R,30,BRA,3,false,false,false,tackling,marking
+Petrus Freitas,CB,R,19,BRA,4,false,false,false,marking,pace
+Samuel Vieira,FB,L,29,BRA,3,true,false,false,marking,passing
+Marcos Costa,MF,R,17,BRA,5,true,false,false,playmaking,dribbling
+Pantico,MF,R,27,BRA,3,false,false,false,playmaking,finishing
+Itallo,MF,R,22,BRA,3,false,false,false,tackling,marking
+Cordeiro,MF,R,22,BRA,3,false,false,false,finishing,passing
+Kauã Lucas,MF,R,18,BRA,6,true,false,false,playmaking,finishing
+Matheus Lima,MF,L,28,BRA,6,true,false,false,playmaking,passing
+Robertinho,MF,R,26,BRA,4,true,false,false,playmaking,finishing
+Jeferson Negueba,MF,R,29,BRA,4,true,false,false,passing,finishing
+Antonio Hygor,FW,R,32,BRA,3,true,false,false,dribbling,finishing
+Edu Ribeiro,FW,R,22,BRA,6,true,false,false,finishing,dribbling

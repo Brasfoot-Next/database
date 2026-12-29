@@ -1,0 +1,14 @@
+name = "Boavista"
+country = "BRA"
+state = "RJ"
+level = 6
+reputation = 1
+colors = ["#006633", "#FFFFFF"]
+
+[stadium]
+name = "Elcyr Resende de Mendonça"
+capacity = 5083
+
+[coach]
+name = "Leandrão"
+country = "BRA"

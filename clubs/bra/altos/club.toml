@@ -1,0 +1,14 @@
+name = "Altos"
+country = "BRA"
+state = "PI"
+level = 7
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Felipão"
+capacity = 4000
+
+[coach]
+name = "Roberto Fonseca"
+country = "BRA"

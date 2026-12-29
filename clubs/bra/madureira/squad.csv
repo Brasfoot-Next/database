@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Guilherme Cabo,GK,L,24,BRA,3,false,false,false,positioning,reflexes
+Yan,GK,R,35,BRA,5,true,false,false,positioning,reflexes
+Leozão,CB,R,35,BRA,4,false,false,false,marking,pace
+Eisy,CB,L,24,BRA,6,true,false,false,tackling,stamina
+Bruno Trepte,CB,R,21,BRA,6,true,false,false,tackling,heading
+Raphinha,FB,L,27,BRA,5,true,false,false,crossing,marking
+David Freitas,FB,L,21,BRA,5,true,false,false,marking,pace
+Celsinho,FB,R,38,BRA,3,false,false,false,crossing,pace
+Cauã Coutinho,FB,R,22,BRA,3,false,false,false,crossing,pace
+Rodrigo Lindoso,MF,R,37,BRA,6,true,false,false,finishing,passing
+Juan Sánchez,MF,R,23,ECU,3,false,false,false,playmaking,dribbling
+Fubá,MF,R,23,BRA,3,false,false,false,playmaking,finishing
+José Santos,MF,R,32,BRA,4,false,false,false,finishing,passing
+Adriano,MF,R,21,BRA,6,true,false,false,passing,finishing
+Dilsinho,MF,R,22,BRA,3,false,false,false,playmaking,passing
+Rodrigo Andrade,MF,R,38,BRA,6,true,false,false,finishing,passing
+Lucas Santos,MF,R,27,BRA,4,false,false,false,tackling,marking
+Vinicius Balotelli,MF,R,28,BRA,4,false,false,false,playmaking,dribbling
+Yan de Jesus,MF,L,24,BRA,5,true,false,false,playmaking,dribbling
+Geovane Maranhão,FW,R,37,BRA,4,false,false,false,dribbling,finishing
+João Carlos,FW,R,39,BRA,3,false,false,false,dribbling,finishing
+Michael Fashanu,FW,R,21,NGA,6,true,false,false,finishing,pace
+Gabriel Alves,FW,R,28,BRA,4,true,false,false,finishing,heading

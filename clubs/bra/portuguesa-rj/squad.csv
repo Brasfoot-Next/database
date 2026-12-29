@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Vinícius Barreta,GK,R,27,BRA,5,true,false,false,positioning,penalty-saving
+Alexandre Azizi,GK,R,30,BRA,3,false,false,false,positioning,reflexes
+Jadson,CB,R,35,BRA,6,true,false,false,tackling,marking
+Lucas Costa,CB,R,31,BRA,5,false,false,false,tackling,pace
+Patrick Ramos,CB,R,31,BRA,5,false,false,false,tackling,heading
+Carlos Henrique,CB,R,33,BRA,6,true,false,false,tackling,stamina
+Léo Cruz,CB,R,28,BRA,3,false,false,false,tackling,pace
+Guilherme Santos,FB,L,38,BRA,5,true,false,false,marking,pace
+Lenon,FB,R,36,BRA,5,true,false,false,marking,passing
+Diego Ferreira,FB,R,30,BRA,4,false,false,false,marking,passing
+Alex Reinaldo,FB,R,35,BRA,3,false,false,false,crossing,pace
+Wellington Cézar,MF,R,33,BRA,3,false,false,false,finishing,passing
+Vinícius Matheus,MF,R,32,BRA,5,false,false,false,playmaking,finishing
+Jobert,MF,R,21,BRA,3,false,false,false,playmaking,dribbling
+Henrique Rocha,MF,R,27,BRA,4,false,false,false,playmaking,dribbling
+Lucas Pereira,MF,R,19,BRA,4,false,false,false,finishing,passing
+Anderson Rosa,MF,L,33,BRA,6,true,false,false,tackling,marking
+Bruno Mota,MF,L,31,BRA,6,true,false,false,finishing,passing
+Romarinho,MF,L,33,BRA,6,false,false,false,playmaking,dribbling
+Willian,MF,R,30,BRA,4,false,false,false,playmaking,finishing
+Guilherme Silveira,MF,R,27,BRA,6,true,false,false,finishing,passing
+Hugo Iglesias,MF,R,23,BRA,6,true,false,false,tackling,marking
+Lucas Formiga,MF,R,31,BRA,5,false,false,false,tackling,marking
+Kauê Dias,MF,R,22,BRA,3,false,false,false,finishing,passing
+Uelber,FW,R,28,BRA,4,false,false,false,finishing,heading
+Matheus Iacovelli,FW,R,28,BRA,6,true,false,false,dribbling,finishing
+Lohan,FW,R,31,BRA,6,true,false,false,dribbling,passing
+Miguel Souza,FW,R,24,BRA,4,false,false,false,finishing,heading

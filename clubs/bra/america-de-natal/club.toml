@@ -1,0 +1,14 @@
+name = "América de Natal"
+country = "BRA"
+state = "RN"
+level = 8
+reputation = 2
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Arena América"
+capacity = 10000
+
+[coach]
+name = "Ranielle Ribeiro"
+country = "BRA"

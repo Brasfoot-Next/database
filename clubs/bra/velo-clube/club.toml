@@ -1,0 +1,14 @@
+name = "Velo Clube"
+country = "BRA"
+state = "SP"
+level = 6
+reputation = 1
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Benitão"
+capacity = 10000
+
+[coach]
+name = "Cléber Gaúcho"
+country = "BRA"

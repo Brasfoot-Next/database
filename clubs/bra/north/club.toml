@@ -1,0 +1,14 @@
+name = "North"
+country = "BRA"
+state = "MG"
+level = 5
+reputation = 1
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Estádio João Botelho"
+capacity = 3600
+
+[coach]
+name = "Míchel Salgado"
+country = "BRA"

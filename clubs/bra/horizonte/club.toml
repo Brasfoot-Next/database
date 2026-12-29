@@ -1,0 +1,14 @@
+name = "Horizonte"
+country = "BRA"
+state = "CE"
+level = 6
+reputation = 1
+colors = ["#FFFFFF", "#FFFF00"]
+
+[stadium]
+name = "Domingão"
+capacity = 10500
+
+[coach]
+name = "Adriano Albino"
+country = "BRA"

@@ -1,0 +1,19 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Pablo,GK,R,33,BRA,3,false,false,false,reflexes,positioning
+Jackson Gouveia,GK,R,25,BRA,4,true,false,false,reflexes,positioning
+Fredson,CB,R,35,BRA,6,true,false,false,tackling,stamina
+João Marcus,CB,R,34,BRA,6,true,false,false,tackling,heading
+Vinícius Amaral,CB,R,23,BRA,6,true,false,false,tackling,marking
+Luan Jesus,CB,L,21,BRA,5,true,false,false,tackling,marking
+Pedro Couto,CB,R,21,BRA,3,false,false,false,tackling,pace
+Ruy Nicolau,CB,R,21,BRA,4,false,false,false,tackling,heading
+Henrique,FB,L,35,BRA,5,false,false,false,marking,pace
+Josué,FB,L,25,BRA,6,true,false,false,marking,pace
+Samuel,FB,L,19,BRA,3,false,false,false,marking,passing
+Muriel,FB,R,38,BRA,3,false,false,false,crossing,marking
+João Barbieri,FB,R,25,BRA,6,true,false,false,marking,crossing
+Isaac Sabino,FB,L,19,BRA,4,false,false,false,crossing,pace
+Caetano,MF,R,20,BRA,3,true,false,false,finishing,passing
+Leandro Moura,MF,R,33,BRA,3,true,false,false,tackling,marking
+João Castro,MF,R,25,BRA,5,true,false,false,passing,finishing
+Yuri Sandi,FW,R,18,BRA,6,true,false,false,dribbling,passing

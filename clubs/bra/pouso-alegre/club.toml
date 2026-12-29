@@ -1,0 +1,14 @@
+name = "Pouso Alegre"
+country = "BRA"
+state = "MG"
+level = 7
+reputation = 1
+colors = ["#FF0000", "#000000"]
+
+[stadium]
+name = "Manduzão"
+capacity = 26000
+
+[coach]
+name = "Walmir Vaz"
+country = "BRA"

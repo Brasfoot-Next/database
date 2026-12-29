@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Tom,GK,R,37,BRA,5,true,false,false,positioning,reflexes
+Afonso,GK,R,27,BRA,3,false,false,false,rushing-out,penalty-saving
+Kevin Saucedo,CB,L,26,COL,3,false,false,false,tackling,heading
+Guizão,CB,R,23,BRA,6,true,false,false,marking,pace
+Matheus Félix,CB,R,27,BRA,3,false,false,false,tackling,marking
+Eduardo Tamatá,CB,R,20,BRA,4,true,false,false,tackling,stamina
+Gustavo Braga,FB,L,23,BRA,5,true,false,false,marking,pace
+Hercules,FB,L,27,BRA,4,false,false,false,marking,passing
+Magnum,FB,R,38,BRA,4,false,false,false,marking,pace
+Ramon Rocha,FB,R,25,BRA,6,true,false,false,crossing,pace
+Marcos Paulo,MF,R,25,BRA,6,true,false,false,playmaking,passing
+Gabriel Vidal,MF,R,23,BRA,6,true,false,false,playmaking,finishing
+Luther,MF,R,24,BRA,4,false,false,false,playmaking,passing
+Danillo Oruê,MF,R,21,BRA,6,true,false,false,tackling,marking
+Edielson,MF,R,19,BRA,5,false,false,false,playmaking,finishing
+Ricardinho,MF,R,23,BRA,3,false,false,false,playmaking,finishing
+Andres Bolaños,MF,R,20,USA,5,false,false,false,tackling,marking
+Jean Marcos Angulo,MF,R,22,COL,6,true,false,false,playmaking,dribbling
+Vinicius Torres,MF,L,25,BRA,4,false,false,false,finishing,passing
+Erick,MF,R,20,BRA,3,false,false,false,finishing,passing
+Pedro Campos,MF,L,26,CHI,4,false,false,false,passing,finishing
+Belém,MF,R,26,BRA,4,false,false,false,passing,finishing
+Dudu Black,MF,L,24,BRA,4,false,false,false,playmaking,passing
+Jorginho,FW,R,38,BRA,4,false,false,false,dribbling,passing
+Daniel GTA,FW,R,28,BRA,6,true,false,false,pace,finishing
+David Cohen,FW,R,25,BRA,4,false,false,false,dribbling,finishing
+Jhonatan,FW,R,24,BRA,5,true,false,false,finishing,pace
+Arian Taperaçu,FW,R,26,BRA,5,false,false,false,dribbling,finishing

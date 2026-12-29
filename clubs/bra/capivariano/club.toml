@@ -1,0 +1,14 @@
+name = "Capivariano"
+country = "BRA"
+state = "SP"
+level = 5
+reputation = 1
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Carlos Colnaghi"
+capacity = 7314
+
+[coach]
+name = "Elio Sizenando"
+country = "BRA"

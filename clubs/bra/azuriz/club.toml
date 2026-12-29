@@ -1,0 +1,14 @@
+name = "Azuriz"
+country = "BRA"
+state = "PR"
+level = 7
+reputation = 1
+colors = ["#122C7D", "#001240"]
+
+[stadium]
+name = "Os Pioneiros"
+capacity = 3000
+
+[coach]
+name = "Marcelo Cabo"
+country = "BRA"

@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Vinícius,GK,R,29,BRA,5,true,false,false,positioning,rushing-out
+Leandro Matheus,GK,L,25,BRA,3,false,false,false,positioning,rushing-out
+Vinicius Cima,GK,L,27,BRA,4,false,false,false,rushing-out,penalty-saving
+Gabriel Buzzetto,GK,R,24,BRA,5,false,false,false,reflexes,positioning
+Bruno Gonçalves,CB,R,29,BRA,3,false,false,false,tackling,marking
+Ary Garcia,CB,R,23,BRA,6,true,false,false,marking,pace
+Ryan Couto,CB,R,21,BRA,4,true,false,false,tackling,stamina
+Freddy Castañeda,CB,R,21,COL,3,false,false,false,tackling,marking
+Reginaldo,FB,L,25,BRA,5,true,false,false,marking,crossing
+Lauan,FB,L,22,BRA,4,false,false,false,marking,passing
+Afonso Martins,FB,L,21,POR,3,false,false,false,marking,passing
+Kaike Laurentino,FB,R,22,BRA,4,false,false,false,marking,passing
+Hygor,FB,R,22,BRA,3,false,false,false,crossing,marking
+Daniel Bolt,FB,R,21,BRA,5,true,false,false,crossing,marking
+Carlos Biro,MF,R,22,BRA,6,true,false,false,playmaking,passing
+João Felipe,MF,R,24,BRA,6,true,false,false,playmaking,dribbling
+Natan Souza,MF,R,29,BRA,6,true,false,false,playmaking,finishing
+Lukas König,MF,R,24,ARG,6,true,false,false,passing,finishing
+Jorginho,MF,R,24,BRA,4,false,false,false,tackling,marking
+Léo Guerra,MF,R,23,BRA,4,false,false,false,playmaking,passing
+Gabriel Mineiro,MF,R,21,BRA,4,false,false,false,playmaking,finishing
+Lucas Santos,MF,R,21,BRA,4,false,false,false,tackling,marking
+Marquinhos,MF,R,21,BRA,5,false,false,false,finishing,passing
+Kauã Giancler,MF,R,22,BRA,4,false,false,false,tackling,marking
+Renyer,MF,L,23,BRA,3,false,false,false,finishing,passing
+Matheus Alemão,FW,R,24,BRA,3,true,false,false,finishing,heading
+Luizão,FW,R,20,BRA,3,true,false,false,dribbling,finishing

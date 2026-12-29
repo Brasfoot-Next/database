@@ -1,0 +1,20 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Léo Lopes,GK,R,28,BRA,3,true,false,false,positioning,rushing-out
+Keu,GK,L,40,BRA,3,false,false,false,rushing-out,penalty-saving
+Maurício,CB,R,30,BRA,6,true,false,false,tackling,pace
+Guedes,CB,R,24,BRA,4,true,false,false,tackling,heading
+Mateus Henrique,CB,R,28,BRA,4,false,false,false,tackling,pace
+João Batista,FB,L,22,BRA,5,true,false,false,marking,crossing
+Tiago Cametá,FB,R,34,BRA,4,false,false,false,crossing,marking
+Rhuan Rodrigues,FB,R,27,BRA,4,true,false,false,marking,pace
+Deyvson,FB,R,24,BRA,3,false,false,false,marking,passing
+Ítalo,MF,R,24,BRA,6,true,false,false,passing,finishing
+Richardson,MF,R,22,BRA,5,false,false,false,playmaking,finishing
+Memo,MF,R,38,BRA,3,false,false,false,passing,finishing
+Alejandro Santana Viniegra,MF,R,24,MEX,6,true,false,false,passing,finishing
+Bruno Vinicius,MF,R,24,BRA,6,true,false,false,playmaking,dribbling
+Francisco,MF,R,22,BRA,5,false,false,false,passing,finishing
+Henrique Paraíba,MF,L,35,BRA,6,true,false,false,playmaking,finishing
+Felipe Sales,MF,R,25,BRA,5,false,false,false,playmaking,passing
+Philippe Costa,FW,R,26,BRA,6,true,false,false,finishing,dribbling
+Hericlis,FW,L,31,BRA,4,true,false,false,finishing,dribbling

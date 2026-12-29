@@ -1,0 +1,14 @@
+name = "Imperatriz"
+country = "BRA"
+state = "MA"
+level = 7
+reputation = 1
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Frei Epifânio"
+capacity = 10000
+
+[coach]
+name = "Emerson Cris"
+country = "BRA"

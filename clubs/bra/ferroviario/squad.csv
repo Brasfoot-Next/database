@@ -1,0 +1,20 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Sivaldo Júnior,GK,L,25,BRA,5,true,false,false,reflexes,positioning
+Victor Brasil,GK,R,33,BRA,3,false,false,false,positioning,rushing-out
+Iago Reis,CB,L,27,BRA,4,true,false,false,tackling,pace
+Bruno Miranda,CB,R,27,BRA,5,true,false,false,tackling,marking
+Thomas Luciano,FB,R,24,BRA,3,true,false,false,crossing,marking
+Geo,FB,R,23,BRA,3,true,false,false,marking,pace
+Raphael Freitas,MF,R,24,BRA,4,true,false,false,tackling,marking
+Luan,MF,R,21,BRA,4,false,false,false,passing,finishing
+Victor Diotti,MF,L,21,BRA,5,true,false,false,tackling,marking
+Paulo Rodrigo,MF,L,24,BRA,4,true,false,false,passing,finishing
+Brayan,MF,R,21,BRA,4,false,false,false,playmaking,dribbling
+Pablinho,MF,R,23,BRA,3,false,false,false,playmaking,passing
+Thiago Pulga,MF,R,22,BRA,5,true,false,false,playmaking,finishing
+Carlinhos,MF,R,28,BRA,4,false,false,false,playmaking,finishing
+Yair Mena,MF,R,26,COL,3,false,false,false,playmaking,dribbling
+Kiuan,MF,R,23,BRA,4,false,false,false,playmaking,dribbling
+Ciel,FW,R,44,BRA,3,false,false,false,dribbling,finishing
+Camilo,FW,R,28,BRA,3,true,false,false,dribbling,passing
+Iago Honorato,FW,R,21,BRA,4,true,false,false,finishing,dribbling

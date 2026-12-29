@@ -1,0 +1,14 @@
+name = "Santos-AP"
+country = "BRA"
+state = "AP"
+level = 5
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Zerão"
+capacity = 4984
+
+[coach]
+name = "Minga"
+country = "BRA"

@@ -1,0 +1,19 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Davi Guedes,GK,R,25,BRA,3,false,false,false,positioning,rushing-out
+Matheus Silva,GK,R,22,BRA,6,true,false,false,rushing-out,penalty-saving
+Allan Rosário,CB,R,27,BRA,5,true,false,false,tackling,pace
+Jean Mineiro,CB,R,28,BRA,4,true,false,false,tackling,pace
+Chibão,CB,R,26,BRA,3,false,false,false,tackling,heading
+Marcinho,FB,L,26,BRA,6,true,false,false,marking,pace
+Caio Tocantins,FB,R,23,BRA,5,true,false,false,marking,crossing
+Léo Araguaína,FB,L,24,BRA,4,false,false,false,marking,crossing
+Ronaldo Martins,MF,R,28,BRA,3,true,false,false,playmaking,passing
+Gustavo Alves,MF,R,24,BRA,4,true,false,false,playmaking,passing
+Thiago Carmolândia,MF,R,25,BRA,3,false,false,false,tackling,marking
+Rafael Bastos,MF,L,23,BRA,5,true,false,false,tackling,marking
+Igor Palmas,MF,R,22,BRA,5,true,false,false,playmaking,passing
+Vitor Tocantins,MF,R,24,BRA,3,false,false,false,passing,finishing
+Luiz Jardisson,FW,R,26,BRA,3,false,false,false,finishing,pace
+Thalyson Coimbra,FW,R,24,BRA,4,true,false,false,pace,finishing
+Samuel Guedes,FW,L,25,BRA,3,false,false,false,finishing,dribbling
+Gabriel Vinícius,FW,R,23,BRA,5,true,false,false,finishing,dribbling

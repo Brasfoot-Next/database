@@ -1,0 +1,14 @@
+name = "CSA"
+country = "BRA"
+state = "AL"
+level = 8
+reputation = 2
+colors = ["#FFFFFF", "#0000D4"]
+
+[stadium]
+name = "Rei Pelé"
+capacity = 10000
+
+[coach]
+name = "Darci Smith"
+country = "BRA"

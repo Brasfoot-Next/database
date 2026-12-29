@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Vinícius,GK,R,41,BRA,5,false,false,false,positioning,rushing-out
+Joanderson,GK,R,30,BRA,5,true,false,false,positioning,penalty-saving
+Arthur,CB,R,27,BRA,4,true,false,false,marking,pace
+Lucão,CB,R,27,BRA,3,false,false,false,tackling,heading
+Douglas Santos,CB,R,29,BRA,3,false,false,false,tackling,stamina
+Vini Ed,CB,R,27,BRA,3,false,false,false,marking,pace
+Markovic,CB,R,25,BRA,3,false,false,false,tackling,marking
+Zorzan,CB,R,21,BRA,6,true,false,false,marking,pace
+Alan Maia,FB,L,31,BRA,5,true,false,false,marking,pace
+Ramonzinho,FB,R,28,BRA,6,true,false,false,crossing,marking
+Pedro Leal,MF,L,19,BRA,4,false,false,false,playmaking,passing
+Amaral,MF,L,27,BRA,5,true,false,false,passing,finishing
+Sorato,MF,R,19,BRA,3,false,false,false,playmaking,dribbling
+Gustavo Henrique,MF,R,34,BRA,4,false,false,false,tackling,marking
+Warian,MF,R,30,BRA,3,false,false,false,passing,finishing
+Kauê Souza,MF,R,28,BRA,6,true,false,false,tackling,marking
+Leo Caeté,MF,R,26,BRA,5,true,false,false,finishing,passing
+Julio Franco,MF,R,32,BRA,4,false,false,false,tackling,marking
+Madeira,MF,R,19,BRA,6,true,false,false,passing,finishing
+Giovani,MF,R,19,BRA,4,false,false,false,passing,finishing
+Diego Santos,MF,R,19,BRA,5,false,false,false,tackling,marking
+Derlan,MF,R,24,BRA,4,false,false,false,tackling,marking
+Paulinho,MF,R,37,BRA,6,false,false,false,finishing,passing
+Felipe Afonso,MF,R,25,BRA,6,true,false,false,playmaking,finishing
+Túlio Silva,MF,R,26,BRA,4,false,false,false,playmaking,passing
+Diego,MF,R,28,BRA,6,true,false,false,playmaking,dribbling
+Adauto Júnior,MF,R,32,BRA,4,false,false,false,passing,finishing
+PH Gama,MF,R,27,BRA,5,false,false,false,playmaking,passing

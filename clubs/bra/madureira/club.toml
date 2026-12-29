@@ -1,0 +1,14 @@
+name = "Madureira"
+country = "BRA"
+state = "RJ"
+level = 7
+reputation = 1
+colors = ["#830000", "#FFFFFF"]
+
+[stadium]
+name = "Conselheiro Galvão"
+capacity = 5014
+
+[coach]
+name = "Toninho Andrade"
+country = "BRA"

@@ -1,0 +1,21 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Luciano Alves,GK,R,34,BRA,6,true,false,false,positioning,reflexes
+Gianluca,GK,R,21,BRA,5,false,false,false,reflexes,positioning
+Willian Goiano,CB,L,37,BRA,4,true,false,false,tackling,heading
+João Balbino,CB,R,25,BRA,3,false,false,false,tackling,heading
+Daniel,CB,R,24,BRA,6,true,false,false,tackling,stamina
+Ramos,FB,L,27,BRA,4,true,false,false,marking,pace
+Bruno Moura,FB,R,34,BRA,5,true,false,false,crossing,pace
+Marcelo Nunes,MF,R,20,BRA,5,false,false,false,playmaking,passing
+Angelo,MF,R,19,BRA,6,true,false,false,playmaking,finishing
+Jackson,MF,R,31,BRA,4,false,false,false,playmaking,finishing
+Gabriel Apinagé,MF,R,20,BRA,6,true,false,false,playmaking,finishing
+Lucas Abner,MF,R,18,BRA,6,true,false,false,playmaking,dribbling
+Roberto,MF,R,19,BRA,3,false,false,false,playmaking,passing
+Clemilson,MF,R,19,BRA,6,true,false,false,playmaking,finishing
+Dhonata,MF,L,28,BRA,4,false,false,false,tackling,marking
+Mendes,MF,R,27,BRA,3,false,false,false,finishing,passing
+Luquinhas,MF,L,23,BRA,4,false,false,false,tackling,marking
+Pedro Henrique,MF,R,21,BRA,4,false,false,false,finishing,passing
+Marcos Wilder,FW,R,26,BRA,4,true,false,false,finishing,heading
+Matheus Barboza,FW,R,28,BRA,4,true,false,false,finishing,dribbling

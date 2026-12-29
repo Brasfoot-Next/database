@@ -1,0 +1,14 @@
+name = "Guaporé"
+country = "BRA"
+state = "RO"
+level = 6
+reputation = 1
+colors = ["#FF6600", "#FFFFFF"]
+
+[stadium]
+name = "Estádio Cassolão"
+capacity = 7300
+
+[coach]
+name = "Lourival Barbosa"
+country = "BRA"

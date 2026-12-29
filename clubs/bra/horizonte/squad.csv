@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Agenor,GK,R,29,BRA,3,false,false,false,rushing-out,penalty-saving
+Frank,GK,R,27,BRA,6,true,false,false,positioning,reflexes
+Ruan,GK,R,19,BRA,3,false,false,false,penalty-saving,reflexes
+Gabriel Machado,GK,R,21,BRA,3,false,false,false,positioning,penalty-saving
+Tiago Bettim,CB,R,26,BRA,6,true,false,false,tackling,stamina
+Pedro Cavalini,CB,L,23,BRA,6,true,false,false,marking,pace
+Rafael Augusto,CB,L,33,BRA,4,false,false,false,tackling,heading
+Ray Sapé,CB,R,24,BRA,6,false,false,false,tackling,heading
+Max,FB,L,28,BRA,5,true,false,false,marking,crossing
+Caio Pedro,FB,L,23,BRA,4,true,false,false,crossing,pace
+Daelson,FB,R,33,BRA,4,false,false,false,marking,pace
+Lalim,FB,R,22,BRA,3,false,false,false,crossing,marking
+Alysson Barros,MF,R,28,BRA,6,true,false,false,playmaking,passing
+Emerson Ocara,MF,R,28,BRA,4,true,false,false,tackling,marking
+Ramos,MF,R,23,BRA,4,false,false,false,tackling,marking
+Mateus Pereira,MF,R,21,BRA,3,false,false,false,playmaking,dribbling
+Victor Silva,MF,R,19,BRA,3,false,false,false,passing,finishing
+Luiz Eduardo,MF,R,18,BRA,4,false,false,false,playmaking,passing
+Vitor Chagas,MF,R,20,BRA,6,true,false,false,playmaking,dribbling
+Alan Calbergue,MF,R,27,BRA,4,false,false,false,passing,finishing
+Athyrson,MF,R,23,BRA,4,false,false,false,playmaking,dribbling
+Paulinho Cearense,MF,R,34,BRA,3,false,false,false,tackling,marking
+Guilherme,MF,R,26,BRA,6,true,false,false,tackling,marking
+Palominha,MF,R,27,BRA,3,false,false,false,playmaking,dribbling
+Betinho,MF,R,23,BRA,4,false,false,false,playmaking,passing
+Willian Anicete,FW,R,32,BRA,3,false,false,false,pace,finishing
+Alex Panelas,FW,R,24,BRA,4,true,false,false,finishing,heading
+Pentecoste,FW,R,21,BRA,6,true,false,false,finishing,dribbling

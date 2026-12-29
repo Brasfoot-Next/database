@@ -1,0 +1,14 @@
+name = "Sobradinho"
+country = "BRA"
+state = "DF"
+level = 5
+reputation = 1
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Augustinho Lima"
+capacity = 10000
+
+[coach]
+name = "Daniel Franco"
+country = "BRA"

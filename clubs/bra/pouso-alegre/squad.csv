@@ -1,0 +1,23 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Thiago Braga,GK,R,42,BRA,5,false,false,false,penalty-saving,reflexes
+Natan,GK,L,22,BRA,5,true,false,false,reflexes,positioning
+Felipe,GK,R,22,BRA,5,false,false,false,penalty-saving,reflexes
+Vanderley,CB,R,26,BRA,3,false,false,false,tackling,marking
+Samuel Bastos,CB,R,22,BRA,5,false,false,false,marking,pace
+Victão,CB,R,22,BRA,6,true,false,false,marking,pace
+Guilherme Buscarioli,CB,R,20,BRA,6,true,false,false,marking,pace
+Foguinho,FB,L,29,BRA,5,true,false,false,crossing,pace
+Rafael Vaz,FB,R,20,BRA,4,true,false,false,marking,passing
+Albert,MF,R,30,BRA,5,true,false,false,playmaking,finishing
+Ramires,MF,R,27,BRA,5,true,false,false,finishing,passing
+Thomás Agustín,MF,R,22,ARG,5,true,false,false,passing,finishing
+Ítalo Henrique,MF,R,28,BRA,3,false,false,false,playmaking,finishing
+David Kauã,MF,L,21,BRA,3,false,false,false,playmaking,passing
+André Anderson,MF,R,27,ITA,5,false,false,false,passing,finishing
+Bruno Oliveira,MF,L,28,BRA,5,false,false,false,playmaking,passing
+Biel,MF,R,18,BRA,5,false,false,false,passing,finishing
+Jhonatan Kauan,MF,R,22,BRA,4,false,false,false,passing,finishing
+Ryan Galdino,MF,R,20,BRA,6,true,false,false,playmaking,dribbling
+Ricardo Bueno,FW,R,39,BRA,5,false,false,false,dribbling,passing
+Ryan Daniel,FW,R,21,BRA,6,true,false,false,pace,finishing
+João Gabriel,FW,R,18,BRA,6,true,false,false,finishing,heading

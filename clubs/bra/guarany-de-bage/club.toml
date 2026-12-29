@@ -1,0 +1,14 @@
+name = "Guarany de Bagé"
+country = "BRA"
+state = "RS"
+level = 7
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Estrela D'Alva"
+capacity = 5000
+
+[coach]
+name = "Alessandro Telles"
+country = "BRA"

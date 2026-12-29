@@ -1,0 +1,19 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Hiago,GK,R,26,BRA,3,false,false,false,reflexes,positioning
+Felipe Fortaleza,GK,R,21,BRA,4,true,false,false,positioning,rushing-out
+Perema,CB,R,34,BRA,5,true,false,false,tackling,marking
+Léo Reis,CB,R,24,BRA,4,true,false,false,tackling,heading
+Agenor Neto,CB,R,21,BRA,5,true,false,false,tackling,heading
+Militão Zanin,CB,R,27,BRA,4,false,false,false,tackling,pace
+Rivaldo,FB,L,28,BRA,6,true,false,false,marking,pace
+Eduardo Orelha,FB,L,21,BRA,6,true,false,false,crossing,pace
+Rafael Baiano,FB,R,31,BRA,4,false,false,false,marking,passing
+Watson Lins,FB,L,23,BRA,4,false,false,false,marking,passing
+Eduardo Felipe,MF,R,31,BRA,6,true,false,false,playmaking,passing
+George Pitbull,MF,R,28,BRA,4,true,false,false,playmaking,passing
+Fábio Mucajá,MF,R,27,BRA,4,false,false,false,finishing,passing
+Zé Lucas,MF,R,27,BRA,6,true,false,false,finishing,passing
+Lucas Rondineles,MF,R,28,BRA,3,false,false,false,playmaking,finishing
+Cleilton,MF,R,26,BRA,4,false,false,false,playmaking,dribbling
+Gerson,MF,R,26,BRA,6,true,false,false,playmaking,finishing
+Mauro Praia,FW,R,32,BRA,6,true,false,false,dribbling,finishing

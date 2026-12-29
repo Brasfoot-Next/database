@@ -1,0 +1,19 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Filipe Santos,GK,R,28,BRA,5,false,false,false,reflexes,positioning
+Thiago,GK,R,22,BRA,6,true,false,false,positioning,rushing-out
+Victor Massaia,CB,R,34,BRA,4,false,false,false,tackling,pace
+Rodolfo Mol,CB,R,37,BRA,6,true,false,false,tackling,pace
+Guto Kaufmann,CB,R,27,BRA,4,true,false,false,tackling,marking
+Tony,FB,R,37,BRA,3,false,false,false,marking,passing
+Rafael Luiz,FB,R,24,BRA,3,false,false,false,crossing,marking
+Rodrigo Rosa,FB,R,24,BRA,5,true,false,false,marking,pace
+Fred Prada,FB,L,25,BRA,4,true,false,false,marking,pace
+Mauro Jr,MF,L,30,BRA,6,true,false,false,playmaking,passing
+Matheus Neris,MF,R,27,BRA,6,true,false,false,passing,finishing
+Filipe Candido,MF,R,27,BRA,3,false,false,false,finishing,passing
+Guarabira,MF,R,24,BRA,4,false,false,false,playmaking,passing
+Kaio Wilker,MF,R,33,BRA,5,true,false,false,tackling,marking
+Willyan Sotto,MF,L,32,BRA,5,true,false,false,passing,finishing
+João Varolo,MF,L,24,BRA,3,false,false,false,playmaking,passing
+Lucas Mineiro,MF,R,27,BRA,6,true,false,false,passing,finishing
+Marlon Martins,FW,R,29,BRA,4,true,false,false,dribbling,passing

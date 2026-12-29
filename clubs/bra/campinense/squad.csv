@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Bruno Lopes,GK,R,24,BRA,3,true,false,false,positioning,rushing-out
+Gatito,GK,R,30,BRA,3,false,false,false,positioning,reflexes
+Franklin,CB,R,27,BRA,3,false,false,false,tackling,marking
+Gabriel Recife,CB,R,28,BRA,6,true,false,false,marking,pace
+Ramon Baiano,CB,R,34,BRA,4,false,false,false,tackling,heading
+Vinicius Silva,CB,R,27,BRA,4,false,false,false,tackling,marking
+Yuri Garcia,CB,L,30,BRA,5,true,false,false,marking,pace
+Lucas Piauí,FB,L,31,BRA,3,false,false,false,marking,crossing
+Alan Pires,FB,L,33,BRA,4,false,false,false,crossing,marking
+Maurício Maranhão,FB,R,28,BRA,3,false,false,false,crossing,marking
+Madson,FB,R,28,BRA,5,true,false,false,crossing,marking
+Radeche,FB,R,27,BRA,4,true,false,false,marking,crossing
+Cremosinho,FB,R,21,BRA,4,false,false,false,marking,crossing
+Matheus,MF,R,30,BRA,5,true,false,false,finishing,passing
+Kaio Daniel,MF,R,24,BRA,3,false,false,false,playmaking,dribbling
+Gustavo Aguiar,MF,L,26,BRA,6,true,false,false,passing,finishing
+Rickelme Lopes,MF,R,25,BRA,5,true,false,false,finishing,passing
+Felipe Bernardo,MF,R,22,BRA,3,false,false,false,tackling,marking
+Kennedy,MF,R,29,BRA,3,false,false,false,tackling,marking
+Jô Santos,MF,R,35,BRA,5,true,false,false,finishing,passing
+Italo,MF,R,29,BRA,3,false,false,false,tackling,marking
+Klenisson,MF,R,31,BRA,4,false,false,false,finishing,passing
+Jeferson,MF,R,28,BRA,4,false,false,false,playmaking,passing
+Hélio Paraíba,FW,R,34,BRA,5,true,false,false,pace,finishing
+Daniel Bahia,FW,L,28,BRA,3,false,false,false,finishing,pace
+Luan Carioca,FW,R,26,BRA,4,true,false,false,finishing,dribbling
+Ivan,FW,R,23,BRA,4,false,false,false,finishing,pace

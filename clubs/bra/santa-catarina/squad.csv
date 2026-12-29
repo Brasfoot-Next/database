@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Marcos de Paula,GK,R,33,BRA,4,false,false,false,reflexes,positioning
+Vinicius Machado,GK,R,26,BRA,5,true,false,false,positioning,rushing-out
+Roberto Teixeira,GK,R,22,BRA,4,false,false,false,rushing-out,penalty-saving
+Gabriel Amaral,GK,R,18,BRA,5,false,false,false,reflexes,positioning
+Hyan,CB,R,21,BRA,4,false,false,false,tackling,marking
+Kauan,CB,R,19,BRA,3,false,false,false,tackling,heading
+Zé Leandro,CB,L,28,BRA,6,true,false,false,tackling,pace
+Kauê Oliveira,CB,R,22,BRA,4,false,false,false,tackling,pace
+Beto,CB,R,31,BRA,5,true,false,false,tackling,marking
+Matheus Coruja,FB,L,26,BRA,5,true,false,false,crossing,pace
+DVD,FB,L,21,BRA,4,false,false,false,marking,crossing
+Piauí,FB,L,21,BRA,4,false,false,false,marking,passing
+Iago Henrique,FB,R,23,BRA,6,true,false,false,marking,crossing
+Nenê Bonilha,MF,R,34,BRA,6,true,false,false,passing,finishing
+Henrique Rodrigues,MF,R,23,BRA,4,false,false,false,playmaking,dribbling
+Breno Santos,MF,R,21,BRA,3,false,false,false,playmaking,finishing
+Iarley,MF,R,19,BRA,4,false,false,false,finishing,passing
+Pedro Fabrício,MF,R,19,BRA,3,false,false,false,playmaking,passing
+Martins,MF,R,21,BRA,5,true,false,false,playmaking,passing
+Mendes,MF,R,31,BRA,3,false,false,false,finishing,passing
+Cleberson,MF,R,24,BRA,5,true,false,false,playmaking,finishing
+Brener,MF,R,26,BRA,4,false,false,false,finishing,passing
+Renan,MF,L,23,BRA,3,false,false,false,finishing,passing
+Renan Henrique,MF,R,29,BRA,5,true,false,false,playmaking,finishing
+Marquinho,MF,R,27,BRA,3,false,false,false,playmaking,dribbling
+Gui Nascimento,MF,R,24,BRA,3,false,false,false,tackling,marking
+Alex Gonçalves,FW,R,36,BRA,3,true,false,false,dribbling,passing
+Douglas Coutinho,FW,R,32,BRA,3,true,false,false,finishing,dribbling

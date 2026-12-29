@@ -1,0 +1,14 @@
+name = "Tuna Luso"
+country = "BRA"
+state = "PA"
+level = 7
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Francisco Vasques"
+capacity = 10000
+
+[coach]
+name = "Pedro Chaves"
+country = "BRA"

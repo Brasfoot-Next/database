@@ -1,0 +1,14 @@
+name = "Agro"
+country = "BRA"
+state = "GO"
+level = 6
+reputation = 1
+colors = ["#FF6600", "#FFFFFF"]
+
+[stadium]
+name = "Estádio Municipal Luiz Benedito"
+capacity = 1000
+
+[coach]
+name = "Rogério Henrique"
+country = "BRA"

@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Matheus Kayser,GK,L,32,BRA,4,false,false,false,penalty-saving,reflexes
+Guilherme,GK,R,21,BRA,6,false,false,false,positioning,reflexes
+Jeferson Hermes,GK,R,30,BRA,6,true,false,false,penalty-saving,reflexes
+Hudson Gabriel,GK,R,22,BRA,3,false,false,false,positioning,rushing-out
+David Braz,CB,R,39,BRA,3,false,false,false,tackling,stamina
+Genílson,CB,R,36,BRA,5,true,false,false,tackling,heading
+Fábio Sanches,CB,R,35,BRA,3,false,false,false,marking,pace
+Carioca,CB,R,26,BRA,5,true,false,false,tackling,pace
+Igor Carmino,CB,R,21,BRA,6,true,false,false,tackling,heading
+Vitor Lucena,CB,R,22,BRA,3,true,false,false,marking,pace
+Daniel Vançan,FB,L,30,BRA,3,false,false,false,crossing,marking
+Jhonathan Moc,FB,L,36,BRA,5,true,false,false,crossing,marking
+Romário,FB,L,33,BRA,6,true,false,false,crossing,pace
+Hugo Mendes,FB,L,22,BRA,3,false,false,false,marking,passing
+Ivan,FB,R,34,BRA,4,false,false,false,crossing,marking
+Vitor Marinho,FB,R,25,BRA,3,false,false,false,marking,passing
+Dharllyson,FB,R,22,BRA,3,false,false,false,marking,crossing
+Felipe Manoel,MF,R,37,BRA,3,false,false,false,finishing,passing
+Hippólito,MF,R,26,BRA,3,false,false,false,finishing,passing
+Tartá,MF,R,34,BRA,4,true,false,false,playmaking,finishing
+Regino Sousa,MF,R,28,BRA,4,true,false,false,passing,finishing
+Davi Souza,MF,R,20,BRA,4,false,false,false,playmaking,passing
+Matheus Tavares,MF,R,21,BRA,3,false,false,false,tackling,marking
+Vítor Lucas,MF,R,19,BRA,3,false,false,false,finishing,passing
+Gustavo Lila,MF,R,24,BRA,5,true,false,false,finishing,passing
+Júnior Timbó,MF,R,36,BRA,6,true,false,false,passing,finishing
+Marlone,MF,R,34,BRA,3,false,false,false,passing,finishing
+Rafael Tavares,MF,L,36,BRA,4,false,false,false,tackling,marking

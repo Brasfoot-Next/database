@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Jori,GK,R,30,BRA,4,false,false,false,reflexes,positioning
+Jefferson,GK,R,28,BRA,5,true,false,false,penalty-saving,reflexes
+Éder Lima,CB,L,40,BRA,3,false,false,false,tackling,heading
+Richardson,CB,R,34,BRA,5,true,false,false,tackling,stamina
+Lucas Mufalo,CB,L,28,BRA,6,true,false,false,tackling,heading
+Renan Luis,FB,L,36,BRA,4,true,false,false,marking,passing
+Nicolás Lugano,FB,R,26,URU,6,true,false,false,marking,crossing
+Felipe Guedes,MF,R,35,BRA,3,false,false,false,finishing,passing
+Esdras,MF,R,36,BRA,4,false,false,false,playmaking,finishing
+John Everson,MF,R,26,BRA,5,true,false,false,playmaking,passing
+Matheuzinho,MF,L,33,BRA,4,false,false,false,playmaking,finishing
+Jeremias,MF,R,29,BRA,6,true,false,false,tackling,marking
+Deysinho,MF,R,35,BRA,6,true,false,false,playmaking,passing
+Jerry,MF,R,33,BRA,4,false,false,false,tackling,marking
+Ruan,MF,R,33,BRA,3,false,false,false,passing,finishing
+Lessinho,MF,R,31,BRA,5,false,false,false,finishing,passing
+Élton Martins,MF,L,38,BRA,6,true,false,false,playmaking,passing
+Mateus Anderson,MF,R,32,BRA,4,false,false,false,playmaking,dribbling
+Erick,MF,R,26,BRA,3,false,false,false,finishing,passing
+Tobinha,MF,R,33,BRA,4,false,false,false,finishing,passing
+William Barbio,FW,R,34,BRA,4,true,false,false,finishing,dribbling
+Ingro,FW,L,34,BRA,4,false,false,false,dribbling,finishing
+Cebolinha,FW,R,19,BRA,5,true,false,false,finishing,heading

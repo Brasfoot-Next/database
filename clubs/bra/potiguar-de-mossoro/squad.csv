@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Wadson,GK,R,33,BRA,6,true,false,false,rushing-out,penalty-saving
+Oliveira,GK,R,26,BRA,5,false,false,false,positioning,penalty-saving
+Ismael,GK,R,24,BRA,5,false,false,false,positioning,penalty-saving
+Mancuso,CB,R,30,BRA,3,false,false,false,tackling,marking
+Hudson,CB,R,23,BRA,6,true,false,false,tackling,marking
+Lucas Eduardo,CB,R,19,BRA,6,true,false,false,tackling,marking
+Wolffe,CB,R,23,HAI,5,true,false,false,tackling,heading
+Welington,FB,L,34,BRA,3,false,false,false,crossing,marking
+André Gomes,FB,L,30,BRA,5,true,false,false,marking,pace
+Damián Barraco,FB,L,23,ARG,5,true,false,false,marking,crossing
+Ryan Weber,MF,R,24,BRA,4,false,false,false,playmaking,passing
+Edson Daniel,MF,R,18,BRA,5,false,false,false,tackling,marking
+Dutra Paraíba,MF,R,32,BRA,6,true,false,false,playmaking,dribbling
+Vitor Garcia,MF,R,33,BRA,5,false,false,false,passing,finishing
+Tiago Puridade,MF,R,23,BRA,4,false,false,false,playmaking,finishing
+Ruann,MF,R,24,BRA,6,true,false,false,playmaking,finishing
+Marcos Vinicius,MF,R,21,BRA,6,false,false,false,playmaking,passing
+Gabriel Lemos,MF,R,19,BRA,6,false,false,false,playmaking,passing
+Vitor Gabriel,MF,R,19,BRA,3,false,false,false,playmaking,finishing
+Pedro Wadson,MF,R,18,BRA,6,false,false,false,playmaking,finishing
+Diego Filho,MF,R,18,BRA,5,false,false,false,tackling,marking
+Davi,MF,R,21,BRA,5,false,false,false,playmaking,passing
+Jonathan Rato,MF,R,29,BRA,6,true,false,false,playmaking,finishing
+Apollo,MF,R,18,BRA,3,false,false,false,playmaking,passing
+Kaio,MF,R,17,BRA,4,false,false,false,finishing,passing
+Alexandre Talento,MF,L,30,BRA,5,true,false,false,playmaking,passing
+Pedro Furlan,MF,L,25,BRA,6,true,false,false,finishing,passing
+Renanzinho,MF,R,21,BRA,5,false,false,false,playmaking,passing

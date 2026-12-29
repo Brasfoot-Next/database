@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Carlos Eduardo,GK,R,34,BRA,4,false,false,false,positioning,rushing-out
+Jacsson,GK,R,32,BRA,4,false,false,false,positioning,reflexes
+Edson,GK,R,33,BRA,3,false,false,false,positioning,rushing-out
+João Lucas,GK,L,22,BRA,5,true,false,false,reflexes,positioning
+Rafael Dumas,CB,L,31,BRA,3,false,false,false,marking,pace
+Vitor Becker,CB,R,25,BRA,6,true,false,false,tackling,pace
+Tony Lucas,CB,R,22,BRA,5,true,false,false,tackling,stamina
+Gedeílson,FB,R,34,BRA,3,false,false,false,crossing,pace
+Genilson,FB,R,29,BRA,4,true,false,false,marking,passing
+Yuri Farias,FB,R,22,BRA,5,true,false,false,marking,crossing
+Silas,MF,L,30,BRA,3,false,false,false,passing,finishing
+Rael,MF,R,26,BRA,3,false,false,false,tackling,marking
+Tetê,MF,L,35,BRA,6,true,false,false,tackling,marking
+Denis Germano,MF,R,28,BRA,6,true,false,false,playmaking,passing
+Rafael Gelatti,MF,R,25,BRA,4,false,false,false,playmaking,passing
+Thiago Henrique,MF,R,24,BRA,5,false,false,false,tackling,marking
+Venicio,MF,R,25,BRA,5,false,false,false,playmaking,dribbling
+Matheus Lemons,MF,R,20,BRA,4,false,false,false,playmaking,finishing
+Thobias,MF,R,23,BRA,6,true,false,false,playmaking,finishing
+Guilherme Costa,MF,L,21,BRA,5,false,false,false,playmaking,finishing
+Alan Freitas,MF,R,28,BRA,3,false,false,false,passing,finishing
+Guilherme Garré,MF,L,33,BRA,3,false,false,false,tackling,marking
+Masson,MF,R,24,BRA,4,false,false,false,tackling,marking
+Silvano,MF,R,28,BRA,6,true,false,false,playmaking,dribbling
+Daniel Dias,MF,R,26,BRA,3,false,false,false,tackling,marking
+Gabriel Morbeck,FW,L,29,BRA,4,true,false,false,finishing,dribbling
+Adriano Ferraz,FW,R,20,BRA,4,true,false,false,dribbling,passing

@@ -1,0 +1,14 @@
+name = "Campinense"
+country = "BRA"
+state = "PB"
+level = 6
+reputation = 1
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Estádio Renato Cunha Lima"
+capacity = 35000
+
+[coach]
+name = "Ito Roque"
+country = "BRA"

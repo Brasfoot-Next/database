@@ -1,0 +1,14 @@
+name = "Itabaiana"
+country = "BRA"
+state = "SE"
+level = 7
+reputation = 1
+colors = ["#0000FF", "#FFFFFF"]
+
+[stadium]
+name = "Etelvino Mendonça"
+capacity = 10000
+
+[coach]
+name = "Gabriel Texeira"
+country = "BRA"

@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Erivelton,GK,R,34,BRA,3,false,false,false,positioning,penalty-saving
+Jonh Wilquer,GK,R,28,BRA,4,true,false,false,positioning,reflexes
+Marcos,GK,L,22,BRA,4,false,false,false,positioning,penalty-saving
+Felipe Alves,GK,R,20,BRA,3,false,false,false,positioning,rushing-out
+Vital,CB,R,27,BRA,5,true,false,false,tackling,stamina
+John Lessa,CB,L,25,BRA,4,false,false,false,tackling,pace
+Matheus Barbosa,CB,R,26,BRA,6,true,false,false,tackling,stamina
+Yan,CB,R,27,BRA,5,true,false,false,tackling,heading
+Saulo,CB,R,30,BRA,4,false,false,false,marking,pace
+Lucas Sales,CB,R,26,BRA,4,false,false,false,tackling,heading
+Mateus Neto,CB,R,19,BRA,5,false,false,false,tackling,pace
+Vinícius de Paiva,FB,L,30,BRA,7,true,false,false,marking,crossing
+Fernandinho,FB,L,33,BRA,3,false,false,false,marking,crossing
+Luan,FB,L,23,BRA,4,false,false,false,marking,crossing
+Carlos Jesus,FB,L,25,BRA,6,true,false,false,crossing,marking
+Léo Azevedo,FB,L,24,BRA,5,true,false,false,marking,passing
+Saimon,FB,L,22,BRA,5,false,false,false,marking,passing
+Gustavo Café,FB,R,23,BRA,4,false,false,false,crossing,pace
+Guilherme Mantuan,MF,R,29,BRA,5,true,false,false,passing,finishing
+Wendel Lessa,MF,R,24,BRA,5,true,false,false,playmaking,dribbling
+Gabriel Feitosa,MF,R,23,BRA,4,false,false,false,passing,finishing
+Alisson,MF,R,20,BRA,3,false,false,false,playmaking,passing
+Sotero,MF,R,19,BRA,5,false,false,false,playmaking,dribbling
+William,MF,R,18,BRA,4,false,false,false,passing,finishing
+Hiago Monteiro,MF,R,24,BRA,3,false,false,false,passing,finishing
+Thiago Alagoano,MF,R,37,BRA,6,true,false,false,playmaking,passing
+Giovane,MF,R,28,BRA,4,false,false,false,finishing,passing
+Talison,MF,R,29,BRA,6,true,false,false,playmaking,passing

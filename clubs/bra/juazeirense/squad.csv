@@ -1,0 +1,21 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Pedro Campanelli,GK,R,31,BRA,3,false,false,false,positioning,reflexes
+Thiago Santos,GK,R,36,BRA,4,true,false,false,penalty-saving,reflexes
+Victor Ramos,CB,R,37,BRA,3,false,false,false,tackling,stamina
+Zé Romário,CB,R,32,BRA,5,true,false,false,tackling,marking
+Murilo Rian,CB,R,21,BRA,6,true,false,false,tackling,marking
+Daniel Nazaré,FB,L,37,BRA,5,true,false,false,marking,crossing
+Felipe Vasconcelos,FB,L,25,BRA,5,true,false,false,marking,passing
+Breno,FB,R,24,BRA,3,false,false,false,marking,pace
+Elivélton,MF,R,34,BRA,4,false,false,false,tackling,marking
+Waguinho,MF,R,42,BRA,6,true,false,false,tackling,marking
+Bino,MF,R,26,BRA,5,true,false,false,tackling,marking
+Breno Rayck,MF,R,21,BRA,5,true,false,false,playmaking,passing
+Juninho Tardelli,MF,R,43,BRA,5,false,false,false,playmaking,passing
+Arthur Caculé,MF,R,34,BRA,4,false,false,false,playmaking,finishing
+Antoniano,MF,R,19,BRA,3,false,false,false,playmaking,finishing
+Wesley,MF,R,22,BRA,4,false,false,false,finishing,passing
+Diki,MF,R,26,BRA,6,true,false,false,passing,finishing
+Adriano Pardal,FW,R,39,BRA,5,true,false,false,finishing,heading
+Bravo,FW,R,31,BRA,4,false,false,false,dribbling,finishing
+Marcos Adriel,FW,R,23,BRA,5,true,false,false,dribbling,finishing

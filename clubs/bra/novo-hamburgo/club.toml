@@ -1,0 +1,14 @@
+name = "Novo Hamburgo"
+country = "BRA"
+state = "RS"
+level = 6
+reputation = 1
+colors = ["#0079FF", "#FFFFFF"]
+
+[stadium]
+name = "Estádio do Vale"
+capacity = 5196
+
+[coach]
+name = "Rogério Zimmermann"
+country = "BRA"

@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Jean Silva,GK,R,32,BRA,5,true,false,false,positioning,penalty-saving
+Douglas Dias,GK,R,36,BRA,3,false,false,false,rushing-out,penalty-saving
+Jonathan,GK,R,31,BRA,4,false,false,false,rushing-out,penalty-saving
+Bruno Cardoso,CB,L,26,BRA,6,true,false,false,tackling,marking
+Miguel Rodrigues,CB,R,18,BRA,5,false,false,false,tackling,stamina
+Matheus Pires,CB,R,27,BRA,6,true,false,false,tackling,heading
+Zé Pedro,CB,R,23,BRA,6,true,false,false,tackling,marking
+Saulo,CB,R,27,BRA,4,false,false,false,marking,pace
+Michel Bennech,CB,R,24,BRA,4,false,false,false,marking,pace
+Igor Souza,CB,R,27,BRA,3,false,false,false,tackling,pace
+Bruno Sandín,FB,L,18,URU,5,false,false,false,marking,pace
+Lessa,FB,R,24,BRA,6,true,false,false,marking,pace
+Talles,FB,R,26,BRA,6,true,false,false,crossing,pace
+Hiago Lucas,FB,R,17,BRA,6,false,false,false,marking,crossing
+Jean Martim,MF,R,27,BRA,3,false,false,false,tackling,marking
+Pedro Rodrigues,MF,L,27,BRA,4,false,false,false,playmaking,finishing
+Allan Christian,MF,R,29,BRA,5,true,false,false,finishing,passing
+Murilo,MF,L,24,BRA,5,false,false,false,tackling,marking
+Ronald,MF,R,26,BRA,4,false,false,false,playmaking,finishing
+Kauan Bizescki,MF,R,20,BRA,6,true,false,false,passing,finishing
+Denis Germano,MF,R,25,BRA,6,true,false,false,playmaking,passing
+Vitor Oliveira,MF,L,25,BRA,3,false,false,false,finishing,passing
+Lucas Kawan,MF,L,18,BRA,6,true,false,false,finishing,passing
+Matheus Melo,MF,R,16,BRA,5,false,false,false,finishing,passing
+Marllon,MF,R,32,BRA,4,false,false,false,passing,finishing
+Vini Locatelli,MF,R,25,BRA,3,false,false,false,playmaking,dribbling
+Marcelinho,MF,R,25,BRA,5,false,false,false,finishing,passing
+Lukaã,FW,R,17,BRA,5,true,false,false,pace,finishing

@@ -1,0 +1,20 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Welligton Lima,GK,L,36,BRA,5,true,false,false,positioning,penalty-saving
+Mateus Machado,GK,R,30,BRA,3,false,false,false,penalty-saving,reflexes
+Júnior Conceição,GK,R,29,BRA,4,false,false,false,penalty-saving,reflexes
+Artur Potiguar,CB,R,29,BRA,3,true,false,false,marking,pace
+David Lopes,FB,L,24,BRA,3,false,false,false,marking,passing
+Vivico,FB,R,30,BRA,3,false,false,false,crossing,pace
+Wilson,FB,R,27,BRA,4,true,false,false,marking,passing
+Ceará,FB,R,39,BRA,5,true,false,false,crossing,pace
+Trucco,FB,R,27,BRA,3,false,false,false,marking,pace
+Doda,MF,R,31,BRA,4,false,false,false,finishing,passing
+Victor Pereira,MF,R,23,BRA,3,false,false,false,passing,finishing
+Josué,MF,R,28,BRA,6,true,false,false,tackling,marking
+Fabrício Bigobel,MF,R,27,BRA,6,true,false,false,passing,finishing
+Felipe Macena,MF,R,33,BRA,4,false,false,false,finishing,passing
+Mateus Sabiá,MF,R,26,BRA,6,true,false,false,finishing,passing
+Anderson Brito,MF,L,25,BRA,5,true,false,false,playmaking,finishing
+Luizinho,MF,R,25,BRA,6,true,false,false,playmaking,dribbling
+Wendel Bahia,MF,R,31,BRA,5,true,false,false,finishing,passing
+Gustavo Índio,FW,R,29,BRA,3,true,false,false,dribbling,passing

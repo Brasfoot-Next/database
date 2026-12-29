@@ -1,0 +1,14 @@
+name = "Manaus"
+country = "BRA"
+state = "AM"
+level = 8
+reputation = 2
+colors = ["#005128", "#FFFFFF"]
+
+[stadium]
+name = "Arena da Amazônia"
+capacity = 44000
+
+[coach]
+name = "Paulo Roberto Santos"
+country = "BRA"

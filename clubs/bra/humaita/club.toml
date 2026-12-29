@@ -1,0 +1,14 @@
+name = "Humaitá"
+country = "BRA"
+state = "AC"
+level = 7
+reputation = 1
+colors = ["#660000", "#FFFFFF"]
+
+[stadium]
+name = "Arena da Floresta"
+capacity = 13784
+
+[coach]
+name = "João Carlos Barros"
+country = "POR"

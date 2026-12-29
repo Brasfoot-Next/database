@@ -1,0 +1,14 @@
+name = "XV de Piracicaba"
+country = "BRA"
+state = "SP"
+level = 6
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Barão da Serra Negra"
+capacity = 18000
+
+[coach]
+name = "Fernando Marchiori"
+country = "BRA"

@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Vinicius Taquini,GK,R,24,BRA,4,true,false,false,reflexes,positioning
+Raynon,GK,R,19,BRA,4,false,false,false,positioning,penalty-saving
+Edimar,CB,R,37,BRA,5,false,false,false,marking,pace
+Gui França,CB,R,26,BRA,6,true,false,false,marking,pace
+Matheus Alves,CB,R,25,BRA,6,true,false,false,tackling,stamina
+Jardson,CB,R,21,BRA,6,false,false,false,tackling,pace
+Felipe Cauã,CB,R,22,BRA,6,true,false,false,tackling,pace
+Clebson,CB,R,27,BRA,6,true,false,false,tackling,heading
+Izaldo,FB,L,33,BRA,6,true,false,false,marking,pace
+Hugo Leonardo,FB,L,29,BRA,3,false,false,false,crossing,marking
+Dimas,FB,L,22,BRA,6,true,false,false,marking,crossing
+Matheus Albino,FB,L,22,BRA,4,false,false,false,marking,crossing
+Bruno Oliveira,FB,R,33,BRA,5,false,false,false,marking,passing
+Yago Rocha,FB,R,32,BRA,5,false,false,false,marking,passing
+Vitor Manoel,FB,R,21,BRA,6,false,false,false,crossing,marking
+Bal,FB,R,28,BRA,3,false,false,false,marking,passing
+Patrik,MF,R,31,BRA,4,false,false,false,playmaking,finishing
+Cavi,MF,R,30,BRA,6,true,false,false,passing,finishing
+Henrique Marcos,MF,R,31,BRA,5,false,false,false,playmaking,finishing
+Pedro Teixeira,MF,R,22,BRA,6,true,false,false,finishing,passing
+Matheus Moresche,MF,R,28,BRA,6,true,false,false,finishing,passing
+Neto Pacas,MF,R,28,BRA,4,false,false,false,playmaking,finishing
+Alex Sandre,MF,L,29,BRA,6,true,false,false,tackling,marking
+Histone,MF,R,25,BRA,3,false,false,false,playmaking,finishing
+Rayllan,MF,R,21,BRA,3,false,false,false,finishing,passing
+Felipe Freitas,MF,R,25,BRA,4,false,false,false,tackling,marking
+Emerson Carioca,MF,R,30,BRA,6,false,false,false,playmaking,passing
+Daniel Mazerochi,MF,L,22,BRA,3,false,false,false,playmaking,dribbling

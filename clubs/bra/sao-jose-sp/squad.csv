@@ -1,0 +1,19 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+João Lucas,GK,L,33,BRA,5,true,false,false,reflexes,positioning
+Rafael Puridade,GK,L,28,BRA,3,false,false,false,positioning,penalty-saving
+Zuconelli,GK,R,26,BRA,3,false,false,false,rushing-out,penalty-saving
+Euller,CB,L,24,BRA,3,false,false,false,tackling,heading
+Wesley,CB,R,34,BRA,4,false,false,false,tackling,marking
+Enzzo,CB,R,22,BRA,4,true,false,false,marking,pace
+Vinicius,CB,R,23,BRA,5,true,false,false,marking,pace
+Igor Dutra,FB,R,25,BRA,4,true,false,false,marking,crossing
+Maurício,MF,R,38,BRA,6,true,false,false,tackling,marking
+Thomaz,MF,R,25,BRA,3,false,false,false,playmaking,finishing
+André Barbieri,MF,R,21,BRA,5,true,false,false,playmaking,finishing
+Jeferson Lima,MF,R,29,BRA,5,true,false,false,tackling,marking
+Lucas André,MF,R,23,BRA,6,true,false,false,finishing,passing
+Wescley,MF,L,35,BRA,6,true,false,false,passing,finishing
+Vitinho,MF,L,36,BRA,3,false,false,false,playmaking,dribbling
+Jeffinho,MF,R,25,BRA,3,false,false,false,passing,finishing
+Tchê Tchê,MF,R,29,BRA,4,true,false,false,passing,finishing
+Petterson,FW,R,22,BRA,5,true,false,false,finishing,heading

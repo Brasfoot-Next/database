@@ -1,0 +1,14 @@
+name = "Santa Cruz-AC"
+country = "BRA"
+state = "AC"
+level = 5
+reputation = 1
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Arena da Floresta"
+capacity = 10000
+
+[coach]
+name = "Sandro Resende"
+country = "BRA"

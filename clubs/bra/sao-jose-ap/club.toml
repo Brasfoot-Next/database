@@ -1,0 +1,14 @@
+name = "São José-AP"
+country = "BRA"
+state = "AP"
+level = 5
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Estádio Milton Corrêa"
+capacity = 13000
+
+[coach]
+name = "Ovídio Neto"
+country = "BRA"

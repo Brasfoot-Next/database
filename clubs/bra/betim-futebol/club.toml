@@ -1,0 +1,14 @@
+name = "Betim Futebol"
+country = "BRA"
+state = "MG"
+level = 6
+reputation = 1
+colors = ["#002288", "#FFFFFF"]
+
+[stadium]
+name = "Estádio Jurandir Elias"
+capacity = 2000
+
+[coach]
+name = "Aloisio Junior"
+country = "BRA"

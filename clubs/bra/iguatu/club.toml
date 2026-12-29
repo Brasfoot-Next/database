@@ -1,0 +1,14 @@
+name = "Iguatu"
+country = "BRA"
+state = "CE"
+level = 7
+reputation = 1
+colors = ["#0000C0", "#FFFFFF"]
+
+[stadium]
+name = "Antônio Moreno de Mello"
+capacity = 3600
+
+[coach]
+name = "Flávio Araújo"
+country = "BRA"

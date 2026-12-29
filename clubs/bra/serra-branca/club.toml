@@ -1,0 +1,14 @@
+name = "Serra Branca"
+country = "BRA"
+state = "PB"
+level = 6
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Amigão"
+capacity = 23000
+
+[coach]
+name = "Waguinho Dias"
+country = "BRA"

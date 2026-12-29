@@ -1,0 +1,20 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Alex Peralta,GK,R,24,PAR,6,true,false,false,penalty-saving,reflexes
+Gregory Rezende,GK,R,25,BRA,4,false,false,false,reflexes,positioning
+Bruno Jesus,CB,R,29,BRA,4,true,false,false,tackling,marking
+Eduardo Melo,CB,R,32,BRA,6,true,false,false,tackling,marking
+Rhuan,CB,R,20,BRA,4,false,false,false,tackling,marking
+Michel,FB,L,27,BRA,4,true,false,false,marking,pace
+Raphael Soares,FB,L,35,BRA,3,false,false,false,marking,passing
+Danilo Guimarães,FB,R,29,BRA,6,true,false,false,marking,pace
+Igor Guilherme,MF,R,29,BRA,3,false,false,false,tackling,marking
+Keverton,MF,R,25,BRA,3,false,false,false,passing,finishing
+Ivo,MF,L,40,BRA,6,true,false,false,playmaking,passing
+Gabriel Lima,MF,R,30,BRA,5,true,false,false,playmaking,passing
+Péricles,MF,R,27,BRA,3,false,false,false,playmaking,passing
+Adão,MF,R,24,BRA,5,true,false,false,playmaking,finishing
+Gustavo Bagatini,MF,R,22,BRA,5,true,false,false,passing,finishing
+Andrey Nunes,MF,R,26,BRA,4,false,false,false,playmaking,passing
+Gustavo Lino,MF,R,21,BRA,5,false,false,false,tackling,marking
+Igor Cássio,FW,R,28,BRA,6,true,false,false,dribbling,passing
+Lucas Grafite,FW,R,29,BRA,4,true,false,false,dribbling,finishing

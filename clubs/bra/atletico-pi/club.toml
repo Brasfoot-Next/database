@@ -1,0 +1,14 @@
+name = "Atlético-PI"
+country = "BRA"
+state = "PI"
+level = 5
+reputation = 1
+colors = ["#005040", "#FFFFFF"]
+
+[stadium]
+name = "Lindolfo Monteiro"
+capacity = 5000
+
+[coach]
+name = "Jerson Testoni"
+country = "BRA"

@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+João Lucas,GK,L,30,BRA,5,true,false,false,reflexes,positioning
+Cleriston,GK,R,31,BRA,5,false,false,false,positioning,reflexes
+Orlando,GK,R,23,BRA,4,false,false,false,reflexes,positioning
+Da Silva,CB,R,25,BRA,6,true,false,false,tackling,marking
+Arthur,CB,R,18,BRA,4,false,false,false,marking,pace
+Danrlei,CB,R,29,BRA,7,true,false,false,tackling,pace
+Correia,CB,R,23,BRA,3,false,false,false,marking,pace
+Raí,FB,L,18,BRA,6,true,false,false,marking,pace
+Raphinha,FB,R,33,BRA,5,false,false,false,crossing,marking
+Pará,FB,L,36,BRA,6,false,false,false,crossing,pace
+Augusto Potiguar,FB,R,28,BRA,6,true,false,false,marking,pace
+Gustavo Café,FB,R,20,BRA,4,false,false,false,crossing,pace
+Eduardo Menezes,MF,R,29,BRA,6,true,false,false,playmaking,passing
+Caio Cunha,MF,R,25,BRA,4,false,false,false,playmaking,passing
+Mauro Jr,MF,L,27,BRA,6,true,false,false,playmaking,passing
+Robson Alemão,MF,R,29,BRA,6,true,false,false,playmaking,passing
+Igor Silva,MF,R,27,BRA,4,false,false,false,tackling,marking
+Wagner Manaus,MF,R,24,BRA,4,false,false,false,playmaking,dribbling
+Bruno Victor,MF,R,21,BRA,4,false,false,false,playmaking,dribbling
+Yan Maciel,MF,L,26,BRA,5,false,false,false,playmaking,passing
+Jeremias,MF,R,26,BRA,6,true,false,false,tackling,marking
+Gabriel Venâncio,MF,R,23,BRA,6,false,false,false,playmaking,finishing
+Cléo Silva,MF,R,34,BRA,4,false,false,false,tackling,marking
+Juninho Foz,MF,R,28,BRA,5,false,false,false,tackling,marking
+Iago Martins,MF,R,29,BRA,6,false,false,false,playmaking,dribbling
+Tico Baiano,MF,L,24,BRA,3,false,false,false,tackling,marking
+Rafhael Lucas,FW,R,34,BRA,6,true,false,false,finishing,pace
+Antônio Gabriel,FW,R,21,BRA,4,true,false,false,finishing,heading

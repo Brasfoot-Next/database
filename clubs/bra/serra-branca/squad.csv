@@ -1,0 +1,19 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Marcão,GK,R,34,BRA,5,true,false,false,rushing-out,penalty-saving
+Bruno Fuso,GK,R,38,BRA,3,false,false,false,penalty-saving,reflexes
+Thiago Torralba,GK,R,25,BRA,4,false,false,false,rushing-out,penalty-saving
+José Gaspar,CB,R,25,BRA,4,true,false,false,tackling,heading
+Heráclito Canal,CB,R,22,BRA,4,true,false,false,tackling,stamina
+Bruno Oliveira,FB,L,25,BRA,5,true,false,false,marking,passing
+Klayver,FB,L,22,BRA,3,false,false,false,marking,pace
+Cesinha,FB,R,32,BRA,6,true,false,false,crossing,marking
+Igor Nunes,FB,R,29,BRA,6,true,false,false,marking,pace
+Antônio Sérgio,FB,L,26,BRA,4,false,false,false,marking,pace
+Tibiri,MF,R,30,BRA,4,true,false,false,tackling,marking
+Dione,MF,R,33,BRA,6,true,false,false,tackling,marking
+Kayan,MF,R,26,BRA,4,true,false,false,tackling,marking
+Lucas Souza,MF,R,32,BRA,5,true,false,false,finishing,passing
+Orlando Júnior,MF,R,28,BRA,4,false,false,false,tackling,marking
+Harri Netto,MF,R,22,BRA,4,false,false,false,finishing,passing
+Wildes Porto,MF,R,22,BRA,4,false,false,false,playmaking,dribbling
+Sinval Lopez,FW,R,26,BRA,4,true,false,false,dribbling,passing

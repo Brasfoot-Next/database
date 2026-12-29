@@ -1,0 +1,14 @@
+name = "Porto Vitória"
+country = "BRA"
+state = "ES"
+level = 6
+reputation = 1
+colors = ["#006633", "#FFFFFF"]
+
+[stadium]
+name = "Estádio Kleber Andrade"
+capacity = 21152
+
+[coach]
+name = "Wenzel Leão"
+country = "BRA"

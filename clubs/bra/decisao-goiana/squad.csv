@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+João Gabriel,GK,R,34,BRA,6,true,false,false,positioning,rushing-out
+Mateus Raffler,GK,R,26,BRA,5,false,false,false,positioning,reflexes
+Harrison,GK,R,32,BRA,4,false,false,false,rushing-out,penalty-saving
+Ciriaco,GK,R,30,BRA,4,false,false,false,positioning,reflexes
+Adriel,GK,R,21,BRA,3,false,false,false,rushing-out,penalty-saving
+Victor Ramon,CB,L,26,BRA,5,true,false,false,tackling,heading
+Ricardo Batista,CB,R,24,BRA,3,false,false,false,tackling,marking
+Luiz Felipe,CB,R,22,BRA,6,true,false,false,tackling,heading
+Xandinho,FB,L,27,BRA,6,true,false,false,crossing,pace
+Mateus Rodrigues,FB,L,27,BRA,5,true,false,false,marking,passing
+Didi,FB,L,20,BRA,5,false,false,false,crossing,pace
+Luca Caio,FB,R,25,BRA,4,false,false,false,marking,passing
+Kauan Diego,FB,R,22,BRA,5,true,false,false,crossing,pace
+Marolla,FB,R,23,BRA,6,true,false,false,marking,crossing
+Gustavinho,FB,R,21,BRA,6,false,false,false,crossing,marking
+José Guilherme,MF,R,17,BRA,3,false,false,false,playmaking,passing
+Éder Monteiro,MF,R,26,BRA,3,false,false,false,playmaking,dribbling
+Fernando Portel,MF,R,26,BRA,5,true,false,false,playmaking,finishing
+Breno Renan,MF,R,28,BRA,6,true,false,false,playmaking,dribbling
+Dayvisson,MF,R,22,BRA,3,false,false,false,tackling,marking
+Figueredo,MF,R,24,BRA,4,false,false,false,playmaking,finishing
+Clayton,MF,R,22,BRA,6,true,false,false,playmaking,dribbling
+Barra,MF,R,26,BRA,6,true,false,false,playmaking,dribbling
+Alessandro,MF,R,23,BRA,5,false,false,false,playmaking,passing
+Caio Bahia,MF,R,24,BRA,4,false,false,false,tackling,marking
+Leonardo Tiba,MF,R,22,BRA,4,false,false,false,playmaking,dribbling
+Yan,MF,R,22,BRA,5,false,false,false,tackling,marking
+Gabriel Cardoso,MF,L,23,BRA,3,false,false,false,playmaking,passing

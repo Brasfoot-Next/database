@@ -1,0 +1,22 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Guilherme Boer,GK,R,27,BRA,4,false,false,false,rushing-out,penalty-saving
+Matheus,GK,R,26,BRA,5,true,false,false,reflexes,positioning
+Éverson,CB,L,29,BRA,4,true,false,false,tackling,heading
+Felipe Camargo,CB,L,27,BRA,3,false,false,false,tackling,pace
+Maicon,CB,R,31,BRA,4,true,false,false,tackling,stamina
+Caio Ribeiro,FB,L,30,BRA,5,true,false,false,marking,crossing
+Arthur Gomes,FB,L,21,BRA,4,false,false,false,marking,pace
+Wesley,FB,R,29,BRA,4,false,false,false,crossing,marking
+Fabrício,FB,R,29,BRA,6,true,false,false,marking,crossing
+Paulo Matheus,MF,L,27,BRA,4,false,false,false,playmaking,finishing
+Giba,MF,R,31,BRA,3,false,false,false,playmaking,finishing
+Marinho,MF,R,31,BRA,6,true,false,false,finishing,passing
+Pablo Pardal,MF,R,27,BRA,5,true,false,false,finishing,passing
+Falcão,MF,L,25,BRA,5,true,false,false,playmaking,dribbling
+Fabrício Pereira,MF,R,28,BRA,4,false,false,false,tackling,marking
+Quadrado,MF,L,31,BRA,3,false,false,false,passing,finishing
+Adriano Klein,MF,R,26,BRA,5,true,false,false,finishing,passing
+João Guilherme,FW,R,32,BRA,5,true,false,false,dribbling,passing
+Rafael Ibiapino,FW,R,34,BRA,5,true,false,false,dribbling,finishing
+Clessione,FW,L,32,BRA,3,false,false,false,dribbling,finishing
+Paulo Galvão,FW,R,21,BRA,3,false,false,false,pace,finishing

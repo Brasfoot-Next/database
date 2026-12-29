@@ -1,0 +1,14 @@
+name = "Marcílio Dias"
+country = "BRA"
+state = "SC"
+level = 7
+reputation = 1
+colors = ["#FF0000", "#0000FF"]
+
+[stadium]
+name = "Estádio Dr. Hercílio Luz"
+capacity = 6010
+
+[coach]
+name = "Lúcio Flávio"
+country = "BRA"

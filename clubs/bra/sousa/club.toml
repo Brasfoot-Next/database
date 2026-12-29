@@ -1,0 +1,14 @@
+name = "Sousa"
+country = "BRA"
+state = "PB"
+level = 8
+reputation = 2
+colors = ["#005833", "#FFFFFF"]
+
+[stadium]
+name = "Marizão"
+capacity = 14000
+
+[coach]
+name = "Washington Luiz"
+country = "BRA"

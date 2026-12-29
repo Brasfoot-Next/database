@@ -1,0 +1,14 @@
+name = "Maguary"
+country = "BRA"
+state = "PE"
+level = 6
+reputation = 1
+colors = ["#0000BB", "#FFFFFF"]
+
+[stadium]
+name = "Arthur Tavares de Melo"
+capacity = 4000
+
+[coach]
+name = "Maurício Ramos"
+country = "BRA"

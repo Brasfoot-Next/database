@@ -1,0 +1,14 @@
+name = "Murici"
+country = "BRA"
+state = "AL"
+level = 5
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Estádio José Gomes da Costa"
+capacity = 3829
+
+[coach]
+name = "Celso Teixeira"
+country = "BRA"

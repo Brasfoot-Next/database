@@ -1,0 +1,23 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Felipe Garcia,GK,R,38,BRA,3,false,false,false,reflexes,positioning
+Igor,GK,R,37,BRA,5,true,false,false,penalty-saving,reflexes
+Ramom Soares,CB,R,24,BRA,3,false,false,false,tackling,pace
+Diogo Marezi,CB,R,21,BRA,5,true,false,false,tackling,stamina
+Evilazaro,CB,L,19,BRA,5,true,false,false,tackling,pace
+Gustavo Silveira,FB,L,24,BRA,3,false,false,false,marking,passing
+Paulo Roberto,FB,R,21,BRA,3,false,false,false,marking,crossing
+Pedro Ivo,FB,R,22,BRA,5,true,false,false,marking,pace
+Nicolas Rizzardi,FB,R,20,BRA,5,true,false,false,marking,pace
+Dener,MF,R,31,BRA,4,true,false,false,tackling,marking
+Wagner Manaus,MF,R,27,BRA,4,true,false,false,playmaking,dribbling
+Ibson,MF,L,22,BRA,3,false,false,false,playmaking,finishing
+Ygor Ortega,MF,R,20,BRA,4,false,false,false,playmaking,dribbling
+Arthur Rafael,MF,R,19,BRA,6,true,false,false,tackling,marking
+Netto,MF,R,19,BRA,3,false,false,false,tackling,marking
+Luiz Fernando,MF,R,28,BRA,3,false,false,false,playmaking,passing
+Bruno Dentinho,MF,R,25,BRA,4,true,false,false,playmaking,dribbling
+Márcio Maranhão,MF,R,27,BRA,4,false,false,false,playmaking,passing
+Reifit,MF,L,25,BRA,3,false,false,false,passing,finishing
+João Celeri,FW,R,27,BRA,6,true,false,false,pace,finishing
+Carlito Thiago,FW,R,21,BRA,4,true,false,false,finishing,heading
+Ryan de Paula,FW,R,18,BRA,4,false,false,false,dribbling,passing

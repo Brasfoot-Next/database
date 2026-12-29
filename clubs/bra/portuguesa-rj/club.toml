@@ -1,0 +1,14 @@
+name = "Portuguesa-RJ"
+country = "BRA"
+state = "RJ"
+level = 7
+reputation = 1
+colors = ["#005B00", "#FFFFFF"]
+
+[stadium]
+name = "Luso-Brasileiro"
+capacity = 10000
+
+[coach]
+name = "Arlindo Bittencourt"
+country = "BRA"

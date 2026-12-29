@@ -1,0 +1,14 @@
+name = "Luverdense"
+country = "BRA"
+state = "MT"
+level = 7
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Passo das Emas"
+capacity = 10000
+
+[coach]
+name = "Fernando da Silva"
+country = "BRA"

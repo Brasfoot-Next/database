@@ -1,0 +1,14 @@
+name = "Brasiliense"
+country = "BRA"
+state = "DF"
+level = 7
+reputation = 1
+colors = ["#FFD100", "#FFFFFF"]
+
+[stadium]
+name = "Boca do Jacaré"
+capacity = 27000
+
+[coach]
+name = "Léo Roquete"
+country = "BRA"

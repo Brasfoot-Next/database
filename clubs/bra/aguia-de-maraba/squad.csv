@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Jerfesson,GK,L,34,BRA,6,false,false,false,positioning,rushing-out
+Iago Hass,GK,R,30,BRA,6,true,false,false,positioning,reflexes
+Xandão,GK,R,24,BRA,5,false,false,false,positioning,penalty-saving
+Marcos Daniel,GK,R,21,BRA,6,false,false,false,positioning,penalty-saving
+Dedé,CB,R,31,BRA,5,true,false,false,tackling,stamina
+Wendel,CB,L,34,BRA,5,true,false,false,tackling,heading
+Diogo Henrique,CB,R,35,BRA,5,false,false,false,tackling,marking
+Victtor Chaves,CB,L,23,BRA,4,true,false,false,tackling,stamina
+Cássio,FB,L,31,BRA,5,true,false,false,marking,crossing
+Bruno Limão,FB,R,36,BRA,4,false,false,false,crossing,pace
+Parazinho,FB,R,21,BRA,4,false,false,false,crossing,pace
+Paulo Otávio,FB,R,20,BRA,5,true,false,false,marking,crossing
+Carlos Maia,MF,R,25,BRA,3,false,false,false,playmaking,passing
+Willian Daltro,MF,R,33,BRA,5,false,false,false,tackling,marking
+Kaique,MF,R,33,BRA,3,false,false,false,passing,finishing
+Yago Melo,MF,R,20,BRA,4,false,false,false,playmaking,finishing
+Ryan Lima,MF,R,20,BRA,6,true,false,false,playmaking,passing
+Tiago Bagagem,MF,R,32,BRA,3,false,false,false,playmaking,dribbling
+Caíque Belém,MF,L,18,BRA,4,false,false,false,playmaking,finishing
+Kukri,MF,R,19,BRA,6,true,false,false,passing,finishing
+Felipe Pará,MF,R,31,BRA,3,false,false,false,finishing,passing
+Diogo Carlos,MF,L,32,BRA,5,true,false,false,finishing,passing
+Wendell,MF,R,30,BRA,3,false,false,false,finishing,passing
+Kakaroto,MF,R,20,BRA,5,false,false,false,finishing,passing
+PH,MF,R,32,BRA,4,false,false,false,playmaking,passing
+Weslley Santos,MF,L,24,BRA,6,true,false,false,playmaking,dribbling
+Raylson,MF,R,29,BRA,5,true,false,false,tackling,marking
+Isaac,MF,L,19,BRA,3,false,false,false,playmaking,passing

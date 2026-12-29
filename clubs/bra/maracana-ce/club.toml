@@ -1,0 +1,14 @@
+name = "Maracanã-CE"
+country = "BRA"
+state = "CE"
+level = 7
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Estádio Prefeito Almir Dutra"
+capacity = 2500
+
+[coach]
+name = "Júnior Cearense"
+country = "BRA"

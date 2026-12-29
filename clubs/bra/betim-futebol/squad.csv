@@ -1,0 +1,23 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Denivys,GK,L,25,BRA,4,false,false,false,positioning,reflexes
+Enzo Gabriel,GK,R,19,BRA,6,true,false,false,positioning,rushing-out
+Alan Santos,CB,R,35,BRA,6,false,false,false,tackling,heading
+Naldo,CB,R,36,BRA,5,false,false,false,tackling,marking
+Dani Alves,CB,L,24,BRA,6,true,false,false,tackling,pace
+Talison,CB,R,26,BRA,6,true,false,false,marking,pace
+Gabriel Marques,CB,R,29,BRA,6,true,false,false,tackling,pace
+João Vitor,CB,R,21,BRA,3,false,false,false,tackling,stamina
+Jean,CB,L,26,BRA,5,false,false,false,tackling,pace
+Bryan Garcia,FB,L,34,BRA,5,true,false,false,crossing,pace
+Matheus Mascarenhas,FB,L,28,BRA,4,false,false,false,marking,crossing
+Cauã Marangoni,FB,L,22,BRA,4,false,false,false,marking,passing
+Isaac Bryan,FB,L,29,BRA,5,true,false,false,crossing,marking
+Patrick,FB,R,35,BRA,3,false,false,false,crossing,marking
+Danilo,FB,R,23,BRA,3,false,false,false,crossing,marking
+Igor Augusto,MF,R,22,BRA,3,false,false,false,finishing,passing
+Miticov,MF,R,24,BRA,4,true,false,false,tackling,marking
+Jhemerson,MF,R,29,BRA,5,true,false,false,playmaking,dribbling
+Bruno Menezes,MF,L,24,BRA,5,true,false,false,passing,finishing
+Gleisinho,MF,R,34,BRA,4,true,false,false,playmaking,finishing
+Robinho,MF,L,21,BRA,3,false,false,false,playmaking,finishing
+Victor Michell,FW,R,23,BRA,6,true,false,false,finishing,pace

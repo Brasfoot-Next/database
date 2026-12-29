@@ -1,0 +1,14 @@
+name = "Águia de Marabá"
+country = "BRA"
+state = "PA"
+level = 8
+reputation = 2
+colors = ["#0000D0", "#FFFFFF"]
+
+[stadium]
+name = "Zinho de Oliveira"
+capacity = 10000
+
+[coach]
+name = "Luís Carlos Winck"
+country = "BRA"

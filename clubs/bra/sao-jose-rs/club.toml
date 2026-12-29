@@ -1,0 +1,14 @@
+name = "São José-RS"
+country = "BRA"
+state = "RS"
+level = 7
+reputation = 1
+colors = ["#000050", "#FFFFFF"]
+
+[stadium]
+name = "Passo D'Areia"
+capacity = 13000
+
+[coach]
+name = "Argel Fuchs"
+country = "BRA"

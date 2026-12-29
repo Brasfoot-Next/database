@@ -1,0 +1,23 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Waldson,GK,R,36,BRA,3,false,false,false,rushing-out,penalty-saving
+Henrique Nogara,GK,R,25,BRA,4,false,false,false,positioning,reflexes
+Mateus Bravim,GK,R,23,BRA,6,true,false,false,positioning,reflexes
+Rodolfo,GK,R,20,BRA,4,false,false,false,reflexes,positioning
+Emanuel,GK,R,18,BRA,3,false,false,false,rushing-out,penalty-saving
+Igor Soares,CB,R,30,BRA,6,true,false,false,tackling,heading
+Café,CB,R,24,BRA,4,true,false,false,tackling,heading
+Maicon Firmino,FB,L,30,BRA,6,true,false,false,marking,pace
+Ângelo,FB,R,38,BRA,5,true,false,false,crossing,marking
+Felipe Cuero,MF,R,27,ECU,4,false,false,false,passing,finishing
+João Torres,MF,R,27,BRA,6,true,false,false,playmaking,dribbling
+Darlan,MF,R,38,BRA,5,false,false,false,passing,finishing
+Jorge Mendes,MF,R,26,BRA,4,false,false,false,passing,finishing
+Kepper,MF,R,23,BRA,6,true,false,false,playmaking,finishing
+Yuri Marques,MF,R,22,BRA,4,false,false,false,finishing,passing
+Júlio César,MF,R,20,BRA,6,true,false,false,finishing,passing
+Arthur Faria,MF,R,34,BRA,4,false,false,false,playmaking,finishing
+Mineiro,MF,R,20,BRA,6,false,false,false,passing,finishing
+Leandrinho,MF,L,27,BRA,6,true,false,false,playmaking,passing
+Matheus Magnago,FW,R,21,BRA,4,false,false,false,finishing,heading
+João Wesley,FW,R,22,BRA,5,true,false,false,finishing,heading
+Jandyr,FW,R,41,BRA,6,true,false,false,finishing,heading

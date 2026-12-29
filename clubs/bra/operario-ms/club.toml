@@ -1,0 +1,14 @@
+name = "Operário-MS"
+country = "BRA"
+state = "MS"
+level = 7
+reputation = 1
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Pedro Pedrossian"
+capacity = 4500
+
+[coach]
+name = "Paulo Massaro"
+country = "BRA"

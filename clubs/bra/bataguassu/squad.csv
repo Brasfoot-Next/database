@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Jorge Pazetti,GK,R,25,BRA,5,false,false,false,positioning,penalty-saving
+Mandela,GK,R,25,BRA,5,false,false,false,positioning,rushing-out
+Mauricio,GK,R,22,BRA,6,true,false,false,rushing-out,penalty-saving
+Igor Ratier,GK,R,22,BRA,6,false,false,false,positioning,rushing-out
+Raul,CB,R,25,BRA,5,true,false,false,tackling,heading
+Juan,CB,R,32,BRA,6,true,false,false,tackling,pace
+Zé Roberto,CB,R,23,BRA,5,false,false,false,tackling,stamina
+Breno Chaves,FB,L,22,BRA,3,false,false,false,crossing,marking
+Lucas Gabriel,FB,L,21,BRA,6,true,false,false,marking,crossing
+Léo Colman,FB,R,31,BRA,6,true,false,false,crossing,pace
+Kauan Flavio,MF,R,23,BRA,5,true,false,false,passing,finishing
+Daniel Oliveira,MF,L,28,BRA,5,true,false,false,tackling,marking
+João Góes,MF,R,22,BRA,4,false,false,false,passing,finishing
+Wenderson,MF,R,21,BRA,5,false,false,false,playmaking,finishing
+Marcos Gomieiro,MF,R,24,BRA,6,true,false,false,playmaking,finishing
+David Lima,MF,R,23,BRA,5,false,false,false,finishing,passing
+Luiz Pato,MF,R,22,BRA,3,false,false,false,playmaking,finishing
+David Lazari,MF,L,37,BRA,5,false,false,false,playmaking,dribbling
+Jonas,MF,L,22,BRA,4,false,false,false,tackling,marking
+Samuka Santos,MF,R,23,BRA,3,false,false,false,playmaking,passing
+Israel Júnior,MF,R,27,BRA,4,false,false,false,playmaking,passing
+Valdison Chileno,MF,R,23,BRA,6,true,false,false,tackling,marking
+Filipe Eduardo,MF,R,31,BRA,5,false,false,false,playmaking,passing
+Alex Choco,FW,R,24,BRA,3,true,false,false,dribbling,finishing
+Paolo,FW,R,24,BRA,5,true,false,false,dribbling,passing
+Luis Pinto,FW,R,22,BRA,3,false,false,false,finishing,heading
+Kennedy,FW,R,21,BRA,3,false,false,false,dribbling,passing

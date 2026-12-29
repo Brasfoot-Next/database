@@ -1,0 +1,14 @@
+name = "Portuguesa"
+country = "BRA"
+state = "SP"
+level = 7
+reputation = 1
+colors = ["#FF0000", "#007B35"]
+
+[stadium]
+name = "Canindé"
+capacity = 10000
+
+[coach]
+name = "Márcio Zanardi"
+country = "BRA"

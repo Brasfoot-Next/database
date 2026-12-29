@@ -1,0 +1,19 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Thalisson,GK,R,20,BRA,6,true,false,false,positioning,rushing-out
+Savino Steiner,GK,R,26,BRA,4,false,false,false,reflexes,positioning
+Rildo,CB,R,29,BRA,4,true,false,false,marking,pace
+Renato França,CB,L,29,BRA,5,true,false,false,tackling,pace
+Saulo Bevilacqua,CB,R,27,BRA,4,false,false,false,tackling,heading
+Juninho Pavi,FB,R,35,BRA,6,true,false,false,crossing,marking
+Japa,FB,R,24,BRA,4,true,false,false,marking,pace
+Leandrinho,MF,R,44,BRA,6,true,false,false,playmaking,passing
+Eulima,MF,R,33,BRA,4,true,false,false,passing,finishing
+Clayon,MF,R,19,BRA,5,true,false,false,finishing,passing
+Kayke Tanque,MF,R,19,BRA,5,true,false,false,finishing,passing
+Edgard Davi,MF,R,20,BRA,4,false,false,false,finishing,passing
+Guilherme Marba,MF,R,22,BRA,3,false,false,false,tackling,marking
+Washington,MF,L,38,BRA,4,false,false,false,finishing,passing
+Ruan,FW,R,24,BRA,3,false,false,false,finishing,pace
+Luciano Marba,FW,R,30,BRA,6,true,false,false,finishing,pace
+Adriel,FW,R,22,BRA,3,false,false,false,finishing,dribbling
+Toure Onojedo,FW,R,28,NGA,4,true,false,false,finishing,heading

@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Lucas Covolan,GK,R,35,BRA,4,false,false,false,penalty-saving,reflexes
+Mayson,GK,R,25,BRA,4,false,false,false,positioning,reflexes
+Cristiano Junior,GK,R,21,BRA,6,true,false,false,positioning,penalty-saving
+Luiz Felipe,GK,R,21,BRA,6,false,false,false,positioning,reflexes
+Guilherme Teixeira,CB,R,34,BRA,5,true,false,false,tackling,stamina
+Titi,CB,L,24,BRA,4,true,false,false,tackling,heading
+Jonilson,CB,R,24,BRA,4,false,false,false,tackling,marking
+Gabriel Teixeira,CB,R,24,BRA,3,false,false,false,marking,pace
+Reinaldo,FB,L,28,BRA,5,true,false,false,crossing,marking
+Gabriel Biteco,FB,R,27,BRA,4,false,false,false,marking,passing
+Einstein,FB,R,25,BRA,5,true,false,false,marking,pace
+Jonas,MF,R,35,BRA,4,false,false,false,tackling,marking
+Cauã Godoy,MF,R,21,BRA,6,false,false,false,playmaking,passing
+Gobitti,MF,R,22,BRA,5,true,false,false,playmaking,dribbling
+Matheus Galdezani,MF,R,34,BRA,3,false,false,false,passing,finishing
+Andres Aguilar,MF,R,21,BRA,6,false,false,false,playmaking,dribbling
+Wilsinho,MF,L,27,BRA,6,true,false,false,playmaking,dribbling
+Danilinho,MF,R,23,BRA,6,true,false,false,passing,finishing
+Carlos Miguel,MF,R,21,BRA,5,false,false,false,playmaking,dribbling
+Roger Modesto,MF,L,23,BRA,6,true,false,false,tackling,marking
+Luisinho,MF,R,35,BRA,6,false,false,false,finishing,passing
+Dayvid,MF,R,23,BRA,5,false,false,false,playmaking,finishing
+Lauder,MF,R,30,BRA,6,true,false,false,playmaking,finishing
+Eduardo Tanque,FW,L,24,BRA,4,true,false,false,dribbling,passing

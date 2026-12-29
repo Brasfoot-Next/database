@@ -1,0 +1,14 @@
+name = "Foz do Iguaçu"
+country = "BRA"
+state = "PR"
+level = 5
+reputation = 1
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Estádio do ABC"
+capacity = 6969
+
+[coach]
+name = "Ageu Gonçalves"
+country = "BRA"

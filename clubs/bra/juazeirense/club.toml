@@ -1,0 +1,14 @@
+name = "Juazeirense"
+country = "BRA"
+state = "BA"
+level = 7
+reputation = 1
+colors = ["#FFDD00", "#EE0000"]
+
+[stadium]
+name = "Adauto Moraes"
+capacity = 8000
+
+[coach]
+name = "Renato César"
+country = "BRA"

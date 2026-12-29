@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Matheus Brandão,GK,R,28,BRA,6,true,false,false,positioning,reflexes
+Michael,GK,R,32,BRA,4,false,false,false,reflexes,positioning
+Jeanderson,GK,R,20,BRA,3,false,false,false,penalty-saving,reflexes
+Ednei,CB,R,35,BRA,3,false,false,false,marking,pace
+Wallace Marques,CB,R,33,BRA,3,false,false,false,tackling,heading
+Pedro Medeiros,CB,R,32,BRA,4,false,false,false,tackling,pace
+Felipe Kauan,CB,R,25,BRA,4,true,false,false,tackling,marking
+Vinição,CB,R,25,BRA,6,true,false,false,marking,pace
+China,FB,L,32,BRA,4,false,false,false,crossing,pace
+Vandinho,FB,L,34,BRA,4,false,false,false,marking,pace
+Renato Moreno,FB,L,20,BRA,6,true,false,false,crossing,pace
+Andrezinho,FB,R,31,BRA,6,true,false,false,marking,passing
+Douglas Rato,FB,R,33,BRA,5,false,false,false,marking,passing
+Patcholla,FB,R,20,BRA,6,false,false,false,crossing,marking
+Aldo,MF,R,38,BRA,6,true,false,false,playmaking,dribbling
+Paranhos,MF,R,31,BRA,6,true,false,false,finishing,passing
+João Carvalho,MF,R,21,BRA,4,false,false,false,playmaking,dribbling
+Gabriel Silva,MF,R,22,BRA,5,false,false,false,playmaking,dribbling
+Bernardo,MF,R,36,BRA,6,true,false,false,playmaking,passing
+Pedrinho,MF,R,33,BRA,5,false,false,false,playmaking,passing
+Rodriguinho,MF,R,28,BRA,3,false,false,false,passing,finishing
+Roniel,MF,R,32,BRA,6,true,false,false,passing,finishing
+Mirandinha,MF,R,36,BRA,3,false,false,false,finishing,passing
+Pipico,FW,R,41,BRA,5,true,false,false,dribbling,passing
+Jadson,FW,R,28,BRA,6,true,false,false,dribbling,passing

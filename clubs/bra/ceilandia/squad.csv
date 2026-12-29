@@ -1,0 +1,19 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Victor Hugo,GK,R,29,BRA,6,true,false,false,positioning,reflexes
+Jairo Stefanini,GK,R,21,BRA,4,false,false,false,reflexes,positioning
+Danrlei,CB,R,32,BRA,6,true,false,false,tackling,pace
+Henrique Vermudt,CB,R,27,BRA,3,false,false,false,tackling,pace
+Kurt Elias,CB,R,24,BRA,4,true,false,false,tackling,marking
+Magdiel,FB,L,31,BRA,4,true,false,false,marking,crossing
+Paulinho Ferdinan,FB,R,30,BRA,5,true,false,false,marking,passing
+Iury Marley,FB,R,25,BRA,5,true,false,false,crossing,marking
+Henrique Vigia,MF,L,24,BRA,4,false,false,false,tackling,marking
+Cleyton,MF,R,29,BRA,4,false,false,false,playmaking,dribbling
+Welington Pará,MF,R,28,BRA,5,true,false,false,tackling,marking
+Cabralzinho,MF,R,33,BRA,4,false,false,false,finishing,passing
+Gleidson Baianinho,MF,R,31,BRA,3,false,false,false,passing,finishing
+Cebolinha,MF,R,26,BRA,5,true,false,false,playmaking,passing
+Sandy,MF,R,32,BRA,3,false,false,false,passing,finishing
+Danillo Bala,MF,R,33,BRA,6,true,false,false,passing,finishing
+Vitor Alves,MF,L,29,BRA,6,true,false,false,playmaking,dribbling
+Edson Reis,FW,R,36,BRA,5,true,false,false,dribbling,passing

@@ -1,0 +1,14 @@
+name = "Fluminense-PI"
+country = "BRA"
+state = "PI"
+level = 7
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Albertão"
+capacity = 52300
+
+[coach]
+name = "Edson Leivinha"
+country = "BRA"

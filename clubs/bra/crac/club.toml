@@ -1,0 +1,14 @@
+name = "CRAC"
+country = "BRA"
+state = "GO"
+level = 7
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Genervino da Fonseca"
+capacity = 9000
+
+[coach]
+name = "Leandro Sena"
+country = "BRA"

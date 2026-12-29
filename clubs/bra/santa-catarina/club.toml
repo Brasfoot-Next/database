@@ -1,0 +1,14 @@
+name = "Santa Catarina"
+country = "BRA"
+state = "SC"
+level = 7
+reputation = 1
+colors = ["#FF7000", "#FFFFFF"]
+
+[stadium]
+name = "Alfredo João Krieck"
+capacity = 4000
+
+[coach]
+name = "Jordã Rodrigues"
+country = "BRA"

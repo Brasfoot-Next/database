@@ -1,0 +1,14 @@
+name = "Ceilândia"
+country = "BRA"
+state = "DF"
+level = 7
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Abadião"
+capacity = 5000
+
+[coach]
+name = "Adelson de Almeida"
+country = "BRA"

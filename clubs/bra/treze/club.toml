@@ -1,0 +1,14 @@
+name = "Treze"
+country = "BRA"
+state = "PB"
+level = 7
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Presidente Vargas"
+capacity = 10000
+
+[coach]
+name = "Adriano Souza"
+country = "BRA"

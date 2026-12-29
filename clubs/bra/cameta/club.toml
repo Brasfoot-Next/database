@@ -1,0 +1,14 @@
+name = "Cametá"
+country = "BRA"
+state = "PA"
+level = 5
+reputation = 1
+colors = ["#FF0000", "#03663A"]
+
+[stadium]
+name = "Parque do Bacurau"
+capacity = 8000
+
+[coach]
+name = "material Allprint"
+country = "BRA"

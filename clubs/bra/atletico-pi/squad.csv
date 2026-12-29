@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Careca,GK,R,29,BRA,5,false,false,false,positioning,penalty-saving
+Geaze,GK,R,31,BRA,6,true,false,false,penalty-saving,reflexes
+Fabricio,GK,R,21,BRA,5,false,false,false,rushing-out,penalty-saving
+Mário,GK,R,19,BRA,6,false,false,false,positioning,penalty-saving
+Joécio,CB,R,40,BRA,5,true,false,false,marking,pace
+Itambé,CB,L,25,BRA,6,true,false,false,marking,pace
+Carlos Alexandre,CB,R,32,BRA,4,false,false,false,tackling,pace
+Leandro,CB,R,21,BRA,3,false,false,false,tackling,stamina
+Caio Felipe,FB,L,27,BRA,5,true,false,false,marking,crossing
+Leozinho,FB,L,31,BRA,4,true,false,false,marking,crossing
+Melk,FB,R,22,BRA,3,false,false,false,marking,passing
+Pedro Dias,MF,L,30,BRA,3,false,false,false,playmaking,passing
+Jeferson Prill,MF,R,33,BRA,4,false,false,false,tackling,marking
+Cauã Marley,MF,R,21,BRA,5,true,false,false,playmaking,passing
+Esquerdinha,MF,L,35,BRA,5,false,false,false,tackling,marking
+Dieguinho,MF,R,36,BRA,4,false,false,false,playmaking,finishing
+Gabriel Vieira,MF,R,24,BRA,6,true,false,false,finishing,passing
+Felipinho,MF,L,22,BRA,5,true,false,false,playmaking,finishing
+David,MF,R,26,BRA,3,false,false,false,passing,finishing
+Erick Cauan,MF,R,18,BRA,4,false,false,false,playmaking,dribbling
+Luquinhas,MF,R,26,BRA,4,false,false,false,tackling,marking
+Brown,MF,R,25,BRA,6,true,false,false,playmaking,dribbling
+Luis Carlos,MF,R,20,BRA,3,false,false,false,tackling,marking
+Manoel,FW,R,37,BRA,5,true,false,false,finishing,dribbling
+Júnior Mandacaru,FW,R,32,BRA,5,true,false,false,finishing,dribbling
+Edson Pereira,FW,R,19,BRA,4,false,false,false,finishing,pace

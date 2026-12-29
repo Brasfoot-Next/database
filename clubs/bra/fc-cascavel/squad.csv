@@ -1,0 +1,23 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Sidnei,GK,R,23,BRA,4,true,false,false,positioning,penalty-saving
+André Luiz,GK,R,30,BRA,4,false,false,false,positioning,reflexes
+Luciano,GK,L,20,BRA,4,false,false,false,rushing-out,penalty-saving
+Geovane,CB,R,30,BRA,4,true,false,false,tackling,marking
+Renan Cosenza,CB,R,22,BRA,4,true,false,false,tackling,marking
+Zé Rodrigues,CB,R,21,BRA,4,false,false,false,tackling,marking
+Ian Barreto,FB,L,30,BRA,4,true,false,false,crossing,pace
+Paim,FB,L,25,BRA,3,true,false,false,marking,passing
+Libano,FB,R,37,BRA,3,false,false,false,crossing,pace
+Fábio Silva,MF,R,21,BRA,5,true,false,false,playmaking,dribbling
+Vanderlei,MF,R,22,BRA,4,true,false,false,playmaking,dribbling
+Antony,MF,R,21,BRA,4,false,false,false,passing,finishing
+Pedrinho,MF,R,21,BRA,5,true,false,false,playmaking,passing
+Vitor Amaral,MF,R,21,BRA,3,false,false,false,passing,finishing
+Choco,MF,R,21,BRA,3,false,false,false,finishing,passing
+Willian Santos,MF,R,27,BRA,4,false,false,false,passing,finishing
+Kauhe Galdino,MF,L,21,BRA,5,false,false,false,playmaking,passing
+Gustavo Amaro,MF,R,20,BRA,5,false,false,false,playmaking,passing
+Luizinho,MF,R,21,BRA,6,true,false,false,playmaking,dribbling
+Vitor Saci,MF,R,28,BRA,3,false,false,false,finishing,passing
+Haruna Hassan,MF,L,22,NGA,5,true,false,false,playmaking,finishing
+Guilherme Pinheiro,FW,R,21,BRA,6,true,false,false,pace,finishing

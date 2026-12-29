@@ -1,0 +1,14 @@
+name = "Piauí"
+country = "BRA"
+state = "PI"
+level = 6
+reputation = 1
+colors = ["#0000DD", "#FFFFFF"]
+
+[stadium]
+name = "Albertão"
+capacity = 13000
+
+[coach]
+name = "Tostão"
+country = "BRA"

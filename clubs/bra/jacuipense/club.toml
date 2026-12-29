@@ -1,0 +1,14 @@
+name = "Jacuipense"
+country = "BRA"
+state = "BA"
+level = 8
+reputation = 2
+colors = ["#650D18", "#FFFFFF"]
+
+[stadium]
+name = "Estádio Eliel Martins"
+capacity = 5000
+
+[coach]
+name = "Rodrigo Ribeiro"
+country = "BRA"

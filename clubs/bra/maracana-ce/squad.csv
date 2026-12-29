@@ -1,0 +1,21 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Douglas Dias,GK,R,39,BRA,3,false,false,false,rushing-out,penalty-saving
+Vinnicius,GK,R,24,BRA,3,true,false,false,positioning,penalty-saving
+Pedro da Dalto,CB,R,23,BRA,6,true,false,false,tackling,marking
+Guilherme,CB,R,27,BRA,6,true,false,false,marking,pace
+Geilson Souza,CB,R,23,BRA,5,false,false,false,tackling,pace
+Elivelton,FB,L,27,BRA,3,false,false,false,marking,crossing
+Guilha,FB,L,23,BRA,4,true,false,false,marking,crossing
+Biel Potiguar,FB,R,29,BRA,3,false,false,false,crossing,pace
+Vinicius Oliveira,FB,R,25,BRA,4,true,false,false,marking,crossing
+Francisco Flávio,MF,R,18,BRA,5,true,false,false,finishing,passing
+Lincoln,MF,R,34,BRA,5,true,false,false,playmaking,finishing
+Wilker,MF,R,27,BRA,3,false,false,false,passing,finishing
+Patuta,MF,R,33,BRA,6,true,false,false,finishing,passing
+Robert,MF,R,24,BRA,3,false,false,false,tackling,marking
+Júnior César,MF,R,30,BRA,3,false,false,false,playmaking,passing
+Luan Lucas,MF,R,22,BRA,4,false,false,false,playmaking,dribbling
+Luís Soares,MF,R,35,BRA,6,true,false,false,finishing,passing
+Mateusão,FW,R,33,BRA,4,false,false,false,dribbling,passing
+Shider,FW,R,25,BRA,5,true,false,false,pace,finishing
+Marlon,FW,R,21,BRA,6,true,false,false,finishing,pace

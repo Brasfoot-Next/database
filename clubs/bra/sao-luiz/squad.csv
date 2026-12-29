@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Prezzi,GK,R,30,BRA,6,true,false,false,positioning,rushing-out
+Gabriel Oliveira,GK,R,31,BRA,3,false,false,false,positioning,penalty-saving
+Heitor,CB,R,36,BRA,6,true,false,false,tackling,marking
+Ricardo Thalheimer,CB,R,33,BRA,4,false,false,false,tackling,marking
+Eduardo Grasson,CB,R,32,BRA,5,true,false,false,marking,pace
+Arlan,CB,R,30,BRA,3,false,false,false,tackling,pace
+Gabriel Santiago,CB,L,29,BRA,4,false,false,false,tackling,marking
+Márcio Duarte,FB,L,35,BRA,5,false,false,false,crossing,pace
+Higor Martins,FB,L,31,BRA,5,true,false,false,crossing,pace
+Thainler,FB,R,30,BRA,5,true,false,false,marking,passing
+Lucas Hian,FB,R,25,BRA,5,true,false,false,crossing,pace
+Araújo,MF,R,31,BRA,4,false,false,false,finishing,passing
+Lucas Hulk,MF,R,33,BRA,6,true,false,false,playmaking,dribbling
+Jean Henrique,MF,R,32,BRA,5,true,false,false,playmaking,passing
+Guilherme Escuro,MF,L,32,BRA,4,false,false,false,finishing,passing
+Jhonata Lima,MF,R,33,BRA,3,false,false,false,playmaking,dribbling
+Marco Freitas,MF,R,24,BRA,3,false,false,false,tackling,marking
+Diego,MF,R,20,BRA,6,true,false,false,playmaking,dribbling
+Vitório Poletto,MF,R,22,BRA,6,true,false,false,passing,finishing
+Guilherme,MF,R,18,BRA,6,false,false,false,tackling,marking
+Matheus Carpes,MF,L,18,BRA,3,false,false,false,playmaking,dribbling
+Mauri,MF,L,33,BRA,5,false,false,false,finishing,passing
+Nathan Zamith,MF,R,20,BRA,6,false,false,false,finishing,passing
+Gabriel Nilmar,MF,R,21,BRA,5,false,false,false,playmaking,finishing
+Victor Jesus,MF,R,23,BRA,6,true,false,false,playmaking,passing
+Thiago André,MF,R,30,BRA,3,false,false,false,tackling,marking
+Válber Júnior,MF,R,23,BRA,3,false,false,false,playmaking,finishing
+Vidmar,MF,L,24,BRA,3,false,false,false,finishing,passing

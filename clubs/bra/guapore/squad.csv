@@ -1,0 +1,22 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Lennon,GK,R,30,BRA,4,true,false,false,reflexes,positioning
+Arthur,GK,L,28,BRA,4,false,false,false,positioning,reflexes
+Daniel Felipe,CB,R,33,BRA,4,true,false,false,tackling,pace
+Matheus Rodrigues,CB,R,30,BRA,3,false,false,false,tackling,marking
+Nathan Sousa,CB,R,24,BRA,4,true,false,false,marking,pace
+Marlon,FB,L,41,BRA,6,true,false,false,marking,pace
+Caetano,FB,L,33,BRA,3,false,false,false,marking,crossing
+Mateus Botelho,FB,R,25,BRA,4,true,false,false,marking,pace
+Alex,FB,R,34,BRA,3,false,false,false,marking,passing
+Marquinhos Acreano,MF,R,30,BRA,3,false,false,false,playmaking,finishing
+Edinho Guerreiro,MF,R,30,BRA,5,true,false,false,passing,finishing
+Edson,MF,R,32,BRA,3,false,false,false,playmaking,passing
+Patrick Felipe,MF,R,32,BRA,4,false,false,false,playmaking,dribbling
+Anthony,MF,R,28,BRA,4,true,false,false,tackling,marking
+Diogo Amaral,MF,L,24,BRA,3,false,false,false,playmaking,dribbling
+Dieguinho,MF,R,21,BRA,4,false,false,false,playmaking,finishing
+Brayan Lucumí,MF,R,32,COL,6,true,false,false,playmaking,passing
+Igor Goularte,MF,R,30,BRA,6,true,false,false,playmaking,dribbling
+Watthimen,FW,R,36,BRA,6,true,false,false,finishing,pace
+Mano,FW,R,38,BRA,5,true,false,false,finishing,pace
+Antônio,FW,R,24,BRA,3,false,false,false,dribbling,finishing

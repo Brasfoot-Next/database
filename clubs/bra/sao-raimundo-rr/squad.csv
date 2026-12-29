@@ -1,0 +1,22 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Marcão,GK,R,38,BRA,4,false,false,false,rushing-out,penalty-saving
+Stevan Ribas,GK,R,24,BRA,4,true,false,false,reflexes,positioning
+Gabriel Gonçalves,CB,L,33,BRA,4,true,false,false,marking,pace
+Hícaro,CB,L,34,BRA,4,false,false,false,tackling,stamina
+Paulo Meneses,CB,L,31,BRA,6,true,false,false,tackling,heading
+Klebinho,FB,L,27,BRA,5,true,false,false,marking,pace
+Jair Júnior,FB,R,29,BRA,6,true,false,false,marking,passing
+George,FB,R,27,BRA,4,false,false,false,marking,pace
+Leocacio,MF,R,21,BRA,5,true,false,false,playmaking,dribbling
+Marcus,MF,R,21,BRA,5,true,false,false,playmaking,finishing
+Lucas Guerreiro,MF,L,29,BRA,5,true,false,false,passing,finishing
+Guilherme Gomes,MF,R,26,BRA,3,false,false,false,tackling,marking
+Luis Espanol,MF,R,19,VEN,4,false,false,false,playmaking,passing
+Lucas Quinha,MF,R,24,BRA,3,false,false,false,finishing,passing
+Randerson Fininho,MF,R,32,BRA,3,false,false,false,playmaking,finishing
+Ygor,MF,R,33,BRA,4,false,false,false,passing,finishing
+Rian,MF,R,34,BRA,5,true,false,false,passing,finishing
+Matheus Tomaz,MF,R,28,BRA,4,false,false,false,playmaking,passing
+Caio Pirata,MF,R,23,BRA,3,false,false,false,passing,finishing
+Jackson,FW,L,21,BRA,4,true,false,false,pace,finishing
+Taysson,FW,R,22,BRA,3,true,false,false,pace,finishing

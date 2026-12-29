@@ -1,0 +1,14 @@
+name = "Tocantinópolis"
+country = "BRA"
+state = "TO"
+level = 7
+reputation = 1
+colors = ["#005829", "#FFFFFF"]
+
+[stadium]
+name = "Estádio João Ribeiro"
+capacity = 10150
+
+[coach]
+name = "Reginaldo França"
+country = "BRA"

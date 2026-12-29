@@ -1,0 +1,30 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Jhonatan,GK,L,19,BRA,5,true,false,false,penalty-saving,reflexes
+Hardi Carneiro,GK,R,26,BRA,4,false,false,false,reflexes,positioning
+André Luiz,CB,R,28,BRA,4,true,false,false,tackling,stamina
+Yojany Moreno,CB,R,22,COL,3,false,false,false,tackling,stamina
+Jesaias,CB,R,22,BRA,4,true,false,false,tackling,heading
+Tchê,FB,L,22,BRA,5,true,false,false,marking,passing
+Lucas,FB,L,21,BRA,3,false,false,false,marking,passing
+Paulinho,FB,L,18,BRA,6,true,false,false,crossing,marking
+Ronald,FB,R,21,BRA,4,false,false,false,crossing,marking
+Alan,FB,R,22,BRA,4,true,false,false,crossing,pace
+Chorão,FB,R,26,BRA,6,true,false,false,crossing,pace
+Liedson,MF,R,19,BRA,3,false,false,false,playmaking,dribbling
+Daniel Fabricio,MF,R,17,BRA,4,false,false,false,finishing,passing
+Michael Britto,MF,R,22,BRA,4,false,false,false,passing,finishing
+Rodrigo Lamar,MF,R,21,BRA,4,false,false,false,tackling,marking
+Bruno Henrique,MF,R,20,BRA,6,true,false,false,playmaking,passing
+Coutinho,MF,R,26,BRA,6,true,false,false,playmaking,finishing
+João,MF,R,21,BRA,5,false,false,false,finishing,passing
+Pedro Santos,MF,L,24,BRA,5,true,false,false,playmaking,finishing
+Cézar,MF,L,18,BRA,3,false,false,false,playmaking,finishing
+Derreis,MF,R,20,BRA,4,false,false,false,passing,finishing
+Natan Nascimento,MF,R,20,BRA,4,false,false,false,tackling,marking
+Saul,MF,R,19,BRA,3,false,false,false,passing,finishing
+Daniel Fernandes,MF,R,21,BRA,3,false,false,false,playmaking,dribbling
+Francisco,MF,R,18,BRA,5,false,false,false,passing,finishing
+Igor,MF,R,17,BRA,5,false,false,false,passing,finishing
+Wallace,MF,R,26,BRA,4,false,false,false,passing,finishing
+Davi Ferreira,MF,R,21,BRA,5,false,false,false,passing,finishing
+Daniel,MF,R,21,BRA,6,true,false,false,tackling,marking

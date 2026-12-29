@@ -1,0 +1,14 @@
+name = "Confiança"
+country = "BRA"
+state = "SE"
+level = 8
+reputation = 2
+colors = ["#0000FF", "#FFFFFF"]
+
+[stadium]
+name = "Sabino Ribeiro"
+capacity = 15500
+
+[coach]
+name = "Ademir Fesan"
+country = "BRA"

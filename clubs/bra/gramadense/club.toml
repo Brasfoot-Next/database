@@ -1,0 +1,14 @@
+name = "Gramadense"
+country = "BRA"
+state = "RS"
+level = 5
+reputation = 1
+colors = ["#061F7B", "#FFFFFF"]
+
+[stadium]
+name = "Arena Gramadense"
+capacity = 1500
+
+[coach]
+name = "Gustavo Corrêa"
+country = "BRA"

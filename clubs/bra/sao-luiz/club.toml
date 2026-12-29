@@ -1,0 +1,14 @@
+name = "São Luiz"
+country = "BRA"
+state = "RS"
+level = 7
+reputation = 1
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "19 de Outubro"
+capacity = 3300
+
+[coach]
+name = "Paulo Henrique Marques"
+country = "BRA"

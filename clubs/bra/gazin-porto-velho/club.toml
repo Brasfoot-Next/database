@@ -1,0 +1,14 @@
+name = "Gazin Porto Velho"
+country = "BRA"
+state = "RO"
+level = 7
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Aluizão"
+capacity = 4000
+
+[coach]
+name = "Paulo Sales"
+country = "BRA"

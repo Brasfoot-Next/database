@@ -1,0 +1,14 @@
+name = "Rondoniense"
+country = "BRA"
+state = "RO"
+level = 5
+reputation = 1
+colors = ["#0000DD", "#FFFFFF"]
+
+[stadium]
+name = "Aluízio Ferreira"
+capacity = 7000
+
+[coach]
+name = "Luciano Mattos"
+country = "BRA"

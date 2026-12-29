@@ -1,0 +1,22 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Paulo Mazoti,GK,R,26,BRA,4,false,false,false,positioning,penalty-saving
+Neto Bonini,GK,R,31,BRA,6,true,false,false,positioning,penalty-saving
+Breno Alemão,GK,R,21,BRA,3,false,false,false,reflexes,positioning
+Yago,CB,R,32,BRA,3,false,false,false,tackling,pace
+Mina,CB,R,23,BRA,4,false,false,false,tackling,heading
+Matheus Fernando,CB,L,24,BRA,5,true,false,false,tackling,heading
+Bugarin,CB,R,26,BRA,5,true,false,false,tackling,pace
+Júnior Prego,FB,L,31,BRA,5,true,false,false,crossing,marking
+Harinson,FB,L,25,BRA,4,false,false,false,marking,crossing
+João Guilherme,FB,L,21,BRA,5,true,false,false,crossing,pace
+Adson,FB,R,28,BRA,4,false,false,false,marking,passing
+Luan,FB,R,27,BRA,4,false,false,false,marking,crossing
+Diogo Fogliato,MF,R,35,BRA,6,true,false,false,playmaking,passing
+Guilherme Malheiro,MF,R,23,BRA,4,true,false,false,passing,finishing
+Esdras,MF,L,22,BRA,4,true,false,false,playmaking,finishing
+Guilherme Pitbull,MF,R,34,BRA,4,false,false,false,tackling,marking
+Júlio,MF,R,36,BRA,4,false,false,false,finishing,passing
+Jonatas Santos,MF,R,28,BRA,4,true,false,false,playmaking,dribbling
+Pedro Guedes,MF,R,27,BRA,4,false,false,false,playmaking,finishing
+Rodolfo,FW,R,29,BRA,4,true,false,false,dribbling,finishing
+Americano,FW,R,23,BRA,5,true,false,false,pace,finishing

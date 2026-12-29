@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Levy,GK,R,25,BRA,6,true,false,false,penalty-saving,reflexes
+Ariel,GK,R,29,BRA,4,false,false,false,positioning,reflexes
+João Calheira,GK,R,22,BRA,3,false,false,false,penalty-saving,reflexes
+Vitor Fernandes,GK,R,20,BRA,6,false,false,false,rushing-out,penalty-saving
+Roger Carvalho,CB,R,40,BRA,5,true,false,false,tackling,heading
+Guilherme Lacerda,CB,L,26,BRA,3,false,false,false,tackling,pace
+Douglas Carvalho,CB,R,23,BRA,3,false,false,false,tackling,pace
+André Pereira,CB,R,21,BRA,4,true,false,false,tackling,heading
+Gabriel Tobias,CB,R,21,BRA,4,false,false,false,tackling,stamina
+Pablo,FB,L,20,BRA,3,false,false,false,marking,pace
+Tiaguinho,FB,L,25,BRA,3,true,false,false,marking,passing
+Victor Luan,FB,R,23,BRA,4,true,false,false,crossing,pace
+Bruno Lima,MF,R,34,BRA,5,true,false,false,tackling,marking
+Yuri Lima,MF,R,32,BRA,4,false,false,false,tackling,marking
+Samuel Andrade,MF,R,26,BRA,4,false,false,false,playmaking,finishing
+Cerezo,MF,R,25,BRA,4,false,false,false,playmaking,passing
+Lucas Belluco,MF,R,21,BRA,4,false,false,false,finishing,passing
+Jeferson,MF,R,20,BRA,4,false,false,false,playmaking,passing
+Jhosefer,MF,R,22,BRA,5,true,false,false,passing,finishing
+Rafael Longuine,MF,R,36,BRA,5,false,false,false,playmaking,finishing
+Miguel Augusto,MF,R,24,BRA,3,false,false,false,playmaking,passing
+Murilo,MF,L,30,BRA,5,true,false,false,tackling,marking
+Hugo,MF,L,20,BRA,3,false,false,false,playmaking,dribbling
+Welliton,MF,R,26,BRA,5,true,false,false,playmaking,finishing
+Henan,FW,R,39,BRA,4,false,false,false,finishing,pace
+Neto,FW,R,22,BRA,6,true,false,false,finishing,dribbling
+Brunão,FW,R,28,BRA,4,false,false,false,dribbling,passing
+Alisson Farias,FW,R,24,BRA,5,true,false,false,pace,finishing

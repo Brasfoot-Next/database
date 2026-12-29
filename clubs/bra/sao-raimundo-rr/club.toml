@@ -1,0 +1,14 @@
+name = "São Raimundo-RR"
+country = "BRA"
+state = "RR"
+level = 7
+reputation = 1
+colors = ["#0000DD", "#FFFFFF"]
+
+[stadium]
+name = "Canarinho"
+capacity = 4556
+
+[coach]
+name = "Chiquinho Viana"
+country = "BRA"

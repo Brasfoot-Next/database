@@ -1,0 +1,14 @@
+name = "Sampaio Corrêa"
+country = "BRA"
+state = "MA"
+level = 8
+reputation = 2
+colors = ["#FFEE00", "#036022"]
+
+[stadium]
+name = "Castelão"
+capacity = 40149
+
+[coach]
+name = "Bob Batalha"
+country = "BRA"

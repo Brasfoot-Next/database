@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+João Fernando,GK,R,25,BRA,3,false,false,false,rushing-out,penalty-saving
+Diego Loureiro,GK,R,28,BRA,6,true,false,false,positioning,penalty-saving
+Xandão,CB,L,36,BRA,5,true,false,false,tackling,heading
+André Fausto,CB,L,32,BRA,3,false,false,false,marking,pace
+Gabriel Caran,CB,R,28,BRA,4,false,false,false,marking,pace
+Gabriel Araújo,CB,L,26,BRA,6,true,false,false,marking,pace
+Tito,FB,L,29,BRA,6,true,false,false,marking,crossing
+Vinício,FB,L,26,BRA,3,false,false,false,crossing,marking
+Diogo Correia,FB,L,23,BRA,3,false,false,false,crossing,marking
+Matheus Rocha,FB,R,28,BRA,6,true,false,false,marking,crossing
+Felipe Santos,FB,R,27,BRA,4,false,false,false,marking,crossing
+Emanuel Jesus,MF,R,22,BRA,4,true,false,false,playmaking,dribbling
+Gabriel Richvicki,MF,R,21,SLV,3,false,false,false,finishing,passing
+Nicolas Maiorino,MF,R,22,BRA,4,true,false,false,passing,finishing
+Patrick,MF,R,26,BRA,3,false,false,false,playmaking,passing
+Gabriel Tota,MF,R,25,BRA,3,false,false,false,playmaking,dribbling
+Isael,MF,L,38,BRA,4,false,false,false,finishing,passing
+Leandrinho,MF,L,30,BRA,6,true,false,false,playmaking,passing
+Ruan,MF,R,28,BRA,3,false,false,false,passing,finishing
+Misael Xavier,MF,R,24,BRA,3,false,false,false,tackling,marking
+Manu,MF,L,20,BRA,4,false,false,false,tackling,marking
+Keké,MF,R,31,BRA,5,true,false,false,playmaking,passing
+Lucas Silva,MF,R,28,BRA,3,false,false,false,tackling,marking
+Luketa,MF,R,27,BRA,4,false,false,false,playmaking,finishing
+Júnior Fialho,FW,R,28,BRA,6,true,false,false,pace,finishing
+Berê,FW,R,23,BRA,4,true,false,false,finishing,pace
+Keven Coloni,FW,R,21,BRA,3,false,false,false,finishing,pace

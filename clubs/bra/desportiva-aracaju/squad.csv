@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Deijair,GK,R,28,BRA,6,true,false,false,rushing-out,penalty-saving
+Bruno,GK,R,27,BRA,5,false,false,false,reflexes,positioning
+Thiago Lima,GK,R,30,BRA,3,false,false,false,penalty-saving,reflexes
+Pedro Lukas,GK,R,19,BRA,3,false,false,false,penalty-saving,reflexes
+Willamis,GK,R,21,BRA,6,false,false,false,reflexes,positioning
+Felipe Almeida,CB,L,28,BRA,6,true,false,false,marking,pace
+Waldson,CB,R,33,BRA,3,false,false,false,tackling,pace
+Renilson,CB,R,27,BRA,5,true,false,false,tackling,pace
+Diogo,CB,R,22,BRA,4,false,false,false,tackling,pace
+Geferson,FB,L,32,BRA,3,false,false,false,marking,passing
+João Vitor,FB,L,27,BRA,3,false,false,false,crossing,pace
+Juan Mello,FB,L,24,BRA,3,false,false,false,marking,passing
+Marques,FB,R,23,BRA,6,true,false,false,marking,pace
+João Marcos,FB,R,34,BRA,5,true,false,false,marking,passing
+Biro Biro,MF,R,27,BRA,3,false,false,false,passing,finishing
+Wrian,MF,R,23,BRA,5,true,false,false,tackling,marking
+Pedro Guilherme,MF,R,18,BRA,4,false,false,false,playmaking,finishing
+Rocyan,MF,R,26,BRA,6,true,false,false,tackling,marking
+Pedro Paraguai,MF,R,23,BRA,4,false,false,false,passing,finishing
+Matheus Presses,MF,R,24,BRA,6,true,false,false,tackling,marking
+Willians Santana,MF,R,38,BRA,4,false,false,false,tackling,marking
+Obina,MF,R,28,BRA,5,true,false,false,playmaking,passing
+Felipe Dos Anjos,MF,R,26,BRA,4,false,false,false,playmaking,passing
+Douglas,MF,R,27,BRA,6,true,false,false,playmaking,passing
+Sillas,FW,R,21,BRA,5,true,false,false,dribbling,finishing

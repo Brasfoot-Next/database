@@ -1,0 +1,14 @@
+name = "Trem"
+country = "BRA"
+state = "AP"
+level = 7
+reputation = 1
+colors = ["#FF0000", "#000000"]
+
+[stadium]
+name = "Zerão"
+capacity = 4984
+
+[coach]
+name = "Sandro Macapá"
+country = "BRA"

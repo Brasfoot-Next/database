@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Matheus Inácio,GK,L,34,BRA,3,false,false,false,rushing-out,penalty-saving
+Vinicius Rodrigues,GK,R,27,BRA,5,false,false,false,positioning,rushing-out
+Léo,GK,R,22,BRA,3,false,false,false,positioning,penalty-saving
+Allan,GK,R,27,BRA,6,true,false,false,positioning,rushing-out
+Anderson Sobral,CB,R,34,BRA,3,false,false,false,tackling,heading
+Pedro Vitor,CB,R,29,BRA,3,false,false,false,tackling,pace
+Henrique,CB,R,24,BRA,5,true,false,false,marking,pace
+Geninho,CB,R,32,BRA,4,true,false,false,tackling,pace
+Arthur Edeson,CB,R,27,BRA,6,true,false,false,tackling,heading
+Sidney Pará,CB,L,23,BRA,6,true,false,false,marking,pace
+Airton,FB,L,37,BRA,5,false,false,false,marking,crossing
+Igor Sanchs,FB,L,28,BRA,4,false,false,false,marking,passing
+Wesley,FB,L,26,BRA,4,false,false,false,crossing,marking
+Joaquín Ferreira,FB,R,22,URU,6,true,false,false,marking,passing
+Lucas Serafini,FB,R,26,BRA,6,true,false,false,crossing,marking
+Júlio Ferrari,FB,R,37,BRA,5,false,false,false,marking,crossing
+Rodolfo Potiguar,MF,R,38,BRA,4,false,false,false,playmaking,finishing
+Guilherme Martineli,MF,L,27,BRA,5,true,false,false,playmaking,finishing
+Netinho,MF,L,32,BRA,3,false,false,false,tackling,marking
+Ray Silva,MF,R,31,BRA,4,false,false,false,finishing,passing
+João Braga,MF,R,24,BRA,6,true,false,false,passing,finishing
+Digão,MF,R,23,BRA,4,false,false,false,playmaking,dribbling
+Pedro Leonardo,MF,R,24,BRA,5,true,false,false,playmaking,passing
+Neko,MF,R,25,BRA,3,false,false,false,playmaking,finishing
+Gabriel China,MF,L,23,BRA,5,true,false,false,playmaking,dribbling
+Jesus Vitor,MF,R,25,BRA,4,false,false,false,playmaking,dribbling
+Jeffinho,MF,L,30,BRA,3,false,false,false,passing,finishing
+Marllon,MF,R,35,BRA,4,false,false,false,passing,finishing

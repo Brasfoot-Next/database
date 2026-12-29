@@ -1,0 +1,14 @@
+name = "Manauara"
+country = "BRA"
+state = "AM"
+level = 7
+reputation = 1
+colors = ["#FF6600", "#FFFFFF"]
+
+[stadium]
+name = "Estádio Municipal Carlos Zamith"
+capacity = 10000
+
+[coach]
+name = "Renatinho Potiguar"
+country = "BRA"

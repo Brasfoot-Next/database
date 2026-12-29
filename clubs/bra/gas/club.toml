@@ -1,0 +1,14 @@
+name = "GAS"
+country = "BRA"
+state = "RR"
+level = 7
+reputation = 1
+colors = ["#FFEE00", "#FFFFFF"]
+
+[stadium]
+name = "Ribeirão"
+capacity = 3000
+
+[coach]
+name = "Paulo Morgado"
+country = "BRA"

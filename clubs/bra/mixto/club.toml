@@ -1,0 +1,14 @@
+name = "Mixto"
+country = "BRA"
+state = "MT"
+level = 7
+reputation = 1
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Estádio Dutrinha"
+capacity = 9000
+
+[coach]
+name = "Lucas Isoton"
+country = "BRA"

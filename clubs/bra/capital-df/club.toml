@@ -1,0 +1,14 @@
+name = "Capital-DF"
+country = "BRA"
+state = "DF"
+level = 7
+reputation = 1
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Arena da Coruja - Estádio JK"
+capacity = 5000
+
+[coach]
+name = "Felipe Surian"
+country = "BRA"

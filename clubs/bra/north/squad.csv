@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Yago Oliveira,GK,R,26,BRA,3,false,false,false,positioning,penalty-saving
+Luisão,GK,L,29,BRA,4,true,false,false,reflexes,positioning
+Leandro,GK,R,35,BRA,3,false,false,false,positioning,reflexes
+Zanella,CB,L,22,BRA,5,true,false,false,marking,pace
+Paulão,CB,R,37,BRA,5,true,false,false,tackling,pace
+Feliphe Gabriel,CB,L,26,BRA,4,false,false,false,tackling,pace
+Lucas Augusto,CB,R,24,BRA,4,false,false,false,tackling,heading
+Sávio,FB,L,25,BRA,6,true,false,false,marking,pace
+Wellisson,FB,R,27,BRA,4,true,false,false,marking,passing
+Kellyton,FB,R,28,BRA,3,false,false,false,marking,pace
+Evanderson,MF,R,28,BRA,6,true,false,false,tackling,marking
+Fiel,MF,L,37,BRA,3,false,false,false,playmaking,passing
+Yuri Merlim,MF,L,28,BRA,4,false,false,false,finishing,passing
+Gustavo Ermel,MF,L,31,BRA,6,true,false,false,tackling,marking
+Felipe Marques,MF,R,36,BRA,4,false,false,false,playmaking,passing
+Gabriel Rossetto,MF,L,26,BRA,3,false,false,false,playmaking,passing
+Wandinho,MF,R,28,BRA,3,false,false,false,tackling,marking
+Airton,MF,R,33,BRA,5,false,false,false,playmaking,passing
+Léo Baiano,MF,R,31,BRA,6,true,false,false,playmaking,finishing
+Tiago Ulisses,MF,R,34,BRA,3,false,false,false,tackling,marking
+Patrick Santos,MF,L,30,BRA,4,false,false,false,finishing,passing
+Lineker,MF,R,28,BRA,5,true,false,false,passing,finishing
+Diogo Sodré,MF,R,32,BRA,3,false,false,false,playmaking,finishing
+Chico,MF,R,30,BRA,5,true,false,false,passing,finishing
+Gabriel Neto,MF,L,22,BRA,4,false,false,false,playmaking,dribbling
+Rodrigo Fumaça,MF,R,28,BRA,4,false,false,false,playmaking,passing
+Luiz Thiago,MF,R,28,BRA,5,false,false,false,passing,finishing
+Adriel Martínez,FW,R,21,ARG,4,true,false,false,finishing,pace

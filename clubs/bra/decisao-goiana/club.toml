@@ -1,0 +1,14 @@
+name = "Decisão Goiana"
+country = "BRA"
+state = "PE"
+level = 6
+reputation = 1
+colors = ["#000066", "#FFFFFF"]
+
+[stadium]
+name = "José Dionísio do Carmo"
+capacity = 6100
+
+[coach]
+name = "Dico Woolley"
+country = "BRA"

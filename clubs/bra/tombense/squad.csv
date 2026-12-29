@@ -1,0 +1,23 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Davi Schneider,GK,R,24,BRA,3,false,false,false,rushing-out,penalty-saving
+Alan,GK,R,25,BRA,4,true,false,false,rushing-out,penalty-saving
+Pedro Duarte,GK,R,21,BRA,3,false,false,false,rushing-out,penalty-saving
+Breno Roma,CB,R,26,BRA,5,true,false,false,marking,pace
+Diego Leandro,CB,L,24,BRA,6,true,false,false,tackling,marking
+João Mandovani,CB,R,22,BRA,6,true,false,false,tackling,stamina
+Júlio Henrique,FB,R,24,BRA,4,true,false,false,marking,passing
+Pedro Gaviolle,MF,L,19,BRA,5,false,false,false,finishing,passing
+Dyego,MF,R,23,BRA,3,false,false,false,playmaking,passing
+Wanderson Barros,MF,L,22,BRA,5,true,false,false,finishing,passing
+João Vitor,MF,L,23,BRA,3,false,false,false,playmaking,passing
+Jefferson Renan,MF,L,33,BRA,5,false,false,false,passing,finishing
+David Braw,MF,R,23,BRA,5,false,false,false,playmaking,dribbling
+Cleiton,MF,R,28,BRA,6,true,false,false,playmaking,passing
+Peterson,MF,R,20,BRA,4,false,false,false,playmaking,passing
+Rafinha,MF,R,26,BRA,3,false,false,false,playmaking,finishing
+Kleiton Pego,MF,R,27,BRA,6,true,false,false,playmaking,passing
+Jupi,MF,R,23,BRA,4,false,false,false,passing,finishing
+Keliton,MF,L,26,BRA,3,false,false,false,finishing,passing
+Júlio César,MF,L,25,BRA,6,true,false,false,finishing,passing
+Rubens,FW,R,32,BRA,4,true,false,false,finishing,dribbling
+Cássio,FW,R,22,BRA,5,true,false,false,dribbling,passing

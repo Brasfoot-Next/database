@@ -1,0 +1,14 @@
+name = "Tombense"
+country = "BRA"
+state = "MG"
+level = 8
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Almeidão"
+capacity = 6555
+
+[coach]
+name = "Eliel Santiago"
+country = "BRA"

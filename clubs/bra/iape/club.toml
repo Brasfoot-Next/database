@@ -1,0 +1,14 @@
+name = "IAPE"
+country = "BRA"
+state = "MA"
+level = 6
+reputation = 1
+colors = ["#FFF200", "#FFFFFF"]
+
+[stadium]
+name = "Nhozinho Santos"
+capacity = 12891
+
+[coach]
+name = "Wallace Lemos"
+country = "BRA"

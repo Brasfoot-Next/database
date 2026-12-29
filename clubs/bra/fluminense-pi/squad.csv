@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Arthur Gazze,GK,R,26,BRA,5,true,false,false,penalty-saving,reflexes
+João Vitor,GK,R,25,BRA,3,false,false,false,positioning,rushing-out
+Mauro Iguatu,GK,R,38,BRA,4,false,false,false,positioning,rushing-out
+Webert,GK,R,19,BRA,5,false,false,false,positioning,penalty-saving
+Kelvin,CB,L,26,BRA,4,false,false,false,tackling,heading
+Rafhael,CB,R,31,BRA,6,true,false,false,tackling,pace
+Lucão,CB,R,35,BRA,3,false,false,false,tackling,heading
+Hebert,CB,L,24,BRA,5,true,false,false,tackling,heading
+Tiago Marques,CB,R,23,BRA,4,false,false,false,tackling,pace
+Gabriel Biloca,CB,R,23,BRA,4,false,false,false,tackling,heading
+Deivid,CB,R,21,BRA,5,false,false,false,tackling,stamina
+Durkheim,CB,R,23,BRA,5,true,false,false,tackling,heading
+Lucas Manga,FB,L,23,BRA,4,false,false,false,marking,passing
+Rhuan,FB,L,27,BRA,4,false,false,false,crossing,marking
+Kelson,FB,L,24,BRA,5,true,false,false,crossing,marking
+Ray,FB,R,25,BRA,4,false,false,false,crossing,marking
+Gabriel Pará,FB,R,22,BRA,6,true,false,false,crossing,pace
+Alysson Diego,FB,R,21,BRA,5,false,false,false,crossing,marking
+Raimundinho,MF,R,29,BRA,6,true,false,false,playmaking,passing
+Gabriel Macapá,MF,R,24,BRA,4,false,false,false,finishing,passing
+Rian Rennê,MF,R,22,BRA,5,true,false,false,tackling,marking
+Felipe,MF,R,20,BRA,5,false,false,false,passing,finishing
+Xexéu,MF,R,29,BRA,6,true,false,false,playmaking,dribbling
+Jonas Naum,MF,R,16,BRA,4,false,false,false,passing,finishing
+Thauan,MF,R,16,BRA,6,false,false,false,playmaking,finishing
+Gabriel Henrique,MF,R,19,BRA,6,false,false,false,finishing,passing
+Juan Batista,MF,R,24,BRA,7,true,false,false,playmaking,dribbling
+Luisinho,MF,L,27,BRA,6,true,false,false,finishing,passing

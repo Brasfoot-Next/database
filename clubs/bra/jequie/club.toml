@@ -1,0 +1,14 @@
+name = "Jequié"
+country = "BRA"
+state = "BA"
+level = 6
+reputation = 1
+colors = ["#006699", "#FFFFFF"]
+
+[stadium]
+name = "Waldomiro Borges"
+capacity = 10000
+
+[coach]
+name = "Betinho"
+country = "BRA"

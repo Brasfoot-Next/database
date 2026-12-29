@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Rafael Mariano,GK,R,36,BRA,5,true,false,false,rushing-out,penalty-saving
+Aquiles Maia,GK,R,24,BRA,4,false,false,false,reflexes,positioning
+Reniê,CB,R,37,BRA,6,true,false,false,tackling,stamina
+Lucas Peres,CB,L,24,BRA,3,false,false,false,tackling,marking
+Léo Coltro,CB,R,27,BRA,5,true,false,false,tackling,marking
+Kayque,FB,L,21,BRA,5,true,false,false,marking,crossing
+Taleco,FB,R,27,BRA,6,true,false,false,marking,pace
+Léo Baiano,MF,R,34,BRA,6,false,false,false,playmaking,finishing
+Gama,MF,R,31,BRA,5,false,false,false,finishing,passing
+Matheus Santos,MF,R,26,BRA,6,true,false,false,passing,finishing
+Henrique Melo,MF,R,22,BRA,6,true,false,false,finishing,passing
+Athirson,MF,R,23,BRA,3,false,false,false,playmaking,passing
+Joãozinho,MF,R,22,BRA,4,false,false,false,playmaking,dribbling
+Andrade,MF,L,21,BRA,3,false,false,false,playmaking,dribbling
+Miguel,MF,R,18,BRA,3,false,false,false,passing,finishing
+Erick Rocha,MF,R,27,BRA,3,false,false,false,finishing,passing
+Rian Felipe,MF,R,25,BRA,5,false,false,false,finishing,passing
+Mauricio,MF,L,26,BRA,6,true,false,false,playmaking,dribbling
+Marcudinho,MF,R,31,BRA,6,true,false,false,playmaking,passing
+Victor Rangel,FW,R,36,BRA,6,true,false,false,finishing,heading
+Lucas Bonete,FW,L,24,BRA,5,true,false,false,pace,finishing
+Pedrinho,FW,R,32,BRA,5,false,false,false,finishing,heading
+Lucas Sanches,FW,R,21,BRA,4,false,false,false,finishing,dribbling
+Davis,FW,R,21,BRA,5,false,false,false,finishing,pace

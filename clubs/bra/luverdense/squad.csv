@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+João Guilherme,GK,R,35,BRA,5,false,false,false,positioning,reflexes
+Capellari,GK,R,25,BRA,6,true,false,false,positioning,reflexes
+Cauã França,GK,L,25,BRA,6,false,false,false,penalty-saving,reflexes
+Feliphe Gabriel,CB,L,29,BRA,4,true,false,false,tackling,pace
+Gutierrez,CB,R,30,BRA,5,true,false,false,tackling,pace
+Gustavo Silva,CB,R,28,BRA,3,false,false,false,marking,pace
+Kevin,FB,L,25,BRA,3,true,false,false,marking,passing
+Ikaro,FB,L,21,BRA,3,true,false,false,crossing,pace
+Raul Prata,FB,R,39,BRA,3,false,false,false,marking,pace
+Lucas Góes,MF,R,26,BRA,6,true,false,false,finishing,passing
+Bryan,MF,R,25,BRA,5,true,false,false,finishing,passing
+Douglas Silva,MF,R,24,BRA,5,true,false,false,playmaking,finishing
+Hassen,MF,R,23,BRA,5,false,false,false,playmaking,passing
+Luiz Fernando,MF,R,25,BRA,3,false,false,false,playmaking,passing
+Danilo Borges,MF,R,25,BRA,4,false,false,false,tackling,marking
+Cauã Lucca,MF,R,22,BRA,6,true,false,false,passing,finishing
+Bady,MF,R,37,BRA,4,false,false,false,playmaking,finishing
+Wendel Barros,MF,R,26,BRA,5,false,false,false,passing,finishing
+Marco Antônio,MF,L,23,BRA,3,false,false,false,playmaking,dribbling
+Hitalo,MF,R,25,BRA,4,false,false,false,passing,finishing
+Bacari Djamanca,MF,L,21,BRA,3,false,false,false,tackling,marking
+Pedro Bortoluzo,FW,R,30,BRA,6,true,false,false,finishing,heading
+Lucas Vieira,FW,R,33,BRA,3,true,false,false,finishing,heading

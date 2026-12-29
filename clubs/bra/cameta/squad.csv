@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+João Manoel,GK,R,33,BRA,5,false,false,false,positioning,reflexes
+Pedro Henrique,GK,R,27,BRA,4,false,false,false,reflexes,positioning
+Henrique,GK,R,29,BRA,5,true,false,false,positioning,rushing-out
+Hyago,CB,R,31,BRA,4,false,false,false,marking,pace
+Eduardo Elias,CB,R,27,BRA,3,false,false,false,tackling,pace
+Dedé Baiano,CB,R,28,BRA,6,true,false,false,tackling,heading
+Gabriel Vigia,CB,R,22,BRA,5,true,false,false,tackling,stamina
+Luciano Taboca,FB,L,32,BRA,6,false,false,false,marking,passing
+Welliton Londres,FB,L,24,BRA,3,false,false,false,marking,pace
+Elyvelton Sales,FB,R,29,BRA,6,true,false,false,marking,passing
+Jorge Pet,FB,R,26,BRA,6,true,false,false,marking,crossing
+Lucimario,MF,R,25,BRA,4,false,false,false,tackling,marking
+Popó,MF,R,23,BRA,3,false,false,false,playmaking,finishing
+Guly,MF,R,37,BRA,6,true,false,false,passing,finishing
+Marudá,MF,R,25,BRA,5,false,false,false,tackling,marking
+João Papyk,MF,R,20,BRA,6,true,false,false,playmaking,finishing
+Tite,MF,R,24,BRA,6,true,false,false,passing,finishing
+Tiago Índio,MF,R,24,BRA,6,true,false,false,tackling,marking
+Lelêu,MF,L,33,BRA,5,false,false,false,playmaking,dribbling
+Germano,MF,L,32,BRA,3,false,false,false,playmaking,passing
+Tauã,MF,R,26,BRA,5,false,false,false,tackling,marking
+Fidel,MF,R,32,BRA,4,false,false,false,tackling,marking
+Rodrigo Rocha,MF,R,25,BRA,5,false,false,false,playmaking,finishing
+Sampaio,FW,R,31,BRA,6,true,false,false,pace,finishing
+Rogerinho,FW,R,28,BRA,5,true,false,false,pace,finishing

@@ -1,0 +1,14 @@
+name = "FC Cascavel"
+country = "BRA"
+state = "PR"
+level = 7
+reputation = 1
+colors = ["#FFE800", "#000000"]
+
+[stadium]
+name = "Olímpico Regional"
+capacity = 10000
+
+[coach]
+name = "César Bueno"
+country = "BRA"

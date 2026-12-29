@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Bruno Pianissolla,GK,R,39,BRA,4,false,false,false,positioning,reflexes
+Glaycon,GK,R,35,BRA,4,false,false,false,positioning,penalty-saving
+Marcos Portilho,GK,R,23,BRA,4,true,false,false,positioning,rushing-out
+Breno Boeno,GK,L,21,BRA,3,false,false,false,positioning,rushing-out
+Léo Alves,CB,R,34,BRA,4,false,false,false,tackling,marking
+Pablo,CB,R,27,BRA,3,false,false,false,marking,pace
+Dionatan,CB,R,22,BRA,5,true,false,false,tackling,pace
+Lucas Mingoti,CB,R,26,BRA,5,true,false,false,tackling,stamina
+Thiago Sales,CB,L,36,BRA,3,false,false,false,marking,pace
+Lucas Straub,CB,L,28,BRA,6,true,false,false,marking,pace
+Iago Cousseau,CB,L,24,BRA,5,true,false,false,tackling,heading
+Antônio Júnior,CB,R,22,BRA,3,false,false,false,tackling,stamina
+Alan Bald,FB,L,32,BRA,6,true,false,false,marking,passing
+Marcílio,FB,L,28,BRA,3,false,false,false,crossing,pace
+Caio,FB,L,27,BRA,5,true,false,false,marking,crossing
+Lázaro,FB,R,27,BRA,3,false,false,false,crossing,pace
+Eduardo,FB,R,22,BRA,4,false,false,false,marking,pace
+Guilherme Padim,FB,R,16,BRA,4,false,false,false,marking,crossing
+Kadu Santos,MF,L,30,BRA,3,false,false,false,playmaking,passing
+Uesley Gaúcho,MF,R,25,BRA,4,false,false,false,tackling,marking
+Josimar,MF,L,21,BRA,6,true,false,false,playmaking,dribbling
+Thiago Campos,MF,R,21,BRA,4,false,false,false,passing,finishing
+João Victor,MF,R,21,BRA,5,false,false,false,finishing,passing
+Romarinho,MF,R,30,BRA,6,true,false,false,playmaking,dribbling
+Marcos Vinicius,MF,L,25,BRA,6,true,false,false,playmaking,passing
+Luiz Meneses,MF,R,27,BRA,5,false,false,false,tackling,marking
+Marinho,MF,R,28,BRA,6,true,false,false,finishing,passing
+Marco,MF,R,16,BRA,6,false,false,false,finishing,passing

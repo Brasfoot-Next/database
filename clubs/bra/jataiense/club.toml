@@ -1,0 +1,14 @@
+name = "Jataiense"
+country = "BRA"
+state = "GO"
+level = 5
+reputation = 1
+colors = ["#2E8B57", "#FFFFFF"]
+
+[stadium]
+name = "Estádio Municipal Jerônimo Ferreira Fraga"
+capacity = 17000
+
+[coach]
+name = "Gian Rodrigues"
+country = "BRA"

@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Jairo,GK,R,29,BRA,6,true,false,false,rushing-out,penalty-saving
+Bruno Carcaioli,GK,R,21,BRA,3,false,false,false,positioning,penalty-saving
+Railson,GK,R,30,BRA,6,false,false,false,positioning,penalty-saving
+Glauco,CB,R,33,BRA,4,true,false,false,tackling,stamina
+Felipe Garcia,CB,R,22,BRA,3,true,false,false,marking,pace
+Douglão,CB,L,23,BRA,3,false,false,false,tackling,stamina
+Vitor Gottems,FB,L,24,BRA,3,false,false,false,crossing,marking
+Gabriel Augusto,FB,L,22,BRA,3,false,false,false,crossing,pace
+Thiago Balaio,FB,L,28,BRA,5,true,false,false,marking,crossing
+Renan Chaves,FB,L,21,BRA,5,false,false,false,marking,passing
+Bruninho,FB,R,35,BRA,3,false,false,false,marking,crossing
+Iury Marley,FB,R,22,BRA,5,true,false,false,crossing,marking
+Mateus Peloggia,MF,R,23,BRA,3,false,false,false,playmaking,finishing
+Sandro Rios,MF,R,27,BRA,4,true,false,false,passing,finishing
+Gabriel Dutra,MF,R,18,BRA,6,true,false,false,passing,finishing
+Igor Vieira,MF,R,30,BRA,4,true,false,false,passing,finishing
+Diogo Marzagão,MF,R,36,BRA,4,false,false,false,playmaking,passing
+Tales,MF,L,21,BRA,5,true,false,false,finishing,passing
+Guilherme Garré,MF,L,30,BRA,3,false,false,false,tackling,marking
+Buiú,MF,R,19,BRA,4,false,false,false,playmaking,passing
+Jonathan Balotelli,FW,R,37,BRA,5,true,false,false,dribbling,passing
+Ditinho,FW,R,48,BRA,5,true,false,false,finishing,dribbling
+Joãozinho,FW,R,29,BRA,4,false,false,false,finishing,dribbling

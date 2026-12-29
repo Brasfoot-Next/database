@@ -1,0 +1,14 @@
+name = "União-TO"
+country = "BRA"
+state = "TO"
+level = 6
+reputation = 1
+colors = ["#0000CA", "#000000"]
+
+[stadium]
+name = "Mirandão"
+capacity = 10000
+
+[coach]
+name = "Luiz Carlos Prima"
+country = "BRA"

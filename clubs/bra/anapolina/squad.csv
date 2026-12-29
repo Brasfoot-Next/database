@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Artur,GK,R,37,BRA,6,false,false,false,rushing-out,penalty-saving
+Tiago Paiva,GK,R,23,BRA,6,true,false,false,positioning,rushing-out
+João Souto,GK,R,24,BRA,4,false,false,false,reflexes,positioning
+Lula,CB,R,34,BRA,4,true,false,false,tackling,stamina
+Donato,CB,R,32,BRA,4,false,false,false,marking,pace
+Gabriel Oliveira,CB,L,27,BRA,3,false,false,false,tackling,pace
+Keynan,CB,R,31,BRA,3,false,false,false,tackling,stamina
+Maksuel,CB,L,22,BRA,4,true,false,false,tackling,pace
+Herick,FB,L,28,BRA,5,true,false,false,marking,crossing
+Yago Taborda,FB,R,24,BRA,6,true,false,false,marking,pace
+Tiago Baiano,FB,R,31,BRA,5,true,false,false,crossing,marking
+Marcelo Machado,MF,R,27,BRA,5,true,false,false,playmaking,finishing
+Matheus Chaves,MF,R,28,BRA,5,true,false,false,playmaking,passing
+Hyslan,MF,R,25,BRA,5,false,false,false,playmaking,passing
+Carrijo,MF,R,24,BRA,5,false,false,false,playmaking,passing
+Jean,MF,R,22,BRA,5,false,false,false,tackling,marking
+Roberto Baggio,MF,R,30,BRA,6,true,false,false,finishing,passing
+João Paulo,MF,R,23,BRA,3,false,false,false,playmaking,dribbling
+Gregory,MF,R,25,BRA,3,false,false,false,playmaking,passing
+Rian,MF,R,26,BRA,5,false,false,false,passing,finishing
+Gabriel Borges,MF,R,24,BRA,6,true,false,false,finishing,passing
+Thiaguinho,MF,R,26,BRA,4,false,false,false,playmaking,passing
+Ruan Freitas,MF,R,25,BRA,5,false,false,false,playmaking,finishing
+Wyldson,MF,L,25,BRA,5,false,false,false,playmaking,passing
+Luan Davidson,MF,R,22,BRA,5,false,false,false,passing,finishing
+Tomi Montefiori,MF,R,23,ARG,4,false,false,false,playmaking,dribbling
+Cesinha,MF,R,27,BRA,6,true,false,false,playmaking,dribbling
+Davi Torres,MF,R,27,BRA,4,false,false,false,playmaking,dribbling

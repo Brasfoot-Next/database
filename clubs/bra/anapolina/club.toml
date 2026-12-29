@@ -1,0 +1,14 @@
+name = "Anapolina"
+country = "BRA"
+state = "GO"
+level = 5
+reputation = 1
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Jonas Duarte"
+capacity = 21170
+
+[coach]
+name = "patrocinio Cristal Alimentos"
+country = "BRA"

@@ -1,0 +1,14 @@
+name = "URT"
+country = "BRA"
+state = "MG"
+level = 5
+reputation = 1
+colors = ["#0000BB", "#FFFFFF"]
+
+[stadium]
+name = "Arena DB"
+capacity = 6000
+
+[coach]
+name = "Anton Mello"
+country = "BRA"

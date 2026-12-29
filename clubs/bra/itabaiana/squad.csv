@@ -1,0 +1,19 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Jefferson,GK,L,33,BRA,5,true,false,false,penalty-saving,reflexes
+William,GK,R,20,BRA,4,false,false,false,penalty-saving,reflexes
+Ligger,CB,L,38,BRA,6,true,false,false,tackling,marking
+Yann Motta,CB,R,27,BRA,4,true,false,false,tackling,pace
+Betão,CB,R,35,BRA,3,false,false,false,tackling,heading
+Gustavo Fagundes,CB,R,25,BRA,3,false,false,false,marking,pace
+Manoel,FB,L,30,BRA,5,true,false,false,marking,passing
+Isaque Silva,FB,R,25,BRA,3,true,false,false,crossing,pace
+Fabrício Moura,MF,R,22,BRA,3,false,false,false,tackling,marking
+Victor Luis,MF,R,20,BRA,5,true,false,false,finishing,passing
+Gustavo Crecci,MF,R,31,BRA,4,false,false,false,playmaking,finishing
+Renatinho,MF,R,34,BRA,5,true,false,false,tackling,marking
+Leilson,MF,R,34,BRA,4,false,false,false,tackling,marking
+Tarcísio,MF,L,34,BRA,6,true,false,false,playmaking,dribbling
+Elimar,MF,R,28,BRA,5,true,false,false,passing,finishing
+Luan Silva,FW,R,34,BRA,3,false,false,false,finishing,dribbling
+Everton Kanela,FW,R,30,BRA,5,true,false,false,finishing,dribbling
+Brandon Mondaca,FW,R,21,CHI,6,true,false,false,dribbling,finishing

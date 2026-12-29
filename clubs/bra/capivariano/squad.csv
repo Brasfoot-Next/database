@@ -1,0 +1,19 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Guilherme Nogueira,GK,R,27,BRA,4,false,false,false,positioning,reflexes
+Matheus Teixeira,GK,R,27,BRA,3,false,false,false,positioning,reflexes
+Tiago Santos,GK,R,22,BRA,5,true,false,false,rushing-out,penalty-saving
+Wendel Lomar,CB,L,30,BRA,4,true,false,false,tackling,pace
+Octávio,CB,R,25,BRA,3,false,false,false,tackling,heading
+Edson Miranda,CB,R,27,BRA,3,false,false,false,marking,pace
+Leonan Santos,CB,L,26,BRA,4,true,false,false,tackling,marking
+Kaique Ribeiro,CB,R,20,BRA,4,false,false,false,tackling,pace
+Lailton,CB,R,25,BRA,5,true,false,false,tackling,marking
+Oswald Preti,CB,R,24,BRA,4,true,false,false,tackling,marking
+Guilherme Dal Pian,FB,L,27,BRA,6,true,false,false,marking,pace
+Gabriel Paris,FB,L,22,BRA,6,true,false,false,crossing,pace
+Rony Arruda,FB,L,19,BRA,4,false,false,false,marking,crossing
+Ricardo Cerqueira,MF,R,24,BRA,3,true,false,false,tackling,marking
+João Victor Balão,MF,R,23,BRA,5,true,false,false,finishing,passing
+Daniel Baianinho,MF,R,27,BRA,3,true,false,false,playmaking,passing
+Matheus Guilherme,MF,L,26,BRA,5,true,false,false,finishing,passing
+Maranhão,MF,L,21,BRA,3,false,false,false,playmaking,passing

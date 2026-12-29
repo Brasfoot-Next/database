@@ -1,0 +1,14 @@
+name = "Ferroviário"
+country = "BRA"
+state = "CE"
+level = 8
+reputation = 2
+colors = ["#FFFFFF", "#000000"]
+
+[stadium]
+name = "Elzir Cabral"
+capacity = 10000
+
+[coach]
+name = "Ricardo Lima"
+country = "BRA"

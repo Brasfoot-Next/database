@@ -1,0 +1,14 @@
+name = "Baré"
+country = "BRA"
+state = "RR"
+level = 5
+reputation = 1
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Flamarion Vasconcelos"
+capacity = 4556
+
+[coach]
+name = "liga Campeonato Roraimense"
+country = "BRA"

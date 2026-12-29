@@ -1,0 +1,14 @@
+name = "Rio Branco-AC"
+country = "BRA"
+state = "AC"
+level = 6
+reputation = 1
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "José de Melo"
+capacity = 6000
+
+[coach]
+name = "Chicão"
+country = "BRA"

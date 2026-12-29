@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Renan Bragança,GK,R,28,BRA,6,true,false,false,positioning,reflexes
+Henrique Silva,GK,R,23,BRA,4,false,false,false,positioning,reflexes
+Lucas Castro,GK,R,20,BRA,4,false,false,false,positioning,penalty-saving
+Rafael Jansen,CB,R,37,BRA,3,false,false,false,marking,pace
+Renzo,CB,L,24,BRA,6,true,false,false,marking,pace
+Guilherme Paraíba,CB,R,32,BRA,4,false,false,false,tackling,heading
+Pedro Jorge,CB,R,23,BRA,6,true,false,false,tackling,stamina
+Gustavo Ferreira,CB,R,21,BRA,3,false,false,false,tackling,marking
+Evandro,FB,L,29,BRA,3,false,false,false,marking,pace
+Marcos Vinícius,FB,L,19,BRA,4,false,false,false,marking,passing
+Charles,FB,L,32,BRA,6,true,false,false,marking,passing
+Lucas Mendes,FB,R,34,BRA,6,true,false,false,crossing,marking
+Ricardo Luz,FB,R,31,BRA,3,false,false,false,crossing,pace
+Elias,FB,R,20,BRA,4,false,false,false,marking,passing
+Judson,MF,R,33,BRA,6,true,false,false,playmaking,dribbling
+Wagner Balotelli,MF,L,33,BRA,4,false,false,false,playmaking,finishing
+Souza,MF,R,38,BRA,6,true,false,false,playmaking,finishing
+Jadson,MF,R,20,BRA,6,true,false,false,tackling,marking
+Aruá,MF,R,30,BRA,6,true,false,false,tackling,marking
+Carlos Coppetti,MF,R,31,BRA,3,false,false,false,playmaking,dribbling
+Augusto Galvan,MF,L,27,BRA,3,false,false,false,playmaking,passing
+Alisson Taddei,MF,R,28,BRA,4,false,false,false,passing,finishing
+Allan,MF,R,21,BRA,6,true,false,false,playmaking,passing
+Antônio,MF,R,22,BRA,3,false,false,false,finishing,passing
+Henrique,MF,L,21,BRA,5,false,false,false,playmaking,passing
+Leandro Avelino,MF,R,21,BRA,6,true,false,false,passing,finishing
+Cauê Cunha,MF,R,20,BRA,4,false,false,false,playmaking,dribbling
+Ricardo Lopes,MF,R,35,BRA,4,false,false,false,passing,finishing

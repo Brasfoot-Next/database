@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Bruno Quadros,GK,R,23,BRA,4,false,false,false,penalty-saving,reflexes
+Sávio,GK,R,23,BRA,6,true,false,false,positioning,rushing-out
+Leandro,GK,R,18,BRA,3,false,false,false,positioning,reflexes
+Caio Sena,CB,L,29,BRA,5,true,false,false,tackling,marking
+Pietro,CB,R,23,BRA,3,false,false,false,tackling,marking
+Cassio,CB,R,21,BRA,5,true,false,false,tackling,pace
+Negueba,FB,L,31,BRA,5,true,false,false,marking,passing
+Samuel Silva,FB,L,22,BRA,6,true,false,false,marking,pace
+Gustavo Moreira,FB,R,24,BRA,5,true,false,false,marking,pace
+Diego Mclaren,FB,R,39,BRA,4,false,false,false,marking,passing
+Nildon,MF,R,33,BRA,4,false,false,false,tackling,marking
+Maicon,MF,R,28,BRA,4,false,false,false,playmaking,finishing
+João Carlos,MF,R,28,BRA,3,false,false,false,finishing,passing
+Higo Calçoense,MF,R,33,BRA,5,false,false,false,playmaking,dribbling
+Renatinho,MF,R,30,BRA,5,true,false,false,tackling,marking
+Jônatas,MF,R,20,BRA,3,false,false,false,passing,finishing
+Wescley,MF,R,22,BRA,6,true,false,false,passing,finishing
+Marcus Bastos,MF,R,31,BRA,3,false,false,false,playmaking,passing
+Heuler,MF,R,27,BRA,5,true,false,false,finishing,passing
+Willian Fazendinha,MF,L,33,BRA,5,false,false,false,playmaking,finishing
+João Antônio,MF,L,27,BRA,4,false,false,false,passing,finishing
+Ângelo,MF,R,26,BRA,5,true,false,false,tackling,marking
+Néverton,MF,R,34,BRA,4,false,false,false,finishing,passing
+Silvio,MF,R,32,BRA,5,false,false,false,playmaking,dribbling
+Flávio,FW,R,24,BRA,6,true,false,false,finishing,pace

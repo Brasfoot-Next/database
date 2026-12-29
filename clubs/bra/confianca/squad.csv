@@ -1,0 +1,21 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Matheus Emiliano,GK,R,26,BRA,5,true,false,false,rushing-out,penalty-saving
+Cadu,GK,R,21,BRA,4,false,false,false,rushing-out,penalty-saving
+Ícaro,CB,R,33,BRA,5,true,false,false,tackling,marking
+Eduardo Moura,CB,L,33,BRA,4,false,false,false,tackling,marking
+Adryan,CB,R,26,BRA,6,true,false,false,tackling,heading
+Alisson,CB,R,31,BRA,3,true,false,false,tackling,heading
+Kelvyn,FB,L,27,BRA,6,true,false,false,marking,crossing
+Marcelo,FB,L,28,BRA,3,false,false,false,marking,crossing
+Weriton,FB,R,34,BRA,3,false,false,false,marking,passing
+Valdir,FB,R,26,BRA,5,true,false,false,crossing,pace
+Mateus Ludke,FB,R,26,BRA,3,false,false,false,marking,crossing
+Madison,MF,R,28,BRA,3,false,false,false,tackling,marking
+Lorran,MF,R,30,BRA,4,true,false,false,passing,finishing
+Paulo Henrique,MF,R,22,BRA,3,false,false,false,tackling,marking
+Gabriel Zeca,MF,R,24,BRA,3,false,false,false,playmaking,passing
+Moisés,MF,R,21,BRA,4,false,false,false,finishing,passing
+Welder,MF,R,32,BRA,6,true,false,false,playmaking,passing
+Danielzinho,MF,R,27,BRA,6,true,false,false,playmaking,passing
+Iago,MF,R,30,BRA,5,true,false,false,tackling,marking
+Maikon Aquino,MF,R,33,BRA,5,true,false,false,playmaking,finishing

@@ -1,0 +1,14 @@
+name = "São Joseense"
+country = "BRA"
+state = "PR"
+level = 6
+reputation = 1
+colors = ["#0829FB", "#FFFFFF"]
+
+[stadium]
+name = "Estádio do Pinhão"
+capacity = 10000
+
+[coach]
+name = "Mike Andrade"
+country = "BRA"

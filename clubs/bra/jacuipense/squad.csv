@@ -1,0 +1,20 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Italo Pezão,GK,L,25,BRA,4,false,false,false,positioning,reflexes
+Eric Santos,GK,R,22,BRA,6,true,false,false,penalty-saving,reflexes
+Marcelo,GK,R,30,BRA,3,false,false,false,rushing-out,penalty-saving
+Matheus Cabral,CB,R,27,BRA,5,true,false,false,tackling,stamina
+Aisley,CB,R,23,BRA,6,true,false,false,tackling,pace
+Jhones Germano,CB,R,22,BRA,6,true,false,false,tackling,marking
+Daniel Costa,CB,R,21,BRA,4,false,false,false,tackling,pace
+Railon,CB,L,32,BRA,6,true,false,false,tackling,stamina
+Vicente,FB,L,31,BRA,5,true,false,false,marking,pace
+Hugo Moura,FB,R,26,BRA,5,true,false,false,marking,crossing
+Cauã Roseira,MF,R,20,BRA,3,false,false,false,playmaking,passing
+Guilherme Rend,MF,R,28,BRA,3,true,false,false,tackling,marking
+Vinícius Amaral,MF,R,25,BRA,6,true,false,false,finishing,passing
+Gabriel Pereira,MF,R,29,BRA,4,true,false,false,playmaking,dribbling
+Mizael Junior,MF,R,22,BRA,6,true,false,false,playmaking,finishing
+Luan Rodrigues,MF,R,30,BRA,3,false,false,false,playmaking,finishing
+Alison Daniel,MF,R,27,BRA,3,false,false,false,finishing,passing
+Ruan Nascimento,MF,L,25,BRA,3,false,false,false,passing,finishing
+Flavinho,MF,R,28,BRA,3,false,false,false,playmaking,passing

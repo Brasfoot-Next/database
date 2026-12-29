@@ -1,0 +1,14 @@
+name = "Ivinhema"
+country = "BRA"
+state = "MS"
+level = 6
+reputation = 1
+colors = ["#0033CC", "#FFFFFF"]
+
+[stadium]
+name = "Luiz Saraiva Vieira"
+capacity = 4600
+
+[coach]
+name = "Davi Zaqueo"
+country = "BRA"

@@ -1,0 +1,23 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Rafael Martins,GK,R,35,BRA,3,false,false,false,positioning,penalty-saving
+Diego Almeida,GK,R,31,BRA,6,true,false,false,positioning,reflexes
+João Freitas,GK,R,22,BRA,4,false,false,false,positioning,reflexes
+Claudinho,CB,R,36,BRA,4,false,false,false,tackling,heading
+Rony Fernandes,CB,R,29,BRA,3,false,false,false,tackling,pace
+Marcelo Sousa,CB,R,31,BRA,6,true,false,false,tackling,heading
+Zé Mendes,CB,L,24,BRA,5,true,false,false,marking,pace
+Ângelo,FB,L,25,BRA,5,true,false,false,crossing,marking
+Lucas Mazetti,FB,R,25,BRA,6,true,false,false,marking,pace
+Marlon Mykaion,FB,R,26,BRA,4,false,false,false,marking,passing
+Guilherme Kanté,MF,R,23,BRA,3,false,false,false,tackling,marking
+Felipe Baiano,MF,R,38,BRA,6,true,false,false,playmaking,dribbling
+Roldan,MF,R,30,BRA,6,true,false,false,finishing,passing
+Lucas de Sá,MF,R,30,BRA,4,true,false,false,passing,finishing
+Lucas Evaristo,MF,R,25,BRA,3,false,false,false,finishing,passing
+Robinho,MF,R,27,BRA,3,false,false,false,playmaking,finishing
+Davi Schwenck,MF,R,20,BRA,3,false,false,false,tackling,marking
+Caio Hones,MF,R,25,BRA,4,true,false,false,playmaking,dribbling
+Jackson,FW,R,34,BRA,4,false,false,false,pace,finishing
+Cristiano,FW,L,27,BRA,5,true,false,false,finishing,dribbling
+Luís Araújo,FW,R,26,BRA,4,false,false,false,finishing,pace
+Gabriel Lyra,FW,R,22,BRA,5,true,false,false,dribbling,passing

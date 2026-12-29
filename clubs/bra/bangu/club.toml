@@ -1,0 +1,14 @@
+name = "Bangu"
+country = "BRA"
+state = "RJ"
+level = 5
+reputation = 1
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "Moça Bonita"
+capacity = 9500
+
+[coach]
+name = "Alfredo Sampaio"
+country = "BRA"

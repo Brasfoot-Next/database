@@ -1,0 +1,14 @@
+name = "Potiguar de Mossoró"
+country = "BRA"
+state = "RN"
+level = 6
+reputation = 1
+colors = ["#FF0000", "#FFFFFF"]
+
+[stadium]
+name = "O Fião"
+capacity = 1550
+
+[coach]
+name = "Hermes Júnior"
+country = "BRA"

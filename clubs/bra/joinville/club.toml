@@ -1,0 +1,14 @@
+name = "Joinville"
+country = "BRA"
+state = "SC"
+level = 7
+reputation = 1
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Arena Joinville"
+capacity = 17515
+
+[coach]
+name = "patrocinio Leroy Merlin"
+country = "BRA"

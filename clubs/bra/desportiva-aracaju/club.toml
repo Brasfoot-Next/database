@@ -1,0 +1,14 @@
+name = "Desportiva Aracaju"
+country = "BRA"
+state = "SE"
+level = 5
+reputation = 1
+colors = ["#61F21B", "#FFFFFF"]
+
+[stadium]
+name = "Adolfo Rollemberg"
+capacity = 3000
+
+[coach]
+name = "Luciano Quadros"
+country = "BRA"

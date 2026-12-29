@@ -1,0 +1,20 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Márcio,GK,L,21,BRA,3,false,false,false,rushing-out,penalty-saving
+Emilio Santana,GK,R,25,BRA,4,true,false,false,reflexes,positioning
+Roberto,CB,R,28,BRA,3,false,false,false,tackling,pace
+Willian Rocha,CB,L,37,BRA,4,true,false,false,marking,pace
+Caio César,CB,R,37,BRA,3,false,false,false,tackling,marking
+Bernardo Rodrigues,CB,R,21,BRA,3,false,false,false,tackling,stamina
+Eduardo Montini,CB,L,22,BRA,6,true,false,false,tackling,marking
+Leonardo,FB,L,18,BRA,4,false,false,false,crossing,pace
+Lucas Bauru,FB,R,23,BRA,5,true,false,false,crossing,pace
+Murillo Lima,FB,R,24,BRA,4,true,false,false,crossing,pace
+Brian Carvalho,MF,R,23,BRA,3,true,false,false,playmaking,dribbling
+Kawan Gabriel,MF,R,24,BRA,4,true,false,false,passing,finishing
+David Lustosa,MF,L,33,BRA,3,false,false,false,playmaking,finishing
+Elias Carioca,MF,R,27,BRA,6,true,false,false,playmaking,passing
+Geraldo,MF,L,35,ANG,4,true,false,false,playmaking,passing
+Niltinho,MF,L,33,BRA,3,false,false,false,finishing,passing
+Patrick Leonardo,FW,R,36,BRA,3,false,false,false,dribbling,finishing
+Danilo Mariotto,FW,L,30,BRA,5,true,false,false,finishing,heading
+Lucas Gaúcho,FW,R,35,BRA,5,true,false,false,dribbling,finishing

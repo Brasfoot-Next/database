@@ -1,0 +1,14 @@
+name = "Brasil de Pelotas"
+country = "BRA"
+state = "RS"
+level = 7
+reputation = 1
+colors = ["#FF0000", "#000000"]
+
+[stadium]
+name = "Bento Freitas"
+capacity = 12000
+
+[coach]
+name = "Laécio Aquino"
+country = "BRA"

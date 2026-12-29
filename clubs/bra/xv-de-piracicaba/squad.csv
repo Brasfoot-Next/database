@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Filipe Costa,GK,R,31,BRA,5,true,false,false,positioning,rushing-out
+Gabriel Coutinho,GK,R,29,BRA,5,false,false,false,positioning,reflexes
+Andrés Robles,CB,R,32,CHI,5,true,false,false,marking,pace
+Almir Luan,CB,R,24,BRA,3,true,false,false,marking,pace
+Rennan Siqueira,FB,L,31,BRA,6,true,false,false,marking,crossing
+Matusa,FB,L,21,BRA,4,false,false,false,crossing,pace
+Gustavo Kuhn,FB,L,23,BRA,6,true,false,false,crossing,pace
+Júnior Caiçara,FB,R,37,BRA,4,false,false,false,marking,crossing
+Thales Oleques,FB,R,32,BRA,3,false,false,false,marking,passing
+Arlen,FB,R,30,BRA,4,false,false,false,marking,crossing
+Léo Simples,MF,R,19,BRA,3,false,false,false,playmaking,dribbling
+Carlos Manuel,MF,R,26,BRA,6,true,false,false,tackling,marking
+Richard Almeyda,MF,L,37,BRA,5,false,false,false,tackling,marking
+Gustavo Hebling,MF,R,30,BRA,4,false,false,false,tackling,marking
+Dudu Vieira,MF,R,32,BRA,5,false,false,false,playmaking,passing
+Djavan,MF,R,31,BRA,4,false,false,false,finishing,passing
+Gabriel Chagas,MF,R,25,BRA,6,true,false,false,finishing,passing
+Serginho,MF,L,22,BRA,5,true,false,false,passing,finishing
+Léo Santos,MF,R,30,BRA,5,true,false,false,playmaking,finishing
+David Ribeiro,MF,R,28,BRA,3,false,false,false,playmaking,passing
+Josiel,MF,R,27,BRA,3,false,false,false,tackling,marking
+Erik Bessa,MF,L,30,BRA,5,false,false,false,playmaking,dribbling
+Rone Carlos,MF,R,31,BRA,3,false,false,false,playmaking,passing
+Paulo Marcelo,FW,R,31,BRA,4,true,false,false,dribbling,finishing
+Henry,FW,R,27,BRA,5,true,false,false,finishing,pace
+Messias,FW,L,24,BRA,3,false,false,false,finishing,dribbling
+Antônio Gabriel,FW,R,24,BRA,4,false,false,false,finishing,heading

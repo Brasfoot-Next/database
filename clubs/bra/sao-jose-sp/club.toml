@@ -1,0 +1,14 @@
+name = "São José-SP"
+country = "BRA"
+state = "SP"
+level = 5
+reputation = 1
+colors = ["#0022FF", "#FFFFFF"]
+
+[stadium]
+name = "Estádio Municipal Doutor Mário Martins Pereira"
+capacity = 12500
+
+[coach]
+name = "Wilson Júnior"
+country = "BRA"
