@@ -1,0 +1,170 @@
+{
+  "format": 1,
+  "manifest": {
+    "format": 1,
+    "id": "brasfoot-next/database",
+    "kind": "base",
+    "name": "Brasfoot Next 2027",
+    "description": "Banco oficial: times, elencos, ligas, estaduais e imagens",
+    "version": "2027.18"
+  },
+  "commit": "f8d8599e3ecfcde183dfbe3bd6d0ac1e8ed63ffa",
+  "chunks": [
+    {
+      "file": "clubs-a.zip",
+      "sha256": "d6a6db69324f3904b20e69610a2cbdf6ebaaa3883da290a216bc0280d867da5f",
+      "size": 2097394,
+      "files": 412
+    },
+    {
+      "file": "clubs-b.zip",
+      "sha256": "6144bc14ac3c6fd53ba64d416d4a4c2f69e89f1f40ed54b9da2c70d025c33f61",
+      "size": 6790159,
+      "files": 790
+    },
+    {
+      "file": "clubs-c.zip",
+      "sha256": "c28a36c3bbc4573a0716921bbfe435a1599592d55cca8dcef47a8b3782b3f117",
+      "size": 2282092,
+      "files": 410
+    },
+    {
+      "file": "clubs-d.zip",
+      "sha256": "ff16148fb9a53941d9fb7310444a7bfc1695575bccc84560861ffb92dba1dcbf",
+      "size": 265036,
+      "files": 57
+    },
+    {
+      "file": "clubs-e.zip",
+      "sha256": "8e1f31a7346f380f51ad3abdf11953b401f8ea28457089cfd15b13af33f61994",
+      "size": 6940003,
+      "files": 842
+    },
+    {
+      "file": "clubs-f.zip",
+      "sha256": "e46977855a711d425b937eb6d4157bc24f0a056aae256ba83fc5c90470facc62",
+      "size": 1660465,
+      "files": 235
+    },
+    {
+      "file": "clubs-g.zip",
+      "sha256": "c3d412da166039aa3941fb2e663df0083ef8c2cba8db4d21103b2ba4725c097c",
+      "size": 2758260,
+      "files": 343
+    },
+    {
+      "file": "clubs-h.zip",
+      "sha256": "cdc0278700018c10bac10551301fa7c82ab3f5f60a7324bd12c649dfbf76ca49",
+      "size": 113946,
+      "files": 30
+    },
+    {
+      "file": "clubs-i.zip",
+      "sha256": "7525937782bf43d554f7fcf669b5fb4379ceacd07bc4352e44dab5f63a3228a3",
+      "size": 2116946,
+      "files": 305
+    },
+    {
+      "file": "clubs-j.zip",
+      "sha256": "06bdc6546dc35aaf3e73a33a7e2efe06ebd460b0a158bbc42c2a44292a0adcc6",
+      "size": 358177,
+      "files": 100
+    },
+    {
+      "file": "clubs-k.zip",
+      "sha256": "03c2cef0927b3705a60414d96d096fcfdfca7a5b456f09753f0eda9d4e2eec9b",
+      "size": 1122900,
+      "files": 169
+    },
+    {
+      "file": "clubs-l.zip",
+      "sha256": "dff8d4535193e2a384d959ab87cdd6763e8a3674aaee9175fe78bad0a78128e3",
+      "size": 200660,
+      "files": 44
+    },
+    {
+      "file": "clubs-m.zip",
+      "sha256": "ea58c1fe7b18fdcf306ab1c99ea8ede5086f4e88cbbd42af4a0553b9724038b0",
+      "size": 1215570,
+      "files": 213
+    },
+    {
+      "file": "clubs-n.zip",
+      "sha256": "9efe1b4dca73c25b226d1af239637837df32f47982632402d3eedcfcdd052f8a",
+      "size": 1245623,
+      "files": 241
+    },
+    {
+      "file": "clubs-p.zip",
+      "sha256": "0f73a3013441a09a2c3e2dd5a5f892e66e2d814cbef034626008f02b8b8a410d",
+      "size": 2351933,
+      "files": 425
+    },
+    {
+      "file": "clubs-q.zip",
+      "sha256": "926777a83fd71b967a7fc188287cc1aa80241a68ec6cee7a3213c9bb1efe1f7c",
+      "size": 178566,
+      "files": 31
+    },
+    {
+      "file": "clubs-r.zip",
+      "sha256": "7845d12f658896964418c14bce8c33c0baa9e48275870f7f0ba26bbdbe28f166",
+      "size": 1352438,
+      "files": 212
+    },
+    {
+      "file": "clubs-s.zip",
+      "sha256": "cd9fe5f38d65626893a55229ce5591953776d1b442989f98bcd0ecce545db6df",
+      "size": 1834521,
+      "files": 392
+    },
+    {
+      "file": "clubs-t.zip",
+      "sha256": "f38fcb93d4f3ee146f8c128c64c133f294ba32fb4ff1bbc3ad3299aa9ad8a03c",
+      "size": 1013716,
+      "files": 161
+    },
+    {
+      "file": "clubs-u.zip",
+      "sha256": "dc6917db36be15f1a05f228e2730bb83845e9ac53088bf8a8f77bbbb97ffb29a",
+      "size": 1733661,
+      "files": 295
+    },
+    {
+      "file": "clubs-v.zip",
+      "sha256": "6a76ea6edbd4291701f3207adc03ca0d33765f937963e021ac1e69fa257faa28",
+      "size": 537525,
+      "files": 121
+    },
+    {
+      "file": "clubs-w.zip",
+      "sha256": "51c1ef8ab78bf877021f7c3eace66cbc3bfe527be7ec504ade26b2f01cf218ad",
+      "size": 48533,
+      "files": 12
+    },
+    {
+      "file": "clubs-z.zip",
+      "sha256": "dfeb5d22312e7e022699c44ea4f7ab8ad4e9dc87bee936f5986090f997ebcb28",
+      "size": 35219,
+      "files": 10
+    },
+    {
+      "file": "data.zip",
+      "sha256": "19a56748419592073b8d2a08d2b60baa334b18870f386e2bc4655916be86f776",
+      "size": 1885726,
+      "files": 3438
+    },
+    {
+      "file": "national-teams.zip",
+      "sha256": "602eded0ec6d166e7af08355e5693d47363a506a199afb7799466cb958cd9660",
+      "size": 3581711,
+      "files": 669
+    },
+    {
+      "file": "trophies.zip",
+      "sha256": "99066a6f75d163650cf3fb583139cd40e6683ebfd59e401f5412d9d47d01e934",
+      "size": 2547361,
+      "files": 292
+    }
+  ]
+}
