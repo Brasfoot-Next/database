@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Atomic, duplicate-safe transfer utility for the Brasfoot Next database.
+"""Atomic, duplicate-safe transfer utility for the NeoFoot database.
 
 Moves players cleanly between clubs (removing them from their previous club,
 preserving attributes, and rebalancing starters/GKs automatically) so a transfer

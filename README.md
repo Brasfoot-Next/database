@@ -1,6 +1,8 @@
-# Brasfoot Next: banco de dados
+# NeoFoot: banco de dados
 
-O banco oficial do [Brasfoot Next](https://github.com/Brasfoot-Next/brasfoot-next): times, elencos, ligas, estaduais, escudos, camisas, troféus e seleções, num formato aberto de texto e imagens que qualquer pessoa pode ler, editar e estender.
+O banco oficial do [NeoFoot](https://github.com/neofoot-app/neofoot) (a evolução aberta do clássico Brasfoot / Brasfoot 2027): times, elencos, ligas, estaduais, escudos, camisas, troféus e seleções, num formato aberto de texto e imagens que qualquer pessoa pode ler, editar e estender.
+
+[Site oficial](https://neofoot.app) · [Jogar no navegador](https://play.neofoot.app) · [Comunidade no Discord](https://discord.gg/Hf6BXCdGzK)
 
 | | |
 |---|---|
@@ -14,7 +16,7 @@ O banco oficial do [Brasfoot Next](https://github.com/Brasfoot-Next/brasfoot-nex
 
 ## No jogo
 
-O Brasfoot Next já vem com este banco cadastrado. Na tela de abertura, **Patches** mostra as fontes de dados: este banco embaixo e, por cima, os patches que você adicionar pelo link do GitHub. Os dados entram no **Novo jogo**; carreiras em andamento não mudam.
+O NeoFoot já vem com este banco cadastrado. Na tela de abertura, **Patches** mostra as fontes de dados: este banco embaixo e, por cima, os patches que você adicionar pelo link do GitHub. Os dados entram no **Novo jogo**; carreiras em andamento não mudam.
 
 O jogo baixa o pacote pronto do branch [`pack`](../../tree/pack), gerado automaticamente a cada mudança: poucos arquivos, com retomada e, numa atualização, só o que mudou.
 
@@ -31,7 +33,7 @@ trophies/<tipo>/<nome>.png
 
 Um clube é uma pasta: `club.toml` com nome, país, estado, nível, reputação, cores, clássicos, estádio e técnico; `squad.csv` com o elenco, que abre em qualquer planilha. Países pelo trigrama da FIFA, estados pela sigla.
 
-A especificação completa, com todos os campos e valores, está em [docs/patches.md](https://github.com/Brasfoot-Next/brasfoot-next/blob/main/docs/patches.md).
+A especificação completa, com todos os campos e valores, está em [docs/patches.md](https://github.com/neofoot-app/neofoot/blob/main/docs/patches.md).
 
 ## Contribuindo
 
@@ -43,10 +45,10 @@ Para validar antes de enviar:
 # Testes programáticos de integridade e zero duplicados (não exige dependências externas)
 python3 .checks/run.py
 
-# Validador oficial do formato (brasfoot-datapack)
-git clone https://github.com/Brasfoot-Next/brasfoot-next
-cd brasfoot-next
-cargo run --release -p brasfoot-datapack --bin brasfoot-data -- validate ../database
+# Validador oficial do formato (neofoot-datapack)
+git clone https://github.com/neofoot-app/neofoot
+cd neofoot
+cargo run --release -p neofoot-datapack --bin neofoot-data -- validate ../database
 ```
 
 Para movimentar contratações sem risco de duplicar jogadores nem quebrar titulares:
@@ -71,7 +73,7 @@ format = 1
 id = "seu-usuario/elencos-janeiro"
 kind = "patch"
 name = "Elencos de janeiro"
-extends = "brasfoot-next/database"
+extends = "neofoot-app/database"
 ```
 
 Cada arquivo do patch substitui o mesmo arquivo do banco; o que o patch não traz continua vindo do banco. Clubes novos são pastas novas. Para tirar clubes ou ligas, use `[remove]` no manifest.
@@ -86,18 +88,18 @@ on:
   pull_request:
 jobs:
   pack:
-    uses: Brasfoot-Next/brasfoot-next/.github/workflows/datapack.yml@main
+    uses: neofoot-app/neofoot/.github/workflows/datapack.yml@main
     permissions:
       contents: write
     with:
-      base: brasfoot-next/database
+      base: neofoot-app/database
 ```
 
 Depois é só colar o link do repositório na tela Patches.
 
 ## De onde veio: o patch antigo e seus defeitos
 
-Este banco é a conversão de um patch do Brasfoot 22-23 (`teams/*.ban`, `conf_ligas_nacionais/*.cfg`, `conf_estadual/*.ces` e as pastas de imagens), feita com `brasfoot-data convert`. O formato do Brasfoot original tem problemas que motivaram o formato novo:
+Este banco é a conversão de um patch do Brasfoot 22-23 (`teams/*.ban`, `conf_ligas_nacionais/*.cfg`, `conf_estadual/*.ces` e as pastas de imagens), feita com `neofoot-data convert`. O formato do Brasfoot original tem problemas que motivaram o formato novo:
 
 1. **Binário, só legível pelo jogo.** Times e ligas são objetos Java serializados. Não dá para abrir num editor, comparar versões, revisar uma mudança ou mesclar o trabalho de duas pessoas. Só o editor do próprio jogo mexe neles.
 2. **O nome do arquivo é a identidade do time.** E não quer dizer o que parece: **305 dos 330 arquivos `_bra` são de clubes de outros países**; só 40 times são brasileiros. Os sufixos de país nem são consistentes (`_it` em 21 arquivos, `_ita` em 19).
@@ -116,4 +118,6 @@ Fora o potencial e os espaços sobrando, a conversão preserva tudo que o jogo u
 
 Os dados deste repositório estão sob a [Creative Commons Atribuição-CompartilhaIgual 4.0](LICENSE): você pode copiar, modificar e redistribuir, inclusive em outros patches, desde que cite a fonte e mantenha a mesma licença.
 
-Nomes, escudos, camisas e marcas pertencem aos respectivos clubes, federações e jogadores, e aparecem aqui só para identificá-los num jogo de futebol. O Brasfoot Next é um projeto de fã, sem vínculo com os autores do Brasfoot original, com clubes ou com entidades do futebol.
+Nomes, escudos, camisas e marcas pertencem aos respectivos clubes, federações e jogadores, e aparecem aqui só para identificá-los num jogo de futebol. O NeoFoot é um projeto independente da comunidade, sem vínculo com os autores do Brasfoot original, com clubes ou com entidades do futebol.
+
+<sub>Palavras-chave: banco de dados NeoFoot, patch Brasfoot 2027, elencos atualizados, escudos, camisas, ligas nacionais e estaduais.</sub>

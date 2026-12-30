@@ -1,4 +1,4 @@
-"""Loader, normalizer, and matching utilities for the Brasfoot Next database test suite.
+"""Loader, normalizer, and matching utilities for the NeoFoot database test suite.
 
 Uses only the Python standard library so it runs cleanly anywhere (local dev and CI).
 """
@@ -350,7 +350,7 @@ def load_allowlist(path: Path | None = None) -> Allowlist:
 
 @functools.lru_cache(maxsize=1)
 def load_database(root: Path | None = None) -> DatabaseSnapshot:
-    base = root or Path(os.environ.get("BRASFOOT_DB_ROOT", str(ROOT)))
+    base = root or Path(os.environ.get("NEOFOOT_DB_ROOT") or os.environ.get("BRASFOOT_DB_ROOT") or str(ROOT))
     manifest = tomllib.loads((base / "manifest.toml").read_text(encoding="utf-8"))
     clubs: dict[str, ClubEntry] = {}
     clubs_dir = base / "clubs"

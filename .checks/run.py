@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the complete Brasfoot Next database integrity & anti-duplicate test suite.
+"""Run the complete NeoFoot database integrity & anti-duplicate test suite.
 
 Usage:
   python3 .checks/run.py
